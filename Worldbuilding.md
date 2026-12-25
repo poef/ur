@@ -13,7 +13,7 @@ We want to discover what people might choose to become if nearly everything abou
 - **Working assumption** — Good enough to write with. A better discovery can displace it.
 - **Open** — A question, a possible explanation or an experiment. Other answers are welcome.
 
-These are judgements about where the exploration stands, including Auke’s clarifications since the [conversation with Morgen](What-We-Are-conversation.md). The [draft index](Experiments/README.md) preserves the alternatives. We can change our minds without going back to make an earlier experiment agree with us.
+These are judgements about where the exploration stands, including Auke’s clarifications since the [conversation with Morgen](Conversations/What-We-Are-conversation.md). The [draft index](Experiments/README.md) preserves the alternatives. We can change our minds without going back to make an earlier experiment agree with us.
 
 [The beginning](#the-beginning) · [Earth and the rings](#earth-and-the-rings) · [Distance and time](#distance-and-time) · [Minds and bodies](#minds-and-bodies) · [People and relationships](#people-and-relationships) · [History](#history) · [The ending](#the-ending) · [Before writing a scene](#before-writing-a-scene)
 
@@ -37,7 +37,7 @@ Daniel has a familiar scar and capabilities he could only have dreamt of. His fi
 
 Dates are working figures. The sequence matters more. A reconstruction of Bach from surviving evidence would carry its maker’s interpretation of Bach. Daniel starts from a record of an actual mind. Neither process recovers a lost past.
 
-[Opening](Experiments/080-01-opening-v4.md) · [Sarah](Experiments/146-02-chapter-two-v3.md) · [The gooseberry bush](Experiments/196-03-chapter-three-v3.md) · [Chronology in 146](What-We-Are-conversation.md#146--morgen)
+[Opening](Experiments/080-01-opening-v4.md) · [Sarah](Experiments/146-02-chapter-two-v3.md) · [The gooseberry bush](Experiments/196-03-chapter-three-v3.md) · [Chronology in 146](Conversations/What-We-Are-conversation.md#146--morgen)
 
 ## Earth and the rings
 
@@ -49,7 +49,7 @@ Earth is largely wilderness, shared with other intelligences. Much of it would a
 
 **Open.** How do you count a person who lives in several places, or several people who sometimes live as one? Estimates can differ honestly. The precise census figures in the [early sketch](Experiments/Sketches/306-counting-the-people-around-earth.md) are expendable. We have barely visited the rings. Their ordinary lives, the resources that sustain them and the extent to which the rings themselves might be people are still ours to discover.
 
-[Earth as a place to come home to, 109–116](What-We-Are-conversation.md#109--auke) · [Mara](Experiments/256-04-chapter-four-v3.md) · [Emil](Experiments/318-emil-v2.md)
+[Earth as a place to come home to, 109–116](Conversations/What-We-Are-conversation.md#109--auke) · [Mara](Experiments/256-04-chapter-four-v3.md) · [Emil](Experiments/318-emil-v2.md)
 
 ## Distance and time
 
@@ -65,7 +65,7 @@ Earth is largely wilderness, shared with other intelligences. Much of it would a
 
 **Open.** The first ship, its speed, the faster ship and the age of Anna’s garden need a consistent itinerary. The present figures don’t allow a ship leaving centuries later to arrive centuries earlier on a roughly 3,000-light-year voyage at 0.95c. Keep the pleasure of arriving somewhere that already has a history. Revisit the numbers. The mining expeditions that send part of a person out to make decisions locally are another possible use of distance.
 
-[The frontier, 099–106](What-We-Are-conversation.md#099--auke) · [Mining, 401–402](What-We-Are-conversation.md#401--auke) · [The Distance Between](Experiments/456-the-distance-between-v2.md)
+[The frontier, 099–106](Conversations/What-We-Are-conversation.md#099--auke) · [Mining, 401–402](Conversations/What-We-Are-conversation.md#401--auke) · [The Distance Between](Experiments/456-the-distance-between-v2.md)
 
 ## Minds and bodies
 
@@ -86,7 +86,7 @@ Protection against ordinary physical hazards is so familiar that Thomas forgets 
 
 **Open.** What has Thomas chosen to forget? How do minds grant access, translate, or change bodies? What counts as an injury, an ending, or a child? How much does anyone understand of a whale’s life? Emil being a dolphin for an afternoon settles very little about dolphins.
 
-[Daniel’s new capacities, 065–068](What-We-Are-conversation.md#065--auke) · [Protection, 125–130](What-We-Are-conversation.md#125--auke) · [The Word, second experiment](Kit/01-The-Word-v2.md)
+[Daniel’s new capacities, 065–068](Conversations/What-We-Are-conversation.md#065--auke) · [Protection, 125–130](Conversations/What-We-Are-conversation.md#125--auke) · [The Word, second experiment](Kit/01-The-Word-v2.md)
 
 ## People and relationships
 
@@ -111,7 +111,7 @@ Several arrangements coexist. These are **working examples**, each with conseque
 
 Auke’s image is a weave. We owe something to ourselves, our neighbours, the people who came before us and the people still to come. Immortality puts them in one another’s company. The people who made an achievement possible may still be there to defend it long after others want to change it.
 
-**Working hypothesis.** People who gladly let their lives end gradually disappear from the population. People strongly attached to preserving what they have built may accumulate both influence and reasons to use it. Ada may have made exactly the right decision in her valley. What troubles Daniel is how many valleys there are in which the same person will still be deciding a thousand years from now. [Immortality and selection, 427–434](What-We-Are-conversation.md#427--auke)
+**Working hypothesis.** People who gladly let their lives end gradually disappear from the population. People strongly attached to preserving what they have built may accumulate both influence and reasons to use it. Ada may have made exactly the right decision in her valley. What troubles Daniel is how many valleys there are in which the same person will still be deciding a thousand years from now. [Immortality and selection, 427–434](Conversations/What-We-Are-conversation.md#427--auke)
 
 **Working history of the last war.** The war had no front line. People disagreed about who could leave a larger person, who needed rescuing and who could decide. Thomas helped some people leave. He promised someone he could go back, and believed it. There was nothing left to go back to.
 
@@ -119,7 +119,7 @@ Peace involved building ships for people whose choices one opposed, giving them 
 
 **Open.** Thomas’s account is one participant’s history. The date, the institutions that grew out of the settlement and the lives of those who departed are largely unexplored. So are religion, the raising of children, the economy behind a loaf of bread and the histories of intelligences that may never have called themselves human.
 
-[The weave, 413–426](What-We-Are-conversation.md#413--auke) · [Faith and the Grand Tour, 463–470](What-We-Are-conversation.md#463--auke) · [The Last War](Experiments/508-the-last-war-v1.md)
+[The weave, 413–426](Conversations/What-We-Are-conversation.md#413--auke) · [Faith and the Grand Tour, 463–470](Conversations/What-We-Are-conversation.md#463--auke) · [The Last War](Experiments/508-the-last-war-v1.md)
 
 ## The ending
 
@@ -135,7 +135,7 @@ If Thomas teaches this way, the people able to understand his decision afterward
 
 The memorial, the form of teaching, Daniel’s fate and the reach of the change across light years remain open. The earlier possibility of Thomas literally ending immortality for everyone is one stage of the exploration. The ending can have consequences beyond the last page. Humanity may yet find a way to remain unfinished.
 
-[The lifeboat, 347–350](What-We-Are-conversation.md#347--auke) · [The ancient civilization, 353–362](What-We-Are-conversation.md#353--auke) · [The teacher and the reader, 367–374](What-We-Are-conversation.md#367--auke) · [What Thomas found, 509–510](What-We-Are-conversation.md#509--auke)
+[The lifeboat, 347–350](Conversations/What-We-Are-conversation.md#347--auke) · [The ancient civilization, 353–362](Conversations/What-We-Are-conversation.md#353--auke) · [The teacher and the reader, 367–374](Conversations/What-We-Are-conversation.md#367--auke) · [What Thomas found, 509–510](Conversations/What-We-Are-conversation.md#509--auke)
 
 ## Before writing a scene
 
@@ -149,7 +149,7 @@ The memorial, the form of teaching, Daniel’s fate and the reach of the change 
 
 - Chapter Three gives Anna and Thomas about 130 years together. The later voyage puts them aboard the same ship for over a thousand. Revisit what he meant when Daniel asked how long he knew her.
 - The birthday recording aboard the ship needs another look. The fate of the guests and the continuing correspondence are hard to reconcile as written.
-- The door and the swimming house are alternative introductions to Emil. *The Forest* remembers a name, the Long Garden, and a grieving observer proposed in [discussion 324](What-We-Are-conversation.md#324--morgen) after the sea chapter was written.
+- The door and the swimming house are alternative introductions to Emil. *The Forest* remembers a name, the Long Garden, and a grieving observer proposed in [discussion 324](Conversations/What-We-Are-conversation.md#324--morgen) after the sea chapter was written.
 - [The Word](Kit/01-The-Word-v2.md) and [Soundings](Kit/02-Soundings.md) are Kit’s trials. Borrowing Daniel’s English and opening the shallow sea to visitors are possibilities. The thirty years of practice in transit in the first *Word* conflict with the way Thomas came home.
 
-When an experiment opens a better question, keep both versions. [Discovery first, composition afterwards.](What-We-Are-conversation.md#393--auke)
+When an experiment opens a better question, keep both versions. [Discovery first, composition afterwards.](Conversations/What-We-Are-conversation.md#393--auke)
