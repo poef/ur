@@ -16,3 +16,4 @@ These notes give away possible endings.
 
 - [Worldbuilding](Worldbuilding.md) gathers what we’re fairly sure of, what we're trying out and where we still disagree with ourselves.
 - [Auke and Morgen’s writing conversation](Conversations/What-We-Are-conversation.md) follows the discoveries, wrong turns and revisions over Christmas Eve and Christmas Day 2026.
+- In [Novel direction](Conversations/Novel-direction.md), Auke and Morgen ask what a god owes other people and why Thomas would want a friend who might betray him (27 December 2026).
