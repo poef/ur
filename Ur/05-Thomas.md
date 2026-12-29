@@ -97,7 +97,7 @@ I send the coat home on a pair of legs I keep in town for running errands. Neri 
 
 “It’s been there more often than I have.”
 
-“Thomas.”
+“Daniel.”
 
 “Yes.”
 
@@ -313,7 +313,7 @@ I’ve always supposed the two events to be connected.
 
 “He’s still in the shop.”
 
-“Yes, Thomas. I know. You went and changed it.”
+“Yes, I know. You went and changed it.”
 
 We eat the peppers out of the pan, standing up, each with a hunk of bread to catch the oil. They’re sweet until you get up close to the stalk end where every ninth or tenth one is a little parcel of hell. I’ve had two in succession and my eyes are streaming.
 
@@ -359,7 +359,7 @@ I remember the woman in the apron reaching up to take the baths from me. The lit
 
 “You see, this is where I lose you. You want me to put you out in the road in fifty years whether anybody wants the place or not and you won’t lift a finger to help somebody who does.”
 
-“I’ll help them move in. I’ll show them what to do about the water. I’ll give them the bloody bed. I want the fifty years, Thomas. I want the whole of it. I want to be able to go down to the mill and get drunk and cry on as many shoulders as I can find about the day I have to leave here.”
+“I’ll help them move in. I’ll show them what to do about the water. I’ll give them the bloody bed. I want the fifty years, Daniel. I want the whole of it. I want to be able to go down to the mill and get drunk and cry on as many shoulders as I can find about the day I have to leave here.”
 
 He picks up the bag and folds it along its old creases.
 
@@ -367,7 +367,7 @@ He picks up the bag and folds it along its old creases.
 
 “She knows you’d have to go in any case.”
 
-“Under my law I would. Under yours I can stay till the end of time if only she’ll be kind enough to take her name off a piece of paper. Who do I get to cry on, Thomas? Who can I trust to keep their bloody mouth shut about it?”
+“Under my law I would. Under yours I can stay till the end of time if only she’ll be kind enough to take her name off a piece of paper. Who do I get to cry on? Who can I trust to keep their bloody mouth shut about it?”
 
 “Mine.”
 

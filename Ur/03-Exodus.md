@@ -46,7 +46,7 @@ I could see that happening.
 
 It was getting dark. A line of blue lights came on over his shoulder. I watched it feel its way out across the ceiling and was just beginning to get interested in where it came from when I heard myself ask him how long I’d lived.
 
-“You were ninety-three.”
+“You were ninety-three when that body gave out.”
 
 I tried to imagine being ninety-three. I could get as far as Thursday, when I had an appointment with the dentist.
 

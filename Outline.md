@@ -32,7 +32,7 @@ Between Daniel’s books come the chapters headed *Thomas*. Let us love the mind
 
 ## II · Ur
 
-Run two journeys alongside one another. Daniel and Thomas set out on foot for Italy. In the Thomas chapters Daniel gets farther from home than we’ve yet followed him. [Thomas IV](Kit/Ur-Thomas-IV-v4.md) gives us some idea of what could be done with the light kept at the observatory. We have yet to find out what its keeper liked doing with an afternoon.
+Run two journeys alongside one another. Daniel and Thomas set out on foot for Italy. In the Thomas chapters Daniel gets farther from home than we’ve yet followed him. [Thomas IV](Ur/07-Thomas.md) gives us some idea of what could be done with the light kept at the observatory. We have yet to find out what its keeper liked doing with an afternoon.
 
 **Meet her early enough to miss her.** Try following a small part of her at play, long before she had any reason to wish her life over. Let a messenger arrive in the middle of it. What is it like suddenly to have spent the last ten thousand years doing something else as well? Let the reader find this ordinary before we ask them to feel the loss of it.
 
@@ -84,7 +84,7 @@ Daniel has a claim to tell his own history too. By now it may be impossible to t
 
 ## Keep beside the manuscript
 
-- **Names.** Keep the *Thomas* headings. Revisit the four spoken uses of Thomas in [the chapter at Sault](Ur/05-Thomas.md) and the two in [Thomas IV](Kit/Ur-Thomas-IV-v4.md) where the name predates the meeting. Try dropping a vocative before giving anything away. Check what old friends call their visitor on Earth and when they learnt to do so.
+- **Names.** The *Thomas* headings name the teller. [Neri](Ur/05-Thomas.md) calls him Daniel. So does [the man on the cliff](Ur/07-Thomas.md). Leave open how he signed the letters he sent before Daniel woke. By the end of [Deuteronomy](Ur/08-Deuteronomy.md) Daniel has found a way to introduce him to Winifred Bell. Check what old friends call their visitor on Earth and when they learnt to do so.
 - **Scale.** Preserve the pleasure of losing our footing in Thomas IV. A loaf in the oven can tell us where we are. It needn’t tell us what an intelligence the size of a galaxy wants. Respect the travel time of messengers and the limits of the surviving fragment.
 - **A word to keep.** If two surviving parts of Ur ever meet and have the choice of remaining two, Morgen has a candidate for the first word one addresses to the other. *Guess.* Even the one who knows the answer now has something to look forward to.
 - **Earlier possibilities.** [The window](Conversations/Ur-the-window.md) asks what it might take to restore her at full scale. [First contact](Conversations/Ur-first-contact.md) asks who’s outside the bedroom door. The whole human network, Thomas’s sacrifice and Daniel’s betrayal remain available if we find we need them. None is required for the secret to matter.

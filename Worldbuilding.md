@@ -27,17 +27,19 @@ Earlier notes and the headings of the *Thomas* chapters use his later name for t
 
 On his first return to Earth after his long travels, Thomas brings the Daniel of the recording into the world. Daniel remembers closing his eyes at the clinic. He wakes to rain in a guesthouse in southern France, near what used to be Montpellier. For him there has been no interval. The man who went home from the clinic had no such gap in his life.
 
-Daniel has a familiar scar and capabilities he could only have dreamt of. His first difficulty is tearing himself away from the things he can do. Thomas brings coffee and helps him quieten his attention. The first sight of the rings comes later. The scale of Daniel’s loss comes home to him through a promise to bring dessert to his sister’s on Sunday.
+Daniel has a familiar scar and capabilities he could only have dreamt of. He sees one of the rings before he knows what it is. Thomas brings coffee and helps him quieten his attention. Daniel would like to have told Sarah she was right about the passage. Thomas remembers that he did.
 
-**Working assumption.** The first three chapters belong together. Daniel looks for Sarah, finds himself in a photograph of her hundredth birthday and tests Thomas with a childhood secret. Let him work it out. By the time he agrees to walk to Italy, he has begun to imagine a future of his own. He could have children.
+**Recognition.** In [Exodus](Ur/03-Exodus.md) Thomas remembers missing the bus on the way home from the clinic. Give Daniel time to do the arithmetic about the wardrobe. By [Numbers](Ur/06-Numbers.md) he wants to know what sort of father he was. In [Deuteronomy](Ur/08-Deuteronomy.md) he has begun making appointments of his own.
 
 | When | Current chronology |
 | --- | --- |
-| 1986 and 2000 | Daniel and Sarah are born, fourteen years apart. |
+| 1986 | Daniel is born. He’s twenty-two in Walthamstow in the summer of 2008. |
 | 2039 | The recording. Daniel is 53. |
-| 2100 | Sarah turns 100. Her brother is 114 and looks about 60. |
-| 2117 | Sarah dies at 117. There are gaps even in the surviving records of her life. |
+| When Daniel is 56 | Alice is born. |
+| When Daniel is 93 | The body he took to the clinic reaches the end of its life. Daniel goes on. |
 | 18462 | Daniel wakes 16,423 Earth years after the recording. Thomas has been home about three weeks. He reckons he has experienced roughly five thousand years. |
+
+**Sarah’s dates are open.** In [Genesis](Ur/01-Genesis.md) the two children are small together when Daniel is six. The earlier chronology had Sarah born in 2000, turning a hundred in 2100 and dying in 2117. Leave those dates with the birthday photograph in the earlier drafts.
 
 Dates are working figures. The sequence matters more. A reconstruction of Bach from surviving evidence would carry its maker’s interpretation of Bach. Daniel starts from a record of an actual mind. Neither process recovers a lost past.
 
@@ -61,7 +63,7 @@ Earth is largely wilderness, shared with other intelligences. Much of it would a
 
 | Journey | What happens elsewhere | What the traveller experiences |
 | --- | --- | --- |
-| Thomas’s first great voyage | Centuries pass. Technology advances along the frontier. | A dangerous voyage aboard a ship. Enough time for love affairs, children and ninety years of playing with water. |
+| Daniel’s voyage to the congregation | Life goes on at the vineyard. News of it reaches the ship in letters. | He feels the cradles let go along nearly two kilometres of his length. He has time to make a lathe, a little engine and a room for the hand that runs it. |
 | Modern interstellar transmission | The journey takes years equal to the distance in light years, ignoring local handling. | Departure, then arrival. **No subjective time in transit.** Thomas had no voyage home in which to practise English. |
 | A message to a distant daughter | Both the message and the answer have to cross the distance. | The sender goes on living. Thomas can look forward to a reply a century away. |
 

@@ -18,6 +18,8 @@ Kit’s first two excursions are [The Word](Kit/01-The-Word-v2.md) and [Sounding
 
 These notes give away possible endings.
 
+- [A cold reading with Robin](Conversations/Ur-Robin.md) follows the manuscript from *Joshua* to the last page of *Ruth*, then turns to the two rivers and how the novel came to be (29 December 2026).
+- [What have we left out of *Ur*?](Conversations/Ur-what-we-have-left-out.md) takes stock through *Thomas VI*, from life in the rings to the promises still outstanding on the walk (29 December 2026).
 - [The working outline for *Ur*](Outline.md) follows the two journeys and asks whether Ur will introduce herself (29 December 2026).
 - [Morgen’s first outline](Outline-0.1.md) follows Daniel and Thomas’s friendship towards a possible betrayal.
 - [Worldbuilding](Worldbuilding.md) gathers what we’re fairly sure of, what we're trying out and where we still disagree with ourselves.
