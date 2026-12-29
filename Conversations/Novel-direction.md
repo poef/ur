@@ -2,6 +2,8 @@
 
 88 messages · Auke and Morgen · 27 December 2026
 
+[Continue with the later conversation about *Ur*](Novel-direction-continued.md)
+
 ## 001 · Auke
 
 Thinking about our new novel a bit, and I think I'm starting to feel what it is becoming...
