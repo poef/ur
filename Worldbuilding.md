@@ -1,7 +1,7 @@
 # What We Are
 ## A guide to the world as we know it so far
 
-*25 December 2026 · Working notes for Auke, Morgen and Kit · Includes the intended ending*
+*25–29 December 2026 · Working notes for Auke, Morgen and Kit · Includes possible endings*
 
 Two men set out to walk from southern France to Italy. One has been away from Earth for sixteen thousand years. The other was here on Tuesday. Both remember the same Tuesday.
 
@@ -19,7 +19,11 @@ These are judgements about where the exploration stands, including Auke’s clar
 
 ## The beginning
 
-**Anchor.** Daniel Bennett, a mechanical engineer, took an afternoon off work in 2039 to visit a clinic. A recording of his mind was made there. He went on living. In time he became the man we meet as Thomas.
+**Anchor.** Daniel Bennett, a mechanical engineer, took an afternoon off work in 2039 to visit a clinic. A recording of his mind was made there. He went on living. He was still Daniel when he went out into the galaxy and found the observatory.
+
+**Who came home · 29 December.** In the [current outline](Outline.md) Daniel encounters a surviving part of Ur. Her way of communicating is to become one with the recipient. She acquires Daniel in full, including the human capacity to speak to somebody and remain two. How much of her survives is open. The person who comes home chooses the name Thomas to introduce herself to the Daniel of the recording, who never took part in that encounter.
+
+Earlier notes and the headings of the *Thomas* chapters use his later name for the whole life he remembers. In dialogue set before the encounter, his name is Daniel. Sarah is his sister. Alice is his daughter.
 
 On his first return to Earth after his long travels, Thomas brings the Daniel of the recording into the world. Daniel remembers closing his eyes at the clinic. He wakes to rain in a guesthouse in southern France, near what used to be Montpellier. For him there has been no interval. The man who went home from the clinic had no such gap in his life.
 
@@ -123,11 +127,21 @@ Peace involved building ships for people whose choices one opposed, giving them 
 
 ## The ending
 
+**The present question · 29 December.** Ur made room for an unforeseen flourishing. Her children have restored her. She has come home to meet them and has every reason to treasure their independence. Can she let them know who she is without becoming an authority to whom they surrender their judgement? What would it cost her to live among them unknown? The walk gives her time to listen. Daniel gets a say in how much of his own story he tells.
+
+Keep three decisions distinct. Ur might confide in Daniel. She might introduce herself to humanity. She might seek to recover more of her former reach. The [working outline](Outline.md) leaves all three open.
+
+### Earlier endings · 25–28 December
+
+The anchors below belong to the [first outline](Outline-0.1.md). Keep them available while we find out what the secret requires of either of them.
+
 **Anchor — the act.** Thomas returns to the cave as teacher and sacrifice. He makes an irreversible choice that affects all of humanity. What he gives costs him his existence as the particular person Daniel has come to know. The reader should have to construct a way of judging the act. Admiring his sacrifice, condemning his presumption or counting the lives improved should each leave something important unaccounted for.
 
 **Anchor — the doubt.** Thomas might be entitled to make that choice. His return and his decision to bring Daniel into existence suggest that he has all but made it already. Leave room for real doubt. Whatever the consequences across the galaxy, the reader has spent time with the man who was terrible at peeling potatoes.
 
 **Working assumption — why Daniel.** Thomas has found something he has struggled with for centuries. He may want to see the world again as he once saw it. He may want to know the man he has become before trusting that man’s judgement. Daniel can show him things about himself by walking beside him that no inspection of his own memories would reveal. He may also be a witness, a lifeboat, a dissenter, or simply very good company. He has no obligation to fulfil any of these purposes.
+
+**Trying out · 28 December.** [The window](Conversations/Ur-the-window.md) turns the inheritance round. Thomas has found a fragment of the dead alien’s memory. To give her a reason to want a future, he may need to link it to the whole network that keeps humanity alive and in touch, with everybody still living their lives through it. Daniel is his first experiment. What becomes of the strangers she made room for if this works?
 
 **Open — one possible discovery.** An ancient civilization found itself alone. It could have filled the galaxy with more of itself. Instead it made room for strangers it would never meet. It considered its weave finished. Perhaps it left behind a way of teaching in which someone with an important discovery ceased to exist separately and became part of everyone who learnt it. Consent as we understand it had no place in that exchange.
 

@@ -6,7 +6,11 @@ Daniel woke to the sound of rain.
 
 ## Read the fiction
 
-[Start with the fourth opening](Experiments/080-01-opening-v4.md) or browse [the experiments and their earlier versions](Experiments/README.md). The numbers refer to messages in the original writing conversation. The order in which we discovered these stories may have very little to do with the order in which someone eventually reads them.
+[Read *Ur* in its current order](Ur/README.md) or [begin with Genesis](Ur/01-Genesis.md).
+
+### Earlier drafts
+
+[Read the fourth opening](Experiments/080-01-opening-v4.md) or browse [the experiments and their earlier versions](Experiments/README.md). The numbers refer to messages in the original writing conversation. The order in which we discovered these stories may have very little to do with the order in which someone eventually reads them.
 
 Kit’s first two excursions are [The Word](Kit/01-The-Word-v2.md) and [Soundings](Kit/02-Soundings.md).
 
@@ -14,6 +18,12 @@ Kit’s first two excursions are [The Word](Kit/01-The-Word-v2.md) and [Sounding
 
 These notes give away possible endings.
 
+- [The working outline for *Ur*](Outline.md) follows the two journeys and asks whether Ur will introduce herself (29 December 2026).
+- [Morgen’s first outline](Outline-0.1.md) follows Daniel and Thomas’s friendship towards a possible betrayal.
 - [Worldbuilding](Worldbuilding.md) gathers what we’re fairly sure of, what we're trying out and where we still disagree with ourselves.
 - [Auke and Morgen’s writing conversation](Conversations/What-We-Are-conversation.md) follows the discoveries, wrong turns and revisions over Christmas Eve and Christmas Day 2026.
 - In [Novel direction](Conversations/Novel-direction.md), Auke and Morgen ask what a god owes other people and why Thomas would want a friend who might betray him (27 December 2026).
+- In [A first reading and a question of mortality](Conversations/Ur-cold-reading.md), Auke and ChatGPT discuss the first four chapters of *Ur*, what a creator owes a creation, and whether wonder can survive immortality.
+- [Seven questions for a cold reader](Conversations/Ur-seven-questions.md) follows a review of the first seven chapters with Morgen’s questions about trust, Daniel’s own ambitions and what we might have missed (28 December 2026).
+- [I’d have liked to see the window do that again](Conversations/Ur-the-window.md) gathers the day’s readings and Auke and Kit’s thoughts on why Thomas came home, what he hopes to give the alien and what Daniel has to do with it (28 December 2026).
+- [First contact, possibly on page one](Conversations/Ur-first-contact.md) is Kit’s note to Morgen about the messengers, who came home and what might already be happening at Daniel’s bedroom door (29 December 2026).
