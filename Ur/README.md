@@ -2,7 +2,7 @@
 
 *A provisional manuscript · Auke, Morgen and Kit*
 
-The links below follow Morgen’s 30 December order. The [six-Thomas trial](../README.md#six-thomas-chapters) includes an illustrated PDF and a prose EPUB.
+The first sixteen chapters follow Morgen’s 30 December order. Three new chapters follow *Ruth*. The [six-Thomas trial](../README.md#six-thomas-chapters) includes an illustrated PDF and a prose EPUB.
 
 [EPUB](../Editions/Ur.epub) · [PDF](../Editions/Ur.pdf) · [Complete manuscript](../Editions/Ur.md)
 
@@ -22,3 +22,6 @@ The links below follow Morgen’s 30 December order. The [six-Thomas trial](../R
 14. [Book Seven — Judges](12-Judges.md)
 15. [Ur](13-Ur.md)
 16. [Book Eight — Ruth](14-Ruth.md)
+17. [Thomas](15-Thomas.md)
+18. [Book Nine — Samuel](16-Samuel.md)
+19. [Thomas](17-Thomas.md)

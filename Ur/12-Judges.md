@@ -30,7 +30,7 @@ She took me right round to the back and got me to bend down.
 
 “Oh, he has done them,” she said. “I’m sorry. You were saying?”
 
-She’d been waiting three weeks for her husband to get the lights in over the number plate.
+She’d been waiting three weeks for her husband to get a couple of lights in under the step. She’d got off into the lake in August.
 
 * * *
 
@@ -411,6 +411,12 @@ She showed me the car. I was up to my elbows in it.
 * * *
 
 I had a few minutes on the road helping to get the back wheels freed up. It was a low red two-seater with a very long, very straight lever coming up out of the floor between the seats. You could get it all the way through from front to back and into a little nick at the far end without its having the least effect on the brake.
+
+The man in the white shirt had made the thing from a photograph of his mother sitting up on the bonnet in a bathing costume. He let me have a look. She’d got one heel well in under the lamp and you could see in the glass of it a little round man taking the picture.
+
+“Where did you get the brake?” I asked.
+
+“Had a go at it myself,” he said.
 
 I had my right hand up underneath, well in beyond the end of the lever, when Bianca put a plate in it.
 

@@ -936,7 +936,9 @@ Anton got up off the parapet and began to take his clothes off.
 
 “I haven’t had my go.”
 
-We went a long way up into the hills to get round an arm of the lake which hadn’t been visible from the house. I could see the high white road we’d come down on Tuesday and a little way along it the bus, still without its roof. At the top of the hill Anton stopped to take a bit of grit out of his boot. I went on down alone.
+We went a long way up into the hills to get round an arm of the lake which hadn’t been visible from the house. I could see the high white road we’d come down on Tuesday and a little way along it the bus, still without its roof. The front of it went round the bend and presently the back went round after it. The bit with the door in it waited for a man coming up through an orchard. He stopped running.
+
+At the top of the hill Anton stopped to take a bit of grit out of his boot. I went on down alone.
 
 I’d got well into the long grass at the first bend before I realised what I was doing.
 

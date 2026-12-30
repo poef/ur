@@ -224,6 +224,16 @@ He gave me rather a long look. I had the great satisfaction of getting the last 
 
 I had a look at the row.
 
+I made the mistake of looking under my own name again. I wanted the last three weeks and I got the best part of sixteen thousand years.
+
+There was a very good likeness of me on the end wall of a school. I’d got a bit of chalk in my hand and my back to the class. They’d had the most awful job getting me off.
+
+I went back to see who’d wanted me taken down.
+
+The man who’d put me up.
+
+I got it down to three weeks.
+
 I’d been missing a great deal. A woman had been trying for three weeks to get a straight answer to a remarkably simple question about the amount of room the man was taking up. In the ordinary way you’d have got an answer to a dozen places in the time it took you to put the question.
 
 I tried it myself. I knew where to look for the little sheds on the French side of the mountains where I’d done quite a bit of my thinking on the way over. I got the use of one of them to find out how much of him there was in it. It was the funniest thing. The more of Thomas I found, the more room there was for me.

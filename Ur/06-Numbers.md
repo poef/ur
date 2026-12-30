@@ -476,7 +476,25 @@ They’d taken a wrong turning somewhere up in the woods. They were looking for 
 
 I got the map.
 
-By six we’d had the men back again for a better look at it, two women on a single tall wheel and a load of hay. I heard the hay coming a good way off. There was a deep double thump as the front wheels went over the joint and then a much louder one which brought a little shower of dust down into the butter.
+When they came back I got the map out again.
+
+“We saw one,” said the man who’d had his finger on the cross. “Would your friend mind very much if I got my father down here for a minute?”
+
+I leant out over the parapet. I could see a good deal of the seat of Thomas’s trousers and one of May’s feet.
+
+“Does he know him?”
+
+“He used to teach him.”
+
+“What did he teach him?”
+
+“Oh, he was the subject. I had the business with the two stars off my father when I was a little boy.”
+
+“Three,” said a man well back in the party.
+
+“Oh, you bloody fool,” said the first one. “I’ve got my daughter listening.”
+
+By six we’d had two women on a single tall wheel and a load of hay. I heard the hay coming a good way off. There was a deep double thump as the front wheels went over the joint and then a much louder one which brought a little shower of dust down into the butter.
 
 I had my eyes shut for that one.
 

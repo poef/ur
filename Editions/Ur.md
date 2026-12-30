@@ -1842,6 +1842,14 @@ I had the devil of a job getting the tide to come up far enough for you to see i
 
 People came to live there. A good many of them had ideas about the railway.
 
+The first time I had to go up before them it was about the wheels.
+
+On the ring where I lived we’d had the last of the wheels off the main line some eight hundred years previously. There was still a good deal of feeling about it in the neighbourhood of the works. A man of quite extraordinary age came along to the meeting with a little box full of the things a wheel could tell you about the condition of the road.
+
+I’d got one in my hand, a very slight roughness of the skin on the inside of the forearm, when he said, “That’s my house.”
+
+He’d caught the beginning of a subsidence at the bottom of his garden on his way to work.
+
 By the time I knew Rosa you could get up in the morning in any one of eleven cities, have breakfast on the train going down through the orchards to the sea, spend the day on the beach and get home in time to dress for dinner. I’d done the whole of the permanent way myself. I knew where every wheel was on it.
 
 Would you care to try it for a minute?
@@ -3637,7 +3645,25 @@ They’d taken a wrong turning somewhere up in the woods. They were looking for 
 
 I got the map.
 
-By six we’d had the men back again for a better look at it, two women on a single tall wheel and a load of hay. I heard the hay coming a good way off. There was a deep double thump as the front wheels went over the joint and then a much louder one which brought a little shower of dust down into the butter.
+When they came back I got the map out again.
+
+“We saw one,” said the man who’d had his finger on the cross. “Would your friend mind very much if I got my father down here for a minute?”
+
+I leant out over the parapet. I could see a good deal of the seat of Thomas’s trousers and one of May’s feet.
+
+“Does he know him?”
+
+“He used to teach him.”
+
+“What did he teach him?”
+
+“Oh, he was the subject. I had the business with the two stars off my father when I was a little boy.”
+
+“Three,” said a man well back in the party.
+
+“Oh, you bloody fool,” said the first one. “I’ve got my daughter listening.”
+
+By six we’d had two women on a single tall wheel and a load of hay. I heard the hay coming a good way off. There was a deep double thump as the front wheels went over the joint and then a much louder one which brought a little shower of dust down into the butter.
 
 I had my eyes shut for that one.
 
@@ -6533,7 +6559,9 @@ Anton got up off the parapet and began to take his clothes off.
 
 “I haven’t had my go.”
 
-We went a long way up into the hills to get round an arm of the lake which hadn’t been visible from the house. I could see the high white road we’d come down on Tuesday and a little way along it the bus, still without its roof. At the top of the hill Anton stopped to take a bit of grit out of his boot. I went on down alone.
+We went a long way up into the hills to get round an arm of the lake which hadn’t been visible from the house. I could see the high white road we’d come down on Tuesday and a little way along it the bus, still without its roof. The front of it went round the bend and presently the back went round after it. The bit with the door in it waited for a man coming up through an orchard. He stopped running.
+
+At the top of the hill Anton stopped to take a bit of grit out of his boot. I went on down alone.
 
 I’d got well into the long grass at the first bend before I realised what I was doing.
 
@@ -6874,9 +6902,15 @@ We get the room back to the ferry. We get a second one in beside it and by a ver
 
 We put a new pair of gates in an old sluice at the end of Jo’s dyke and bring the tide in through the old salt pans under the buildings. Fen’s father comes to work for us. He brings his chair.
 
+We get the use of a siding at the back of the apple store. For a while we have a very satisfactory arrangement with the railway people by which they let us have the last three carriages off the evening train and we have them back in time for the first one in the morning.
+
+In November we buy the train.
+
 I’m in love with half the people I work with. I go to bed at night with a head full of things to try in the morning and on several occasions get up before I’ve had a chance to go to sleep and go down to the yard in my drawers to try one. There’s always somebody down there. There’s a woman of eighty who’s just got herself out of a marriage of fifty-six years’ standing, where for the last thirty it’s been her job to be asleep for the pair of them. She’s taken up welding. You can see her going at it under the boat at all hours of the night, upside down in a hammock, her new teeth wonderfully blue in the light.
 
 We give people a day on their own. They can come back and have another. Quite a number come regularly on the same day of the week and there’s a baker in the town who does a particular bun on Wednesdays for a set of brothers who are doing the coast path a day at a time.
+
+I have a lady waiting for the end carriage to come back from the north. She’s had the compartment by the guard’s van done out for her husband. She comes down in the evening with another little improvement and I go through it with her, trying to find him a little more room. We’ve got him the use of the whole length of the corridor for the middle notes of a very fine baritone voice.
 
 One Wednesday we’re a brother short.
 
@@ -8619,7 +8653,7 @@ She took me right round to the back and got me to bend down.
 
 “Oh, he has done them,” she said. “I’m sorry. You were saying?”
 
-She’d been waiting three weeks for her husband to get the lights in over the number plate.
+She’d been waiting three weeks for her husband to get a couple of lights in under the step. She’d got off into the lake in August.
 
 * * *
 
@@ -9000,6 +9034,12 @@ She showed me the car. I was up to my elbows in it.
 * * *
 
 I had a few minutes on the road helping to get the back wheels freed up. It was a low red two-seater with a very long, very straight lever coming up out of the floor between the seats. You could get it all the way through from front to back and into a little nick at the far end without its having the least effect on the brake.
+
+The man in the white shirt had made the thing from a photograph of his mother sitting up on the bonnet in a bathing costume. He let me have a look. She’d got one heel well in under the lamp and you could see in the glass of it a little round man taking the picture.
+
+“Where did you get the brake?” I asked.
+
+“Had a go at it myself,” he said.
 
 I had my right hand up underneath, well in beyond the end of the lever, when Bianca put a plate in it.
 
@@ -11510,6 +11550,16 @@ He gave me rather a long look. I had the great satisfaction of getting the last 
 
 I had a look at the row.
 
+I made the mistake of looking under my own name again. I wanted the last three weeks and I got the best part of sixteen thousand years.
+
+There was a very good likeness of me on the end wall of a school. I’d got a bit of chalk in my hand and my back to the class. They’d had the most awful job getting me off.
+
+I went back to see who’d wanted me taken down.
+
+The man who’d put me up.
+
+I got it down to three weeks.
+
 I’d been missing a great deal. A woman had been trying for three weeks to get a straight answer to a remarkably simple question about the amount of room the man was taking up. In the ordinary way you’d have got an answer to a dozen places in the time it took you to put the question.
 
 I tried it myself. I knew where to look for the little sheds on the French side of the mountains where I’d done quite a bit of my thinking on the way over. I got the use of one of them to find out how much of him there was in it. It was the funniest thing. The more of Thomas I found, the more room there was for me.
@@ -13001,3 +13051,1423 @@ The snow went as quickly as it had come. I’d been up on the wall since dayligh
 At the turn by the farm I had a good view of the heels of his boots.
 
 I got down off the wall and went a little way out to meet him.
+
+## Thomas
+
+There’s a little difficulty about the cork.
+
+Bianca has been working at it with the point of the knife all the time I’ve been talking. She’s got a very good likeness of a pig, the head low, the weight well forward on the little front legs, and now she’s had the end of his nose off.
+
+I let her have the view of him she had a moment ago. I’m still up to my elbows in the business of seeing to the light in this house. I put the nose back.
+
+She sits looking at him.
+
+“Could I have the bit, please?”
+
+I give it to her.
+
+She gets it nicely balanced on the ball of her thumb alongside the place on the pig where I’ve got it too. We have a look at the two of them together.
+
+“Which end have you done it at?” she asks.
+
+I have to go to the trouble of finding out.
+
+“Your end,” I say.
+
+It’s a good thing Daniel’s gone out.
+
+* * *
+
+“I’d like you to take your things away,” she says.
+
+“Certainly.”
+
+“Could you do it now?”
+
+I have a room at the back. There’s very little in it yet. I’ve had a bed brought in from the other end of the house and I was down there in the early hours with a man from the garden seeing what could be done about the light in the winter. He thinks we can have the use of the far side of the hill.
+
+“Shall I get the bed out?”
+
+She looks at me in astonishment.
+
+“Out of the cork, you bloody idiot.”
+
+I get my things out of the cork.
+
+“And the rest of the house?”
+
+“Do you mean the whole of it?”
+
+“I’d like to know when I’ve finished a pig.”
+
+* * *
+
+It’s a great deal worse than I’d supposed.
+
+There’s a crack in the cellar that I’ve been watching for a cousin of hers while he gets a little sleep. There are a number of people upstairs who’ve got the use of me by arrangement with the people who had the rooms before them. I’ve the better part of a morning’s sunshine laid out to dry an old gentleman’s bed and a most enjoyable engagement with a boy whose job it is to get the steps up to the house to come out to a whole number at the bottom however much the hill’s been moving about in the night.
+
+I’ve been doing a little of the work of getting the blood down to Bianca’s left foot.
+
+She looks down at it.
+
+“I wondered why I’d got the other one cold.”
+
+I’d been sitting on the floor with my back against her chair. I get up and we have a morning’s work in front of us which we do in very little of the time it takes a boy downstairs to get a strap on a satchel shortened to his satisfaction.
+
+There’s a place I can’t get out of altogether without waking the cousin. We wake him.
+
+When I get back to the kitchen she’s sitting in the sun at the open window with the toe of one stocking in her fist, drawing it out a good six inches beyond the end of her foot. She lets it go.
+
+“Let’s have a look at you.”
+
+I let her have the lot.
+
+She gets as far as the bottom step leading down into the orchard.
+
+“Oh, that’ll do,” she says. “You can stop there.”
+
+I could have kissed her.
+
+“Would you like to know how much rent I’m paying you?”
+
+“I know to a penny.”
+
+“Well, I’d like the use of the room.”
+
+“You’ve got it.”
+
+“And I’m to go in and out by the garden?”
+
+“Through the house, if you’ll wipe your feet.”
+
+* * *
+
+There’s an hour and a quarter gone in the south of India since I said I’d be along in a minute.
+
+It takes a little while to get the end of the morning in Italy to go with the afternoon here. I’ve had a great deal of practice at allowing for the journey between here and Italy. Every now and then I put an answer in at the wrong end of a question.
+
+We’ve a room over a place where they do a great deal of business in flowers. They’ve had to carry some of the long yellow strings of them up through the floor and over our heads to get at the ends. I’ve got a woman on a stool beside me tying the ends together faster than I can pick them up for her. Her mother’s been up twice to see whether I’ve started.
+
+This is the fourth time I’ve had these people out.
+
+The first time I took them a very long way up into the hills to see the thing coming. We had our supper up there and a magnificent view of what I’d had the use of to get the last of me in. One of the men stayed the night to see it go by the moon.
+
+The second time I told them where I’d been.
+
+On the third occasion a man who’d come a good four hundred miles to hear me asked me if I thought I was likely to get as far as telling them what I’d brought back. I went home with him. He’s in there now. He’s got the good chair.
+
+I’ve got to get up in front of them and say a thing in the first person which I’ve only ever said to one man at a time.
+
+I’ve had a go this morning at saying it to a woman.
+
+And when she asked me to go I was half out of the house with the bed before I thought of asking her what she meant.
+
+“Have you got a minute?” I ask her.
+
+“Who, me?” says the woman with the flowers.
+
+I’ve gone to the wrong end.
+
+* * *
+
+“Bianca.”
+
+“Yes.”
+
+“If you’d wanted me out of the house would you have said so?”
+
+“I did.”
+
+“I mean the room as well.”
+
+There’s a pause.
+
+“Last night I’d have had you out of there like a shot.”
+
+“And now?”
+
+She’s still in the sun with the pig between her knees. She gets the end of the knife into a little place behind the ear.
+
+“I’ve had something rather nice happen to me,” she says. “I’ve had the Almighty in my kitchen and I’ve been able to do her a good turn. I’d like to have the afternoon to enjoy it.”
+
+I go to let her go.
+
+“Thomas.”
+
+“Yes.”
+
+“I’d have given you the house.”
+
+* * *
+
+For a considerable part of my life I made a very good living out of the difficulty of getting two things apart after you’ve had them together for a little while under a load.
+
+There’s a man on the other side of the river from here who has a piece of work of mine in daily use. He’s had the handle lengthened to get it past his belly. I can get my hand up under the bench and put a thumb on the end of a little hardened pin and feel the two faces come away clean as a whistle, every time.
+
+I go over to see him.
+
+He’s at his dinner. I get the use of the shop.
+
+I’ve had the most extraordinary piece of good fortune. I’ve heard that woman tell me what she thinks of a man who’d go out of a room in which he was doing what I was doing to Huub, attend to a little matter of business and go back in.
+
+I had the whole of it. She’d been up a good deal of the night getting it into a compass I could have at once. There was a part I had to take standing up with my hands flat on the wall.
+
+I’ve been looking forward to hearing what she’d have to say about the walk.
+
+I try to think how long I’d have to leave her to get as good an account of them.
+
+I get the pin out. There’s a little bright flat on it. I find a piece of the right stuff in a tobacco tin on the shelf at the back.
+
+I know a man who’d have told me.
+
+Neri.
+
+He’d have come down the hill with me in the morning, with the tails of his shirt out and his hair all anyhow, and let me make a very good case for the immense advantages to be had by everybody of having somebody at hand who could give them, at very little expense to herself, practically anything they wanted.
+
+Then he’d have wanted to know where I proposed to go when I wanted to be quite sure I’d made a fool of myself.
+
+I can hear him.
+
+I’ve been able to do that for years. I get him to say the most frightfully clever things. I get the little lift at the end of it, the pleasure he’s having already of what I’m going to say to that.
+
+Once, waiting for the light to come round the back of a star, I had the two of us at it for a hundred and sixteen years.
+
+He’d have been appalled at some of the things I got him to agree to.
+
+* * *
+
+The man comes back from his dinner while I’m trying the new pin. He stands in the doorway picking his teeth with a bit of green stalk.
+
+“Who told you you could do that?”
+
+I tell him who I am.
+
+“I know who you are. Where’s the other one?”
+
+We get it out of the filings. He has me put it back. There’s a particular thickness of sheet he can get in past the flat by giving the handle a little lift. He has me do a few.
+
+“Now,” he says. “If you’d like to be useful.”
+
+He’s got a length of the stuff up on the roof. It wants a man at the other end to keep it clear of the wire on the way down.
+
+I have a very bad ten minutes up there.
+
+I’ve got the whole reach of the river below me. I can see the flowers going out across it in a long yellow turn against the brown of the water, a boat going in under the lowest part of it with the man at the tiller standing up to get a kiss off somebody. I’m as happy as I’ve been in my life. There’s a deep cold cut coming across the palm of my hand.
+
+I want to take this man home with me.
+
+I can think of any number of places in which I could give him the time of his life. I’ve got him a shop. I’ve had a most ingenious idea about the roof.
+
+By the time we get the sheet down I know what I’m going to do.
+
+I ask him if he’d mind letting me have a bit of rag.
+
+* * *
+
+It takes a little while to get the flowers down out of the way.
+
+I tell them about the woman who was here before us.
+
+I have the very great pleasure of giving her the whole of the time she took to get the water round the corner. There’s a child at the front who sees the stone on the first occasion on which it’s there to be seen, a good two days before I did. I tell them how she died. I show them where to go to find what’s left of her and what happened to the first of us to put a hand in.
+
+The man in the good chair gets up. He wants that last bit again.
+
+I go through it with him till he can do the whole of the journey from the stool to the top of the cliff with his eyes shut. He’s particularly interested in the business of getting into somebody else’s bath. He goes back by himself to have another look at the way out.
+
+“Is there anything in here with us now?” he asks me.
+
+“Yes.”
+
+I give them a view of the room with the whole of my share of the proceedings left out.
+
+In the picture there’s a shocking draught. The floor goes down three inches at one end. We watch the yellow strings come down on top of us. A little old man high up at the back, where I’ve been under the impression they had a very good clock, wants the name of the person who gave me the job of seeing to the floor.
+
+We find him. He’s in the room.
+
+We’re well into the evening by the time they’ve had the last of it. A woman who’s been sitting on the floor with her knees up under her chin wants to know whether I’d have been able to get in among them if they’d taken the precaution of asking me to stay outside.
+
+“Yes,” I say.
+
+“Can you still?”
+
+“Yes.”
+
+There’s a general movement of people getting up, stretching, looking about for their shoes. I’m beginning to get my things together when the woman on the stool reaches up and lets down a great roll of white cloth over the open end of the room. A man at the back puts up on it a very handsome picture of me at the age of a hundred and forty or so, with the long sideboards I had for a time and the beginnings of the trouble with my teeth.
+
+“Now,” she says to me, “we’d like to hear a bit about what you did in the war.”
+
+* * *
+
+I get to bed at the back of the house in Italy in time to lie awake and hear the first of the carts going up to the vineyards.
+
+I’ve been asked to keep out of a considerable part of the world. In one place they’ve asked me to get out from under the hospital as soon as they can find somewhere to put the children. I have it in writing that I may stay where I am for the winter. I’ve a great many questions to answer in the spring.
+
+I’ve sent the warnings on. I’ve had to tell them what will happen if I get there too late. You’ll go in on your own, you’ll come out with a very good recollection of being the woman who made the place and you’ll be perfectly right about the way she did it. We’ve given them the use of the little engine. There’s a place where you can take your hand off while you’ve still got the sole use of it. I’d be very glad if they’d find out where it is before they go in.
+
+I’ve left out two words.
+
+I’ve had them ready for the end of the business with the river ever since I had the idea of coming down here.
+
+*I’m Ur.*
+
+I’m going to be Thomas.
+
+I’ve let them believe that the most a man can bring out of one of those places is a great many of her recollections and some exceedingly dangerous abilities. I’ve just had the use of a whole roomful of people to find out whether I can get away with it.
+
+I can.
+
+I want to be able to go back into that shop tomorrow. I’d like the man to teach me how to get the sheet in under the blade without having to have two goes at it. If I’ve spoilt his shears I’d like him to have the whole afternoon to tell me what he thinks of me.
+
+I remember Neri coming down into the yard ahead of me, walking backwards.
+
+*Think what a good man I’m going to have to be.*
+
+I’ve a very good idea what will happen if I get up in the morning and tell them I made the sun. For one thing somebody will come along with a good deal of evidence that the bloody thing went together very nicely by itself. I’ve had the pleasure of watching it do so.
+
+I’d go to see him. I’d take him back a little way to give him a better view of what had been done about the dust.
+
+I know how the afternoon would go. By the time I’d got him to see what I was driving at I’d be very fond of him indeed.
+
+Where am I to get another of him in the morning?
+
+There’s a man asleep in the other bed. He’s had a long day on the beach. I hear him turn over and presently, very quietly, the sound of somebody having a good cry.
+
+I get in beside him.
+
+For a little while I have the absurd notion that I can keep this to myself.
+
+Then I begin to get the letters.
+
+* * *
+
+The first is from me.
+
+*What are you going to do about the people who go looking for her?*
+
+It comes from the man who’s just got through telling a roomful of people what a pig I made of the business with Huub. He’s still in there. I can hear the chairs going back as they get up to let somebody out.
+
+I have a good answer to that. I’ve been at a great deal of trouble to see to it that there shall be somebody to meet them.
+
+*Suppose it’s you they find.*
+
+* * *
+
+I write a letter to a place high up above the flat of the galaxy. I send a copy down each of the roads I used on my way out from the observatory. One goes in with the morning’s post to the house on the cliff.
+
+At the foot of it I put the one thing I’m quite sure of.
+
+*If they find anything of hers, get out of the way.*
+
+The little one upstairs has been up and down the length of the room three times now in a pair of very hard shoes. I can hear the broom going after him.
+
+It’ll be a little over eleven thousand years before the first of the letters gets to where I’d like you to have it.
+
+I’m afraid I shan’t be able to give you both ends of this one.
+
+* * *
+
+It’s a lovely letter.
+
+It’s the first thing I’ve had from the Earth since the parting of the ways in the garden. I’ve had the best part of a century up here on the strength of the instructions I had off the fellow on the cliff.
+
+I’ve been a very long time without news of my feet.
+
+There’s a little of the walk through the pines at the bottom of the last sheet, the feel of the stuff going in over the tops of the boots. I go down the hill twice before I turn back to the beginning to find out who the other man is.
+
+I have the letter by way of a great bank of little cold eyes I had the use of once to look for a particular shade of blue in the light of a star. They’ve had to get the middle of me warm again to read it. I’ve a beautiful view from here of the first of the light coming round the great dark thing between us and the star. By the long way round I’ll get the same performance all over again, rather later.
+
+There’s somebody between me and the star.
+
+By the time I get an answer to a very simple enquiry of my own about the state of the equipment at the far end I’ve had six years to consider the advantages of doing as I’m asked.
+
+The answer comes with a picture taken three years ago, three light years out along the bank.
+
+There are three of them. They’ve stopped to take the roof off.
+
+Oh, I know that roof.
+
+I can tell you at once what they’ve been doing for the last fifty years. They’ve had the light in under the eaves and they’ve got a very good view of the underside of something which they’d quite like to be able to see from above. They’ve been sending things round the back. Whatever they send comes home with a most painstaking account of the wrong side of the roof.
+
+There’s a little mirror just above them I can turn. It would give them the very view they want.
+
+I send the order.
+
+I have time to think what a fool I’ve been before it’s gone the length of the room.
+
+I send another one to stop it.
+
+You can work out for yourself how much good that does.
+
+I wait.
+
+Three years for the order to get there. Three years to see the thing stick twice on the way over and start back, and the three of them scattering in all directions.
+
+Oh, God.
+
+* * *
+
+It takes the first of them nine years to get back into a position to see whether I’ll do it again.
+
+I’ve had time to think.
+
+I know what they’ll find if they get up as far as the first of the old places. There’s the news of my death going on ahead of me. There’s a very considerable stretch of the journey I made with the river laid up under the floor. I know where they’ll go next. I’ve been there.
+
+And here’s somebody obligingly turning the thing over for them.
+
+I get out.
+
+I’ve had a good deal of practice at getting out of a place. I get my things down to a size I can send on ahead and put the whole of what I’ve got left in the way of heat out through the back. There’s a little of the work going on at the far end which I’d like very much to be able to take with me.
+
+I spend my last evening trying to get the colour right.
+
+I send no further orders to the mirror. I set the little place I’m in to let all the air go as soon as the last of me has gone down the line.
+
+I have the use of a receiving station in a little stone on the way in to the nearest sun. There’s a good deal of room in the shade of it and I’m in time to see the last of the heat coming off the place I’ve just left.
+
+* * *
+
+There’s a thing I did when I was dying which I’d like very much to be able to take the credit for having done for their benefit.
+
+I was afraid I’d go looking for myself.
+
+I know what a very little of me it would take to give me hope. I had the business of the drop of water very much in mind. There’d be a great many of us coming in late, with the best will in the world to go home, in possession of the very particular information that there’d been somebody there to receive us when we left.
+
+So at every place through which I came on my way in I took the trouble to let the people behind me see a little farther along the road than I could see myself.
+
+There’s a road out of the wood I had the river in. I’d kept a little light going back down it as I went. It was very little trouble to have a second copy of the news go by me the other way at every place I changed horses. I got into the habit of doing it long ago when there was a fair chance of finding a piece of myself still at work up a side turning years after I’d gone home.
+
+I’d had quite a bit of trouble persuading her she could leave off.
+
+When I came to the end of my life I left those little places open. I gave them the use of the last of the stores of light. For as long as it lasted they went on taking in news of what had become of the places farther up the line.
+
+What I wanted, very particularly, was that when the last of us came up out of the wood she should be able to see for herself where I’d gone.
+
+You can follow the breaking up of the place where I did the greater part of my thinking. There are lovely pictures of the long bright strings coming apart, the loose ends curling up, the whole great web of the thing opening like a head of grass as the light gets at the vanes. You can have the last of it from a hundred thousand different directions. In one you can see quite clearly a little sun coming up behind it through the first of the gaps.
+
+I’ve had the use of a good many quite clever arrangements for getting myself back. You can watch me spending them. One by one. Right down to the old one that needed so very little of me to go on with.
+
+That was the one I’d have gone for. There were two of them. You could have had the whole of the first taken away in a great wash of hot gas and once the worst of it was over the other would put it together again from the little it had kept of the way the light used to come in.
+
+The first goes to pieces beautifully. I wait, every time I see it, for the other to get to work.
+
+For a long time in the middle of it I’m using the spare to keep the picture steady.
+
+Then the picture begins to shake.
+
+And if you have any doubt about a particular place, if you’ve got as far as putting a hand against the glass and saying *Well, what about in here?* you can go round and get at the back of it.
+
+I’ve never found anything so very convincing as being able to get at the back.
+
+* * *
+
+The three of them spend the best part of two hundred years trying.
+
+They get at the old pictures. They take the journeys to pieces and put them together in the order in which they ought to have come in. They find a place where there ought to be another road. For a while I’m in a state of the most acute excitement myself. They get it open. It goes to a place from which you have a most beautiful view of the first of the three of them taking the roof off.
+
+Under the inner lid they find the warning I put in when I first came up here.
+
+They get the little engine going.
+
+I have the pleasure of watching the wheel come very slowly round, check a little, go back the width of a spoke and stop.
+
+They take their hands away. I get all this in a letter, a very long time afterwards.
+
+* * *
+
+They’ve sent their account of the journey in towards the nearest sun in a great many of the languages I used on the outside of the building. They’ve been able to give the whereabouts of every piece of her they found and the means by which you can satisfy yourself that there’s no possibility whatever of getting her back.
+
+There’s a little of the view they had from above the roof. They’ve got as far as the mirror. They give directions for getting the same view by turning it a little farther.
+
+They know very well that somebody’s been in there ahead of them. They have the date of my arrival to within a day. There’s a very touching little piece about the care I took to leave the bearings free.
+
+The youngest of the three has a very nice turn of phrase. I’ve got quite an affection for him by the time I get to the end of the account.
+
+He’d like to know where to send his thanks.
+
+I write a long and most affectionate letter. I’ve got the bit about the boots in when I come to the difficulty of giving him a return address.
+
+I read the letter from Italy again.
+
+* * *
+
+The next lot of eyes are a good way farther out from the star. I’ve worked it out. If I leave by the short road tonight I can be there when the light that went past the end of the bank just before I came away gets round the great dark thing on the long bend. I’ve waited a very long time to see whether I was right about the blue.
+
+They’re going up there. They’ve sent word ahead, asking anybody who happens to be in the neighbourhood to leave the apparatus just as they find it.
+
+I let the last of the evening go by.
+
+If you’re coming up the road I shall go.
+
+There’s a thing I’d very much like you to do for me, if you should happen to come across one of those places.
+
+Do let me know about the blue.
+
+## Book Nine — Samuel
+
+“Have you got a bit of string?” he said.
+
+I had the end of the piece I’d been chewing on the wall. He put a foot up on a stone and I saw that he’d come the best part of the way up the hill with a great mouth opening and shutting in the front of his boot.
+
+“Where’s your friend?” I asked.
+
+“Which friend?”
+
+“The one who goes about doing people’s shoes for them.”
+
+“She’s gone into the tobacco business. Give us a pull.”
+
+I got it once round the instep and forward through the little hole at the back of the welt. He could get his weight on it very nicely. We went up to see the bell.
+
+There was a large round patch of dry grass where it had stood. In the middle of it a thrush was having a go at a snail.
+
+“Where’ve they got it?” I asked.
+
+“It’s that I’ve come about.”
+
+He had a letter for me from the people at the new site asking me to be good enough to come and take delivery of it. There was a little drawing at the bottom of the letter of a man on a pair of steps with his head well up inside the bell and a second man going by on a bicycle with a hand out to give it a clout.
+
+I laughed. Then I had another look at the address.
+
+“Oh, Christ,” I said. “Did they send the steps down?”
+
+* * *
+
+It had been a very pretty argument.
+
+There were people at the bottom of the valley who’d been having the use of our bells since before there was a valley of anything like the present depth. There was a farm halfway up the opposite slope where, if you happened to be getting up the hay from the bottom field when they went off, you could hear the separate strokes of a very fine peal all the way up to the house and have the whole lot together in the yard. I’d been over to see about that. There was a man aged about nine standing in the middle of it conducting, with a teaspoon in either hand.
+
+Then there was the congregation.
+
+They’d taken the whole of the nave up into the rings with them some seven hundred years previously and left us the tower and the use of the bells. On Thursday I’d had quite a number of them to dinner in the back of the lorry. They’d got a piece of ground for the rest of the church with a slope on it very like our own and the most extraordinary outlook to the north. We’d been up there of an evening after work to see what the weather was doing. You could have anything you liked within reason, provided you were prepared to have it travelling at a hell of a lick from left to right.
+
+They were to have the steps and the west door. We were to have the bells down in the valley. There were two bits of paper for the two journeys and on the way home from the dinner I’d put them on the wrong way round.
+
+“Have you got a hand free?” I asked him.
+
+He held it out.
+
+We went in under the cover of the lorry and got down behind the stove out of the worst of the wind. I took my boots off. He got in touch with the people at the station to see if they could do us a couple of bodies for an hour.
+
+I had the slight jar I was beginning to know quite well by then. I could hear the door of the stove fall to in France after I’d got the smell of hot metal up above.
+
+* * *
+
+I’d been through the station a good many times. There was a place a little way out at which you could get from the church to Italy on the way down and I’d got into the habit of taking that way home to see how they were getting on with the roof. I’d generally have the use of a pair of eyes belonging to a man on the late turn whose wife was doing the lead.
+
+I’d never wanted to get out.
+
+I came to standing on the left foot with the right one well up behind me in the act of getting a stone out of my shoe.
+
+“Sorry,” said a man going off down the platform in his socks.
+
+I got the shoe on.
+
+The first thing I saw coming in was a great bright length of copper pipe, open at both ends, with the station lights running down the inside of it. I got the most satisfactory view right through to a second station a good way along the curve of the ring. Then the pipe bent a little in the middle and the lights went out one after another.
+
+“Where’s the engine?”
+
+He got me down on my heels, with a hand round the back of my belt, and I had a look over the edge.
+
+He let me have a look at the current going through the windings. There was a single bright line the width of a pencil running along the black of the road. I could see it getting up in front of each of the saddles the pipe was lying in, running ahead of it for a little way and dying out. I could feel a faint heat coming up off the cooling pipes.
+
+“Would you like to feel it?”
+
+I let him give me about six inches of it in the palm of my hand.
+
+I’ve had the use of a great many electric motors. It was the first time I’d had one unrolled for me. I had my hand flat on the bench, so to speak, with the whole of the pull travelling along it from the heel out to the ends of the fingers.
+
+I curled the fingers up.
+
+“Do you mind?” said a voice immediately below me.
+
+I took my hand off.
+
+“Oh, go on,” said Thomas. “You can’t hurt it from here.”
+
+“I’d like the use of the rail,” said the voice.
+
+There was a man coming up a ladder between my feet. I got out of his way.
+
+Thomas gave me the last hour of the traffic in a minute or two. All the way along to the next station little bits of train were getting out of its way. A whole string of them came out of a place below us, went up over the top of the pipe and joined a procession going the other way on the underside of the road above.
+
+I had the last few miles of one journey twice. There was a delightful bit where a carriage on its own came sidling up to the tail of a long train, keeping exactly abreast of the last one, and gave it the gentlest little kiss on the corner. I’d seen the middle of a bus do that down by Anton’s lake.
+
+I let it go at its own speed again.
+
+A carriage came to rest at my feet. A woman got out backwards, pulling a low trolley with a great flat parcel on it done up in a piece of old curtain.
+
+“Are you the gentleman from the church?”
+
+“Yes.”
+
+“Could I get you to give us a hand with this, then?”
+
+It was the door.
+
+* * *
+
+There was a little house drawn up at the platform with a window on either side so that you could see up and down the line. We’d got the trolley inside and I was looking out of the back window for Thomas when the platform began to slide away from us. He was at the front helping himself to a pear.
+
+The woman had one corner of the door between her knees and was getting the knots out of the curtain with her teeth.
+
+“I did ask them to put it in with her,” she said. “Did they tell you I’d asked?”
+
+“Who’s her?”
+
+She had a look round the door at me.
+
+“Oh, love. Haven’t you been in the back?”
+
+There was a passage down the side of the house with a little brass handrail on it. I’d got my hand on the rail when I heard somebody say very clearly, a little above my head, “If that’s the man with the steps I’m quite happy to have him in here.”
+
+I knew the voice. She’d been next to me in the lorry. She’d had quite a bit to say on the subject of the carving.
+
+There, in a good strong cradle, with the bell mouth down and a little daylight under the rim, was the best part of four tons of metal that I’d had a perfectly appalling job getting out of a tower.
+
+I got down on the floor.
+
+“Hullo,” I said.
+
+“Oh, it’s you. Would you do me the most enormous kindness and get that bloody thing off the clapper?”
+
+On Thursday I’d tied it up with my own scarf.
+
+* * *
+
+I had a very good account from her of the journey up. There’d been a little difficulty about the weight at the far end of the lake. They’d had to wait for the downward journey of a considerable quantity of rather wet earth. For a time on the way past the ring below us she’d had the use of a pair of eyes on the outside of the next load and a lovely view of the two great ends of the line coming together.
+
+“Do you have to go with it?” I asked.
+
+“I wanted to hear what you’d done.”
+
+“Where are you usually?”
+
+She gave me the place. It was the little hole in the back of the carving. I’d had my thumb in there.
+
+“I’m terribly sorry,” I said. “Did you feel that?”
+
+“Yes. I was delighted. I’ve been trying to get somebody to have a look on the other side of that bit of iron for years.”
+
+I sat down with my back against the cradle. The scarf was much improved by the journey. There was a beautiful band of very fine green running right across the middle of it.
+
+“How long have you been in the bell?”
+
+“Oh, just coming up. I’ve got a carriage of my own. Give us the end of that, will you?”
+
+I put the end of the scarf up under the lip.
+
+She showed me the little patch of fine hairs she’d had up against the iron. I’d had my thumb over the lot. She’d been keeping a very careful account of the proceedings ever since they first put a saw to the roof. I had Thursday morning off her, the first little settling of the load on the trestles, the blow with the heel of a hand, the appalling jar of the last pin coming out. There was a place where I could hear quite distinctly the dry beginning of the crack in the stone.
+
+I had the sound of the iron.
+
+I got Thomas down beside me.
+
+“Listen to that.”
+
+He lay with his cheek against the floor. His mouth came open a little. I had the great pleasure of having it all over again with him.
+
+“Does May know?” he said.
+
+I was looking for her when I got a much better idea.
+
+“Look,” I said to the woman. “If I could get you the use of the tower again for an afternoon would you like to go down with it?”
+
+* * *
+
+By the time I got back to the front of the house we’d booked the bells a passage down to the valley on Monday, the steps a place on the next lift up and ourselves a dinner engagement on the second Sunday after Easter on the express to the other side of the world.
+
+The woman with the curtain was at the window with her head well out. There was a little dark mark a long way up the road which presently resolved itself into a room with a high ceiling and a row of tall windows down one side, all lit. You could see the people in it getting up from the table. The room came up to us sideways at about the speed at which you’d bring a plate of soup to a very old gentleman in bed.
+
+She had her hand out well before they came together. Somebody on the other side got hold of it and I had a glimpse of a man’s face going to pieces with pleasure.
+
+I got the sliding window shut behind her.
+
+“Where do those people get off?” I asked.
+
+“They live in it.”
+
+I stood there for some time with my hand on the catch watching the two houses going away from one another. We were coming round into the sun. The whole of the great bright road was laid out ahead of us with the shadow of the world going up it like the wet on a piece of blotting paper.
+
+There was a tremendous deal of traffic.
+
+I’d had the number of people in the world off the boy on the stairs in Italy. I’d been in such a hurry to get at the number of Thomases that I’d let him get away with a particularly handsome piece of rounding up. We’d put the Earth in with the rings.
+
+“How many of them live down there?” I asked Thomas.
+
+He followed the line of my arm.
+
+“Do you want me to count you?”
+
+“Yes.”
+
+He did it.
+
+I’d have been quite prepared to find that a good deal of what I’d seen of France was a public park. I’d been in one in London, one Sunday in February, in which for a good two hours I’d had a very fair piece of England to myself.
+
+I had the whole population of the Earth comfortably into London and was considering how much of it I could get south of the river before it occurred to me to take a nought off the other figure.
+
+A few million down there. Trillions up here. I took six off before I got them into the same order of magnitude.
+
+“Who the hell let me in?”
+
+* * *
+
+“Ruth,” he said.
+
+* * *
+
+By the time I’d got us down into the lorry there was a good fire going. Somebody had set my boots up on the stove with the toes just over the edge. There was a smell of hot leather and something a good deal more interesting in a covered pot beside them.
+
+I got the boots down and the lid up.
+
+“Does she know I’ve built a house?”
+
+“Yes. She’s been up to have a look at it.”
+
+I got a spoon out of the mug.
+
+“What did she think?”
+
+“She’d have the stairs outside.”
+
+I’d been wanting to ask him something ever since I’d got down off the wall. It was easier with his head down over the knot in the string.
+
+“Have you told her what you told me on the stairs in Italy?”
+
+“No.”
+
+“Why?”
+
+“I’ve decided against it.”
+
+I’d been helping myself very liberally to the contents of the pot. There was a place in among the potatoes where you could see the marks of the prongs of a fork in the fat and I’d got the spoon well in under it.
+
+“Since you told me, have you told anybody?”
+
+“Bianca. You were there.”
+
+“I was outside.”
+
+“Yes.”
+
+“What the hell was it I sat up half the night writing you a letter about?”
+
+He got a foot down into his boot and gave the heel of it a thump on the floor.
+
+“I’d rather you came and had a look.”
+
+* * *
+
+I’d been keeping off it.
+
+A party from the other side of the mountain had come up to give us a hand with the west wall. After lunch on the second day one of them asked me whether the man I’d been walking with was the one who’d had the use of the big room in the old hospital on the night the river came in. I said I thought he was. He took the skin off an apple in one go and handed me half.
+
+“I’d like you to tell him something for me.”
+
+I got my pencil out.
+
+For a long time he went on cutting little bites off his half and eating them off the end of the blade.
+
+“He knows,” he said in the end. “I’ll tell him myself.”
+
+I’d had quite a bit of that sort of thing. I’d also had a little girl up on the wall with a book open at a page where a man whose nose I knew very well was being handed the freedom of a town by a considerable party of women in the most magnificent hats. She was on her way downstairs again before I found out she wanted me to put my name under it.
+
+I’d got a very good excuse for leaving the whole business to the spring. There was the church to see to.
+
+Now I had a look.
+
+* * *
+
+I told him he’d done a very good job. I was particularly pleased about the people coming the other way. They’d sent the bit about getting the wheel stopped on ahead by itself and there was a party working their way back down along the line of the travellers to see who’d missed it. Some of them would be at it long after I’d got an answer to my letter to the man on the cliff.
+
+“You’ve let them have a good deal more of yourself than I’d have cared to have out about me,” I said.
+
+“I’ve had quite a bit of it back.”
+
+“Have they asked you whether you’re her?”
+
+“Yes.”
+
+“What did you tell them?”
+
+“That she was dead.”
+
+“And when they asked you again?”
+
+He had the string off at last. He got it in a neat little hank round two fingers.
+
+“I told them she’d done it very thoroughly. I showed them how.”
+
+“Would you tell me what you told Bianca when she asked you the second time?”
+
+“I asked her if she’d mind holding on to me for a bit.”
+
+We sat there listening to the lid of the pot.
+
+I’d had all the winter to get a piece ready for the people who’d asked me what I made of him. It opened with the words *By now you’ll have heard from my friend how the two of us met.*
+
+I’d been on particularly good terms with him on the strength of the very considerable courage it must have taken him to do it.
+
+“I can tell them,” I said.
+
+“I know.”
+
+“Would you like to see what I’ve got ready?”
+
+“No.”
+
+I went out the back of the lorry. I was so angry with him I went the length of the wall on the snow with one boot on.
+
+* * *
+
+I got hold of Bianca.
+
+There was the most frightful row going on in the house. She’d got a large family in from a place to the north of us where they’d lost a good deal of the bottom of a lake. I had to go up to the top of the house to get a word with her. There was a very strong wind over the roof and the washing was going out over the village quite stiff.
+
+“Did you tell him he could do that?”
+
+“No. Would you mind taking the other end?”
+
+I took it. We were folding a sheet. Every time we came together she had another go at getting a corner of it out from under her arm.
+
+“Have you done anything about it?”
+
+“Yes. I’ve written to you.”
+
+“When?”
+
+“The day you went up there.”
+
+I’d had the letters stopped the first week, all but the ones about the church. I’d been up on a bit of wall with the end of a beam coming towards me when I got a magnificent view of what I was doing from the ground, with an enquiry from somebody who’d seen me do it as to whether I was insured.
+
+I had the lot down.
+
+There was a letter from Dora.
+
+I let go of the sheet.
+
+* * *
+
+*Dear Daniel,*
+
+*I’d be very glad if you’d let me know whether you’re going to make any use of what I told you about our mornings. I’d like to have it back if you’re not.*
+
+*Dora.*
+
+I’d had one or two goes in the course of the winter at getting an apology to her. There’d been no difficulty whatever in getting it delivered. It was deciding what to put in the bloody thing.
+
+I went right through the letter I’d been getting ready to send out, the morning on the bridge, the climb, that place at the top where you could look back right over the lake. I’d quite a bit in there about what it was like to be fetched out of a chair on the other side of sixteen thousand years and I’d been to some trouble to see whether I could establish just how much say I’d had in it. There was no mention of Dora.
+
+I went to put my name to it.
+
+There I was in bed with him, with the blanket over my head, longing for him to shut up about the bloody heron.
+
+I’d got it in under *my friend*.
+
+I sat down in the snow and gave her the mornings back. It took some doing. There were places she’d been in and out of a dozen times in the course of the winter. When I’d finished I could remember having had a week in bed with him and a perfectly good opinion of what sort of bedfellow he’d make. I couldn’t for the life of me have told you how I’d come by it.
+
+*Thank you,* she said.
+
+*I’m sorry.*
+
+*Come up and say it.*
+
+* * *
+
+She got me a glass of beer and stood with her elbows on the other side of the counter till I’d finished saying it.
+
+“Was he very much upset?” I asked.
+
+“He was in an awful state. He took the boat out and rowed for three days. We’d had quite a bit to say to one another before you came. I went over it with him on the way back.”
+
+“Did he tell you?”
+
+“No, love. I told him.”
+
+She’d had the boat the last half mile, it appeared, on account of the state he’d got his hands into. At the top of the steps he’d turned round and asked her if she’d have gone to bed with him if she’d known at the time.
+
+“What did you say?”
+
+“I said I’d have liked very much to be asked. I told you that too, as I remember.”
+
+“Yes. What did you tell him?”
+
+She had the flat of one hand over the top of my glass.
+
+“I told him I’d like her to come down to breakfast.”
+
+I had a considerable difficulty with the next mouthful of beer.
+
+“Has she?”
+
+“Yes. It’s been quite a winter.”
+
+“How did you find out?”
+
+“I’d had seventy years’ start on you with the stars, Daniel.”
+
+She let me have the last few seconds of one of the journeys of the light. I’d seen the little kick it gave at the edge of the dark. I’d put a finger in there myself. This time I went on with it. For the very briefest instant I had an arm right up to the elbow in the hot wet wood of a tree and the weight of the top of it on my shoulder.
+
+“Did you get any more?” I asked.
+
+“I took my hand out. I went downstairs and asked him.”
+
+I had the use of the back. There was a great heap of things for the baby in there, a little bath, half a boat, a long string of very small garments each with a wet patch round the neck. I got the bath up on end and sat down.
+
+I’d had my first word with the gentleman upstairs in the matter of the stars and the moon at a very early age indeed. I’d been told on excellent authority that he knew the lot, right down to the number of hairs on the top of my head. And all through my life, at the oddest times, I’d been giving him little pieces of information. I’d be out on a Sunday morning with my hands full of tools and there’d be a man in a doorway with just the one arm having a go at putting a collar on a dog and I’d tell him. I’d be in the middle of a row with Sarah and I’d tell him what she’d said.
+
+I’d thought I was going to do the people in the valley a good turn. I was going to give them an address.
+
+I tried it on the man with the dog.
+
+Oh, I’d have wanted that address.
+
+I got back to my feet.
+
+* * *
+
+“Look,” I said. “I can see very well why he’d rather I didn’t. I’m damned if I can see what gives him the right.”
+
+“Neither can I,” said Dora.
+
+“Why haven’t you told everybody?”
+
+“I’ve got him doing a very nice turn downstairs most evenings. I’ve been told as soon as I put the price of admission up I shall lose him.”
+
+“Oh, for God’s sake.”
+
+She took her hand off the glass.
+
+“Because I like him, you bloody fool. What’s your excuse?”
+
+* * *
+
+When I got back to the wall Thomas was a long way out in the snow with his back to me, bending over something. He had my boot in one hand.
+
+I found Bianca’s letter. She’d enclosed a copy of the account I’d just had off him. There were places in the margin where you could see she’d had a great deal to say and taken it all out again. At the bottom she’d left me one question.
+
+*Whose advice did you take about letting him have you?*
+
+Thomas came back with the boot. He’d found the nail that had been coming up in it since I left Italy. He had a stone in his hand.
+
+“Do you mind?” he said.
+
+I let him knock it down.
+
+“What do you want me to do about the people who’ve asked me?” I said.
+
+“Tell them.”
+
+“And the people they tell?”
+
+“Yes.”
+
+“How long do you think it’ll take to get round?”
+
+“I don’t know. I’d have given you till the middle of October.”
+
+He gave me a hand over the bad bit.
+
+“Are you going to lie to them again?”
+
+“Yes,” he said.
+
+I went down a little way.
+
+“If I get to the top of the stairs and ask you whether you’re the woman who made the place, are you going to say no?”
+
+“I hope so.”
+
+“What do you mean, you hope so?”
+
+He had to wait for me to get well round the end of the wall to come down beside me.
+
+“I can do a good deal better than that. I can get you up those stairs again. I can put a little something at the turn that’ll remind you of the time you came up behind me and got the elbow of my shirt on the spike. I can give you a wonderful view over the town from the top. I’ve had a look. You’ll come up to have a word with me about the shirt and you’ll forget what you came for.”
+
+He’d got his hand well down in the pocket of his coat. I saw the fist come up under the cloth.
+
+“I’ve been having a perfectly splendid winter,” he said. “I’ve had thousands of people in to tell me what a bloody awful thing I did. I’ve asked quite a number to come again.”
+
+“Yes?”
+
+“You should see what a nice lot they’re getting to be.”
+
+I stopped.
+
+“Have you had anybody back a third time?”
+
+“Yes.”
+
+“Did they still think you ought to go?”
+
+“One of them did. I’ve been trying all afternoon to get hold of her.”
+
+* * *
+
+We went down to the valley in the back of the empty lorry with the stove out and a great draught coming up the legs of my trousers. We’d had the use of a sack apiece. At every corner he came sliding down the length of the bench and I had to put a foot out to stop him.
+
+“Will you do something for me?” I asked.
+
+“Yes.”
+
+“I want to be able to have it out with you. If I have to do the whole bloody climb up to the top of those stairs every time I’ve a bone to pick with you I’m going to get pretty sick of it.”
+
+“So shall I.”
+
+“Then keep out of the stairs.”
+
+I was very pleased with that. I’d got myself well wedged in under a rail that ran along behind the bench and I was looking forward to watching him come down it again.
+
+“Daniel.”
+
+“Yes.”
+
+“I was thinking of coming to see you. I’d got it arranged with May to let me know when you were going to be in the house. Then I thought if I came up here to fetch you I could get in on the end of it with the bell.”
+
+“I’m very glad you did.”
+
+“Where would you like me to have stopped?”
+
+The lorry took a corner the other way. I went down the whole length of the bench and would have gone out over the tailboard if he hadn’t caught me by the neck of the sack.
+
+* * *
+
+In the end I wrote two letters.
+
+One went to the people who’d asked me for an account of what it was like to be brought back. I put in the rain, and the business of the car, the morning when I’d gone looking for him in my dressing gown and the whole of the dreadful afternoon when I’d had him out of the room and been quite unable to think of anybody to take his place. I told them exactly what he’d told me about the stairs, including the bit about the shirt. I signed it Daniel Bennett and I put a little drawing of the house at the top so they’d know where to find me.
+
+I took the other one down to the lake.
+
+* * *
+
+It was well on into the spring before I got there. There’d been a little difficulty about finding out which lake it was. I knew perfectly well where to find the house and I’d got as far as the bottom step of it on a number of occasions, mostly in the night, on my way in from a long way off. I wanted to come at it across the water.
+
+There was a little girl standing up on a stone with the ends of two very long black plaits in her mouth. I got her to let me up beside her and took a good look along the shore.
+
+“Is there a place along here where you can get down under the water and up the other side?”
+
+She nodded.
+
+“Would you mind showing me?”
+
+She spat the hair out.
+
+“Do you want to get across?”
+
+“Yes.”
+
+“Wait till he’s had his go, then.”
+
+We waited. I could see a very small square of white moving along deep down in the lake. It came straight up towards us out of that lovely dark red the water got into it down there. There was what looked like a man in a white shirt with his arms out either side and over each hand an enormous fish, keeping station with an occasional lazy stroke of the tail.
+
+I thought I knew who it was a good six feet down.
+
+“Is that Ben?”
+
+She gave me an astonished look.
+
+“He was a little chap the last time I saw him,” I said.
+
+“He’s a little chap now. That’s my shirt.”
+
+It was the loose plank off the platform. It came up under him and lifted him through the surface of the water as far as the waist. There was the fat belly very handsomely buttoned up in it. He turned his hands over. The fish went down together head first and the child sat back on the water with his feet out in front of him and began undoing the buttons.
+
+I got down on the stone and we had a look at one another.
+
+I’d been quite right about the economy of that laugh.
+
+* * *
+
+I had intimation of my arrival at the house a little before I got there in the shape of an extremely nice smell of something I’d had once for breakfast and been wanting to know the name of ever since.
+
+Ruth had a whole row of them going on a hot plate under the eaves. She got one off with her fingers, threw it over on the other side and put her wrist to her mouth.
+
+“I’ve been wanting to get hold of you,” she said. “Do you know anything about a little wooden platform out there with a bit of it that goes up and down?”
+
+“Yes.”
+
+“Would you like it?”
+
+I went out to see how much of it I could get away. I could have the use of the whole length of the thing down one side of the house in the wood. I’d had the stairs out twice already.
+
+When I got back she’d got the table laid. She put a plate down and I sat in the chair I’d been in the morning I threw the toast at Thomas.
+
+“Did he tell you what we were doing in here?” I asked.
+
+“Yes.”
+
+“Before I came?”
+
+She took my knife out of my hand and did something to the end of one of the hot things which let a most astonishing quantity of butter into it.
+
+“What did he ask you for?”
+
+“A room you could get out of.”
+
+She put a dish down in the middle of the table.
+
+“He showed me what you’d been used to. I’d got something very like it, only the door was in the wrong wall. We had the greatest fun doing the place up for you. Then when we’d finished I came out of the cupboard in the middle of the night and went straight into the lake.”
+
+I looked up at the long window.
+
+“You left the way out where it was?”
+
+“Of course. People come to see me too.”
+
+“Could I have a look at it your way round?”
+
+She turned the dish a little. For an instant I saw the sun low down in among a great number of green uprights, a dark back going over in a slow curve between me and the sun. There was a soft touch all down one side of me. I had the use of a sense I’d have given a good deal to keep, by which I could tell with my eyes shut exactly how much room there was for me in among the roots of a tree.
+
+I got the table back. I’d been holding the knife and fork well up out of the water.
+
+“Do you have to do that for everybody who comes?”
+
+“Oh, we can generally get the first meal down in here. After that we go and have a look at one another’s places.”
+
+“Did you have to go to a lot of trouble for me?”
+
+“I’d had the room done for a woman who’d been away on her own a good deal longer than you had. She got as far as the edge of the wood.”
+
+“What happened?”
+
+“She wanted to be up in the tree. We had the hell of a job getting the bed up there. You know the one.”
+
+“I thought that was his doing.”
+
+“He came out in the morning and gave us a hand.”
+
+I could see him down at the bottom of the garden with the long stick. For the first time I had a little of the view back up to the house. I was out on the step with a shoe under my arm, in a state of the most abject misery. He’d had to move twice to get out of the way of something coming down.
+
+“Did she get what she wanted?”
+
+“She’s up there now. I’ve got her on the end of this if you’d like to speak to her.”
+
+I’d been helping myself very liberally to the butter. I put the knife down.
+
+“Where?”
+
+Ruth had a little brass ring on the end of a string that went away up under the eaves through an eye in the woodwork.
+
+“Would you mind asking her if there’s anything else she’d like before I come up?”
+
+I pulled the string. The little animal I’d met on my first morning came walking along the gutter with its hands behind its back. It stopped over my head, got down on its knees and peered in upside down at me.
+
+“A bit more of the heel if you’ve got it,” said a woman.
+
+* * *
+
+It was one of eleven houses you could have the use of on first coming to Earth if there was a little uncertainty about the kind of accommodation you were going to need. Ruth had been round the whole eleven as a guest at one time or another. There was one in a place that had once been the bottom of the Pacific where she’d had such a lovely time for the better part of a winter that she’d put her name down for the house in France on the strength of the advertisement.
+
+“What did it say?”
+
+“Someone wanted to live by a lake.”
+
+“Was that all?”
+
+“You had to like being woken up.”
+
+She went to see to Ben. I had a look at the letter.
+
+I’d done the first bit on the way down in the lorry. The last of it, the one sentence at the bottom, had taken me till the pears were in flower.
+
+*I should be very much obliged if you’d let me know whether I might go on living in the house I’ve shown you on the other side.*
+
+I’d had the use of a little of the back of the paper for the view down into the valley from the kitchen and there was a good view of the house itself from the rock on the other side, drawn to scale with a small figure of myself at the window.
+
+*There’s room for two quite comfortably and I could get four in if two of them would be prepared to go up a ladder.*
+
+*I should be very glad to have anybody you’d care to send.*
+
+She came back with Ben up on her hip and stood reading it over my shoulder.
+
+“Turn it over a minute.”
+
+I did.
+
+“The first bit’s nothing to do with me,” she said. “You want the people at the bottom of the wood. They’ve had quite a bit of the path away from you already.”
+
+“I know. It’s a better way up.”
+
+“Well, you go along and tell them. They’ve had one of theirs coming up every day to see when you were going to put it back.”
+
+“And the other?”
+
+“Oh, I’d like the other very much. When would you like to start?”
+
+“I’d better see whether I’ve got a house.”
+
+She went on looking at the drawing. Ben had got a forefinger on the little chap at the window.
+
+“Did he tell you whose turn it is in September?” she asked.
+
+“To do what?”
+
+“Have this place.”
+
+I shook my head.
+
+“Mine’s up. I’ve been looking forward to a good long spell of having my breakfast in bed. There was a man going to take it on for me and he’s got himself into the most frightful trouble.”
+
+“Oh, for Christ’s sake,” I said.
+
+She began to laugh.
+
+“I’m sorry. When did he ask you?”
+
+“He didn’t. I asked him. That morning you had the plank out.”
+
+“What did he say?”
+
+“He’d love to. He’d have to ask a friend of his first.”
+
+We sat there a little while. I got a finger in under Ben’s thumb and we went up and down the stairs on the back of the letter.
+
+“Well, he bloody well hasn’t.”
+
+* * *
+
+It was a lovely evening. I’d come away with a basket of the things I’d had for breakfast, the use of a piece of the platform and quite an interesting job for the summer getting the bed down again. There was a woman coming out of the wood with two little boys, both of them racing to tell her something, and out on the lake a pair of white sails set very close together were making the most of the last of the wind.
+
+I’d got well down the path when I heard Ruth calling me.
+
+“Daniel.”
+
+I turned round.
+
+“Does he know?”
+
+I went back up.
+
+“About September?”
+
+“About the other one.”
+
+She had her hand in at the neck of her dress, getting hold of a bit of the cloth to dry the wet off the end of Ben’s nose.
+
+“The one who was up here all night trying to decide how much rain to give you.”
+
+I stood there with the basket against my chest.
+
+“What about her?”
+
+“That I’d have her too.”
+
+I’d been trying to get at the look on her face the first morning in the water when she’d asked me for the use of Ben’s laugh. I got it.
+
+“Would you like me to tell him?”
+
+“Yes, please. You can give her the whole of it if you like.”
+
+I went down the steps.
+
+“How did you know?” I asked.
+
+Ruth looked at me over the top of Ben’s head.
+
+“Oh, Daniel. I had her here on her own for three weeks.”
+
+## Thomas
+
+In May they let me stay.
+
+There are places I shall have to go round to get home from the post office, and a place I’ll have to go round to get to it. They’ve had to have the maps out twice. A man at the back who’s been watching me trying to find a way down to the lake gets a hand up just as they’re about to put the last of them away.
+
+“Would you like to come through my garden?”
+
+* * *
+
+In July I get the job.
+
+For a year to begin with. I’m to have somebody in with me the first month and if I’ve any difficulties in the winter there’s a woman on the other side of the lake who’s had the house twice, on the second occasion right through a little ice age, who’d be very glad of the work.
+
+I have the use of the place all through August on Tuesdays to get the hang of it.
+
+The first Tuesday it takes me till ten past four in the afternoon to find out where the clean sheets come from.
+
+The second I have a wedding.
+
+On the third I get a very pretty letter from a little boy asking whether I’d have any objection to his coming back to see the place where his mother grew up. They’re going to have to have the river up to do it. I’m on my way down to the sea to see what the people at that end will have to say about it when I find Daniel in the kitchen.
+
+He’s at the table with the top off the pepper mill and a little heap of grey grit on a piece of white paper.
+
+“I thought you were going to let me know,” I say.
+
+“Yes. I’ve been here since the weekend. Have you got a magnet?”
+
+I put a finger underneath. He has the paper away from me.
+
+“A separate one.”
+
+I go and get him a magnet.
+
+* * *
+
+It’s most satisfactory. The little grey things get up on end and follow him about in a body. He’s got one with a bit of a curve on it. We have the thing up as big as the table between us and go along the inside of the curve to the place where the first of the trouble started.
+
+There’s a tooth missing, well up inside the mill. By the time we’ve got the next one out for a look I’ve had a perfectly lovely hour with him and the people down at the mouth of the river have sent somebody up to see whether I’ve fallen in.
+
+“Are you coming back?” he asks me.
+
+“Yes.”
+
+“Well, I’ll get on with it.”
+
+I go out through the orchard.
+
+Halfway down I have to go back.
+
+“Did you tell them I could have the place?”
+
+“No,” he says. “I told them I thought it’d be a very bad idea indeed.”
+
+* * *
+
+I have the letter off him that evening.
+
+It’s a good letter. I come out of it with the most acute misgivings about the wisdom of letting me anywhere near the place. I particularly dislike a passage in which he describes how very pleasant it is to get down to breakfast and have me interested in what I’ve found for him to do today. There’s the whole of a day I’d forgotten about when we had a little boat out on the lake and he let me steer it into the reeds three times running before it occurred to him that I wanted him to see the nest.
+
+*I wouldn’t have thought of that day again,* he says, *if I hadn’t had occasion to go out on the lake on my own. I wanted to see where I’d have taken the boat.*
+
+He’s enclosed the two journeys.
+
+I like his better.
+
+There’s an extremely good piece about what you can do to a man by being ready for him when he arrives. He goes into the matter of the bedroom at some length. There’s an excellent suggestion about the advisability of having somebody at the house who’s got something else to do.
+
+At the bottom I find he’s applied for the job.
+
+* * *
+
+“Who’s got it?”
+
+“I have.”
+
+“Since when?”
+
+“June.”
+
+I sit down. He’s got a very poor opinion of the kitchen chairs. He’s had the legs off this one and taken about an inch out of each of them. I come down rather hard.
+
+“Was there anybody else after it?”
+
+“Oh, yes. I had a terrible time getting it.”
+
+“Did they know about us?”
+
+“I put that in the first sentence.”
+
+I turn back to the beginning.
+
+*I’ve been a friend of Thomas’s since the second week of our walk.*
+
+There follows the very considerable list of things this ought to disqualify him from doing. I’d taken it for an account of the disadvantages under which he’d written the letter.
+
+“Why the second week?”
+
+“I’ve got it down somewhere. Hang on.”
+
+He has a little book. I’ve seen him dozens of times getting the pencil out of the back of it with his teeth. He turns the pages with a finger black with the stuff out of the mill.
+
+“There.”
+
+It’s a Tuesday. There’s the name of a man who knows something about putting a kink in a length of glass tube. There’s a little drawing of a bird with an improbably long tail.
+
+*Thomas came to see me.*
+
+I remember the bird. We had the use of the last six inches of the tail on a very tight turn in among the trees. I could go back and give you an account of the whole of that Tuesday down to the number of times I’d had the benefit of a few words from Daniel on the subject of my getting in front of him going downhill.
+
+“When did I go away?”
+
+“You didn’t.”
+
+He has me back in the long grass under a wall, my head on my pack, my mouth open. It’s very hot. There’s a dry singing noise coming from the stones which lets up for a little while whenever the shadow of a bird goes over them.
+
+Daniel’s at work on the glass. He’s got a very handsome arrangement going with a bending spring and a piece of the long straight hollow stem of a plant we’d had quite a bit of trouble getting out of the lining of his coat.
+
+I wake up.
+
+I come over on my hands and knees to see what he’s doing.
+
+“That’s it,” he says.
+
+“Go on a bit.”
+
+He does. I get my head in the way of the sun. He gets a hand up against the side of it and pushes it gently over a few inches.
+
+“What did you want me to see?”
+
+“Your face when you woke up. You’d forgotten all about me.”
+
+We have it again.
+
+There’s a moment when I’m lying there in the heat looking up through the grass with the whole of the afternoon at my disposal.
+
+Then I catch sight of him.
+
+* * *
+
+I’d like to tell you what we do about the river.
+
+We have to have a little of the sea in among the trees and it’s the most lovely business getting it out again in the evening with the boy’s mother showing us a way down through the wood that’s been out of use for the best part of nine thousand years. I get a very good look at the two of them coming down it hand in hand with their shoes off. The boy’s been a good deal older than his mother all day and just at the end of it she gets him up on her back to go through the wet.
+
+I’d like to tell you what happens in the winter when we have our first guest who’s prayed to me.
+
+I’m afraid I’ve been hanging about here with you for a very good reason.
+
+I’m trying to put off getting up out of that chair.
+
+* * *
+
+The light’s gone a lovely deep yellow on the kitchen wall. There’s a smell of pepper. He’s still got the book open at the two little entries for the Tuesday and I’ve got a very good view of the place where the pencil’s been lying in the fold.
+
+I’ve spent a great deal of my life in the company of a man who could tell you to a nicety how far it is from one place to another. He’d have been able to work it out for you on the back of an envelope. You could give him the two ends of the journey going at quite a lick in different directions and have the answer before you’d got the bloody stamp off.
+
+I’d like to have had his help with this one.
+
+I have the whole of the way from here to the other side of that table to go.
+
+I know where to put a hand to have the afternoon over again, down to the last of the sun on the wall. I can have the use of any number of Tuesdays. I can have him come in through that door and be very glad to see me. I can get so good at it that I’ll be very glad to see him too.
+
+I’ve done it.
+
+There’s a room at the observatory where I did it till I couldn’t bear to go in.
+
+I’d had an idea all through the long business of getting him out of the chair in London that if I could once get near enough to him to tell him what I’d done he’d be able to give me a hand with the rest of the way.
+
+He’s given me a very good account of the first few feet.
+
+“Daniel.”
+
+“Yes.”
+
+“Would you like to know why I didn’t ask you about the house?”
+
+“Yes, I would.”
+
+“If you’d said you thought I oughtn’t to have it I’d have had to make up my mind whether I was going to take your advice.”
+
+He puts the book down.
+
+“I’d have taken it, too,” I say. “I spent the whole of June keeping out of your way for fear you’d give it me.”
+
+“Have you really?”
+
+“Yes.”
+
+He’s very pleased. I have the most extraordinary sensation of standing on a little piece of ground that’s just begun to move.
+
+“Would you like to know what I think you ought to do now?” he says.
+
+I’ve never in my life been so frightened of anybody.
+
+* * *
+
+There’s an observation of Aristotle’s about what becomes of a friendship when one of the parties to it is removed to a great distance, as God is.
+
+I’ve known the passage since I was a boy.
+
+It’s only this evening, sitting here with my feet well back under the chair to let him get his in, that I’ve had any idea how far away a man is.
+
+* * *
+
+For the next twenty minutes or so I’m extremely polite to Daniel.

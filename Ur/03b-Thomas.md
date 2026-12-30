@@ -130,6 +130,14 @@ I had the devil of a job getting the tide to come up far enough for you to see i
 
 People came to live there. A good many of them had ideas about the railway.
 
+The first time I had to go up before them it was about the wheels.
+
+On the ring where I lived we’d had the last of the wheels off the main line some eight hundred years previously. There was still a good deal of feeling about it in the neighbourhood of the works. A man of quite extraordinary age came along to the meeting with a little box full of the things a wheel could tell you about the condition of the road.
+
+I’d got one in my hand, a very slight roughness of the skin on the inside of the forearm, when he said, “That’s my house.”
+
+He’d caught the beginning of a subsidence at the bottom of his garden on his way to work.
+
 By the time I knew Rosa you could get up in the morning in any one of eleven cities, have breakfast on the train going down through the orchards to the sea, spend the day on the beach and get home in time to dress for dinner. I’d done the whole of the permanent way myself. I knew where every wheel was on it.
 
 Would you care to try it for a minute?

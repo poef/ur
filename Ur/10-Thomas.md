@@ -309,9 +309,15 @@ We get the room back to the ferry. We get a second one in beside it and by a ver
 
 We put a new pair of gates in an old sluice at the end of Jo’s dyke and bring the tide in through the old salt pans under the buildings. Fen’s father comes to work for us. He brings his chair.
 
+We get the use of a siding at the back of the apple store. For a while we have a very satisfactory arrangement with the railway people by which they let us have the last three carriages off the evening train and we have them back in time for the first one in the morning.
+
+In November we buy the train.
+
 I’m in love with half the people I work with. I go to bed at night with a head full of things to try in the morning and on several occasions get up before I’ve had a chance to go to sleep and go down to the yard in my drawers to try one. There’s always somebody down there. There’s a woman of eighty who’s just got herself out of a marriage of fifty-six years’ standing, where for the last thirty it’s been her job to be asleep for the pair of them. She’s taken up welding. You can see her going at it under the boat at all hours of the night, upside down in a hammock, her new teeth wonderfully blue in the light.
 
 We give people a day on their own. They can come back and have another. Quite a number come regularly on the same day of the week and there’s a baker in the town who does a particular bun on Wednesdays for a set of brothers who are doing the coast path a day at a time.
+
+I have a lady waiting for the end carriage to come back from the north. She’s had the compartment by the guard’s van done out for her husband. She comes down in the evening with another little improvement and I go through it with her, trying to find him a little more room. We’ve got him the use of the whole length of the corridor for the middle notes of a very fine baritone voice.
 
 One Wednesday we’re a brother short.
 
