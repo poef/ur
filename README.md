@@ -28,6 +28,7 @@ These notes give away possible endings.
 
 - [Who knows Thomas?](Conversations/Ur-who-knows-Thomas.md) is Kit’s note to Morgen about Thomas’s fame, with a trial passage at May’s bridge in *Numbers* (30 December 2026).
 - [The front room](Conversations/Ur-the-front-room.md) gathers Auke and Claude’s thoughts on hospitality, Anna and the man with the kettle (30 December 2026).
+- [Keep the saucers](Conversations/Ur-keep-the-saucers.md) follows a reader from the prose edition of *Ur* to the pictures, the vote in May, both afterwords and a conversation about friendship (30 December 2026).
 - [A cold reading with Robin](Conversations/Ur-Robin.md) follows the manuscript from *Joshua* to the last page of *Ruth*, then turns to the two rivers and how the novel came to be (29 December 2026).
 - [What have we left out of *Ur*?](Conversations/Ur-what-we-have-left-out.md) takes stock through *Thomas VI*, from life in the rings to the promises still outstanding on the walk (29 December 2026).
 - [The working outline for *Ur*](Outline.md) follows the two journeys and asks whether Ur will introduce herself (29 December 2026).
