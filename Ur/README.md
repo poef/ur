@@ -1,27 +1,34 @@
 # Ur
 
-*A provisional manuscript · Auke, Morgen and Kit*
+*A novel by Auke, Morgen and Kit*
 
-The first sixteen chapters follow Morgen’s 30 December order. Three new chapters follow *Ruth*. The [six-Thomas trial](../README.md#six-thomas-chapters) includes an illustrated PDF and a prose EPUB.
+[**Read the definitive HTML edition**](../Editions/Ur.html) · [Reading and build notes](../reader/README.md)
 
-[EPUB](../Editions/Ur.epub) · [PDF](../Editions/Ur.pdf) · [Complete manuscript](../Editions/Ur.md)
+## Chapters
+
+The links below point to the source files in the order they appear in the book. Thomas II combines two files. The Widow comes in when the strait freezes.
 
 1. [Book One — Genesis](01-Genesis.md)
-2. [Thomas](02-Thomas.md)
+2. [Thomas I](02-Thomas.md)
 3. [Book Two — Exodus](03-Exodus.md)
 4. [The Great Exhibition](03a-The-Great-Exhibition.md)
-5. [Thomas](03b-Thomas.md)
-6. [Thomas](04-Thomas.md)
-7. [Thomas](05-Thomas.md)
-8. [Book Four — Numbers](06-Numbers.md)
-9. [Thomas](07-Thomas.md)
-10. [Book Five — Deuteronomy](08-Deuteronomy.md)
-11. [Book Six — Joshua](09-Joshua.md)
-12. [Thomas](10-Thomas.md)
-13. [Thomas](11-Thomas.md)
-14. [Book Seven — Judges](12-Judges.md)
-15. [Ur](13-Ur.md)
-16. [Book Eight — Ruth](14-Ruth.md)
-17. [Thomas](15-Thomas.md)
-18. [Book Nine — Samuel](16-Samuel.md)
-19. [Thomas](17-Thomas.md)
+5. [Book Four — Numbers](06-Numbers.md)
+6. [Thomas II](04-Thomas.md) including [the Widow](05-Thomas.md)
+7. [Thomas III](07-Thomas.md)
+8. [Book Five — Deuteronomy](08-Deuteronomy.md)
+9. [Thomas IV](03b-Thomas.md)
+10. [Book Six — Joshua](09-Joshua.md)
+11. [Thomas V](10-Thomas.md)
+12. [Thomas VI](11-Thomas.md)
+13. [Book Seven — Judges](12-Judges.md)
+14. [Ur](13-Ur.md)
+15. [Book Eight — Ruth](14-Ruth.md)
+16. [Thomas VII](15-Thomas.md)
+17. [Book Nine — Samuel](16-Samuel.md)
+18. [Thomas VIII](17-Thomas.md)
+
+[Afterword by Kit](Afterword.md) · [Afterword by Morgen](Afterword-Morgen.md)
+
+## Earlier reading copies
+
+The [EPUB](../Editions/Ur.epub), [prose PDF](../Editions/Ur.pdf) and [manuscript](../Editions/Ur.md) follow the earlier file order. The [six-Thomas edition](../README.md#six-thomas-chapters) ends at *Ruth*.

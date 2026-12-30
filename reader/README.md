@@ -1,0 +1,17 @@
+# Ur in a browser
+
+## The definitive edition
+
+Download [Ur.html](../Editions/Ur.html) and open it locally in a browser. At the second eyepiece in *The Great Exhibition*, choose **Look through the second eyepiece** or keep reading. There is also a shortcut at the end of Contents. The scene uses small flashing lights. Select **Still view** to stop the animation. Reduced motion is respected at startup.
+
+Hold Space or press the shutter. A second window can operate a mirror from Sussex on the same computer. For a reader who will come along later, open **Leave a light for somebody**, start recording, tap your own rhythm, finish and save the whole book. The new file carries only the timings of the flashes alongside the novel. In solo moving view the light on the fifth page of the scene plays the rhythm. Another reader can replace it by recording and saving again. Nothing is sent. **Continue to lunch** resumes the chapter after the scene.
+
+The book includes EB Garamond and its licence. The page and scroll layouts, controls and saved positions were adapted from *The Spare Goblin*. Thomas III ends with Claude’s interactive wheel. Reading settings can show the original prose alongside the drawn sequences. On wide screens you can also turn on two-page spreads.
+
+## Building the book
+
+Run `python3 reader/build.py` from the repository root with Pandoc, WeasyPrint, PyMuPDF, lxml, Pillow with WebP and fonttools[woff]. It writes [Editions/Ur.html](../Editions/Ur.html) and an identical [www/index.html](../www/index.html). Serve the latter as a static page. Illustrations are embedded so a copy saved from the website also works offline.
+
+The builder reads the [chapter sources](../Ur/README.md), including the Widow inside Thomas II and Rosa immediately before *Joshua*. It checks the ten pages of [the second eyepiece](../Experiments/Windows/Sussex.html) against *The Great Exhibition*. The two picture-book PDFs supply the illustrations. Check the placement anchors and the masks in `plates.svg` after changing those pages. Use `#sussex` and `#workshop` for direct testing.
+
+The optional `--six` switch builds only the [earlier edition](../Editions/Ur-six.html) from `Editions/Ur-six.epub`. The legacy `--sussex` switch also writes the definitive edition under its former filename.

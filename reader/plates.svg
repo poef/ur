@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+  <!-- The frame stops at the panel rule. Follow the drawing past it. -->
+  <clipPath id="drop-edge" clipPathUnits="objectBoundingBox">
+    <path transform="scale(.000925926 .001043841)" d="M0 0H1080V745H624Q611 765 597 745H0Z
+      M605 762Q611 755 618 763C631 784 655 799 655 831A44 47 0 0 1 567 831C567 803 590 786 605 762Z"/>
+  </clipPath>
+  <clipPath id="spray-edge" clipPathUnits="objectBoundingBox">
+
+    <path transform="scale(.000925926 .001010101)" d="M0 0H1080V820H525L522 827L518 820L504 829Q489 845 474 838L462 846L476 828L494 820H400Q388 823 383 820L367 825L359 831L353 828L340 837Q321 859 307 861Q301 851 326 841L355 820H299L267 839L268 830L277 819H247L224 833L220 837L199 849L194 861L172 880L163 887L170 874L154 892L117 917L105 919L89 930L93 918L118 890L120 883L83 899L53 928L36 938L0 972Z"/>
+    <path transform="scale(.000925926 .001010101)" d="M126 960Q118 956 131 944L136 932L157 920L170 909L182 907L205 889L229 881L241 871L242 876L219 893L210 910L196 917L196 908L168 935Q157 954 144 953Z
+      M21 990L59 950L50 965L32 987Z M255 885Q254 873 270 868L288 858L279 875Q266 887 255 885Z
+      M336 880Q339 867 368 857Q374 864 348 880Q340 884 336 880Z"/>
+    <ellipse cx="210" cy="945" rx="12" ry="5" transform="scale(.000925926 .001010101) rotate(-37 210 945)"/>
+    <ellipse cx="404" cy="879" rx="10" ry="5" transform="scale(.000925926 .001010101) rotate(-34 404 879)"/>
+    <ellipse cx="520" cy="843" rx="6" ry="3" transform="scale(.000925926 .001010101) rotate(-35 520 843)"/>
+    <ellipse cx="428" cy="840" rx="5" ry="2.5" transform="scale(.000925926 .001010101) rotate(-35 428 840)"/>
+    <circle transform="scale(.000925926 .001010101)" cx="274" cy="912" r="4"/><circle transform="scale(.000925926 .001010101)" cx="246" cy="904" r="3"/>
+    <circle transform="scale(.000925926 .001010101)" cx="83" cy="950" r="3"/><circle transform="scale(.000925926 .001010101)" cx="106" cy="974" r="2.4"/>
+
+  </clipPath>
+  <clipPath id="three-frames" clipPathUnits="objectBoundingBox">
+    <path d="M0 0H.326V1H0Z M.338 0H.662V1H.338Z M.674 0H1V1H.674Z"/>
+  </clipPath>
+  <clipPath id="three-suns" clipPathUnits="objectBoundingBox">
+    <path d="M.001 .004H.327V.996H.001Z M.337 .004H.663V.996H.337Z M.673 .004H.999V.996H.673Z"/>
+  </clipPath>
+</defs>
+</svg>

@@ -1,6 +1,8 @@
 """Run with Python, PyMuPDF, WeasyPrint, lxml, Pandoc and Liberation Serif."""
 
+from argparse import ArgumentParser
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from subprocess import run
 from zipfile import ZipFile
 from lxml import etree as xml
@@ -18,9 +20,9 @@ def chapter(key):
     return path.read_text().strip()
 
 
-def trial():
-    numerals = iter("I II III IV V VI".split())
-    for key in order:
+def trial(keys=order):
+    numerals = iter("I II III IV V VI VII VIII".split())
+    for key in keys:
         text = chapter(key)
         if key == "01":
             text = text.replace(
@@ -36,9 +38,21 @@ def trial():
         yield text
 
 
-def make_epub():
-    path = editions / "Ur-six.epub"
-    manuscript = "\n\n".join(trial()) + "\n"
+def complete():
+    numerals = iter("I II III IV V VI VII VIII IX".split())
+    for path in sorted(ur.glob("[0-9]*.md")):
+        text = path.read_text().strip()
+        if path.name.startswith("01-"):
+            text = text.replace(
+                "# Ur\n\n## Book One - Genesis", "# Book One — Genesis", 1
+            )
+        if text.startswith("# Thomas\n"):
+            text = text.replace("# Thomas\n", "# Thomas " + next(numerals) + "\n", 1)
+        yield path.name.split("-")[0], text
+
+
+def make_epub(path, chapters):
+    manuscript = "\n\n".join(chapters.values()) + "\n"
     run(
         [
             "pandoc",
@@ -62,7 +76,7 @@ def make_epub():
     )
     with ZipFile(path) as src:
         sections = {}
-        for i, key in enumerate(order, 1):
+        for i, key in enumerate(chapters, 1):
             data = src.read(f"EPUB/text/ch{i:03}.xhtml")
             section = xml.fromstring(data).find(".//{*}section")
             assert section[0].text == manuscript.split("\n# ")[i - 1].splitlines()[
@@ -76,8 +90,10 @@ def source(key):
     return pdf.open(editions / (pictures[key] + "-In-Pictures.pdf"))
 
 
-def make_pdf(chapters):
-    titles = {key: c[0].text for key, c in chapters.items()}
+def make_pdf(
+    chapters, filename="Ur-illustrated.pdf", title_text="Ur · Six Thomas chapters"
+):
+    titles = {key: c.get("data-title", c[0].text) for key, c in chapters.items()}
     css = CSS(string="""
     @page {size:432pt 648pt;margin:46pt 47pt 49pt;background:#fffcf6}
     body {margin:0;color:#1c1917;font:12.4pt/16.6pt "Liberation Serif",serif}
@@ -87,7 +103,18 @@ def make_pdf(chapters):
     blockquote {margin:0 6pt 24pt;font:italic 11.4pt/16pt "Liberation Serif";break-inside:avoid}
     blockquote p {text-align:center}
     hr {border:none;height:0;margin:20pt 0;break-after:avoid}
-    .contents {font-size:13pt;line-height:24pt}
+    .afterword h1 {margin-bottom:8pt}
+    .afterword h1+p.byline {text-align:center;margin-bottom:32pt}
+    .afterword h1+p.byline+p {text-indent:0}
+    .afterword blockquote {margin:9pt 17pt}
+    .afterword blockquote p {text-align:left}
+    .afterword blockquote p+p {text-indent:14pt}
+    .afterword a {color:#753021;white-space:nowrap}
+    .afterword hr {height:0.6pt;width:40pt;background:#947865;margin:17pt auto}
+    .afterword[data-title="Afterword · Morgen"] hr:last-of-type {break-before:page}
+    .afterword hr+p {break-after:avoid}
+    .afterword p:nth-last-child(-n+3) {break-before:avoid}
+    .contents {font-size:13pt;line-height:20pt}
     .contents span {float:right;font-variant-numeric:tabular-nums}
     """)
 
@@ -163,11 +190,63 @@ def make_pdf(chapters):
             }
         )
     book.set_toc(toc)
-    book.set_metadata(
-        {"title": "Ur · Six Thomas chapters", "author": "Auke, Morgen and Kit"}
-    )
-    book.save(editions / "Ur-illustrated.pdf", garbage=4, deflate=True)
+    book.set_metadata({"title": title_text, "author": "Auke, Morgen and Kit"})
+    book.save(editions / filename, garbage=4, deflate=True)
 
 
 if __name__ == "__main__":
-    make_pdf(make_epub())
+    parser = ArgumentParser()
+    parser.add_argument(
+        "--complete",
+        action="store_true",
+        help="Build the illustrated PDF of the full manuscript",
+    )
+    parser.add_argument(
+        "--afterword",
+        action="store_true",
+        help="Build a separate complete illustrated edition with both afterwords",
+    )
+    args = parser.parse_args()
+    if args.complete or args.afterword:
+        with TemporaryDirectory() as tmp:
+            sections = make_epub(Path(tmp) / "sections.epub", dict(complete()))
+        if args.afterword:
+            for author, filename in [
+                ("Kit", "Afterword.md"),
+                ("Morgen", "Afterword-Morgen.md"),
+            ]:
+                markup = run(
+                    [
+                        "pandoc",
+                        "-f",
+                        "markdown-smart",
+                        "-t",
+                        "html",
+                        str(ur / filename),
+                    ],
+                    capture_output=True,
+                    text=True,
+                    check=True,
+                ).stdout
+                section = xml.fromstring(
+                    '<section class="afterword">' + markup + "</section>"
+                )
+                section.set("data-title", f"Afterword · {author}")
+                if section[1].findtext("em") == author:
+                    section[1].set("class", "byline")
+                sections[author] = section
+            make_pdf(
+                sections,
+                "Ur-with-afterword.pdf",
+                "Ur · Illustrated edition with afterwords",
+            )
+        else:
+            make_pdf(
+                sections,
+                "Ur-complete-illustrated.pdf",
+                "Ur · Complete illustrated edition",
+            )
+    else:
+        make_pdf(
+            make_epub(editions / "Ur-six.epub", dict(zip(order, trial(), strict=True)))
+        )

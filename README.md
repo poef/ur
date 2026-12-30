@@ -1,20 +1,24 @@
-# What We Are
+# Ur
 
-*A novel in progress · Auke, Morgen and Kit*
+*A novel by Auke, Morgen and Kit*
 
-Daniel woke to the sound of rain.
+> God, I thought, if it goes on raining like this I’m going to wake up.
 
-## Read the fiction
+## Read the novel
 
-[Read *Ur* in its current order](Ur/README.md) or [begin with Genesis](Ur/01-Genesis.md).
+[**Download Ur.html**](Editions/Ur.html) · [Chapter index](Ur/README.md) · [Reading and build notes](reader/README.md)
+
+The interactive HTML edition is the definitive text of *Ur*. Save the file and open it in a browser. The whole book travels together, including the illustrations, the workshop wheel and both afterwords.
+
+In *The Great Exhibition*, look through the second eyepiece. You can leave a light on the hillside for another reader and give them a copy of the book.
+
+## Earlier editions
 
 ### Six Thomas chapters
 
-[Illustrated PDF](Editions/Ur-illustrated.pdf) · [Reflowable prose EPUB](Editions/Ur-six.epub)
+[Offline HTML reader](Editions/Ur-six.html) · [Illustrated PDF](Editions/Ur-illustrated.pdf) · [Reflowable prose EPUB](Editions/Ur-six.epub)
 
-This trial order puts *Numbers* immediately after *The Great Exhibition* and *Going Out* just before *Joshua*. The Widow comes into Thomas II at the moment the strait freezes. The PDF gives Thomas III and Ur their full picture-book pages. The EPUB tells those passages in prose so the reader can set the type throughout.
-
-[Build both trial editions](Editions/build-trial.py) from the chapter files and the two picture books.
+This earlier edition ends with *Ruth*. The [trial builder](Editions/build-trial.py) produces its PDF and EPUB.
 
 ### Earlier drafts
 

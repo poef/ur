@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ur · The Great Exhibition</title>
+<link rel="stylesheet" href="../../reader/book-font.css">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f4ebd6;background:#101e20;font:21px/1.35 "EB Garamond",Georgia,serif}
+main{width:min(1040px,93%);margin:auto}header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{margin:4vh 0 2vh;border-bottom:1px solid #485450;padding-bottom:14px}
+small,button,output{font:13px/1.5 system-ui;color:#ded6bf}small{letter-spacing:.18em;text-transform:uppercase;color:#b9c9b9}
+button{border:none;background:none;cursor:pointer;padding:9px;color:#edcf8b}button:hover,button:focus-visible{color:white;text-decoration:underline}
+section{display:grid;grid-template-columns:55% 40%;gap:5%;align-items:center;min-height:70vh}
+canvas{width:100%;display:block;aspect-ratio:1.26;border-radius:49%;box-shadow:0 0 0 5px #091315,0 0 0 6px #726948}
+figure{margin:14px 0;text-align:center}#key{touch-action:none;border:1px solid #a49162;border-radius:30px;padding:10px 24px;margin-top:22px;user-select:none;min-width:175px}
+#key.on{background:#ffde93;color:#212a28;box-shadow:0 0 23px #ffc06355}
+p{margin:.5em 0}article{padding:10px 0}nav{margin-top:22px;border-top:1px solid #485450;padding-top:10px}
+footer{padding:15px 0;flex-wrap:wrap}output{color:#bbccc6} [hidden]{display:none}
+@media(max-width:780px){section{display:block}figure{max-width:380px;margin:12px auto}canvas{width:min(100%,42vh);margin:auto}header{margin-top:12px}body{font-size:19px}article{max-width:480px;margin:auto}small{font-size:10px}#key{margin-top:13px}}
+details{border-top:1px solid #485450;padding:16px 0 28px;font-size:17px}
+summary{cursor:pointer;color:#edcf8b}details p{max-width:62ch}
+button:disabled{opacity:.5;cursor:default}
+</style>
+<main>
+<header><span>Ur</span><small>The Great Exhibition</small><span id="side">Orbit</span></header>
+<section><figure><canvas width="1100" height="874" role="img"></canvas><button id="key">Hold the shutter</button></figure>
+<article><div id="copy" aria-live="polite"></div><nav><button id="prev">← Back</button><small id="count"></small><button id="next">Next →</button></nav></article></section>
+<footer><button id="pair">Open a second window in Sussex ↗</button><output id="note"></output><button id="pause">Still view</button></footer>
+<details id="gift"><summary>Leave a light for somebody</summary>
+<p>Tap the shutter in your own rhythm. Save a copy and give it to another reader. When the other lights go out on the fifth page, the one left on the hill will be yours.</p>
+<p>Only the timing of your flashes is included. Nothing is sent.</p>
+<button id="record">Start recording</button><button id="save" disabled>Save a copy</button><output id="result" aria-live="polite"></output></details>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+const book=parent!==window?parent.sussexBook:null;
+const inherited=book?book.pulses:[];
+if(book){
+ $('#save').textContent='Save the whole book';
+ $('#gift p').textContent='Tap the shutter in your own rhythm. Save a copy of Ur and give it to another reader. On the fifth page of the eyepiece, the solitary light will be yours.';
+}
+const original=document.documentElement.cloneNode(true);
+let recording=false, take=[], originTime=0;
+function finish(){
+ if(!recording)return;
+ recording=false;
+ $('#record').textContent='Start again';
+ $('#save').disabled=!take.length;
+ $('#result').textContent=take.length?take.length+' recorded.':'No flashes yet.';
+ update()
+}
+$('#record').onclick=()=>{
+ if(recording){finish();return}
+ take=[];recording=true;
+ $('#result').textContent='Up to 28 flashes. Press Space, then finish when ready.';
+ $('#record').textContent='Finish';$('#save').disabled=true;
+ key.focus();update()
+};
+$('#save').onclick=()=>{
+ if(book){book.save(take);return}
+ const clone=original.cloneNode(true);
+ const script=clone.querySelector('script');
+ script.textContent=script.textContent.replace('const inherited=book?book.pulses:'+JSON.stringify(inherited)+';', 'const inherited=book?book.pulses:'+JSON.stringify(take)+';');
+ clone.querySelector('link').remove();
+ const file=new Blob(['<!doctype html>\n',clone.outerHTML],{type:'text/html'});
+ const a=document.createElement('a');a.href=URL.createObjectURL(file);a.download='A-light-in-Sussex.html';a.click();
+ setTimeout(()=>URL.revokeObjectURL(a.href),30000)
+};
+const pages=[
+  "<p>I found I could see quite a long way under the edge of the cloud. A bright green hillside slid into view, with the shadow of the cloud retreating across it, and for a moment I thought I recognised the place.</p><p>“Is that the downs, Soph?”</p><p>She didn’t answer. I felt her hand come searching for mine and took it.</p>",
+  "<p>A little above the centre of the field of view a light had come on.</p><p>It went out, came on again, went out.</p><p>There was another, some distance to the left of it. Then half a dozen together, bright enough to leave little green marks when I blinked.</p><p>“That’s them,” Sophie said.</p><p>She let go of my hand and reached for the grip inside the window. Under her thumb was a little button which opened the shutter of a lamp on the outside of the tank.</p>",
+  "<p>She gave them a long flash.</p><p>Twenty or so little stars came out in a patch of green in Sussex.</p><p>Sophie made a noise we’d last heard on the occasion of her being given a rabbit.</p><p>“They’re supposed to be in the playground,” Michael said.</p>",
+  "<p>There was a brief, fierce struggle for possession of the second eyepiece, which Anna won.</p><p>“Oh, well done, Mr Patel,” she said.</p><p>“What’s he done?”</p><p>“He’s taken them up the hill. I can see the water tower.”</p>",
+  "<p>Alice wanted to see. Michael, who had a prior claim, was persuaded to exercise it very briefly, and then it was Alice’s turn, and by the time I got back to the window something had gone wrong with the lamp.</p><p>I could hear Sophie working the shutter in an irregular succession of short and long bursts. Below us there was just the one light, a little way apart from the others, doing much the same thing.</p><p>“Where’s everybody gone?”</p><p>“Shh.”</p>",
+  "<p>I waited. The solitary light went out. Sophie gave three short flashes and a long one, waited a moment and did it again.</p><p>All over the hillside the lights came on.</p><p>“Oh, <em>well</em> done,” Sophie said delightedly, and turned to the little boy. “Can you make it go any quicker? There’s a bit coming up that goes very fast.”</p>",
+  "<p>“What are you doing?” I asked.</p><p>“We’re doing the dance.”</p><p>We knew the dance. For the last three weeks it had taken the two of us to get the supper. One of us cooked it and the other sat on a kitchen chair in the character of a very old and infirm miller while Sophie danced round the chair with a tea towel on her head.</p>",
+  "<p>I put my eye to the glass again.</p><p>Now that I knew what I was looking at I could follow it quite well. There were the girls coming down the lane in pairs, there was the dog running along the line and back again, and the great flurry of light at the end was everybody trying to get into the mill at once.</p><p>I began to sing.</p><p>Anna came in on the second line. She’d done rather more milling than I had and knew the words to the difficult bit about the price of flour.</p>",
+  "<p>Behind me the little boy whispered something to Anna. She broke off long enough to say, “Oh, please do.”</p><p>We were well into the last verse when I became aware that we had a very passable bass a little way along on the left.</p><p>I took my eye from the glass.</p><p>All along the gallery people in orange shirts were singing. A few windows down a very tall man was conducting with a shoe in either hand. Further along still, out of sight round the curve of the gallery, I could hear a great many children joining in the bits that repeated.</p><p>The little boy beside Sophie was singing in Anna’s voice.</p><p>Anna was having some difficulty continuing in it herself.</p><p>At the end of the song the miller dies, to the enormous satisfaction of everybody concerned, and has to be carried out of the kitchen by his arms and legs. At home we generally got as far as the fridge.</p>",
+  "<p>On the hillside in Sussex all the lights went out together.</p><p>For a second or two I could see the glint of the roof of the water tower. Then the cloud came between us and the hillside and there was nothing to be seen but a dazzling succession of white billows racing away towards the sea.</p><p>Sophie stayed at the window a little longer, her thumb resting on the button.</p><p>“Did you get to do the dead bit?” she asked eventually.</p><p>“Yes,” said the little boy. “I think I may have overdone it in one or two places.”</p>"
+];
+const canvas=$('canvas'), c=canvas.getContext('2d'),key=$('#key');
+const ground=location.hash==='#sussex'&&!!opener;
+let mate=ground?opener:null, page=0, down=false, remote=false, still=matchMedia('(prefers-reduced-motion: reduce)').matches||!!(book&&parent.document.documentElement.dataset.motion==='off');
+let frame=0;
+let start=performance.now(),reply=-1e5, seed=975;
+const rand=()=>((seed=seed*16807%2147483647)/2147483647),tau=Math.PI*2;
+const bg=document.createElement('canvas');bg.width=1100;bg.height=874;
+const b=bg.getContext('2d');b.scale(2,2);
+function dot(ctx,x,y,r,color){ctx.fillStyle=color;ctx.beginPath();ctx.arc(x,y,r,0,tau);ctx.fill()}
+function haze(ctx,x,y,r,col){
+ const g=ctx.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,col);g.addColorStop(1,col.slice(0,7)+'00');
+ dot(ctx,x,y,r,g)
+}
+const sky=b.createLinearGradient(0,0,0,437);
+sky.addColorStop(0,'#1b475d');sky.addColorStop(1,'#e0e5c7');b.fillStyle=sky;b.fillRect(0,0,550,437);
+if(ground){
+ for(let i=0;i<38;i++)haze(b,rand()*550,280+rand()*130,25+rand()*115,'#fff9dd88');
+ for(let i=0;i<2;i++){b.fillStyle=i?'#213f3a':'#648270';b.beginPath();b.moveTo(0,437);
+ for(let x=0;x<=550;x++)b.lineTo(x,338+43*i+21*Math.sin(x/90+i*3)-rand()*5);b.lineTo(550,437);b.fill()}
+}else{
+ // A patchwork of fields and hedges on the Downs.
+ b.save();b.translate(275,219);b.rotate(-.27);b.translate(-275,-219);
+ for(let j=-2;j<6;j++){
+ let y=j*102+16,x=-220+rand()*120;
+ while(x<740){
+ const w=135+rand()*110;
+ b.fillStyle=['#687944','#a59d52','#7b914e','#8e9b55','#647f4e','#a6ac65'][Math.floor(rand()*6)];
+ if(j===1&&x<235&&x+w>235)b.fillStyle='#849d53';
+ b.fillRect(x,y,w,103);
+ for(let k=0;k<w;k+=3){b.fillStyle='rgba(236,215,146,'+rand()*.094+')';b.fillRect(x+k,y,1,101)}
+ for(let i=0;i<w;i+=1.3)dot(b,x+i,y+rand()*3,rand()*3+1,'#324d37');
+ for(let i=0;i<101;i+=2)dot(b,x,y+i,rand()*3+1,'#445135');
+ x+=w;
+ }}
+ b.restore();
+ b.strokeStyle='#cbbd8c';b.lineWidth=3;b.beginPath();b.moveTo(50,420);b.bezierCurveTo(295,312,395,362,410,0);b.stroke();
+ for(let i=0;i<280;i++){let x=rand()*555,y=320+42*Math.sin(x/90)+rand()*38,r=rand()*7+1;dot(b,x+4,y+6,r*1.3,'#213d34aa');dot(b,x,y,r,'#314e38');dot(b,x-1,y-2,r*.76,'#547040')}
+ b.fillStyle='#25352b91';b.beginPath();b.moveTo(376,135);b.lineTo(417,172);b.lineTo(425,164);b.lineTo(382,131);b.fill();
+ dot(b,380,134,8,'#514f40');dot(b,378,130,7,'#c7c3a7');dot(b,376,128,4,'#e1ddc2');
+ for(let i=0;i<210;i++)haze(b,rand()*570,rand()*435,100,'#122f3421');
+}
+const pixels=b.getImageData(0,0,1100,874);
+for(let i=0;i<pixels.data.length;i+=4){let a=rand()*21-10;for(let j=0;j<3;j++)pixels.data[i+j]+=a}
+b.putImageData(pixels,0,0);
+const hill=Array.from({length:28},(_,i)=>[159+(i>>1)*17+rand()*4,222-(i>>1)*3+(i%2)*22+rand()*4]);
+function light(x,y,v){
+ if(v<=0)return;c.save();c.globalAlpha=Math.min(v,1);c.globalCompositeOperation='lighter';
+ haze(c,x,y,18,'#ffb74cca');haze(c,x,y,7,'#fff9d8');dot(c,x,y,1.9,'#fff');
+ c.fillStyle='#ffedb273';c.fillRect(x-.36,y-10,.72,20);c.fillRect(x-9,y-.34,18,.68);c.restore()
+}
+const shade=c.createRadialGradient(275,218,122,275,218,280);
+shade.addColorStop(0,'#08192100');shade.addColorStop(1,'#071820e8');
+const cloud=Array.from({length:95},()=>[rand()*780-140,rand()*118-75,rand()*94+48]);
+function draw(now){
+ const t=still?3:(now-start)/1000,phase=t%9;
+ c.setTransform(2,0,0,2,0,0);c.drawImage(bg,0,0,550,437);
+ if(ground){light(275,165,remote?1:0)}
+ else{
+ hill.forEach(([x,y],i)=>{
+ const k=i>>1;
+ let v=0;
+ if(page===0||page===1)v=i===14?(.55+.45*Math.cos(3*t)):i%5===1&&t>2?.7:0;
+ if(page===2||page===3)v=i<22?.92:0;
+ if(page===4&&!mate&&i===27){
+   const elapsed=(t*1000)%(inherited.length?inherited.at(-1)[1]+1700:1);
+   v=still?1:inherited.length?Number(inherited.some(([a,z])=>elapsed>=a&&elapsed<z)):(Math.sin(4*t)>.1?.95:.04)
+ }
+ if(page>=5&&page<=8){
+ const a=phase-.24*k;
+ const dog=13-Math.abs(phase-5.3)*8;
+ v=phase<3.6?(a>=0&&a<.83?1:.03):phase<7?(Math.abs(dog-k)<1&&i%2?.99:.07):phase<8.5?Math.max(.06,1-(phase-7)*.53):0;
+ }
+ if(!mate&&now-reply<1500&&page<2)v=i<22?1:0;
+ if(page===4&&down&&recording&&i===27)v=1;
+ if(i===27&&mate&&page<9)v=remote?1:0;
+ light(x,y,v)
+ });
+ if(page>=9&&t<2)light(376,128,1);
+ }
+ c.fillStyle=shade;c.fillRect(0,0,550,437);
+ if(!ground&&page>=9){c.fillStyle='rgba(225,234,232,'+Math.min(1,Math.max(0,(t-1.6)*.8))+')';c.fillRect(0,0,550,437)}
+ if(!ground)for(const [x,y,r] of cloud){
+ let offset=page>=9?Math.min(530,Math.max(0,(t-1.6)*180)):page===0?Math.max(0,190-t*58):0;
+ haze(c,x+12*Math.sin(t*.16),y+offset*.67,r,'#f9fcf4aa');
+ if(page>=9)haze(c,x,y+offset*.39,r*1.5,'#f6f7eeaa')
+ }
+}
+function tick(t){draw(t);if(!still)frame=requestAnimationFrame(tick)}
+function send(obj){if(mate&&!mate.closed)mate.postMessage(obj,'*')}
+function shutter(on){
+ if(down===on)return;
+ down=on;key.classList.toggle('on',on);key.setAttribute('aria-pressed',String(on));send({on});
+ if(recording){
+  if(on){
+   if(!take.length)originTime=performance.now();
+   const begin=Math.round(performance.now()-originTime);
+   take.push([begin,begin+100])
+  }else if(take.length){
+   const last=take.at(-1);
+   last[1]=Math.max(last[0]+90,Math.round(performance.now()-originTime));
+   if(take.length>=28)finish();
+  }
+ }else if(!on&&!ground&&!mate){reply=performance.now();if(page===1)show(2)}
+ draw(performance.now())
+}
+function show(n){
+ page=Math.max(0,Math.min(pages.length-1,n));start=performance.now();
+ $('#copy').innerHTML=pages[page];$('#prev').disabled=!page;$('#count').textContent=(page+1)+' / '+pages.length;
+ $('#next').textContent=page===pages.length-1?(book?'Continue to lunch →':'Again ↺'):'Next →';
+ canvas.setAttribute('aria-label',page>=9?'Cloud covers the Downs':page>=5?'Pairs of lights cross the hill, one runs back and forth, then all shine together.':'A sunlit hillside seen from orbit. A water tower stands beside the road.');
+ draw(start)
+}
+function update(){
+ $('#pause').textContent=still?'Moving view':'Still view';
+ $('#note').textContent=recording?'Recording · Space operates the shutter':mate?'Two windows connected · hold Space to signal':'Solo · Space operates the shutter';
+ if(!ground)$('#pair').textContent=mate?'Return to solo':'Open a second window in Sussex ↗';
+}
+function disconnect(){mate=null;remote=false;if(ground)$('#note').textContent='The other window has closed.';else update()}
+addEventListener('message',e=>{
+ if(!mate||e.source!==mate)return;
+ if(e.data.closed){disconnect();return}
+ if(e.data.ready)send({on:down});
+ if(typeof e.data.on==='boolean'){remote=e.data.on;draw(performance.now())}
+});
+addEventListener('pagehide',()=>send({closed:true}));
+setInterval(()=>{if(mate&&mate.closed)disconnect()},500);
+$('#pair').onclick=()=>{
+ if(mate){mate.close();disconnect();return}
+ let url=location.href.split('#')[0];
+ if(book)url=URL.createObjectURL(new Blob(['<!doctype html>',original.outerHTML],{type:'text/html'}));
+ mate=open(url+'#sussex','_blank','popup,width=630,height=780');update();
+ if(book)setTimeout(()=>URL.revokeObjectURL(url),30000);
+ if(!mate)$('#note').textContent='Allow pop-ups to open Sussex.'
+};
+key.onpointerdown=e=>{key.setPointerCapture(e.pointerId);shutter(true)};
+key.onlostpointercapture=()=>shutter(false);
+key.onkeyup=e=>{if(e.key==='Enter')shutter(false)};
+key.onkeydown=e=>{if(e.key==='Enter')shutter(true)};
+onblur=()=>shutter(false);
+addEventListener('keydown',e=>{
+ if(e.code==='Space'&&!e.repeat){e.preventDefault();shutter(true)}else if(e.code==='Space')e.preventDefault()
+ if(!ground&&e.key==='ArrowRight')advance();
+ if(!ground&&e.key==='ArrowLeft')show(page-1)
+});
+addEventListener('keyup',e=>{if(e.code==='Space')shutter(false)});
+function advance(){
+ if(book&&page===pages.length-1){book.finish();return}
+ show((page+1)%pages.length);
+ window.scrollTo(0,0)
+}
+if(book)addEventListener('pagehide',()=>{if(mate&&!mate.closed)mate.close()});
+$('#next').onclick=advance;$('#prev').onclick=()=>show(page-1);
+$('#pause').onclick=()=>{cancelAnimationFrame(frame);still=!still;update();tick(performance.now())};
+if(ground){
+ document.title='Ur · Sussex';$('#side').textContent='Sussex';key.textContent='Hold the mirror';
+ $('#gift').hidden=true;$('#pair').hidden=true;$('nav').hidden=true;canvas.setAttribute('aria-label','A lamp in the sky above the Downs.');
+ $('#copy').innerHTML='<p>There ought to have been twenty-eight children in the playground below us, each equipped with a small steerable mirror, a sight and a button.</p><p><em>You’re the one a little way apart. Watch for Sophie’s lamp. You can answer her.</em></p>';
+ send({ready:true})
+}else show(0);
+update();tick(performance.now())
+</script></html>
