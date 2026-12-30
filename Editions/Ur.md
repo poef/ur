@@ -2,7 +2,7 @@
 
 *Auke, Morgen and Kit*
 
-*Reader’s edition · 29 December 2026*
+*Reader’s edition · 30 December 2026*
 
 ## Book One — Genesis
 
@@ -1383,6 +1383,712 @@ I found I was sitting on the tail of his shirt. I eased it out from under me.
 He lay down again.
 
 I found the place where I’d got one leg over the sill and waited for him there.
+
+## The Great Exhibition
+
+*Some sixteen thousand years earlier*
+
+We lost one of my shoes at eleven minutes past ten on the morning of the opening of the Great Exhibition.
+
+I saw it go. I could have had it quite easily if I’d been prepared to let go of my youngest daughter, who’d just been sick, or the bag she’d been sick into, which was open.
+
+A woman coming the other way caught it by the heel and enquired whether I was going to London.
+
+“Eventually,” I said.
+
+“Well, you want to get out of this lot, then. We’re going now.”
+
+It took us a little while to get together again on the exhibition side of the barrier. By then Sophie felt well enough to finish the other half of her egg sandwich. I kept the bag.
+
+Anna put my shoe on for me and did up the laces.
+
+“How on earth did you get over there, Daniel? I only turned round to see where the boys were going.”
+
+“What boys?”
+
+“Ah,” said Anna. “That would explain why I couldn’t catch them.”
+
+We found Michael further along the gallery, engaged in a serious discussion with a man whose job it was to get people out of the way of the doors. Alice was where we’d left her, slowly revolving.
+
+It had taken us an hour and a quarter to get there from the hotel.
+
+For the first fifty minutes of the journey, during which we’d gone up through a thunderstorm, seen the sun come out underneath us and travelled a quarter of the way round the world gathering speed along the great launch railway, the children had been strapped into their seats.
+
+I was beginning to appreciate how much this had contributed to the success of the enterprise.
+
+“Have we got time?” Sophie asked.
+
+I consulted the little blue book we’d bought at the hotel.
+
+“Oh, bags of time. We’ve got nearly two hours.”
+
+Anna, who could see the page I was looking at, reached over and put a finger on the departure time of the next train to the Netherlands.
+
+“That’s tomorrow, love.”
+
+* * *
+
+For years afterwards we’d come across a picture of some marvel of the Great Exhibition and one of the children would say, “We went past that, Dad. You had your back to it.”
+
+I had a particularly good view, going backwards on the express walk through the Hall of Agriculture, of the first ripe wheat ever brought home from another planet. A little of it had been ground that morning and there was a queue a mile long for the bread.
+
+We went under the municipal swimming baths of Buenos Aires, lent to the exhibition for the summer. Through the bottom I could see a number of small wet faces looking down at us. We saw a gentleman in evening dress step out into the vacuum through a pair of French windows, much to the distress of several people on the walk who’d missed the beginning of the demonstration.
+
+And I had the great good fortune to be looking in the right direction when the Japanese turned on the rain.
+
+We were crossing the end of one of the big wheels by then, in a little carriage which took us very slowly down a spoke. Under our feet, eight hundred metres away, lay a landscape I’d spent most of the previous winter watching people put together. I knew where to look for the village, the experimental orchards and the long white sheds in which the silk was grown. I’d been hoping to interest Anna in the way they’d hung the river.
+
+For a moment I thought there’d been an accident. A length of the bright line that ran down the axis of the wheel went out, and a cloud of fine white dust came boiling along it towards us.
+
+Then the first of the drops struck the carriage.
+
+It’s the shadow I remember. The swift passage of a summer shower across the fields, up over the roofs of the village, up and up till I had my head right back against the glass and was looking straight up into the dark green tops of a wood in which it was raining.
+
+Somebody got hold of my ear.
+
+“Daddy. You’ve got to get out.”
+
+The doors were closing. I got an arm between them and was delivered, to a small round of applause from the people remaining in the carriage, into the arms of my wife.
+
+“I’d like to go back and see that again,” I said.
+
+“I know. I’ve booked us a fortnight in September.”
+
+I could have married her all over again.
+
+* * *
+
+The Netherlands occupied a former fuel depot a little way out beyond the rim of the wheel.
+
+There was some justice, I thought, in the fact that the country which had contributed more than any other to the construction of the exhibition’s extensive system of public transport should be so bloody difficult to get to.
+
+We arrived by boat.
+
+By then I was getting the hang of it. When the woman on the landing stage called out to us to go well forward and take hold of something, I did so immediately, and had the satisfaction, as the boat dropped away from the turning world beneath us, of catching the gentleman who’d been explaining to his companion why this was unnecessary.
+
+Ahead of us the depot caught the sun. Somebody had painted the six great tanks in the blue and white of a piece of rather expensive china. A procession of little boats like ours, each with a bright orange canopy, was making its way towards a bunch of blue flowers on the belly of the nearest tank.
+
+Beyond it, for the first time since we’d arrived, we could see the whole length of the exhibition.
+
+We’d seen it three evenings running going over the house, a brilliant point followed at a little distance by another, then a long untidy string of lights, some so faint that you could only see them if you looked a little to one side.
+
+On the first of those evenings we’d all been out in the road with the neighbours. There’d been some dispute about which of the lights was France.
+
+On the third I came home late and found the four of them sitting in a row on the low wall opposite our house, in their nightclothes, looking up at it. Anna was doing something to the back of Sophie’s head with a comb. I stopped a little way up the road.
+
+I used to like coming upon us like that.
+
+Without taking her eyes off the sky Alice moved up a bit to make room for me.
+
+From the boat I could see how much of it was still being built.
+
+All along the sunward side, out where there was room to work, great flimsy things were being assembled. I could see right through the nearest one to the busy sparkling of the yards beyond. A broad strip of silver came loose at one end and for a few glorious seconds rippled in the sunlight like washing on a line before a fleet of little tugs got it under control.
+
+I went to point it out to Michael and found him watching through the bend of his arm.
+
+“That’s where we’re staying,” Michael said.
+
+“Is it?”
+
+“See the bit that came off?”
+
+“Yes.”
+
+“That’s where your room is.”
+
+* * *
+
+There had been a competition among the schoolchildren of the Netherlands to decide what to do with the tanks. The winning entry, from a class of nine-year-olds in Eindhoven, had been submitted on a single sheet of paper, both sides of which were on display at the entrance.
+
+On the front was a drawing of a child in a window waving to another child on Earth.
+
+On the back, in a different hand, somebody had written *How?*
+
+There followed a most interesting account of the various solutions proposed by the children, the difficulties they’d encountered and the assistance they’d received from a firm which made equipment for astronomical observatories.
+
+I got as far as the second paragraph.
+
+“Twenty-six,” said Sophie, pulling at my sleeve. “We’re twenty-six.”
+
+A young man in an orange shirt intercepted us at the entrance to the gallery. He had a baby asleep against his chest, securely fastened to him by an ingenious arrangement of what appeared to be a tablecloth.
+
+“You’re in plenty of time, Sophie. Would you like to go along and get yourself comfortable? I’ll come and find you when we’re a little nearer England.”
+
+“I think we’ve got one of yours,” Anna said.
+
+I turned round. A very small boy in an orange shirt had attached himself to the back of her skirt.
+
+“Thank you. I wondered where I’d got to.”
+
+The boy let go of Anna and went hand over hand along the rail towards the far end of the gallery, overtaking Sophie with some ease.
+
+“Is there anywhere we can leave our things?” Anna asked.
+
+The young man was attending to the baby, whose face was beginning to crumple.
+
+“Give them to me,” said a stout elderly woman arriving behind us with an armful of coats. “And would you do me the most enormous favour and get that door for me? I’ve got my hands full on both sides.”
+
+Anna opened the door. An equally encumbered man came through it backwards.
+
+Between us we contrived to lose a hat.
+
+By the time I caught up with Sophie she was on excellent terms with the little boy. He’d shown her how to get her feet into the loops provided for the purpose, and was helping her adjust the eyepiece to accommodate the rather small distance between her eyes.
+
+“How many of you are there?” I asked him.
+
+“Here? Oh, about eighty on a good day. There were supposed to be a hundred and twelve of me this morning, but there’s been a bit of a mix-up with the laundry.”
+
+He squinted along the side of the instrument.
+
+“Try that, Sophie. Can you see the windmill?”
+
+She could.
+
+“Now, if you’d be kind enough to shut your left eye for me.”
+
+Sophie shut both eyes.
+
+I’d read a great deal about the people who’d come together in Utrecht. A friend from work had gone over for six weeks in the spring and come home with an enthusiasm for the experience which had made the lunch hour something of a trial for the rest of us.
+
+I’d understood there were still only a few hours in the day during which they could sustain the presence of the new person. We’d seen an interview with her in which she’d had some difficulty finishing a sentence.
+
+I’d been looking forward to meeting her. There was a reception on Thursday, admission to which I’d obtained at the expense of a perfectly good friendship with a man in the Ministry.
+
+“Are you by any chance giving a reception on Thursday?”
+
+“Oh, have you got a ticket? I’m so sorry. I’ve had to cancel it.”
+
+I had a moment of intense indignation on behalf of my friend in the Ministry.
+
+“Only when they showed me what the children had done,” she continued, “I asked if I could have a go at running it. And I’m afraid I’ve rather taken to it.”
+
+Down the length of the gallery, at each of the windows, somebody in an orange shirt was helping a child.
+
+“Can you see out of all these windows at once?” I asked.
+
+“Yes. Come here a minute.”
+
+She held out a small hand. I took it.
+
+For the briefest instant I had the most extraordinary impression of the roundness of the tank behind me, of my arms extending all the way round it and meeting on the other side, where, in a small warm space between my hands, somebody was doing up a very large number of very small buttons.
+
+Then I was back beside Sophie.
+
+“Sorry, that’s about as near as I can get. I find it terribly difficult to remember what it’s like for you.”
+
+I was still trying to work out how many fingers I’d had when Sophie said, in a small, unhappy voice, “It’s all cloudy.”
+
+* * *
+
+It had been fine when we’d spoken to the school that morning.
+
+Since then most of southern England had disappeared under a bank of cloud. Through a break in it I could see a stretch of coastline, the brown water of an estuary and a little fleet of ships at anchor. The view tipped alarmingly as the instrument picked up the beacon at the school.
+
+There ought to have been twenty-eight children in the playground below us, each equipped with a small steerable mirror, a sight and a button. They’d had the equipment for the best part of a month. At breakfast every morning we had the results of the previous day’s attempts to keep a patch of sunlight on the water tower on the hill behind the school.
+
+We held the record.
+
+I say we. Sophie held it. I’d taken a little of the stiffness out of the screw that gave her the up and down.
+
+She’d been a little put out to discover that on the day of the opening she was going to be at the wrong end of the apparatus.
+
+“Can they see us?” she asked.
+
+“Much the same view as we’ve got, I’m afraid,” said the little boy.
+
+“When do we come round again?”
+
+“We’ll be quite a long way to the west next time. Let’s have a look at tomorrow.”
+
+I got my feet into the other pair of loops. There was a second eyepiece for the use of parents and I’d been wondering for some time how early in the proceedings it would be decent to avail myself of it.
+
+I found I could see quite a long way under the edge of the cloud. A bright green hillside slid into view, with the shadow of the cloud retreating across it, and for a moment I thought I recognised the place.
+
+“Is that the downs, Soph?”
+
+She didn’t answer. I felt her hand come searching for mine and took it.
+
+A little above the centre of the field of view a light had come on.
+
+It went out, came on again, went out.
+
+There was another, some distance to the left of it. Then half a dozen together, bright enough to leave little green marks when I blinked.
+
+“That’s them,” Sophie said.
+
+She let go of my hand and reached for the grip inside the window. Under her thumb was a little button which opened the shutter of a lamp on the outside of the tank.
+
+She gave them a long flash.
+
+Twenty or so little stars came out in a patch of green in Sussex.
+
+Sophie made a noise we’d last heard on the occasion of her being given a rabbit.
+
+“They’re supposed to be in the playground,” Michael said.
+
+There was a brief, fierce struggle for possession of the second eyepiece, which Anna won.
+
+“Oh, well done, Mr Patel,” she said.
+
+“What’s he done?”
+
+“He’s taken them up the hill. I can see the water tower.”
+
+Alice wanted to see. Michael, who had a prior claim, was persuaded to exercise it very briefly, and then it was Alice’s turn, and by the time I got back to the window something had gone wrong with the lamp.
+
+I could hear Sophie working the shutter in an irregular succession of short and long bursts. Below us there was just the one light, a little way apart from the others, doing much the same thing.
+
+“Where’s everybody gone?”
+
+“Shh.”
+
+I waited. The solitary light went out. Sophie gave three short flashes and a long one, waited a moment and did it again.
+
+All over the hillside the lights came on.
+
+“Oh, *well* done,” Sophie said delightedly, and turned to the little boy. “Can you make it go any quicker? There’s a bit coming up that goes very fast.”
+
+“What are you doing?” I asked.
+
+“We’re doing the dance.”
+
+We knew the dance. For the last three weeks it had taken the two of us to get the supper. One of us cooked it and the other sat on a kitchen chair in the character of a very old and infirm miller while Sophie danced round the chair with a tea towel on her head.
+
+I put my eye to the glass again.
+
+Now that I knew what I was looking at I could follow it quite well. There were the girls coming down the lane in pairs, there was the dog running along the line and back again, and the great flurry of light at the end was everybody trying to get into the mill at once.
+
+I began to sing.
+
+Anna came in on the second line. She’d done rather more milling than I had and knew the words to the difficult bit about the price of flour.
+
+Behind me the little boy whispered something to Anna. She broke off long enough to say, “Oh, please do.”
+
+We were well into the last verse when I became aware that we had a very passable bass a little way along on the left.
+
+I took my eye from the glass.
+
+All along the gallery people in orange shirts were singing. A few windows down a very tall man was conducting with a shoe in either hand. Further along still, out of sight round the curve of the gallery, I could hear a great many children joining in the bits that repeated.
+
+The little boy beside Sophie was singing in Anna’s voice.
+
+Anna was having some difficulty continuing in it herself.
+
+At the end of the song the miller dies, to the enormous satisfaction of everybody concerned, and has to be carried out of the kitchen by his arms and legs. At home we generally got as far as the fridge.
+
+On the hillside in Sussex all the lights went out together.
+
+For a second or two I could see the glint of the roof of the water tower. Then the cloud came between us and the hillside and there was nothing to be seen but a dazzling succession of white billows racing away towards the sea.
+
+Sophie stayed at the window a little longer, her thumb resting on the button.
+
+“Did you get to do the dead bit?” she asked eventually.
+
+“Yes,” said the little boy. “I think I may have overdone it in one or two places.”
+
+* * *
+
+We had lunch sitting on the floor of a passage outside the cloakroom, held down by a broad elastic strap intended for securing parcels. Every so often somebody pulled themselves past on the strap to get at the coats.
+
+Anna appeared to be asleep with her head on my shoulder. Alice and Sophie were taking it in turns to let go of an egg.
+
+Michael had borrowed the blue book.
+
+“How long are we here for, Dad?”
+
+“Till Sunday evening. Why?”
+
+“There’s a thing on the back that says if you buy a family ticket for the whole five years you can get today’s money back.”
+
+I’d seen it. I’d also seen what a family ticket for the whole five years cost.
+
+“Have a look at the little map inside the front cover,” I said. “See if you can find somewhere we can afford to live.”
+
+Michael unfolded the map across his knees.
+
+After a while a hand came over my shoulder and put a finger on a small unoccupied space between the gasworks and the end of the lake.
+
+“I’ve been looking at that,” Anna said.
+
+## Thomas
+
+The first time I went home with Rosa I was given the use of six starlings and a very good piece of advice about what to do with my feet.
+
+“Let them shut of their own accord,” she said. “You’ll find you can hang on to practically anything.”
+
+We were on a wire in the rain.
+
+I’d got five of us facing one way and the sixth the other, which gave me a good view of the difficulty I was having with my feet. Below us a little red van was making heavy weather of a ploughed field. At every turn of the wheels it threw up two fine fans of black earth. There was a man at the back pushing.
+
+“Is that anybody?” I asked.
+
+“My brother.”
+
+“Does he want a hand?”
+
+“He’s been trying to get that van out of there since I was a girl. Come along.”
+
+The wire sprang up under me. She went off it in a great sheet, taking most of the rain with her.
+
+I fell off it backwards.
+
+* * *
+
+We’d met in the course of getting a piano out of a boat.
+
+A friend of mine had bought it for his mother on the understanding that she was going to live at the other end of the canal. She’d changed her mind about the canal and there was a stretch of about three hundred yards between the nearest we could get the boat and the foot of a flight of steps up which I’d been assured there’d be plenty of help.
+
+Rosa came out of a house halfway along to ask us if we knew there was a very good set of wheels folded up underneath the piano.
+
+She had a low, rather furry voice. I got down on the towpath to have a look and there she was on the other side, lying on her stomach with her chin in her hands.
+
+“Where are they?” I said.
+
+“I was going to ask you that. I’ve often wondered where they go.”
+
+It was her piano. She’d had it for eighty years and this was the first time she’d been in when it was being moved.
+
+We found the wheels. By the time we got to the steps I’d bought a small sailing boat off her and got myself invited to supper.
+
+I was living in the rings in those days, on the inside of one of the older ones, facing the Earth. I could quite easily have got the lot of us, piano and all, up to my place in the time it took us to get the lid off to go round the turn in the stairs. The canal belonged to a society of which my friend’s mother was a founder member. You could do a great deal on the water. Once you got out on the bank you were very largely dependent on the kindness of the inhabitants.
+
+I’d been up there four or five times to help with one thing and another. I knew quite a number of people along the canal.
+
+* * *
+
+There’s an excellent arrangement in a starling by which the head will hold still for you while you get the rest of the bird round a corner. I came up out of the wheat with a very steady view of the back of the van and, well over to the right, a church tower going like hell to the left.
+
+I got the hang of it somewhere about the weathercock.
+
+It was a lovely evening higher up. We came out through the ragged top of the rain into sunshine, six little black crosses running up a dazzling white slope towards an immense blue shadow.
+
+The shadow lifted to let me in.
+
+For a few minutes I had the most exhilarating flight of my life. Wherever I went there was a place for me just the right shape and travelling at my speed. I could put a wing down and go over as steeply as I pleased and the whole long bank went over with me. I tried going in six different directions at once.
+
+Oh, she was quick.
+
+“Do you have to do that for everybody?” I asked.
+
+“Only till you can feel it coming.”
+
+“Feel what?”
+
+She lent me a little of the air between us.
+
+I’ve stood on a railway platform with my back to the line and known by the movement of my trouser legs that the train was coming in behind me. I had something of the sort now, well out beyond the tips of my wings. I could feel the strokes of the wings ahead. There was a lovely firm place just off the left heel of the bird in front of me where I could get a purchase on the air she’d finished with.
+
+I went up through the flock on a great winding staircase of these.
+
+At the top I had a look round for Rosa.
+
+The rain was going away over an expanse of flat green country cut into long strips by water. There were half a dozen other showers going about their business in the evening sun and under each of them, trailing away for miles across the fields, the shadow of a flight of birds as large as ours.
+
+I asked her how much farther it was to her place.
+
+“You’re well inside by now.”
+
+“How far does it go?”
+
+She let me have a look.
+
+A long way round the world from where we were, in the dark, the birds were coming in to roost. I had the last few feet of the journey down through the reeds, the stalk bending under me, the brief, violent quarrel with the bird below and then the delicious business of getting the feathers up over my ears. In the east the sun was coming through the thin red lids of a great many closed eyes. Somewhere it was snowing into the sea. I had snow on the warm wet inside of my mouth.
+
+I’d have liked a little more of the snow. I went looking for it and in the course of doing so made a discovery which considerably altered my prospects for the evening.
+
+“Rosa.”
+
+“Yes?”
+
+“Are all these you?”
+
+“Yes.”
+
+I’d been trying for the best part of an hour to get her on her own.
+
+* * *
+
+We had supper on the wire. I’ll spare you that.
+
+Afterwards we went down to see how her brother was getting on. He’d got a plank under one wheel and was looking about him for something to put under the other.
+
+“Does he come often?”
+
+“Most evenings. He lives down there.”
+
+“In the van?”
+
+“Further along. You can just see the roof of the shed.”
+
+There was a little square of corrugated iron shining among the trees.
+
+“What does he have when he’s at home?”
+
+“Much the same as I do. It’s his world. I have the air.”
+
+A stone came up from below and we went off the wire together.
+
+“You might give me a bloody hand,” he called after us.
+
+* * *
+
+For a fortnight before Rosa came to see me I was up every night working on the approaches to the central station.
+
+I’d had a city of my own for about thirty years. I began it with a short length of railway line between the backs of two rows of houses. There was a place on the way into London where, if you were sitting on the right side of the carriage, you could see straight down a succession of little streets to a great stretch of open water at the bottom. I’d always meant to get out at the next stop and go back on foot to find out what it was.
+
+I put the sea there.
+
+I had the devil of a job getting the tide to come up far enough for you to see it from the train without having it in the houses twice a day. In the end I settled for having it in the houses. There was a brisk trade in the mornings delivering things at the bedroom windows and the children went to school in boats.
+
+People came to live there. A good many of them had ideas about the railway.
+
+By the time I knew Rosa you could get up in the morning in any one of eleven cities, have breakfast on the train going down through the orchards to the sea, spend the day on the beach and get home in time to dress for dinner. I’d done the whole of the permanent way myself. I knew where every wheel was on it.
+
+Would you care to try it for a minute?
+
+Put an ear to the table and let somebody roll a marble towards you from the far end.
+
+Now see if you can tell, with your eyes shut, which side of your nose it’s going to go.
+
+I could sit quite happily reading a book with the whole of the morning traffic going through me like that. There was a particularly pleasant succession of little runs up the back of the neck as the expresses came in, one after another, over the points just outside the central station.
+
+I wanted Rosa to have the nine seventeen.
+
+It comes in from the west, well up above the roofs, with the sun behind the clock at the end of the great glass shed. At the last moment the line dips, you get the sun full in the face under the clock and the long dark curve of glass above you lights up from end to end with an immense, beautifully clear reflection of the sunny side of the train.
+
+I’d got my head out to see it the first time it happened and there I was, as big as a house, looking down at myself.
+
+In the course of getting the sun round to the right place for Rosa I had a deputation from the sea front. I went down and had a look. It was perfectly true. The shadow of the big wheel went right across the putting green.
+
+We moved the putting green.
+
+* * *
+
+She arrived on the nine seventeen in a yellow dress with a row of little buttons all the way down the front. I was so pleased to see her that I missed the whole business in the roof.
+
+“Did you see it?” I asked.
+
+“What?”
+
+We went back and did it again.
+
+She loved it. She made me get out at the far end of the platform and stand in the great bright doorway where she could pick me out from the train. We changed places. We had a go with her leaning out of one window and me out of the next and got the two enormous heads up there to kiss, to a certain amount of encouragement from below.
+
+I was feeling pretty confident by the time I let her have the railway.
+
+She took my arm.
+
+We got as far as the bookstall.
+
+“Daniel, would you mind awfully if we sat down?”
+
+There was a bench against the wall at the back of the stall. She sat on it with her knees well apart and her head down between them. I took the goods traffic off at once.
+
+“Better?”
+
+“Oh God, here comes another one.”
+
+“That’ll be the boat train.”
+
+She got both hands round my wrist. We sat there while the boat train came in.
+
+“Christ,” she said. “How many people were there on that?”
+
+I took the rest of it back.
+
+She stayed where she was for a little while, running the cool side of my hand up and down her cheek.
+
+“I’m so sorry,” I said. “I thought with all those birds you’d be rather good at it.”
+
+“I was quite good at it.”
+
+She turned my hand over.
+
+“There was a man in the lavatory on that train trying to get his wedding ring off. He’d got it as far as the knuckle. Do you know whether he got it off?”
+
+I hadn’t the faintest idea.
+
+“How far in did you go?”
+
+“As far as you gave me.”
+
+I sat down beside her.
+
+I knew the weight on an axle to within a few ounces. I could tell you whereabouts in a carriage a man had got up to go along to the lavatory and whether he’d had to step over somebody’s legs on the way. I tried to think what sort of an acquaintance you’d have to have with the movements of a body to follow the business with the ring through two sets of springs and the carpet on the floor.
+
+“Rosa, how many of them could you feel?”
+
+She put her head on my shoulder.
+
+“All the way to the sea,” she said.
+
+* * *
+
+We had a rather subdued lunch in the station hotel.
+
+I’d got a great deal arranged for the afternoon. From time to time I excused myself and went out into the passage to put a stop to some of it. On the third occasion she came out after me.
+
+“Is there much more?”
+
+“There’s a bridge I’d have liked you to see.”
+
+“Could we go out somewhere?”
+
+We were just in time to see the bridge go by the end of the street.
+
+* * *
+
+There used to be a very good Athens a little way round the ring from me. On a fine evening you could stand on the headland at Sounion and see, beyond the islands, the lights of the coast of South America.
+
+I’d been once before, on a wet Sunday, with a party of engineers from the water board. We’d gone to see the drains. We had to queue for the greater part of the morning behind a crowd of Japanese students who’d come all the way from Ganymede to see a wet Sunday in Athens.
+
+Rosa knew a way in through the potters’ quarter. For the first few minutes I kept putting a hand to the back of my neck. I was under the impression that something had gone wrong at the junction.
+
+Then I remembered I hadn’t brought the railway.
+
+It was late in the afternoon. The men were bringing the pots out into the street to see what they’d got away with. A little boy with a stick was going along tapping them very lightly as he went by. There was a sick noise from one of the larger ones and he took to his heels.
+
+At the corner Rosa bought a handful of hot almonds. She held out her skirt for the woman to tip them into.
+
+“I thought we’d have to change,” I said.
+
+“You can if you like. You’ve got most of the oil off.”
+
+I’d been going about all day with a black streak down one side of my nose. She got the last of it off with her thumb.
+
+There was a good crowd in the agora. Under the plane trees two men were having a difference of opinion about the disposition of the moons of a planet a long way from home. One of them had spilt a little wine on the paving and in the middle of the wet patch a fat striped thing was turning, attended by a number of bright drops which ran round it at a great rate. Every time the smaller of the two men tried to put a finger in to show us where the trouble was the other one slapped it away.
+
+I’d once seen a man hissed in Corinth for putting up a little luminous arrow to indicate which of a number of very similar objects he meant. I asked the woman next to me what he ought to have done.
+
+“Shot one,” she said.
+
+“Up with it,” somebody called.
+
+There was a general movement out from under the trees. I took Rosa by the hand to get her a good place. I had one almond left. I tipped my head back and tossed it up to catch it in my mouth.
+
+The swifts were going up.
+
+You could see them still in the sun, high above the darkening roofs, going round and round with their mouths open. A little wind came up the hill from the harbour, bringing with it a smell of fish and hot pitch. Along the colonnade the heads of the people nearest the edge went red, one after another, in the last of the light. Then a star came out between the horns of an ox on its way home through the square.
+
+The whole bloody place went up in a roar.
+
+I opened my mouth to join in and caught the almond.
+
+Rosa had two fingers in her mouth and was whistling fit to bring the roof down. A very old woman beside us had got up on the seat to see over the heads of the crowd. She had both hands pressed to her mouth and there were tears running down her face.
+
+I looked up. There was quite a bit of the planet above the roofs now and the first of the moons was coming round the edge.
+
+“What did I miss?”
+
+“Did you see the swifts?”
+
+“Yes.”
+
+“Where are they?”
+
+I had a look. Well out over the harbour there was still a little company of them, very high up, catching the sun on the turn.
+
+It was full night where we were. I could see the stars through the thin parts of Rosa’s hair.
+
+“How long did you think that took?” she asked.
+
+“Five or six minutes.”
+
+I stopped chewing.
+
+“Who did that?”
+
+“See the woman up there trying to get down off the seat?”
+
+I gave her a hand down.
+
+“Thank you, dear,” she said. “Did the wind get as far back as you?”
+
+* * *
+
+It was years before I got to see another evening of hers. There was a summer when she did the fall of Troy twice a week and you couldn’t get in for love or money.
+
+We stayed for the argument. The little man was right about the moons. He was wrong about nearly everything else, including on one occasion which way he was facing. He had the use of the heavens for a good hour and a half and when he’d finished there were quite a number of people lying about on the warm stone fast asleep.
+
+We’d found a place on the steps. Rosa had her shoes off and her skirt pulled down over her knees and I’d got as far as the fourth of the little buttons, counting from the bottom.
+
+“Could I ask you something?” she said.
+
+I let go of the button.
+
+“When you come in on the train, how soon do you know I’m there?”
+
+“On the platform?”
+
+“Yes.”
+
+“Well, I’d know you’d got up off the bench. I’d know it was you the minute you started to walk.”
+
+“Suppose you were on the platform and I was on the train?”
+
+“I’d have you all the way in.”
+
+“Yes. I thought so.”
+
+She worked a little grit out of the sole of her foot.
+
+“Do you remember when I came out of the house to tell you about the wheels?”
+
+I did. I could have given her a very good account of the proceedings from the knees down. I’d seen a pair of brown legs on the other side of the piano and had been taking rather short steps to keep them in view.
+
+“I’d been in and out of the front door four times,” she said. “I went in once to put these on.”
+
+She picked up a shoe by the strap.
+
+“Why?”
+
+“I had a very good view of you coming along the bank. Every now and then you had to stop and change hands. I thought if I went in and put my shoes on I could come out and be going somewhere when you got to the house.”
+
+“What went wrong?”
+
+“You sat down on the piano.”
+
+I remembered. We’d had a little discussion about the advisability of taking it any further along a towpath which appeared to be getting narrower by the yard.
+
+“I stood just inside the door for ages listening to you trying to persuade them to turn it up on end. And then I heard you laugh.”
+
+She put her shoe on.
+
+“I’d like to come round a corner and find you there,” she said.
+
+* * *
+
+We had the greatest difficulty arranging this.
+
+For a start there was very little of Athens either of us knew and a quite extraordinary amount of it once you got away from the public buildings. We agreed on the district below the temple of Hephaestus and went off in different directions.
+
+Within five minutes I saw her going up a flight of steps sideways, looking back over her shoulder for me. I went round the block at a run and came out on the steps a little way below the place where I’d gone in.
+
+I lost her altogether then.
+
+I had a very pleasant hour. I went into a shop and bought a sponge. I helped a man get a live octopus out of a length of earthenware pipe. From time to time, generally when I came out of a dark place into a light one, I had a sharp little contraction of the stomach which I came to look forward to very much.
+
+By the time the lamps were lit I’d begun to wonder whether she’d gone home.
+
+There was a little cookshop down by the wall where I could get a dish of beans and a piece of bread to go with them. I took them out into the street and sat on the step with the plate on my knees. I was hungry. I’d been looking forward to showing her that bridge. I thought of going down to the sea front afterwards to see what sort of a job they’d made of the putting green.
+
+Somebody came round the corner.
+
+It’s a long way from the corner of that street to the doorstep on which I was sitting. I’ve had a good many opportunities since of going over it. There’s a place about halfway along where the gutter comes out from under the houses and you have to take a long step to get across it.
+
+She saw me just as she put her foot down on the other side.
+
+I got up.
+
+I can give you the whole of that evening from there on if you like. We went down to the harbour. There was a boat going out to one of the islands with a cargo of empty wine jars and we persuaded the master to take us along. We spent the night in a little place up above the beach where you could hear the pebbles going over and over in the wash of the boats.
+
+It’s that bit of the street I’d like you to see.
+
+I’ve got it from both ends.
+
+I get up off the step with the plate of beans in my hand and over there, a good thirty feet away, in the very middle of the stride that’s going to carry her on past me, I see her start to run.
+
+From her end I’m running already.
 
 ## Thomas
 
@@ -8106,6 +8812,28 @@ I got into the habit of waking about an hour before Thomas. I’d go down to whe
 One morning we woke in a field full of sheep in a most peculiar state of wet. There was a patch of perfectly dry grass under my pack and lying on it, wringing wet, the piece of fleece I’d been using to keep the buckle out of my back. We spent the following night in the same place to see if it would do it again.
 
 It rained.
+
+That afternoon, while we were waiting for it to clear up, we went to see a window.
+
+It was in one of six old fuel tanks going round the Earth a little way clear of the rings. I had some difficulty getting in. Twice, in reaching for the handle of the front door, I got a handful of wet grass.
+
+We had to go through somebody’s flat. The people were out, but had left word that if the gentlemen would care to come back through the kitchen there was an earlier one in the little room where they kept the wine.
+
+Thomas was very particular about which window he wanted. I could see half a dozen from where I was, all much alike, circular, about a metre across, with handholds let into the deep reveals. The glass, if it was glass, had acquired a faint violet stain round the edges.
+
+Outside, between two enormous copper-coloured buildings, I could see a narrow strip of the Indian Ocean.
+
+Thomas took hold of one of the grips and swung his legs up till he was hanging upside down in relation to me.
+
+“Ah,” he said.
+
+He put his thumb into a little hollow in the metal.
+
+I could see the nail go white. Three times quite quickly and once for rather longer.
+
+I went back through the kitchen to have a look at the other window.
+
+I gave it a good half hour.
 
 I got to the top of a mountain.
 

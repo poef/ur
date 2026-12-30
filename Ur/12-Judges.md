@@ -224,6 +224,28 @@ One morning we woke in a field full of sheep in a most peculiar state of wet. Th
 
 It rained.
 
+That afternoon, while we were waiting for it to clear up, we went to see a window.
+
+It was in one of six old fuel tanks going round the Earth a little way clear of the rings. I had some difficulty getting in. Twice, in reaching for the handle of the front door, I got a handful of wet grass.
+
+We had to go through somebody’s flat. The people were out, but had left word that if the gentlemen would care to come back through the kitchen there was an earlier one in the little room where they kept the wine.
+
+Thomas was very particular about which window he wanted. I could see half a dozen from where I was, all much alike, circular, about a metre across, with handholds let into the deep reveals. The glass, if it was glass, had acquired a faint violet stain round the edges.
+
+Outside, between two enormous copper-coloured buildings, I could see a narrow strip of the Indian Ocean.
+
+Thomas took hold of one of the grips and swung his legs up till he was hanging upside down in relation to me.
+
+“Ah,” he said.
+
+He put his thumb into a little hollow in the metal.
+
+I could see the nail go white. Three times quite quickly and once for rather longer.
+
+I went back through the kitchen to have a look at the other window.
+
+I gave it a good half hour.
+
 I got to the top of a mountain.
 
 I shan’t tell you which one. There’s an easier way up the back which you can do in an afternoon with your hands in your pockets. We got up on a side where there was a great deal of exposure and on the way I discovered that I was frightened of heights.
