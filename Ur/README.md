@@ -2,6 +2,8 @@
 
 *A provisional manuscript · Auke, Morgen and Kit*
 
+The links below follow Morgen’s 30 December order. The [six-Thomas trial](../README.md#six-thomas-chapters) includes an illustrated PDF and a prose EPUB.
+
 [EPUB](../Editions/Ur.epub) · [PDF](../Editions/Ur.pdf) · [Complete manuscript](../Editions/Ur.md)
 
 1. [Book One — Genesis](01-Genesis.md)
