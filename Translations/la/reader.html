@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<meta charset="UTF-8">
+<title>VR · Liber I · Genesis — Auke, Morgen &amp; Kit</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#101d26">
+<style>
+@FONT@
+*{box-sizing:border-box}
+:root{--ink:#24201d;--paper:#fbf5e8;--gold:#e4b46a;--navy:#101d26;--rust:#8b3423;--line:#c8ab77;--glow:#f4e7ca;--size:1.35rem}
+body{margin:0;color:var(--ink);background:var(--paper);font-family:"EB Garamond",Georgia,serif}
+a,button,select{color:inherit;font:inherit;cursor:pointer}
+a{text-decoration:none}
+button,select{background:transparent;border:0;border-radius:0}
+button{padding:.35rem}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+#cover{min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;gap:clamp(2rem,7vw,8rem);padding:3rem 5%;color:#fff3d8;background:radial-gradient(ellipse at 29% 42%,#29404a,transparent 58%),var(--navy);box-shadow:inset 0 -6px #842e20,inset 0 -7px var(--gold)}
+#cover img{display:block;width:min(42vw,54vh,32rem);height:auto;box-shadow:0 12px 40px #0007}
+.intro{text-align:center;width:min(37vw,27rem)}
+.authors,h1 small,footer a{color:var(--gold);font:500 clamp(.74rem,1.08vw,1.02rem)/1.6 "EB Garamond",Georgia,serif;text-transform:uppercase;letter-spacing:.21em}
+blockquote{font-size:clamp(1.7rem,2.95vw,2.85rem);line-height:1.19;margin:2.1rem auto;text-wrap:balance}
+.rule{color:var(--gold);display:flex;gap:.92rem;align-items:center;justify-content:center;margin:2rem auto;font-size:1.2rem}
+.rule::before,.rule::after{content:"";height:1px;width:3.3rem;background:currentColor}
+.start{display:inline-flex;align-items:center;gap:1.5rem;padding:.65rem 1.65rem;font-size:1.28rem;color:#ffe1a7;border:1px solid #c39557}
+.start:hover{color:var(--navy);background:var(--gold)}
+.hint{color:#d7cdb9;font-size:1.07rem;margin:.9rem 0 0}
+#bar{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:.35rem;padding:.52rem 3.2vw;border-bottom:1px solid var(--line);background:var(--paper);color:var(--rust)}
+#bar>a{font-size:1.7rem;letter-spacing:.025em}
+#bar div,#bar label{display:flex;align-items:center;justify-content:center;gap:.5rem}
+#bar select{padding:.33rem .15rem;font-size:1.12rem}
+#bar option{color:var(--ink);background:var(--paper)}
+#bar button{font-size:1.17rem;line-height:1;min-width:2.15rem;min-height:2.25rem}
+#bar button:hover,#bar select:hover{background:var(--glow)}
+#bar button:disabled{opacity:.42;cursor:default}
+#bar #less{font-size:.96rem}
+#bar #more{font-size:1.32rem}
+#track{position:absolute;background:var(--rust);height:2px;bottom:-1px;left:0;width:0}
+#book-one-genesis{scroll-margin-top:3.35rem}
+header{text-align:center;padding:3.5rem 1rem 2rem}
+h1{font-size:clamp(2.6rem,6vw,4rem);line-height:1.1;font-weight:400;margin:0}
+h1 small{color:var(--rust);display:block;font-size:.95rem;margin-bottom:.6rem}
+header .rule{color:var(--rust);margin:1rem auto .5rem}
+#help{font-style:italic;color:var(--rust);font-size:1.05rem;margin:.15rem}
+article{margin:auto;max-width:min(94vw,58em);font-size:var(--size);line-height:1.46}
+.row{display:grid;grid-template-columns:1fr 1fr;position:relative;gap:3.25em;padding:.35em 1.15em;scroll-margin-top:5rem}
+.row:before{content:"";position:absolute;inset:0 auto 0 50%;background:var(--line);width:1px;opacity:.62}
+.row p{margin:0;overflow-wrap:anywhere;hyphens:auto}
+.row p+p{color:color-mix(in srgb,var(--ink) 82%,var(--rust))}
+.row:first-of-type p:first-letter{font-size:2.25em;line-height:.95;color:var(--rust)}
+#p110{font-size:1.48em;letter-spacing:.09em;text-align:center;padding-inline:0;color:var(--rust)}
+@media(hover:hover){article:not(.solo) .row:hover{background:var(--glow)}}
+article.solo{max-width:min(94vw,32em)}
+.solo .row{display:block}
+.solo .row:before,.solo .row p+p{display:none}
+footer{padding:1.5rem 1rem 4rem;text-align:center;color:var(--rust)}
+footer .rule,footer a{color:var(--rust)}
+footer img{display:block;width:min(100%,36rem);height:auto;margin:1.7rem auto 2.5rem}
+footer a{font-size:.95rem;border-bottom:1px solid var(--line)}
+footer p{font-size:1rem;margin:1.5rem 0 .4rem}
+article :lang(la){font-feature-settings:"locl" 0}
+@media(max-width:800px){
+ #cover{padding:1.8rem 1rem 2.25rem;flex-direction:column;gap:1.5rem}
+ #cover img{width:min(77vw,37svh,23rem)}
+ .intro{width:min(100%,28rem)}
+ blockquote{margin:1.15rem auto 1.45rem;font-size:clamp(1.38rem,5.5vw,1.95rem)}
+ .intro .rule{display:none}
+ .hint{font-size:1rem}
+ #bar{padding:.38rem 2vw}
+ #bar select{font-size:1rem;max-width:26vw}
+ #bar div{gap:0}
+ #bar>a{font-size:1.23rem}
+ #bar button{min-width:1.9rem}
+ #bar #more{font-size:1.14rem}
+ header{padding:2rem 1rem 1rem}
+ article{max-width:min(100%,32em);line-height:1.4}
+ .row{display:block;padding:.36em 5vw}
+ .row:before{display:none}
+ .row p+p{margin-top:.55rem;border-left:2px solid var(--line);padding-left:.6em;font-size:.94em}
+ .row[aria-expanded=false] p+p{display:none}
+ .row[aria-expanded=true]{background:var(--glow)}
+ .row[aria-expanded]{cursor:pointer}
+ .row:focus-visible{outline-offset:-3px}
+}
+@media(prefers-color-scheme:dark){
+ :root{--paper:#141f27;--ink:#f6ead1;--rust:#e6b570;--line:#816343;--glow:#25323a}
+}
+@media print{
+ :root{--paper:white;--ink:black;--rust:#632616;--size:11pt}
+ #cover,#bar,#help,footer a,footer p{display:none}
+ article{max-width:none}
+ .row{break-inside:avoid}
+ article:not(.solo) .row{display:grid}
+ article:not(.solo) .row p+p{display:block;border:0;margin:0;padding:0}
+}
+</style>
+<section id="cover">
+ <img src="@VR.png@" width="1024" height="1536" alt="VR · Liber I · Genesis. Daniel watches the ring cross the moon above a lake. A blue cord holds a branch laden with fruit.">
+ <div class="intro">
+  <div class="authors">Auke · Morgen · Kit</div>
+  <div class="rule" aria-hidden="true">❦</div>
+  <blockquote lang="la">@INCIPIT@</blockquote>
+  <a class="start" href="#book-one-genesis" lang="la">Lege <span aria-hidden="true">↓</span></a>
+  <p class="hint">Read Latin alone or alongside another language.</p>
+ </div>
+</section>
+<nav id="bar" aria-label="Reading settings">
+ <a href="#cover" aria-label="Cover">VR</a>
+ <div>
+  <select id="left" aria-label="First language"></select>
+  <button id="swap" aria-label="Swap languages" title="Swap languages">⇄</button>
+  <select id="right" aria-label="Second language"></select>
+ </div>
+ <div><button id="less" aria-label="Smaller type">A−</button><button id="more" aria-label="Larger type">A+</button></div>
+ <div id="track"></div>
+</nav>
+<main id="book-one-genesis">
+ <header>
+  <h1 lang="la"><small>Liber primus</small>Genesis</h1>
+  <div class="rule" aria-hidden="true">❦</div>
+  <p id="help"></p>
+ </header>
+ <article id="text"><noscript lang="la">@LATIN@</noscript></article>
+ <footer>
+  <div class="rule" aria-hidden="true">❦</div>
+  <img loading="lazy" src="@dies-solis.png@" width="1536" height="1024" alt="After the rain, an empty ladder leans against the gutter at the back of a house.">
+  <a href="#cover" lang="la">Ad initium ↑</a>
+  <p>Ur · Auke, Morgen &amp; Kit</p>
+  <small>Latin reading draft · December 2026</small>
+ </footer>
+</main>
+<script>
+const corpus = @TEXT@;
+const byId=id=>document.getElementById(id);
+const names={la:'Latine',en:'English',nl:'Nederlands',fr:'Français',de:'Deutsch',es:'Español'};
+const left=byId('left'),right=byId('right'),swap=byId('swap'),book=byId('text');
+const narrow=matchMedia('(max-width:800px)');
+for(const select of [left,right]){
+ for(const [code,label] of Object.entries(names)){
+   const option=new Option(label,code);
+   option.lang=code;
+   select.add(option);
+ }
+}
+right.add(new Option('Off',''));
+const query=new URLSearchParams(location.search);
+left.value=Object.hasOwn(names,query.get('first'))?query.get('first'):'la';
+right.value=query.get('second')==='off'?'':Object.hasOwn(names,query.get('second'))?query.get('second'):'en';
+if(right.value===left.value) right.value=left.value==='la'?'en':'la';
+const rows=corpus.la.map((_,i)=>{
+ const r=document.createElement('div');
+ r.className='row'; r.id='p'+(i+1);
+ r.append(document.createElement('p'),document.createElement('p'));
+ book.append(r);
+ return r;
+});
+function preserve(fn){
+ const line=byId('bar').getBoundingClientRect().bottom+12;
+ const anchor=rows.find(row=>row.getBoundingClientRect().bottom>line);
+ const position=anchor?.getBoundingClientRect().top;
+ fn();
+ if(anchor && position<=line)scrollBy(0,anchor.getBoundingClientRect().top-position);
+ progress();
+}
+function render(){
+ const a=left.value,b=right.value;
+ book.classList.toggle('solo',!b);
+ swap.disabled=!b;
+ for(const o of right.options)o.disabled=o.value===a;
+ byId('help').textContent=!b?'':narrow.matches?'Tap a paragraph to reveal the translation.':'';
+ rows.forEach((row,i)=>{
+  const [first,second]=row.children;
+  first.lang=a; first.textContent=corpus[a][i];
+  second.lang=b; second.textContent=b?corpus[b][i]:'';
+  if(narrow.matches && b){
+   row.setAttribute('role','button');row.tabIndex=0;
+   row.setAttribute('aria-expanded','false');
+  }else{
+   ['role','tabindex','aria-expanded'].forEach(key=>row.removeAttribute(key));
+  }
+ });
+}
+function toggle(row){
+ if(row?.hasAttribute('aria-expanded') && !window.getSelection().toString())
+  row.setAttribute('aria-expanded',row.getAttribute('aria-expanded')!=='true');
+}
+book.onclick=e=>toggle(e.target.closest('.row'));
+book.onkeydown=e=>{
+ if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle(e.target)}
+};
+left.onchange=()=>preserve(()=>{
+ if(left.value===right.value)right.value=rows[0].firstChild.lang;
+ render();
+});
+right.onchange=()=>preserve(render);
+swap.onclick=()=>preserve(()=>{const a=left.value;left.value=right.value;right.value=a;render()});
+narrow.onchange=()=>preserve(render);
+let size=135;
+function resize(change){
+ preserve(()=>{
+  size=Math.min(185,Math.max(100,size+change));
+  document.documentElement.style.setProperty('--size',size/100+'rem');
+  byId('more').disabled=size===185;
+  byId('less').disabled=size===100;
+ });
+}
+byId('more').onclick=()=>resize(10);
+byId('less').onclick=()=>resize(-10);
+function progress(){
+ const start=book.offsetTop;
+ const extent=document.documentElement.scrollHeight-innerHeight-start;
+ byId('track').style.width=Math.max(0,Math.min(100,(scrollY-start)*100/Math.max(1,extent)))+'%';
+}
+addEventListener('scroll',progress,{passive:true});
+addEventListener('resize',progress);
+render();progress();
+</script>
+</html>
