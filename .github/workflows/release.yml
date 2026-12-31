@@ -25,6 +25,8 @@ jobs:
           git show "$tag:Translations/Ur-nl-leesproef.html" | cmp - Translations/Ur-nl-leesproef.html
           cmp Translations/Ur-nl-leesproef.html www/nl/index.html
           cp Translations/Ur-nl-leesproef.html "$RUNNER_TEMP/Ur-nl.html"
-          gh release create "$tag" Editions/Ur.html "$RUNNER_TEMP/Ur-nl.html" --verify-tag \
+          git show "$tag:Translations/Ur-fr.html" | cmp - Translations/Ur-fr.html
+          cmp Translations/Ur-fr.html www/fr/index.html
+          gh release create "$tag" Editions/Ur.html "$RUNNER_TEMP/Ur-nl.html" Translations/Ur-fr.html --verify-tag \
             --title "$(git tag -l --format='%(contents:subject)' "$tag")" \
             --notes-file Editions/release.md

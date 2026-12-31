@@ -1,5 +1,11 @@
 # Ur in other languages
 
+## Première lecture en français
+
+[Genèse](fr/01-Genesis.md) par Morgen et [Thomas I](fr/02-Thomas.md) par Kit sont réunis dans [la version de lecture](Ur-fr.html?raw=true). Où avez-vous reconnu un changement de voix ? À quel endroit avez-vous eu envie de relire une phrase ?
+
+Run `python3 Translations/build-reading.py fr` to build the French sample at `www/fr/`. The French and Dutch editions share the book cover, reader controls and layout with English. [Reader labels](reader-labels.tsv) supply the translated interface. The chapter list for each language lives in the builder. Keep the sample links in [the language selection page](../www/index.html) in sync with that list.
+
 ## The Dutch edition
 
 [Download the Dutch prose draft](Ur-nl-leesproef.html?raw=true) and save it as an HTML file for offline reading. The [review copy](Ur-nl-leesproef.html) covers all 18 chapters through Thomas VIII, including the Widow inside Thomas II. Run `python3 Translations/build-reading.py` from the repository root with Pandoc installed to rebuild it. Illustrations and interactive scenes are still to come.

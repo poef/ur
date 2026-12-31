@@ -18,6 +18,8 @@ The interactive edition includes the illustrations, the workshop wheel and all t
 
 **Nederlands** · [Download de Nederlandse leesproef](https://github.com/poef/ur/releases/latest/download/Ur-nl.html) en open het bestand in je browser. Je kunt alle achttien hoofdstukken offline lezen. De illustraties, interactieve scènes en nawoorden volgen later.
 
+**Français** · [Téléchargez un extrait du roman](https://github.com/poef/ur/releases/latest/download/Ur-fr.html) pour lire *Genèse* et *Thomas I* hors ligne dans votre navigateur.
+
 ## Behind the scenes
 
 <details>
