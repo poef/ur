@@ -182,7 +182,8 @@ def source_sections(full):
         path = ed / "Ur-six.epub"
         if full:
             builder = run_path(str(ed / "build-trial.py"))
-            keys = builder["order"] + ["15", "16", "17"]
+            # The definitive edition has its own order, independent of the six-Thomas trial.
+            keys = "01 02 03 03a 06 04 08 07 03b 09 10 11 12 13 14 15 16 17".split()
             assert set(keys) | {"05"} == {
                 path.name.split("-")[0] for path in (root / "Ur").glob("[0-9]*.md")
             }

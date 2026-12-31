@@ -268,7 +268,7 @@ We went up to the white screen. A flight of wooden steps stood on the grass behi
 
 In the next one along it was raining.
 
-I’d got hold of the idea by then. If I’d walked through a door at the top of the orchard yesterday morning and been through in time for lunch in Italy my boots would have gone with me. What I wanted to see was where they’d drawn the line round the ball.
+If I’d walked through a door at the top of the orchard yesterday morning and been through in time for lunch in Italy my boots would have gone with me. What I wanted to see was where they’d drawn the line round the ball.
 
 I went up the nearest steps and put my head in.
 

@@ -1,5 +1,65 @@
 # Book Nine — Samuel
 
+It came on to snow the day we were to have the bells down.
+
+I’d been living up there for six weeks by then and if you were to ask me now where I lived, that winter, I’d have quite a bit of trouble deciding between the house in the wood with the unfinished stairs, a bed in a cupboard in the wall of the room where they kept the ropes, and the back of the lorry we had the use of for taking the stone down to the new site. We had a stove in there that you could get a good blaze out of with the stuff that came off the timbers when you had the bark off, and there was always somebody coming up to get in out of the weather with something to eat.
+
+May had been up twice. The first time she went away again in such a temper she left her boots. There was quite a party for letting the place go over the edge with the rest of the mountain and she’d had a hand in the drawings for a device which would let you down very gently in company with the building, the better to appreciate the behaviour of the foundations as the strain came on.
+
+I’d been all for getting the roof off. There was a piece in there I’d wanted badly for the stairs.
+
+By the second visit somebody had had the happy idea of letting her have the tower.
+
+We had to have the bells out of it, though, and the last of them was a brute. I’d made up a carriage to run on a pair of beams with the ends let well into the wall. We’d tried it with twice the weight on it, right out to the end where we had to get it down past a very nasty bit of carving, and I was quite ready to have the bell down when a man who’d come up in the lorry to take some photographs asked me if I’d had anybody look at the wall.
+
+I told him who’d looked at it. He’d a very high opinion of both of them.
+
+“Have you tried her?” he said.
+
+He gave me an address. He’d had her up to see about the floor in a place where he kept a very fine collection of newspapers. She’d been a great help to him.
+
+I stood there in the snow with my hands in my pockets and the end of a piece of white string in my mouth and considered the advantages of having a word with the Almighty on the subject of the west wall of a church.
+
+I had a word.
+
+I had a most interesting half hour with her. She got me to run the carriage out again for her to have a look at the shadow of the carving on the snow. I had to scrape a bit of it level with the side of my boot.
+
+“Have you got a piece of iron in there?” she asked.
+
+“No.”
+
+“I’d rather like to see the back of it.”
+
+“So would I,” I said. “We’d have to put the scaffold up again.”
+
+“Yes,” she said. “I was afraid you would.”
+
+* * *
+
+It took us the best part of the following day to find out whether she was right.
+
+We had to have the back of the carving off. There was a nest of very old iron in there, a lovely piece of work with the ends turned up like a pair of hands, and all the way up the inside of it, where I could just get the end of a fingernail in, the thin dry beginnings of the next bit of mountain to come away.
+
+I got a line down to May.
+
+She came up for a look. We had the opinion of the gentleman who’d done the carving, or as much of it as he’d left in an account of a difference he’d had with the people who’d put the bill in for the iron.
+
+In the end we took the weight off the wall altogether. We went right through with the beams, took them on a pair of trestles just inside the opening and had the other ends out over the back of the church, with the lorry up on them for a bit of weight.
+
+We had the bell down on Thursday.
+
+I had the job of getting a good photograph of the iron for the woman who’d known it was there. She’d like to have it for the man with the newspapers. I sent her a copy of the old bill as well.
+
+* * *
+
+The snow went as quickly as it had come. I’d been up on the wall since daylight. I could see right down the valley from there and a good way up the road on the other side. There was a man coming up it at a fair old lick with his coat over his arm.
+
+At the turn by the farm I had a good view of the heels of his boots.
+
+I got down off the wall and went a little way out to meet him.
+
+* * *
+
 “Have you got a bit of string?” he said.
 
 I had the end of the piece I’d been chewing on the wall. He put a foot up on a stone and I saw that he’d come the best part of the way up the hill with a great mouth opening and shutting in the front of his boot.
