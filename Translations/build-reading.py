@@ -5,6 +5,6 @@ from runpy import run_path
 
 if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("language", nargs="?", choices=("nl", "fr"), default="nl")
+    parser.add_argument("language", nargs="?", choices=("nl", "fr", "es"), default="nl")
     builder = run_path(str(Path(__file__).resolve().parents[1] / "reader/build.py"))
     builder["build"](parser.parse_args().language)
