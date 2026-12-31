@@ -12,14 +12,20 @@ The book includes EB Garamond and its licence. The page and scroll layouts, cont
 
 Serve the whole `www/` directory, for example with `python3 -m http.server --directory www`. The [index](../www/index.html) loads the cover and offers each edition by its own name and opening sentence. Existing root links such as `/#ur` go directly to the English reader.
 
-The globe in each reader returns to the chooser with the current chapter. Build the [French sample](../www/fr/index.html) with `python3 Translations/build-reading.py fr`. The [Dutch prose draft](../www/nl/index.html) is built by `python3 Translations/build-reading.py`. Each edition uses the same chapter IDs, so switching takes readers to the same chapter where available. English afterwords have no Dutch counterpart in the reading copy.
+The globe in each reader returns to the chooser with the current chapter. Build the [French sample](../www/fr/index.html) with `python3 Translations/build-reading.py fr`. The [illustrated Dutch draft](../www/nl/index.html) is built by `python3 Translations/build-reading.py`. Each edition uses the same chapter IDs, so switching takes readers to the same chapter where available. English afterwords have no Dutch counterpart in the reading copy.
 
-For samples, list the available chapter IDs in the link’s `data-chapters` attribute so the other chapters link to the cover. For a new edition, add its standalone file at `www/<language-tag>/index.html` and a link in the index navigation with matching `lang` and `hreflang`. Use the chapter IDs in [build-reading.py](../Translations/build-reading.py) and link back to `../?chapter=<id>` when online. The language controls stay hidden in offline files.
+For samples, list the available chapter IDs in the link’s `data-chapters` attribute so the other chapters link to the cover. For a new edition, add its standalone file at `www/<language-tag>/index.html` and a link in the index navigation with matching `lang` and `hreflang`. Use the chapter IDs in [build.py](build.py) and link back to `../?chapter=<id>` when online. The language controls stay hidden in offline files.
 
 ## Building the book
 
 Run `python3 reader/build.py` from the repository root with Pandoc, WeasyPrint, PyMuPDF, lxml, Pillow with WebP and fonttools[woff]. It writes [Editions/Ur.html](../Editions/Ur.html) and an identical [www/en/index.html](../www/en/index.html). Illustrations are embedded so a copy saved from the website also works offline.
 
 The builder follows the [chapter index](../Ur/README.md). The Widow comes within *Thomas II*, and *Deuteronomy* separates *Thomas II* from *Thomas III*. Rosa comes immediately before *Joshua*. The church bells open *Samuel*. It checks the ten pages of [the second eyepiece](../Experiments/Windows/Sussex.html) against *The Great Exhibition*. The two picture-book PDFs supply the illustrations. Check the placement anchors and the masks in `plates.svg` after changing those pages. Use `#sussex` and `#workshop` for direct testing.
+
+Run `python3 reader/build.py nl` or `python3 reader/build.py fr` to build a translated edition. The older `Translations/build-reading.py` command still defaults to Dutch. The English edition includes the afterwords. The translated drafts stop at the last available chapter in the configured sequence.
+
+For a new language, add its output path and chapter count to `editions` and supply the translated manuscripts, gift filename, [reader labels](../Translations/reader-labels.tsv), [Sussex controls](../Translations/sussex-labels.tsv), [image descriptions](plates.tsv) and [anchors](anchors.tsv). Use a unique paragraph opening for each anchor. For repeated openings, use `previous opening|current opening`. The six `end-` entries include the last paragraph of the corresponding prose alternative. The `wheel-over` entry gives the final words of the penultimate workshop paragraph. A dash reserves an anchor in an unpublished chapter. Preserve the chapter IDs when extending the language chooser.
+
+Run `python3 reader/check-editions.py` with Playwright and Chromium installed to test the offline files, images, wheel, transcripts, second window, saved light and return to lunch.
 
 The legacy `--sussex` switch also writes the definitive edition under its former filename.

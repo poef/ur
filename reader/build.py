@@ -1,4 +1,4 @@
-"""Build the definitive interactive Ur.html and its identical web copy.
+"""Build one interactive edition of Ur and its identical web copy.
 Run with Python, lxml, PyMuPDF, Pillow and fonttools[woff]. No server or network is needed for reading.
 """
 
@@ -14,6 +14,9 @@ from lxml import html
 import pymupdf as pdf
 import re
 import json
+import csv
+from subprocess import check_output
+from html import escape
 from runpy import run_path
 from tempfile import TemporaryDirectory
 
@@ -30,85 +33,105 @@ def uri(data, mime="jpeg"):
     return "data:image/" + mime + ";base64," + b64encode(data).decode()
 
 
-# Illustration page, manuscript line, description. Ranges of drawn narrative
-# have a prose alternative using the original paragraphs.
-thomas = [
-    (3, 35, "Three photographs of the fountain. A second sun appears."),
-    (4, 51, "Two men sit high above the water, looking out at a small sailing boat."),
-    (11, 223, "A pen traces a line beside the great wheel of the mill."),
-    (15, 339, "A drop hangs from the tip of a leaf above a winding river."),
-    (20, 477, "A finger and thumb pinch a point of light in the spiral of a galaxy."),
-    (25, 649, "Two men raise their wine glasses across a little range of mountains."),
-    (26, 659, "Two men carry a table through the snow."),
-    (
-        27,
-        683,
-        "The red kettle. Thomas sits down in both places, four feet on the bench.",
-    ),
-    (28, 693, "A drop falls from a pierced leaf and turns into a point of light."),
-    (29, 705, "Thomas loses the floor and falls backwards into the stars."),
-    (30, 721, "Stars passing through the fingers of an open hand."),
-    (31, 743, "The two suns winding round one another."),
-    (32, 761, "A third sun arrives on the workshop floor."),
-    (33, 785, "A boy lets go of his handlebars. Thomas rides the little red sun."),
-    (34, 793, "A great breaking wave of light."),
-    (
-        35,
-        819,
-        "A wave of starlight above a finger pressing on a crack between floorboards.",
-    ),
-    (36, 833, "The different ways the little sun might go."),
-    (37, 847, "Hands holding the ring of dust."),
-    (38, 855, "A narrow ring of dust around the sun."),
-    (39, 869, "A low view across the workshop floor between two stools."),
-    (41, 917, "A finger finds a heel through a hole in a sock."),
-    (42, 923, "Two men climb the stairs arm in arm."),
-]
-ur = [
-    (2, 29, "A dark shape crosses the edge of a white sun in three steps."),
-    (3, 55, "The dark curve passing over the sun."),
-    (10, 211, "A thread of blue light curls through space."),
-    (13, 275, "A star trailing a fine bright line."),
-    (19, 407, "A kink in the line of light."),
-    (21, 457, "Water running through a dark valley."),
-    (24, 556, "Sunlight slanting through tall trees."),
-    (25, 566, "A clear drop hanging from the river."),
-    (26, 580, "Two streams of water reaching for one another."),
-    (27, 588, "The little pool hanging in the air."),
-    (28, 594, "A wave of blue and gold sweeps around the sun."),
-    (29, 594, "The crest of the wave rolls past."),
-    (30, 604, "A river running high in a golden sky."),
-    (34, 682, "Water pours from a fallen tree in the sunlit wood."),
-    (37, 752, "The same little brass engine. The dent is just past the top."),
-    (44, 912, "A drop hangs from a slender twig in an opening among the leaves."),
-    (
-        51,
-        1114,
-        "The long blue spiral of the galaxy, with three points of light inside it.",
-    ),
-    (
-        60,
-        1416,
-        "Three views from above, drawing back to reveal two cups of black coffee on saucers.",
-    ),
-]
-transcripts = {27: 689, 29: 719, 33: 791, 36: 845, 37: 853, 41: 921}
+order = {
+    "01": "book-one-genesis", "02": "thomas-i", "03": "book-two-exodus",
+    "03a": "the-great-exhibition", "06": "book-four-numbers", "04": "thomas-ii",
+    "08": "book-five-deuteronomy", "07": "thomas-iii", "03b": "thomas-iv",
+    "09": "book-six-joshua", "10": "thomas-v", "11": "thomas-vi",
+    "12": "book-seven-judges", "13": "ur", "14": "book-eight-ruth",
+    "15": "thomas-vii", "16": "book-nine-samuel", "17": "thomas-viii",
+}
+
+translations = root / "Translations"
+editions = {
+    "en": (ed / "Ur.html", len(order)),
+    "nl": (translations / "Ur-nl-leesproef.html", len(order)),
+    "fr": (translations / "Ur-fr.html", 13),
+}
 
 
-def pictures(section, n):
-    t = n == 7
+def table(path, lang, key="en"):
+    with path.open() as stream:
+        result = {}
+        for row in csv.DictReader(stream, delimiter="\t"):
+            if row[key] in result or not row[lang]:
+                raise ValueError(f"Check {row[key]} in {path}")
+            result[row[key]] = row[lang]
+        return result
+
+
+def translator(lang, filename="reader-labels.tsv"):
+    if lang == "en":
+        return lambda text: text
+    labels = table(translations / filename, lang)
+    words = "|".join(map(re.escape, sorted(labels, key=len, reverse=True)))
+    pattern = re.compile(r"(?<!\w)(?:" + words + r")(?!\w)")
+    return lambda text: pattern.sub(lambda m: labels[m[0]], text)
+
+
+def translated_sections(lang):
+    numerals = iter("I II III IV V VI VII VIII".split())
+
+    def manuscript(key):
+        source, = (root / "Ur").glob(f"{key}-*.md")
+        path = translations / lang / source.name
+        draft = path.read_text().strip()
+        if source.read_text().count("* * *") != draft.count("* * *"):
+            raise ValueError(f"Check scene breaks in {path}")
+        if key == "01":
+            draft = draft.removeprefix("# Ur\n\n#")
+        if key == "04":
+            join = table(here / "anchors.tsv", lang, "anchor")["widow"]
+            if draft.count(f"\n{join}\n") != 1:
+                raise ValueError("Check where the Widow enters Thomas II")
+            widow = manuscript("05").split("\n\n", 1)[1]
+            draft = draft.replace(f"\n{join}\n", f"\n{join}\n\n* * *\n\n{widow}\n")
+        return draft
+
+    sections = []
+    for key in list(order)[:editions[lang][1]]:
+        heading, text = manuscript(key).split("\n\n", 1)
+        title = heading.lstrip("# ")
+        if title == "Thomas":
+            title += " " + next(numerals)
+        body = check_output(["pandoc", "-f", "markdown-smart-fancy_lists", "-t", "html5", "--wrap=none"],
+                            input=text, text=True)
+        sections.append(html.fromstring(f'<section id="{order[key]}"><h1>{escape(title)}</h1>{body}</section>'))
+    return sections
+
+
+def locator(section, lang):
+    # A short paragraph prefix, optionally qualified by the preceding paragraph.
+    anchors = table(here / "anchors.tsv", lang, "anchor")
+    paras = section.findall("p")
+    text = [p.text_content().strip() for p in paras]
+
+    def locate(key):
+        previous, _, prefix = anchors[key].rpartition("|")
+        matches = [p for i, p in enumerate(paras) if text[i].startswith(prefix)
+                   and (not previous or i > 0 and text[i-1].startswith(previous))]
+        if len(matches) != 1 or prefix == "-":
+            raise ValueError(f"{lang} {key}: expected one anchor for {prefix!r}, got {len(matches)}")
+        return matches[0]
+    return locate
+
+
+def pictures(section, lang, translate):
+    locate = locator(section, lang)
+    t = section.get("id") == "thomas-iii"
     name = "Thomas" if t else "Ur"
     doc = pdf.open(ed / (name + "-In-Pictures.pdf"))
-    lines = (
-        (root / "Ur" / ("07-Thomas.md" if t else "13-Ur.md")).read_text().splitlines()
-    )
-    paras = list(section.findall("p"))
-
-    def locate(i):
-        needle = lines[i - 1].replace("*", "").strip()
-        return next(x for x in paras if x.text_content().strip() == needle)
-
-    for num, line, alt in (thomas if t else ur):
+    plates = table(here / "plates.tsv", lang, "anchor")
+    ends = {27, 29, 33, 36, 37, 41}
+    figures = [(key, locate(key)) for key in plates if key.startswith(name.lower() + "-")]
+    if len(figures) != (22 if t else 18):
+        raise ValueError(f"Missing plates in {name}")
+    positions = [section.index(node) for _, node in figures]
+    if positions != sorted(positions):
+        raise ValueError(f"Check plate order in {name}")
+    for key, target in figures:
+        num = int(key.split("-")[1])
+        alt = plates[key]
         page = doc[num - 1]
         bounds = pdf.Rect()
         for draw in page.get_drawings(extended=True):
@@ -118,7 +141,7 @@ def pictures(section, n):
         if full:
             bounds = page.rect
         if not t and num == 37:
-            src = uri((here / "ur-lit.svg").read_bytes(), "svg+xml")
+            src = uri(translate(read("ur-lit.svg")).encode(), "svg+xml")
             ratio = 690 / 440
         else:
             pix = page.get_pixmap(matrix=pdf.Matrix(2.5, 2.5), clip=bounds)
@@ -139,23 +162,31 @@ def pictures(section, n):
                 loading="lazy",
             )
         )
-        target = locate(line)
         target.addprevious(fig)
-        if t and num in transcripts:
+        if t and num in ends:
             wrap = html.Element("div", {"class": "transcript"})
-            last = locate(transcripts[num])
+            last = locate(f"end-{num}")
+            if section.index(last) < section.index(target):
+                raise ValueError(f"Invalid prose range for {key}")
             fig.addnext(wrap)
             for x in list(section)[section.index(wrap) + 1 : section.index(last) + 1]:
                 wrap.append(x)
-    if t:
-        start = section.index(locate(1021))
-        stage = html.fragment_fromstring(read("engine.html"))
-        norm = lambda s: " ".join(s.split())
-        assert norm(" ".join(x.text_content() for x in list(section)[start:])) == norm(
-            stage.get_element_by_id("words").text_content()
-        )
-        del section[start:]
-        section.append(html.Element("div", id="engine-placeholder"))
+    doc.close()
+    if not t:
+        return ""
+    start = section.index(locate("workshop"))
+    lines = [p.text_content() for p in list(section)[start:]]
+    if len(lines) != 7:
+        raise ValueError(f"Check the seven workshop paragraphs in {lang}")
+    final = table(here / "anchors.tsv", lang, "anchor")["wheel-over"]
+    if not lines[5].endswith(" " + final):
+        raise ValueError(f"Check when the wheel turns in {lang}")
+    words = [f'<p data-l>{escape(line)}</p>' for line in lines]
+    before = lines[5].removesuffix(" " + final)
+    words[5] = f'<p><span data-l>{escape(before)}</span> <span data-l>{escape(final)}</span></p>'
+    del section[start:]
+    section.append(html.Element("div", id="engine-placeholder"))
+    return translate(read("engine.html")).replace("{{WORDS}}", "\n".join(words))
 
 
 def font_css():
@@ -181,7 +212,7 @@ def source_sections():
     with TemporaryDirectory() as tmp:
         builder = run_path(str(ed / "build-trial.py"))
         # The definitive edition has its own order, independent of the six-Thomas trial.
-        keys = "01 02 03 03a 06 04 08 07 03b 09 10 11 12 13 14 15 16 17".split()
+        keys = list(order)
         assert set(keys) | {"05"} == {
             path.name.split("-")[0] for path in (root / "Ur").glob("[0-9]*.md")
         }
@@ -208,45 +239,41 @@ def source_sections():
             ]
 
 
-def eyepiece(section):
+def eyepiece(section, lang, translate):
     paras = section.findall("p")
-    first = next(
-        x
-        for x in paras
-        if x.text_content().startswith("I found I could see quite a long way under")
-    )
-    lunch = next(
-        x
-        for x in paras
-        if x.text_content().startswith("We had lunch sitting on the floor")
-    )
+    locate = locator(section, lang)
+    starts = [locate(f"sussex-{i}") for i in range(1, 11)]
+    lunch = locate("lunch")
     lunch.set("id", "after-sussex")
+    cuts = [paras.index(p) for p in starts + [lunch]]
+    if any(a >= b for a, b in zip(cuts, cuts[1:])):
+        raise ValueError(f"Check Sussex page boundaries in {lang}")
     scene = read("../Experiments/Windows/Sussex.html")
-    pages = json.loads(scene.split("const pages=", 1)[1].split(";", 1)[0])
-    norm = lambda s: " ".join(s.split())
-    actual = [
-        norm(p.text_content())
-        for page in pages
-        for p in html.fragments_fromstring(page)
-    ]
-    assert actual == [
-        norm(x.text_content()) for x in paras[paras.index(first) : paras.index(lunch)]
-    ]
-    first.addprevious(
-        html.fragment_fromstring(
-            '<div class="eyepiece js-only"><button class="btn" id="look" type="button">Look through the second eyepiece ↗</button></div>'
-        )
-    )
-    return re.sub(
-        r'<link rel="stylesheet".*?>',
-        lambda m: "<style>" + font_css() + "</style>",
-        scene,
-        count=1,
-    )
+    raw = scene.split("const pages=", 1)[1].split(";", 1)[0]
+    pages = []
+    for a, b in zip(cuts, cuts[1:]):
+        pages.append("".join(html.tostring(p, encoding="unicode", with_tail=False)
+                             for p in paras[a:b]))
+    if lang == "en":
+        # The standalone experiment and the novel must agree page for page.
+        def prose(page):
+            return [" ".join(p.text_content().split()) for p in html.fragments_fromstring(page)]
+        assert list(map(prose, json.loads(raw))) == list(map(prose, pages))
+    else:
+        scene = scene.replace(raw, "{{PAGES}}").replace('lang="en"', f'lang="{lang}"')
+        scene = translator(lang, "sussex-labels.tsv")(scene)
+        scene = scene.replace("{{PAGES}}", json.dumps(pages, ensure_ascii=False))
+    starts[0].addprevious(html.fragment_fromstring(translate(
+        '<div class="eyepiece js-only"><button class="btn" id="look" type="button">Look through the second eyepiece ↗</button></div>'
+    )))
+    return re.sub(r'<link rel="stylesheet".*?>', lambda m: "<style>" + font_css() + "</style>",
+                  scene, count=1)
 
 
-def build():
-    sections = source_sections()
+def build(lang="en"):
+    translate = translator(lang)
+    sections = source_sections() if lang == "en" else translated_sections(lang)
+    scene = engine = ""
     toc = []
     chapters = []
     for n, c in enumerate(sections, 1):
@@ -259,16 +286,18 @@ def build():
             f'<li><a href="#{key}" data-target="{key}"><span class="num">{n:02}</span><span class="t">{title}</span></a></li>'
         )
         c.remove(c[0])
-        if title == "The Great Exhibition":
-            scene = eyepiece(c)
-        if title in ("Thomas III", "Ur"):
-            pictures(c, 14 if title == "Ur" else 7)
+        if key == "the-great-exhibition":
+            scene = eyepiece(c, lang, translate)
+        if key == "thomas-iii":
+            engine = pictures(c, lang, translate)
+        elif key == "ur":
+            pictures(c, lang, translate)
         body = "".join(html.tostring(x, encoding="unicode") for x in c)
-        body = body.replace('<div id="engine-placeholder"></div>', read("engine.html"))
+        body = body.replace('<div id="engine-placeholder"></div>', engine)
         end = ""
         if n < len(sections):
             following = sections[n]
-            end = f'<a class="next" href="#{following.get("id")}"><span class="small">Next chapter</span><span class="t">{following[0].text_content()} →</span></a>'
+            end = f'<a class="next" href="#{following.get("id")}"><span class="small">{translate("Next chapter")}</span><span class="t">{following[0].text_content()} →</span></a>'
         chapters.append(
             f"""<section class="chapter" id="{key}" data-label="{label}" data-title="{short}" aria-labelledby="heading-{key}">
 <header class="chapter-head"><p class="chapter-label">{label if not label.isdigit() else ""}</p><h2 id="heading-{key}">{short}</h2></header>
@@ -277,24 +306,37 @@ def build():
     cover_art = Image.open(ed / "Ur-cover.jpg")
     cover_art.thumbnail((960, 1536), Image.Resampling.LANCZOS)
     cover = encode(cover_art)
+    cover_alt = translate("Ur by Auke, Morgen and Kit. In the beginning, God was alone. And it was not good.")
     values = dict(
         BOOK_TITLE="Ur",
         FIRST_ID=sections[0].get("id"),
         TOC='<ol class="toc-list">' + "".join(toc) + "</ol>",
-        COVER=f'<img class="cover-art" src="{cover}" alt="Ur by Auke, Morgen and Kit. In the beginning, God was alone. And it was not good.">',
+        COVER=f'<img class="cover-art" src="{cover}" alt="{escape(cover_alt)}">',
         MASKS=read("plates.svg"),
         CSS=font_css() + "\n" + read("reader.css"),
-        JS=read("reader.js") + "\n" + read("engine.js"),
+        JS=translate(read("reader.js")) + "\n" + read("engine.js"),
         CHAPTERS="\n".join(chapters),
     )
     template = read("template.html")
     values["CSS"] += read("sussex.css")
-    values["JS"] = (
-        values["JS"]
-        .replace("ur:position", "ur:sussex2:position")
-        .replace("ur:read", "ur:sussex2:read")
-    )
-    values["JS"] = read("sussex.js") + "\n" + values["JS"]
+    scope = "sussex2" if lang == "en" else lang
+    for key in ("position", "read"):
+        values["JS"] = values["JS"].replace(f"ur:{key}", f"ur:{scope}:{key}")
+    save = read("sussex.js")
+    if lang != "en":
+        save = save.replace("en-GB", lang).replace("Ur.html", f"Ur-{lang}.html")
+        gift = {"nl": "Ur-nl-met-een-lichtje-in-Sussex", "fr": "Ur-fr-avec-une-lumiere-dans-le-Sussex"}
+        save = save.replace("Ur-with-a-light-in-Sussex", gift[lang])
+        template = template.replace('lang="en-GB"', f'lang="{lang}"')
+        template = template.replace("<head>", '<head>\n<meta name="robots" content="noindex">')
+        values["CSS"] += "\n.cover figcaption {font-size:clamp(.75rem,4.1cqw,1.1rem);letter-spacing:normal}"
+        aliases = {"#c" + k: "#" + order[k] for k in list(order)[:len(sections)]}
+        save = f"""(() => {{
+  const aliases = {json.dumps(aliases)};
+  if (aliases[location.hash]) history.replaceState(null, "", aliases[location.hash]);
+}})();
+""" + save
+    values["JS"] = save + "\n" + values["JS"]
     values["SCENE"] = json.dumps(scene, ensure_ascii=False).replace("<", r"\u003c")
     template = template.replace(
         "<script>{{JS}}</script>",
@@ -304,11 +346,12 @@ def build():
         "{{TOC}}",
         '{{TOC}}<button id="find-sussex" class="btn">The second eyepiece · Sussex</button>',
     )
-    out = re.sub(r"{{(\w+)}}", lambda m: values[m[1]], template)
-    assert out.count('id="stage"') == 1
+    out = re.sub(r"{{(\w+)}}", lambda m: values[m[1]], translate(template))
+    if not scene or out.count('id="stage"') != 1 or out.count('class="transcript"') != 6:
+        raise ValueError(f"Missing interactive content in {lang}")
     # Keep images embedded on the web too. A gifted copy must work offline.
-    (ed / "Ur.html").write_text(out)
-    web = root / "www/en"
+    editions[lang][0].write_text(out)
+    web = root / "www" / lang
     web.mkdir(parents=True, exist_ok=True)
     (web / "index.html").write_text(out)
 
@@ -320,7 +363,10 @@ if __name__ == "__main__":
         action="store_true",
         help="Also write the former Ur-Sussex.html filename",
     )
+    parser.add_argument("language", choices=editions, nargs="?", default="en")
     args = parser.parse_args()
-    build()
+    if args.sussex and args.language != "en":
+        parser.error("--sussex only applies to English")
+    build(args.language)
     if args.sussex:
         (ed / "Ur-Sussex.html").write_bytes((ed / "Ur.html").read_bytes())

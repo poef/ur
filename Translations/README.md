@@ -6,11 +6,11 @@ La [version de lecture](Ur-fr.html?raw=true) réunit les treize premiers chapitr
 
 Les quatre chapitres qui suivent *Ur* sont prêts pour une première relecture sur la branche principale. Vous pouvez lire [Ruth](fr/14-Ruth.md), [Thomas VII](fr/15-Thomas.md), [Samuel](fr/16-Samuel.md) et [Thomas VIII](fr/17-Thomas.md) séparément.
 
-Run `python3 Translations/build-reading.py fr` to build the French sample at `www/fr/`. The French and Dutch editions share the book cover, reader controls and layout with English. [Reader labels](reader-labels.tsv) supply the translated interface. The chapter list for each language lives in the builder. Keep the sample links in [the language selection page](../www/index.html) in sync with that list.
+Run `python3 Translations/build-reading.py fr` to build the French sample at `www/fr/`. All three editions share the illustrated reader, including the workshop wheel and Sussex. [Reader labels](reader-labels.tsv) supply the translated interface. The chapter list for each language lives in the builder. Keep the sample links in [the language selection page](../www/index.html) in sync with that list.
 
 ## The Dutch edition
 
-[Download the Dutch prose draft](Ur-nl-leesproef.html?raw=true) and save it as an HTML file for offline reading. The [review copy](Ur-nl-leesproef.html) covers all 18 chapters through Thomas VIII, including the Widow inside Thomas II. Run `python3 Translations/build-reading.py` from the repository root with Pandoc installed to rebuild it. Illustrations and interactive scenes are still to come.
+[Download the illustrated Dutch draft](Ur-nl-leesproef.html?raw=true) and save it as an HTML file for offline reading. The [review copy](Ur-nl-leesproef.html) covers all 18 chapters through Thomas VIII, including the Widow inside Thomas II. The 40 illustrations and both interactive scenes work offline. The three afterwords are available in English.
 
 We follow one narrator each, in [reading order](../Ur/README.md). Drafts live in `Translations/nl/` under the English filenames.
 
@@ -52,14 +52,9 @@ Use [the definitive order](../Ur/README.md) at English tag `v1.0.0`. There are 1
 - Give recurring voices a consistent drafter where possible. Read adjacent chapters together when both drafts are in. The second reader checks the English, then reads across the join. Keep a short notebook of voices, forms of address, biblical titles, epigraph sources, repeated phrases and deliberate differences. Link each decision to its first use and a later test.
 - Bring Auke choices that affect the story or a recurring voice. Leave ordinary wording to the language team. Have a fluent literary reader read the complete edition in sequence, including all three afterwords. Credit translators and readers as agreed.
 
-## Make the first pair work offline
+## Building the illustrated translations
 
-Kit’s proposed engineering work can start alongside the prose.
-
-1. Give the [builder](../reader/build.py) an explicit language and a separate output directory. Keep the default English build and its download link intact. Share chapter order. Replace English text and line-number lookups with named markers at the few places that need them. Let translators split and combine paragraphs freely.
-2. Test the Widow insertion after “I don’t give it to me.” in [the assembly code](../Editions/build-trial.py), the illustrated sequences and their prose alternatives, the ten Sussex pages and the return to lunch. Derive the scene and chapter from the same translated passage. Fail a release on missing or duplicate markers, missing text or untranslated controls.
-3. Translate contents, cover copy, image descriptions, reading controls, workshop wheel, Sussex instructions, accessibility labels and download text. Check lettering inside artwork. Set document language, scope saved positions by edition and preserve the chosen language when passing on a light.
-4. Before release, open the downloaded book offline on a phone and desktop. Test page and scroll views, large type, keyboard navigation, still view, resume, the wheel and a saved copy with a light. Recheck English. Publish each complete edition at its own address with a standalone download, a sample and a description in that language. Link them by language name from the book page and include each download in the release workflow.
+Use [the shared builder](../reader/README.md#building-the-book) for English and the translated editions. The same chapter text supplies the picture transcripts, the workshop wheel and the ten pages of Sussex. A partial edition includes the scenes in its available chapters. When extending the French edition beyond *Juges*, fill in the French *Ur* entries in [anchors.tsv](../reader/anchors.tsv) and update the chapter count in the builder and language chooser.
 
 ## Reaching more readers
 
@@ -75,4 +70,4 @@ For another language, hand over the English source revision, sample passages, no
 
 ## Dutch review copy
 
-Run `python3 Translations/build-reading.py` with Pandoc installed to rebuild the complete [prose draft](../www/nl/index.html) and its identical offline copy. Run `python3 Translations/build-sample.py` to rebuild the [Genesis sample](../www/nl/sample/index.html) at `/nl/sample/`. The [language selection page](../www/index.html) links to the full reading copy at `/nl/`. Both Dutch files include the book font and work offline.
+Run `python3 Translations/build-reading.py` to rebuild the complete [illustrated draft](../www/nl/index.html) and its identical offline copy. Run `python3 Translations/build-sample.py` to rebuild the [Genesis sample](../www/nl/sample/index.html) at `/nl/sample/`. The [language selection page](../www/index.html) links to the full reading copy at `/nl/`. Both Dutch files include the book font and work offline.

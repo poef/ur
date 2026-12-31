@@ -16,9 +16,9 @@ In *The Great Exhibition*, look through the second eyepiece. You can leave a lig
 
 The interactive edition includes the illustrations, the workshop wheel and all three afterwords. [Browse the chapters](Ur/README.md) or [read about the controls and how to build the book](reader/README.md).
 
-**Nederlands** · [Download de Nederlandse leesproef](https://github.com/poef/ur/releases/latest/download/Ur-nl.html) en open het bestand in je browser. Je kunt alle achttien hoofdstukken offline lezen. De illustraties, interactieve scènes en nawoorden volgen later.
+**Nederlands** · [Download de Nederlandse leesproef](https://github.com/poef/ur/releases/latest/download/Ur-nl.html) en open het bestand in je browser. Je kunt alle achttien hoofdstukken offline lezen. De leesproef bevat alle illustraties, het motortje en het tweede oculair. De nawoorden zijn alleen in het Engels beschikbaar.
 
-**Français** · [Téléchargez un extrait du roman](https://github.com/poef/ur/releases/latest/download/Ur-fr.html) pour lire *Genèse* et *Thomas I* hors ligne dans votre navigateur.
+**Français** · [Téléchargez un extrait du roman](https://github.com/poef/ur/releases/latest/download/Ur-fr.html) pour lire les treize premiers chapitres illustrés hors ligne dans votre navigateur. Vous pouvez regarder dans le deuxième oculaire et retrouver le petit moteur dans l’atelier.
 
 ## Behind the scenes
 

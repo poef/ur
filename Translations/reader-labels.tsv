@@ -61,3 +61,11 @@ Page ${page + 1} of ${pageCount}	Pagina ${page + 1} van ${pageCount}	Page ${page
 ${left} pages left	nog ${left} pagina’s	encore ${left} pages
 % of ${section.dataset.title}	% van ${section.dataset.title}	% de ${section.dataset.title}
 (finished)	(uitgelezen)	(terminé)
+Show prose alongside picture sequences	Toon ook de tekst bij beeldverhalen	Afficher aussi le texte des séquences illustrées
+Look through the second eyepiece ↗	Kijk door het tweede oculair ↗	Regarder dans le deuxième oculaire ↗
+The second eyepiece	Het tweede oculair	Le deuxième oculaire
+Return to the book	Terug naar het boek	Retour au livre
+The Great Exhibition, seen through the second eyepiece	De Grote Tentoonstelling, gezien door het tweede oculair	La Grande Exposition vue dans le deuxième oculaire
+The engine	Het motortje	Le moteur
+A small brass engine with a dent in the rim of its wheel	Een messing motortje met een deuk in de rand van het wieltje	Un petit moteur en laiton dont la roue a une jante cabossée
+Ur by Auke, Morgen and Kit. In the beginning, God was alone. And it was not good.	Ur van Auke, Morgen en Kit. In het begin was God alleen. En het was niet goed.	Ur par Auke, Morgen et Kit. Au commencement, Dieu était seul. Et cela n’était pas bon.
