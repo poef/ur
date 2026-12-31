@@ -10,7 +10,7 @@ Me había costado un poco poner en el papel la última palabra de aquella frase.
 
 *Atentamente,*
 
-Puse mi nombre y la fecha y volví atrás, cambié el punto después de *ella* por un signo de interrogación y puse el otro delante de *Sería*.
+Puse mi nombre y la fecha. Volví atrás, cambié el punto después de *ella* por un signo de interrogación y puse el otro delante de *Sería*.
 
 —May —dije—, si mando una carta a alguien y luego descubro que he hecho soberanamente el ridículo, ¿de cuánto tiempo dispongo?
 
@@ -160,7 +160,7 @@ Me quité el reloj y me lo metí en el bolsillo con la carta.
 
 * * *
 
-Desde allí arriba se veía muy bien el sitio donde iba a vivir. Distinguía la repisa de roca y, una vez que le tomé la medida al paisaje, hasta el árbol bajo el que me había puesto para ver al pez hacer su segundo intento con el pájaro. Un poco más arriba una línea cruzaba la ladera que ayer me había pasado inadvertida. La iba siguiendo a ver si podía sacar de allí agua para la casa cuando la mujer del sombrero dijo muy cerca de mi oído «¿Alguno quiere verla lanzar?».
+Desde allí arriba se veía muy bien el sitio donde iba a vivir. Distinguía la repisa de roca y, una vez que le tomé la medida al paisaje, hasta el árbol bajo el que me había puesto para ver al pez hacer su segundo intento con el pájaro. Un poco más arriba cruzaba la ladera una línea que el día anterior me había pasado inadvertida. La iba siguiendo a ver si podía sacar de allí agua para la casa cuando la mujer del sombrero dijo muy cerca de mi oído «¿Alguno quiere verla lanzar?».
 
 Dije que yo sí.
 
@@ -416,7 +416,7 @@ Eso lo entendía.
 
 Volvimos a echarle un vistazo al niño. La ola lo alcanzó justo cuando echaba el brazo hacia atrás. El abuelo se agarró a él como si le fuera la vida en ello. Por un instante quedaron los dos tendidos cuan largos eran, uno encima del otro en el verde, las camisas infladas como dos globos, y entonces les subió la barca por debajo y tuve que dar la vuelta al otro lado para ver lo que pasó después.
 
-La pelota había subido bastante más de lo que yo habría creído capaz de hacerla subir al niño.
+No le habría creído capaz de lanzar la pelota tan alto. Ni de lejos.
 
 —¿De quién fue la idea de la barca?
 

@@ -5,437 +5,437 @@
 >
 > — John Milton, *El paraíso perdido*, IX
 
-Lo que echo de menos de la guerra es el canto.
+Lo que echo de menos de la guerra es cantar.
 
 Tengo una voz de bajo sin mayor mérito y unos graves que me procuran un sitio en toda clase de compañías. Una buena mañana, antes de tomar nada caliente, puedo bajar otras dos notas. Hay un hombre al fondo que llega hasta allí conmigo y cuando lo hacemos juntos las monedas sueltas del platillo de encima del piano salen a dar un paseo.
 
 Estamos esperando la marea.
 
-Al otro lado del agua se enciende una cadena de luces a lo largo de la pared del mar, algunas a la vez, con huecos donde los hombres que lo hacen han tenido que dar la vuelta a la parte trasera de un edificio o bajar un tramo de escalones. De nuestro lado se puede ver un largo camino sobre el barro húmedo a la luz de un patio lleno de vagones de ferrocarril que arden a media milla detrás de nosotros.
+Al otro lado del agua empieza a encenderse una hilera de luces a lo largo del malecón, unas pocas cada vez, con huecos donde los hombres que las encienden han tenido que rodear un edificio por detrás o bajar un tramo de escaleras. De nuestro lado se ve hasta muy lejos sobre el fango húmedo a la luz de una playa de vías llena de vagones de ferrocarril que arden a ochocientos metros a nuestra espalda.
 
-Tenemos las puertas del cobertizo abiertas. A la gente del otro lado le gusta escucharnos venir.
+Tenemos las puertas del cobertizo abiertas de par en par. A los del otro lado les gusta oírnos llegar.
 
-A algunas de las personas del otro lado les encantaría saber dónde estamos.
+Algunos de los del otro lado darían cualquier cosa por saber dónde estamos.
 
-Tenemos una oportunidad en una pieza con un poco particularmente bueno para los dos de nosotros y justo cuando llegamos allí, el hombre en la parte posterior pone una mano en mi hombro.
+Probamos con una pieza que tiene un pasaje especialmente bueno para nosotros dos y justo cuando llegamos a él el hombre del fondo me pone una mano en el hombro.
 
 —Daniel.
 
-Puedo sentirlo a través de las plantas de mis pies. Un largo y fácil balanceo y un bache, entonces todo el piso comienza a moverse debajo de nosotros y desde algún lugar entre las grandes maderas negras por encima hay un grito de deleite.
+Lo siento por las plantas de los pies. Un balanceo largo y suave y un golpe, luego empieza a moverse el suelo entero bajo nuestros pies y de algún sitio allá arriba entre las grandes vigas negras sale un grito de alegría.
 
-Nos vamos.
+Ya estamos en marcha.
 
 * * *
 
-La mujer para la que robo el ferry en primer lugar hace todo lo posible para conseguir una palabra privada conmigo. Lo que quiere saber es si puedo andar en bicicleta.
+La mujer por la que en un principio robo el transbordador se toma unas molestias extraordinarias para hablar un momento a solas conmigo. Lo que quiere saber es si sé montar en bicicleta.
 
 —Sí —digo.
 
-—¿Lo harías ahora?
+—¿Le importaría hacerlo ahora?
 
-Miro alrededor de la cubierta. Hay una bicicleta apoyada contra el riel con una cesta en la parte delantera y una hermosa capa de piel amarilla sobre el sillín.
+Echo una ojeada por la cubierta. Hay una bicicleta apoyada en la barandilla con una cesta delante y una estupenda capa amarilla de hule sobre el sillín.
 
-—¿En eso?
+—¿En esa?
 
 —Por favor.
 
-Es una hermosa mañana de junio. Hay una clase de niños pequeños que van a la isla a desenterrar cosas en la playa. Han atravesado una abertura en el costado del barco para ver las paletas dando vueltas y por el ruido que sube a través de las tablas creo que las han encontrado.
+Es una preciosa mañana de junio. Va a la isla una clase de niños pequeños a desenterrar cosas en la playa. Se han metido por una abertura que hay en el costado del barco para ver girar las palas y por el ruido que sube entre las tablas diría que han dado con ellas.
 
-Saco la capa y la coloco en la cesta. La mujer sostiene el manillar mientras yo subo.
+Quito la capa y la meto en la cesta. La mujer me sujeta el manillar mientras monto.
 
-—¿Importará hacia dónde voy?
-
-—No.
-
-—Correcto.
-
-Tengo unos seis pies.
-
-Ella se acerca y me ayuda a levantarme. Sacamos la bicicleta de debajo de un banco largo en el que tres mujeres tienen los pies fuera del camino.
-
-—Inténtalo de nuevo —dice.
-
-Para la tercera, tengo un pequeño número de seguidores. Alguien ha bajado a buscar a los niños.
-
-Pongo un pie en el pedal, me doy un buen empujón con el otro y tan pronto como tengo los dos pies en la rueda delantera va a la derecha a la izquierda. Tengo las barras rectas en un montón de tiempo para bajar en mi rodilla derecha de nuevo.
-
-Hay un rugido de aprobación desde debajo del nivel del riel.
-
-Me pongo de rodillas y miro debajo de la canasta.
-
-Oh, muy bien.
-
-La totalidad de la cabeza de la máquina es falsa. Hay un segundo eje dentro del primero, la horquilla está en el interior y debajo de la parte inferior de la cesta hay un hermoso pequeño tren de ruedas cónicas. Gire las barras a la derecha y la rueda va a la izquierda. Acompaño a la mujer para admirar la mano de obra. Se ha tomado la molestia de conseguir los pezones de grasa en todos los lugares correctos en el maniquí.
-
-—¿Hiciste esto?
+—¿Da igual hacia dónde vaya?
 
 —Sí.
 
-—Dame hasta que lleguemos al otro lado.
+—Bien.
 
-—Prefiero que no lo hicieras —dice—. Hay un hombre detrás de ti. En un minuto voy a ser capaz de montarlo.
+Llego a unos dos metros.
 
-Es un tipo joven y guapo con orejas grandes y mucho pelo rubio saliendo de ellos. Tiene hielo en ambas manos. Él me ofrece uno y yo lo tomo.
+Se acerca y me ayuda a levantarme. Sacamos la bicicleta de debajo de un banco largo en el que tres mujeres han puesto los pies en alto para tenerlos a salvo.
 
-La mujer mueve una pierna sobre la silla de montar y baja por la cubierta. Ella hace un giro muy apretado alrededor de un bolardo, regresa con los brazos cruzados y le quita el otro hielo a medida que pasa.
+—Pruebe otra vez —dice.
 
-Todavía estoy de rodillas.
+Al tercer intento ya tengo un pequeño público. Alguien ha bajado a buscar a los niños.
 
-—Ella ha estado practicando la última parte todo el invierno —dice.
+Pongo un pie en el pedal, me doy un buen impulso con el otro y en cuanto tengo los dos pies en alto la rueda delantera gira del todo a la izquierda. Enderezo el manillar con tiempo de sobra para volver a caer sobre la rodilla derecha.
 
-—¿Lo has hecho?
+De más abajo de la altura de la barandilla sube un clamor de aprobación.
+
+Me pongo a cuatro patas y miro por debajo de la cesta.
+
+Ah, muy bonito.
+
+Todo el conjunto de la dirección es falso. Hay un segundo eje dentro del primero, la horquilla va montada en el de dentro y arriba, bajo el fondo de la cesta, hay un precioso trenecito de engranajes cónicos. Giras el manillar a la derecha y la rueda se va a la izquierda. Hago que la mujer se agache conmigo a admirar el trabajo. Se ha tomado la molestia de ponerle a la dirección de pega todos los engrasadores en sus sitios.
+
+—¿Esto lo ha hecho usted?
+
+—Sí.
+
+—Deme hasta que lleguemos a la otra orilla.
+
+—Preferiría que lo dejara —dice—. Por detrás de usted se acerca un hombre. Dentro de un momento voy a saber montar en ella.
+
+Es un muchacho guapo de orejas grandes de las que sale una considerable cantidad de pelo rubio. Lleva un helado en cada mano. Me ofrece uno y lo acepto.
+
+La mujer pasa la pierna por encima del sillín y se aleja por la cubierta. Da una vuelta muy cerrada alrededor de un noray, vuelve con los brazos cruzados y al pasar le quita el otro helado de la mano.
+
+Sigo de rodillas.
+
+—Lleva todo el invierno practicando eso del final —dice él.
+
+—¿Y usted?
 
 —Sí.
 
 —¿Dónde?
 
-—En el mercado de pescado, sobre todo. Puedes hacer una carrera larga encantadora por el medio.
+—En la lonja, sobre todo. Por el centro hay una recta preciosa, larguísima.
 
-La mujer regresa comiendo su hielo, su falda explotando detrás de ella. Esta vez tengo una vista muy bonita de la rueda delantera yendo de esta manera, las correcciones continuas de minutos que no podía hacer incluso cuando sabía a lo que me enfrentaba.
+Vuelve la mujer comiéndose el helado, con la falda al viento. Esta vez veo de maravilla cómo va la rueda delantera de un lado al otro, las continuas correcciones minúsculas que yo no conseguía hacer ni siquiera sabiendo a qué me enfrentaba.
 
-Miro al joven.
+Levanto los ojos hacia el muchacho.
 
-—¿Te importaría marcharte de nuevo?
+—¿Le importaría volver a marcharse?
 
 * * *
 
-Nos reunimos esa noche en un lugar donde puedes comer mejillones sobre el agua. Para entonces la he visto andar en bicicleta perfectamente bien con el joven a unas ocho millas de distancia y montarlo yo mismo por la longitud de la cubierta con su ayuda. He tenido los primeros diez minutos en el mercado de pescado fuera de él y tenía que tener una mentira.
+Esa noche nos reunimos los tres en un sitio donde se pueden comer mejillones sobre el agua. Para entonces la he visto montar perfectamente en bicicleta con el muchacho a trece kilómetros largos de distancia y yo mismo he recorrido con su ayuda la cubierta de punta a punta. Me ha pasado los primeros diez minutos en la lonja y me he tenido que tumbar.
 
-Su nombre es Wim. El suyo es Fen. Durante bastante tiempo son una mujer llamada Lise, con quien he tenido alguna correspondencia sobre el ferry.
+Él se llama Wim. Ella, Fen. Buena parte del tiempo son una mujer que se llama Lise, con la que he cruzado unas cuantas cartas a propósito del transbordador.
 
-Conozco a varios cientos de otras personas que son Lise. Uno de ellos es un querido viejo amigo mío que se mete en muchos problemas cada pocos años para hacerme venir y dar una charla sobre algo que sé muy poco. Después me lleva a cenar y me dice cómo debería haberlo hecho.
+Conozco a varios cientos de personas más que son Lise. Una de ellas es un viejo y querido amigo mío que cada pocos años se toma enormes molestias para conseguir que vaya a dar una charla sobre algo de lo que sé poquísimo. Después me invita a cenar y me explica cómo debería haberlo hecho.
 
-—Vamos a ver si lo tengo —digo—. Quieres ser capaz de montar la bicicleta por tu cuenta.
+—A ver si lo he entendido —digo—. Quieres poder montar en bicicleta tú sola.
 
 Fen mira a Wim.
 
-—Te lo dije —dice.
+—Te lo dije —dice él.
 
-Ella pone sus codos sobre la mesa y pone su cara en sus manos.
+Ella planta los codos en la mesa y se tapa la cara con las manos.
 
-—Daniel —dice a través de sus dedos—. Quiero ser capaz de caerme.
+—Daniel —dice por entre los dedos—. Lo que quiero es poder caerme.
 
-Tenía muchas ganas de hacer algo inteligente con la bicicleta.
+A mí me hacía ilusión hacer alguna genialidad con la bicicleta.
 
 * * *
 
-Ese verano estoy trabajando un poco en el viejo ferry en la desembocadura del río. Hemos tenido una de las ruedas y la gente que vive a lo largo del dique se ha quejado de lo bien que lo hemos hecho funcionar. Solía haber un poco de vacilación una vez en cada revolución, ya que un flotador en particular tomó el agua. En una noche tranquila se podía oír en la cama.
+Ese verano estoy haciendo unos trabajos en el viejo transbordador de la desembocadura del río. Hemos desmontado una de las ruedas y los que viven en lo alto del dique han bajado a quejarse de lo bien que la hemos dejado. Antes, a cada vuelta, había una pequeña vacilación al entrar en el agua una pala determinada. En las noches de calma se oía desde la cama.
 
-Yo subo allí para escuchar. Paso la noche con Jo.
+Subo a escuchar. Paso la noche con Jo.
 
-Jo ha tenido el uso de mí, de vez en cuando, por un poco más de sesenta años. En algún momento habíamos tenido una seria diferencia de opinión sobre la conveniencia de tener un hijo juntos. A ella le habría gustado mucho y a mí me hubiera gustado el primero. Llegamos tan lejos como para mirar una casa.
+Jo dispone de mí, a temporadas, desde hace algo más de sesenta años. En su día tuvimos una seria discrepancia acerca de la conveniencia de tener un hijo juntos. A ella le habría gustado tener bastantes y yo quería uno solo. Llegamos a ver una casa.
 
-Está tumbada boca abajo con la barbilla en el alféizar de la ventana, tratando de escuchar el bote. Tengo mi cabeza en la parte baja de su espalda y puedo oír el barco bellamente a través de la cama.
+Está tendida boca abajo con la barbilla en el alféizar, intentando oír el barco. Yo tengo la cabeza en la curva de su espalda y oigo el barco de maravilla a través del armazón de la cama.
 
-—¿Conoces a una mujer llamada Fen?
+—¿No conocerás por casualidad a una mujer que se llama Fen?
 
 —Sí. ¿Vas a ayudarla?
 
-—No sé lo que quiere.
+—No sé qué quiere.
 
-—Debería pensar que tú serías el hombre.
+—Entonces diría que eres el hombre indicado.
 
 Le doy un mordisco.
 
-—Ow. Quiere irse un rato y ver si le gusta.
+—Ay. Quiere irse una temporada a ver si le gusta.
 
-—Bueno, ¿qué la detiene?
+—Bueno, ¿y qué se lo impide?
 
 —¿Dónde va a vivir?
 
-Casi digo algo sobre la casa.
+Estoy en un tris de decir algo de la casa.
 
-Abajo, en el río, el viejo barco pasa por el final del jardín. La cama da un pequeño escalofrío. Jo tiene una mano alrededor de la cabecera de la cama y siento el repentino apretón de su estómago a medida que ella también lo hace.
+Abajo en el río pasa el viejo barco por el fondo del jardín. La cama se estremece un poquito. Jo tiene la mano cerrada alrededor de un poste del cabecero y siento que se le tensa de pronto el vientre cuando lo nota ella también.
 
 —Ahí —digo.
 
-—Medio momento.
+—Espera un momento.
 
-Está fuera. Sé a dónde se ha ido. Todo el camino hasta el dique esa noche la gente está acostada en la cama con una mano contra una pared o un pie en una tabla del suelo. Cuando Jo vuelva, tengo que correr dos millas de casas. En el otro extremo, en una habitación en la que un hombre se levanta muy tarde para hacerle algo a un vestido, hay un par de tijeras abiertas sobre la mesa. En cada giro de la rueda, las puntas de las tijeras se unen con un débil y dulce doble clic.
+Se ha ido. Sé adónde. Esa noche, a todo lo largo del dique, hay gente en la cama con una mano contra una pared o un pie en una tabla del suelo. Cuando vuelve Jo tengo a mi disposición tres kilómetros de casas. En la última punta, en una habitación donde un hombre se ha quedado hasta las tantas haciéndole algo a un vestido, hay unas tijeras abiertas sobre la mesa. A cada vuelta de la rueda las puntas de las tijeras se juntan con un doble clic leve y dulce.
 
-—Oh —digo—. Déjame tener eso de nuevo.
+—Ay —digo—. Por favor, déjame oír eso otra vez.
 
 * * *
 
-Tal vez debería decirte dónde estoy.
+Quizá debería decirles dónde estoy.
 
-En este momento, una buena parte de mí está en un lugar a unas seis millas río arriba donde solían guardar las manzanas de invierno. Es un buen lugar para deshacerse del calor. Tengo un poco de mí mismo en el ferry para cuidar el volante, bastante en casa y, como descubro por la mañana cuando recibo una investigación furiosa de un hombre con un tren lleno de arena, algunos asuntos pendientes al otro lado del mundo.
+En este momento buena parte de mí está en un sitio a unos diez kilómetros río arriba donde antes guardaban las manzanas de invierno. Es un buen sitio para disipar calor. Tengo un poco de mí en el transbordador para ocuparme de la rueda, bastante en casa y, según descubro por la mañana al recibir una consulta furibunda de un hombre con un tren cargado de arena, un asunto pendiente al otro lado del mundo.
 
-Podría levantarme de la cama de Jo, caminar por el dique y caer al mar sin llevarme nada de eso conmigo. Igualmente, si quisiera llevar todo a la cama conmigo, podría arreglar tener lo que necesitaba debajo de la cama. Lo hemos hecho una o dos veces. Quieres que se abra la ventana.
+Podría salir de la cama de Jo, bajar andando por el dique y caerme al mar sin llevarme nada de eso. Igualmente, si quisiera llevármelo todo a la cama podría hacer que me instalaran debajo de ella lo que me hiciese falta. Lo hemos hecho un par de veces. Conviene tener la ventana abierta.
 
-Ahora supongamos que le gustaría tener la parte de usted que está disfrutando de estar en la cama con Jo arriba y lejos por su cuenta.
+Ahora supongamos que quieres que ese trocito de ti que tan a gusto está en la cama con Jo se levante y se vaya por su cuenta.
 
-¿Dónde pones el join?
+¿Por dónde haces el empalme?
 
-Puedes tener mi respuesta a eso por nada. Una pulgada más o menos en el otro lado de Jo.
+Mi respuesta a eso te la doy gratis. Unos dos centímetros más allá de Jo.
 
-Tenemos un verano feliz descubriendo cuánto de Lise tiene que ir con Fen para que ella pueda levantarse por la mañana y prepararse una taza de té.
+Pasamos un verano feliz averiguando cuánto de Lise tiene que llevarse Fen para poder levantarse por la mañana y hacerse una taza de té.
 
-Hay una habitación debajo de la cubierta de proa donde durante años han tenido los medios para acomodar a un viajero que llega al barco sin un cuerpo. La cosa ocupa el espacio de una caja de arranque y la mayor parte de la habitación es ocupada por la planta para poner un cuerpo alrededor de usted a corto plazo. En un momento el barco hizo un buen negocio en la gente que bajaba de los anillos por un día en la orilla del mar.
+Bajo la cubierta de proa hay una habitación donde desde hace años disponen de los medios para alojar al viajero que llega al barco sin cuerpo. El aparato ocupa lo que una caja de botas y la mayor parte de la habitación se la lleva la maquinaria necesaria para montarte un cuerpo alrededor en un momento. Hubo un tiempo en que el barco hacía muy buen negocio con la gente que bajaba de los anillos a pasar un día de playa.
 
-Nos deshacemos de la planta. Donde estaba puesto pusimos en muchas más de las cajas.
+Nos deshacemos de la maquinaria. En su lugar instalamos muchísimas más cajas.
 
-Wim viene abajo con un gran rollo de papel en el que ha estado tratando de dibujar el alcance de la dificultad. Él consigue el final de ella clavada al lado de la puerta, va hacia atrás alrededor de la habitación dejándola salir y llega hasta la puerta de nuevo con un buen dos tercios de ella a la izquierda bajo el brazo.
+Wim baja con un gran rollo de papel en el que ha intentado dibujar el alcance de la dificultad. Fija un extremo con chinchetas al lado de la puerta, va dando la vuelta a la habitación de espaldas desenrollando el papel y llega otra vez a la puerta con dos buenos tercios del rollo todavía bajo el brazo.
 
 —¿Dónde está Fen? —pregunto.
 
-Me muestra.
+Me la enseña.
 
-Es una imagen muy buena. Tiene una cerilla por la comisura de la boca.
+Se parece muchísimo. Le sale una cerilla de la comisura de los labios.
 
-—Quiero decir, ¿dónde está el resto de ella?
+—Quiero decir que dónde está el resto de ella.
 
-—Yo también —dice Wim.
+—Y yo —dice Wim.
 
-En el primer viaje tenemos el té hecho para ella. Ella se sienta con una mano alrededor de la copa, mirando a través del puerto abierto a los pies de las gaviotas. Quiere decirme algo sobre las gaviotas. Esperé mucho tiempo. Finalmente busco a Wim.
+En el primer viaje le tenemos preparado el té. Se queda sentada con la mano alrededor de la taza, mirando por el ojo de buey abierto las patas de las gaviotas. Quiere decirme algo de las gaviotas. Espero un buen rato. Al final voy a buscar a Wim.
 
-—Ese tiene un poco de hilo de pescar verde alrededor de su pierna —dice.
+—Esa lleva un trozo de sedal verde enredado en la pata —dice.
 
-Salimos a ver si podemos atraparlo.
+Salimos a ver si la atrapamos.
 
-Hay cosas sin las que está muy dispuesta a hacer que siguen apareciendo, a menudo en la compañía más improbable. La mitad de la población de una calle en el casco antiguo se cruza con nosotros el jueves debido a una melodía que le gusta tener en su cabeza cuando está en el trabajo. Pasamos una semana separando la melodía de la ocasión en la que todos la aprendieron y al final de la semana ella quiere la ocasión.
+Hay cosas de las que tiene vivísimas ganas de prescindir y que no paran de aparecer, a menudo en la compañía más insospechada. El jueves cruza con nosotros la mitad de los habitantes de una calle del casco antiguo por culpa de una melodía que le gusta tener en la cabeza cuando trabaja. Pasamos una semana separando la melodía de la ocasión en que la aprendieron todos y al final de la semana quiere la ocasión.
 
-Tenemos filas. Wim y yo tenemos una espléndida sobre un par de manos. Hizo las manos para un trabajo en particular y le gustaría que le preguntaran. Fen dice que estaba usando sus ojos cuando lo hizo y ¿dónde habría estado sin ellos? Considero, con mucha fuerza, que podríamos manejar sin ninguna mano durante la duración de un viaje de veinte minutos a través de un río.
+Nos peleamos. Wim y yo tenemos una pelea espléndida por un par de manos. Hizo las manos para un trabajo concreto y le gustaría que le pidieran permiso. Fen dice que cuando las hizo usó sus ojos y a ver qué habría hecho sin ellos. Yo sostengo, con gran vehemencia, que para los veinte minutos que dura la travesía de un río podríamos arreglárnoslas perfectamente sin mano alguna.
 
-Perdí.
+Pierdo.
 
-En agosto podemos tomarla. Lo que sea que necesite para ser Fen por la longitud del cruce entra en el bote con ella. En la boya verde en el otro lado hay una cálida carrera de reconocimiento que a veces se me permite entrar, una gran familia desordenada que sube por el camino del jardín hablando en la parte superior de sus voces, y ella es Lise de nuevo.
+Para agosto ya podemos pasarla al otro lado. Todo lo que necesita para ser Fen durante la travesía sube al barco con ella. A la altura de la boya verde de la otra orilla hay una cálida oleada de reconocimiento de la que a veces me dejan participar, una familia numerosa y desordenada que sube toda junta por el sendero del jardín hablando a gritos, y vuelve a ser Lise.
 
-Es un gran trabajo sacarla del barco. Quiere saber qué ha estado haciendo.
+Cuesta Dios y ayuda sacarla del barco. Quiere saber qué ha estado haciendo.
 
-El último viernes de agosto llego temprano al rellano y la encuentro allí con la bicicleta.
+El último viernes de agosto bajo temprano al embarcadero y la encuentro allí con la bicicleta.
 
-Ella tiene un corte en el puente de su nariz y una media abajo. Cuando subo, ella pone un pie en el pedal, empuja y va recto entre dos de los grandes postes de hierro en el borde del muelle. Está fuera de vista al final del cobertizo de mercancías antes de que me dé cuenta de lo que he visto.
+Tiene un corte en el puente de la nariz y una media caída. Al acercarme yo, pone un pie en el pedal, se da impulso y pasa como una flecha entre dos de los grandes postes de hierro del borde del muelle. Ya ha desaparecido por detrás del almacén de mercancías cuando caigo en la cuenta de lo que he visto.
 
-Ella vuelve empujándolo.
+Vuelve empujando la bicicleta.
 
 —¿Cuánto tiempo llevas fuera?
 
 —Desde el martes.
 
-Quiero hablar con Wim. Tengo mucho que decirle a Wim acerca de tomar el barco en la noche con sólo el par de ellos a bordo y el estado me encontré con la glándula de popa en la mañana del miércoles.
+Quiero hablar un momento con Wim. Tengo mucho que decirle a Wim acerca de sacar el barco de noche con ellos dos solos a bordo y del estado en que encontré el prensaestopas de popa el miércoles por la mañana.
 
-—¿Adónde tiene que ir?
+—¿Dónde se ha metido?
 
-—Se ha ido a buscarte.
+—Ha ido a buscarte.
 
-—¿Te llevó el martes?
+—¿Te sacó él el martes?
 
 —Sí.
 
 —¿Dónde vives?
 
-—Todavía en el barco. Tengo un favor que pedirte, Daniel.
+—Sigo en el barco. Tengo que pedirte un favor, Daniel.
 
-A ella le gustaría venir a vivir conmigo por un tiempo.
+Le gustaría venirse a vivir conmigo una temporada.
 
-Tengo una buena mirada a la mujer de pie frente a mí con la sangre secándose en la nariz. Hay un extremo suelto de lana en la parte superior de la media y mientras estamos parados allí, ella la enrolla apretada alrededor de un dedo hasta que la punta se vuelve blanca.
+Miro bien a la mujer que tengo delante con la sangre secándosele en la nariz. Le cuelga una hebra de lana de la parte de arriba de la media y mientras estamos ahí de pie se la enrolla muy apretada alrededor de un dedo hasta que se le pone blanca la punta.
 
-—¿Qué pasará si vuelves?
+—¿Qué va a pasar si vuelves?
 
-—Estaré muy contento de estar en casa.
+—Me voy a alegrar mucho de estar en casa.
 
-—¿Y entonces?
+—¿Y luego?
 
-—Le van a quitar la habitación.
+—Va a mandar que quiten la habitación.
 
-—¿Te ha dicho eso?
+—¿Te lo ha dicho ella?
 
-—Yo estaba allí cuando decidí.
+—Yo estaba allí cuando lo decidí.
 
-Sobre su hombro puedo ver a la primera de las personas que bajan la colina por el bote. Un hombre en la parte delantera tiene una llave grande que sobresale del bolsillo lateral de su abrigo. Conozco todos los puntos de ese abrigo. He tenido una larga discusión con el hombre sobre el mal que estaríamos haciendo a Lise si mantuviéramos un pedazo de ella lejos de ella en contra de su voluntad.
+Por encima de su hombro veo a los primeros que bajan la cuesta para tomar el barco. A un hombre de los de delante le asoma una gran llave inglesa por el bolsillo lateral de la chaqueta. Conozco cada puntada de esa chaqueta. He tenido una larga discusión con ese hombre sobre el daño que le haríamos a Lise si mantuviésemos separada de ella una parte de sí misma contra su voluntad.
 
-La mayoría de los mejores argumentos de su lado fueron proporcionados por mí.
+La mayoría de los buenos argumentos de su parte se los di yo.
 
 * * *
 
-A las ocho y cuarto de la mañana robé el ferry.
+A las ocho y cuarto de esa mañana robo el transbordador.
 
-La llevo río arriba con la bandera de la casa volando y un grupo de seis hombres en un pequeño y rápido lanzamiento que viene a popa, todos me hacen la misma oferta de un remolque. Se tarda una hora y diez minutos en llevarla a la vieja tienda de manzanas. Hay un hombre esperando en los escalones con sus pantalones enrollados y una cuerda pesada sobre un hombro, y a la vista de él tengo que sentarme por un minuto en la pequeña plataforma elevada por el volante.
+Lo llevo río arriba con la bandera de la compañía al viento y seis hombres que me siguen en una lanchita rápida, todos ofreciéndose a remolcarme. Tardo una hora y diez minutos en llevarlo hasta el viejo almacén de manzanas. En los escalones espera un hombre con los pantalones remangados y un rollo de cuerda gruesa al hombro y al verlo tengo que sentarme un minuto en la pequeña tarima junto al timón.
 
-He estado tratando todo el camino río arriba para conseguir de mí mismo en esos escalones.
+He pasado todo el trayecto río arriba intentando ponerme en contacto conmigo mismo en esos escalones.
 
-—¿Dónde diablos has estado? —llamo.
+—¿Dónde coño te habías metido? —grito.
 
-—Llevando al par de ustedes a algún lugar para vivir.
+—Buscando dónde vais a vivir los dos.
 
-Entre nosotros tenemos el uso de un largo edificio bajo con persianas por un lado y una espléndida vista sobre los pisos. Entramos con Fen. Tenemos suficiente agua fría en el tanque para que dure hasta las once y media.
+Entre los dos disponemos de un edificio largo y bajo con una hilera de persianas de lamas a todo lo largo de un costado y una vista espléndida de las marismas. Metemos a Fen. Tenemos agua fría en el depósito para que aguante hasta las once y media.
 
-Me paso las siguientes dos horas conociendo a un hombre que he estado posponiendo durante los últimos setenta años. Tiene un pozo al otro lado de la carretera. Le gusta acercarse a ti cuando está hablando y hay una humedad en su labio inferior que tengo la mayor dificultad para mantener los ojos apagados.
+Dedico las dos horas siguientes a conocer a un hombre con quien llevo setenta años evitando encontrarme. Tiene un pozo al otro lado del camino. Le gusta arrimársele mucho a uno cuando habla y hay una humedad en su labio inferior de la que me cuesta horrores apartar los ojos.
 
-La dejará tener el agua. Él quiere ser presentado a ella.
+Le dejará el agua. Quiere que se la presente.
 
 —No —digo.
 
-Se ve sorprendido.
+Se queda de una pieza.
 
-—Bueno, puedes preguntarle a ella —digo—. Estoy maldita si me voy a sentar allí con ella mientras lo haces.
+—Bueno, puede preguntárselo a ella —digo—. Lo que es yo, ni por asomo voy a quedarme ahí sentado con ella mientras se lo pregunta.
 
-Salgo afuera. Subo y bajo las lamas. Puedo sentir el calor que sale de ellos en el lado de mi cara.
+Salgo. Paseo de un lado a otro bajo las persianas. Siento en un lado de la cara el calor que sale por ellas.
 
-Él sale en menos de un minuto.
+Sale en menos de un minuto.
 
-—Quiere que entres.
+—Quiere que entre usted.
 
-Fen está de pie en la ventana, mirando hacia el mar.
+Fen está en la ventana mirando al mar.
 
 —¿Sabías que era mi padre? —dice.
 
-No lo hice. Lo elegí de una lista de los hombres con más probabilidades de sufrir algún inconveniente por el placer de hacer un mal giro a Lise.
+No lo sabía. Lo he elegido de una lista de los hombres más dispuestos a tomarse alguna molestia por el placer de hacerle una mala pasada a Lise.
 
-—¿Lo sabía?
+—¿Él lo sabía?
 
-—Oh, sí —dice—. Él ha estado esperando que yo vaya a verlo por ciento diecinueve años.
-
-* * *
-
-Hay un relato del robo del ferry en el que la guerra comienza a las ocho y cuarto de un viernes por la mañana en agosto. El padre de Fen tiene el corte enmarcado y colocado en el lavabo.
-
-Por mi dinero estamos a veinte años de eso. Hay un lugar en la Luna donde puedes ir y ver el largo surco en el suelo donde alguien trató de salir de una mujer en la que había estado viviendo desde que tenía nueve años. Tenía el uso de una máquina para tender el cable. Durante los últimos tres kilómetros estaba ciego.
-
-Sabemos de él. Hemos tenido una colección para él.
-
-Hay personas que viven río arriba de nosotros que han estado teniendo sus hijos lejos de ellos durante más tiempo de lo que he estado vivo. Un niño llega a la costa en una visita, alguien lo toma por su cuenta y le pregunta si le gustaría quedarse otra noche y por la mañana las personas que lo trajeron descubren que tienen que satisfacer una habitación llena de extraños que podrá decir que no cuando llegue a casa.
-
-He estado en la habitación. He hecho la pregunta.
-
-Pasa mucho tiempo antes de que alguien se acerque lo suficiente como para lastimarme.
+—Ah, sí —dice—. Lleva ciento diecinueve años esperando que vaya a verlo.
 
 * * *
 
-Durante casi ocho años he tenido el mejor momento de mi vida.
+Hay una crónica del robo del transbordador en la que la guerra empieza a las ocho y cuarto de la mañana de un viernes de agosto. El padre de Fen manda enmarcar el recorte y lo cuelga en el retrete.
 
-Volvemos a la habitación del ferry. Tenemos un segundo al lado y por un trabajo muy guapo por parte de las personas que hacen los pesos y medidas para el puerto obtenemos el uso de la mayor cantidad de la tienda de manzanas como podemos mantenernos frescos.
+Para mí, a esas alturas llevamos veinte años largos de guerra. Hay un sitio en la Luna donde se puede ir a ver el largo surco que dejó en el suelo un hombre que intentó abrirse paso a fuerza de cavar para salir de una mujer en la que vivía desde los nueve años. Disponía de una máquina de tender cables. Los últimos cinco kilómetros los hizo ciego.
 
-Ponemos un nuevo par de puertas en una esclusa vieja al final del dique de Jo y traemos la marea a través de las viejas salinas debajo de los edificios. El padre de Fen viene a trabajar para nosotros. Él trae su silla.
+De él sabemos. Hicimos una colecta para él.
 
-Hay un revestimiento alrededor de la parte trasera de la tienda de manzanas. Durante un tiempo tenemos un acuerdo muy satisfactorio con la gente del ferrocarril por el que nos dejan tener los tres últimos vagones del tren de la tarde y los tenemos de vuelta a tiempo para el primero de la mañana.
+Hay gente que vive río arriba de donde estamos nosotros a la que llevan quitándole los hijos desde antes de que yo naciera. Baja un niño de visita a la costa, alguien lo coge a solas y le pregunta si le gustaría quedarse una noche más y por la mañana los que lo trajeron se encuentran con que tienen que convencer a una sala llena de desconocidos de que cuando vuelva a casa podrá decir que no.
+
+He estado en esa sala. He hecho esa pregunta.
+
+Pasa mucho tiempo antes de que alguien se acerque a mí lo bastante para hacerme daño.
+
+* * *
+
+Durante casi ocho años me lo paso como nunca en la vida.
+
+Devolvemos la habitación al transbordador. Instalamos otra al lado y gracias a una maniobra preciosa de los encargados de pesos y medidas del puerto conseguimos disponer de toda la parte del almacén de manzanas que seamos capaces de mantener fresca.
+
+Ponemos un par de compuertas nuevas en una vieja esclusa al final del dique de Jo y hacemos entrar la marea por las antiguas salinas bajo los edificios. El padre de Fen viene a trabajar con nosotros. Se trae la silla.
+
+Detrás del almacén de manzanas hay una vía muerta. Durante un tiempo tenemos un arreglo muy satisfactorio con los ferroviarios por el que nos dejan los tres últimos vagones del tren de la tarde y se los devolvemos a tiempo para el primero de la mañana.
 
 En noviembre compramos el tren.
 
-Estoy enamorada de la mitad de la gente con la que trabajo. Me voy a la cama por la noche con una cabeza llena de cosas para probar por la mañana y en varias ocasiones me levanto antes de haber tenido la oportunidad de ir a dormir y bajar al patio en mis cajones para probar uno. Siempre hay alguien ahí abajo. Hay una mujer de ochenta años que acaba de salir de un matrimonio de cincuenta y seis años, donde durante los últimos treinta ha sido su trabajo estar dormida para el par de ellos. Ha empezado a soldar. Puedes verla ir bajo el bote a todas horas de la noche, boca abajo en una hamaca, con sus nuevos dientes maravillosamente azules en la luz.
+Estoy enamorado de la mitad de la gente con la que trabajo. Me acuesto por la noche con la cabeza llena de cosas que probar por la mañana y en varias ocasiones me levanto antes de haber tenido tiempo de dormirme y bajo en calzoncillos al patio a probar una. Siempre hay alguien abajo. Hay una mujer de ochenta años que acaba de salir de un matrimonio de cincuenta y seis, de los cuales los últimos treinta le ha correspondido a ella dormir por los dos. Le ha dado por la soldadura. A cualquier hora de la noche se la ve dale que te pego debajo del barco, cabeza abajo en una hamaca, los dientes nuevos de un azul maravilloso a la luz de la soldadura.
 
-Damos a la gente un día por su cuenta. Pueden volver y tener otro. Muchos vienen regularmente el mismo día de la semana y hay un panadero en la ciudad que hace un panecillo en particular los miércoles para un grupo de hermanos que están haciendo el camino de la costa un día a la vez.
+Le damos a la gente un día a solas. Pueden volver y tener otro. Bastantes vienen con regularidad el mismo día de la semana y en el pueblo hay un panadero que los miércoles hace un bollo especial para unos hermanos que están recorriendo el sendero de la costa a razón de un día por semana.
 
-Tengo una señora esperando que el carruaje final regrese del norte. Ha tenido el compartimiento junto a la camioneta del guardia para su marido. Ella baja por la noche con otra pequeña mejora y yo paso por eso con ella, tratando de encontrarle un poco más de espacio. Le tenemos el uso de toda la longitud del pasillo para las notas medias de una voz de barítono muy fina.
+Tengo a una señora esperando que vuelva del norte el último vagón. Ha mandado acondicionar para su marido el compartimento que hay al lado del furgón del jefe de tren. Baja al atardecer con alguna otra pequeña mejora y la repasamos juntos intentando encontrarle a él un poco más de sitio. Hemos conseguido que disponga del pasillo en toda su longitud para las notas medias de una magnífica voz de barítono.
 
-Un miércoles nos quedamos cortos.
+Un miércoles nos falta un hermano.
 
-Él es el que conoce a los pájaros. A eso de las diez de la mañana tengo los otros tres de vuelta en el barco con una diferencia de opinión sobre un gran pájaro marrón que han visto caminando sobre un parche de hierba flotante. Han estado tratando de atraparlo para resolverlo.
+Es el que entiende de pájaros. A eso de las diez de la mañana tengo de vuelta en el barco a los otros tres con una discrepancia acerca de un pájaro pardo de gran tamaño al que han visto pasearse por una mancha de algas flotantes. Llevan un rato intentando ponerse en contacto con él para zanjar la cuestión.
 
-—Pensé que estaba teniendo un día libre —digo.
+—Creía que se había tomado el día libre —digo.
 
-—También nosotros —dice el mayor—. Echa un vistazo a esto.
+—Nosotros también —dice el mayor—. Eche un vistazo a esto.
 
-Es una bonita nota. Se ha quedado atrás con algo de trabajo, van a continuar sin él y si llegan hasta el punto, echarán un vistazo y verán si hay algo en el nido todavía.
+Es una notita muy amable. Se le ha atrasado un trabajo, que sigan sin él y que si llegan hasta la punta hagan el favor de mirar si ya hay algo en el nido.
 
-—¿Qué pasa con eso?
+—¿Qué tiene de raro?
 
-—Estamos a unas buenas seis semanas del punto.
+—Hace seis semanas largas que pasamos la punta.
 
-Tengo un intento de conseguir de él yo mismo. Conozco al viejo que hizo los arreglos originales para los miércoles, un hombre que me gusta mucho. Lamenta lo de la nota. Había tenido que hacerlo él mismo por lo que podía recordar de la última ocasión en que el niño había querido quedarse en casa.
+Intento ponerme en contacto con él yo mismo. Doy con el viejo que en su día hizo los arreglos para los miércoles, un hombre al que tengo mucho cariño. Siente lo de la nota. Ha tenido que hacerla él de memoria, por lo que recordaba de la última vez que el chico había querido quedarse en casa.
 
 —¿Puedo hablar con él?
 
 —Está dormido.
 
-—Bueno, despiértalo.
+—Bueno, pues despiértelo.
 
 Hay una pausa.
 
-—Hemos tenido un trabajo terrible sacándolo, Daniel.
+—Nos ha costado horrores que se duerma, Daniel.
 
-Me deja tener un poco de la noche. El chico está sentado en la cama con los ojos cerrados y un puñado de la camisa del viejo se arruinó el puño. Cada vez que su cabeza cae sobre su pecho, sus dedos se aflojan un poco y se le ocurre un tirón para obtener un agarre fresco.
+Me deja un trozo de la noche. El chico está sentado en la cama con los ojos cerrados y un puñado de camisa del viejo bien apretado en el puño. Cada vez que la cabeza se le vence sobre el pecho se le aflojan un poco los dedos y se incorpora de golpe para agarrarse mejor.
 
-En el momento en que he tenido diez minutos de ella estoy muy contento de hecho el pobre capullo está dormido.
+A los diez minutos me alegro de todo corazón de que el pobre diablo esté dormido.
 
-Los cuatro nos sentamos en el banco junto al riel. El mayor saca el bollo de su hermano de la bolsa y recoge una grosella que está quemada de negro en el fondo.
+Nos sentamos los cuatro en el banco junto a la barandilla. El mayor saca de la bolsa el bollo de su hermano y le quita una pasa que se ha quemado por debajo hasta quedarse negra.
 
-—En un miércoles —dice—, cuando nos sacas, ¿cuánto haces desde este final?
+—Los miércoles —dice—, cuando nos saca usted, ¿qué parte del trabajo hace desde aquí?
 
-—¿Hoy en día? El lote.
+—¿Hoy en día? Todo.
 
-—¿Eso lo despertaría?
+—¿Se despertaría?
 
 —No.
 
-Lo tenemos fuera. Me toma un poco de tiempo sacar sus dedos de la camisa.
+Lo sacamos. Me lleva un ratito soltarle los dedos de la camisa.
 
-Yo mismo bajo para sentarme con él mientras los demás vuelven a subir por el camino para ver si el pájaro todavía está allí.
+Bajo yo mismo a hacerle compañía mientras los otros vuelven a subir por el sendero a ver si sigue allí el pájaro.
 
-Él duerme hasta las tres y media. Estoy bien con el trabajo de poner bastón nuevo en el asiento de una silla cuando lo oigo moverse detrás de mí.
+Duerme hasta las tres y media. Llevo ya bastante adelantada la tarea de renovar la rejilla del asiento de una silla cuando lo oigo moverse detrás de mí.
 
-—Gracias a Dios —dice.
+—Ay, gracias a Dios —dice.
 
-Me doy la vuelta. Tiene una mano sobre los ojos contra la luz que entra por el puerto.
+Me vuelvo. Ha levantado una mano para protegerse los ojos de la luz que entra por el ojo de buey.
 
-—¿Cómo lo supiste?
-
-* * *
-
-Tenemos mucha gente bajando de los anillos en el último año. Una vez, cuando hemos tenido que entregarles la mayor parte de la tienda y el resto de nosotros tenemos que barajar un poco para darles espacio, encuentro que puedo recordar una media hora feliz en un baño con una mujer que nunca he conocido.
-
-Se lo llevo al hombre al que pertenece.
-
-Está muy contento de tenerlo. Ha estado por todas partes buscando a su esposa.
+—¿Cómo lo supieron?
 
 * * *
 
-Lise viene a verme una tarde en el patio. He recibido una citación para asistir a una audiencia río arriba en la que hay una buena posibilidad de que me obliguen a devolver el ferry. Ella tiene una propuesta que presentarme.
+El último año nos baja muchísima gente de los anillos. Una vez, cuando hemos tenido que cederles la mayor parte del almacén y los demás tenemos que ir corriéndonos un poco para hacerles sitio, descubro que recuerdo una feliz media hora en la bañera con una mujer a la que no he visto en mi vida.
 
-—Déjame tener a Fen por un día.
+Voy a llevársela al hombre al que pertenece.
 
-Viene con un vestido blanco. Tiene un cuello muy castaño, un lunar bajo un ojo con un largo pelo claro que crece fuera de él y bajo un brazo un paquete de periódicos de la mañana en la que Fen salió de casa. Últimamente he pasado tanto tiempo conociéndola que durante los primeros minutos es todo lo que puedo hacer para mantener mis manos fuera de ella. Me gustaría echarle un vistazo detrás de las orejas.
+Se alegra muchísimo de recuperarla. Lleva un buen rato buscando a su mujer por todas partes.
 
-—¿Se lo has preguntado?
+* * *
 
-—Todos los días durante el primer año. Me pidió que me detuviera.
+Una tarde viene Lise a verme al patio. Me han citado para que comparezca en una vista río arriba en la que hay bastantes posibilidades de que me obliguen a devolver el transbordador. Tiene una propuesta que hacerme.
 
-—¿Has parado?
+—Déjame a Fen un día.
+
+Ha venido con un vestido blanco. Tiene el cuello muy moreno, un lunar debajo de un ojo del que le sale un pelo largo y rubio y bajo el brazo un fajo de periódicos de la mañana en que Fen se fue de casa. Últimamente he pasado tanto tiempo conociendo pedacitos de ella que durante los primeros minutos a duras penas consigo no ponerle las manos encima. Me gustaría echar un vistazo detrás de sus orejas.
+
+—¿Se lo has pedido?
+
+—Todos los días del primer año. Me pidió que dejara de hacerlo.
+
+—¿Y has dejado de hacerlo?
 
 —Sí.
 
-Hay un lugar hacia el final del resbalón donde puedes bajar del viento. Vamos allí y ella me muestra lo que ha traído. Con todas las otras cosas que han estado sucediendo en el mundo ese viernes por la mañana, alguien encontró espacio al pie de una columna para un pequeño pedazo sobre una cama de flores amarillas en el Dogger Bank.
+Hacia el final de la grada hay un sitio al que se puede bajar al abrigo del viento. Bajamos y me enseña lo que ha traído. Entre todas las demás cosas que pasaban en el mundo aquel viernes por la mañana alguien ha encontrado al pie de una columna un hueco para una noticia breve sobre un macizo de flores amarillas en el banco Dogger.
 
-Hay una fotografía. Uno pensaría que estaba mirando hacia abajo en un campo de violación en un viento fuerte. Un gran pez gris sale de él y por un momento se puede ver claramente a través de treinta pies de cabezas amarillas arrojando a la arena fina en la parte inferior.
+Hay una fotografía. Se diría que estás viendo desde lo alto un campo de colza azotado por el viento. De él sale un gran pez gris y por un momento se ve hasta el fondo a través de diez metros de cabezuelas amarillas que se agitan, hasta la arena fina y ondulada.
 
 —¿Eso es tuyo? —pregunto.
 
-—Sí. Fen tenía el primero abierto en su cumpleaños. Seiscientos años hemos estado en ello. Pensé que le gustaría ver.
+—Sí. La primera se le abrió a Fen el día de su cumpleaños. Seiscientos años llevamos con esto. Pensé que le gustaría verlo.
 
-—Me lo llevaré a ella.
+—Se lo llevaré.
 
 —Le gustaría estar allí, Daniel.
 
-Tengo esta idea absolutamente espléndida. Cogeré un barco, reuniré a algunos de nosotros, Wim para uno, podríamos tenerla ahí fuera por la mañana. Podríamos hacer todo como una sorpresa.
+Se me ocurre una idea absolutamente espléndida. Consigo un barco, nos juntamos unos cuantos, Wim para empezar, para mañana por la mañana podríamos tenerla allí. Podríamos darle una sorpresa.
 
-Lise espera a que llegue allí.
+Lise espera a que yo caiga en la cuenta.
 
-—Todavía puedes ver las marcas —dice—, donde cayó de rodillas en la arena.
+—Todavía se ven las marcas —dice— de donde se arrodilló en la arena.
 
-Nos sentamos un rato mirando el barro.
+Nos quedamos un rato sentados mirando el fango.
 
-—Si me dejas hablar con ella —dice—, puedo ver ese negocio río arriba.
+—Si me dejas hablar con ella —dice—, puedo hacer que se resuelva lo de río arriba.
 
 Me levanto.
 
-—Oh, siéntate —dice de mal humor—. Me han dicho que te diga eso. No tienes idea de cuántos de mí quisiera verte en la cárcel.
+—Ay, haz el favor de sentarte —dice de mal humor—. Me han encargado que te diga eso. No tienes ni idea de cuántos de mí quisieran verte en la cárcel.
 
-Se está riendo. Tiene dos pequeñas marcas a cada lado del puente de su nariz donde los tornillos de un par de gafas han presionado la piel. He visto un par como ellos en el hombre con la llave.
+Se está riendo. Tiene dos marquitas a ambos lados del puente de la nariz donde los tornillos de unas gafas le han apretado la piel. He visto dos iguales en el hombre de la llave inglesa.
 
 Me siento.
 
-—Es una cosa divertida —dice después de un poco—. Tengo todo listo para decírtelo. Ahora estoy aquí contigo, no puedo por mi vida pensar qué decir.
+—Es curioso —dice al cabo de un rato—. Tenía preparado todo lo que iba a decirte. Ahora que estoy aquí contigo no se me ocurre qué decirte ni por lo más sagrado.
 
-Sé lo que me gustaría decirle. Me gustaría preguntarle si hay algo más de Fen que ha salido desde que ha estado fuera. Me gustaría contarle sobre el momento en que Fen consiguió que toda una audiencia en los jardines de invierno se diera la vuelta en sus asientos para que su padre pudiera llegar tarde sin ser visto.
+Yo sé qué me gustaría decirle. Me gustaría preguntarle si ha florecido alguna otra cosa de Fen desde que se fue. Me gustaría contarle aquella vez que Fen consiguió que todo el público de los jardines de invierno se volviera en sus asientos para que su padre pudiera entrar tarde sin que lo vieran.
 
-Ella se levanta y alisa la parte posterior de su vestido con ambas manos.
+Se levanta y se alisa con las dos manos el vestido por detrás.
 
-—¿Harías algo por mí, Danny?
+—¿Me harías un favor, Danny?
 
-Estoy tan contento de que me llamen Danny que haría casi cualquier cosa por ella.
+Me hace tanta ilusión que me llame Danny que haría casi cualquier cosa por ella.
 
-—¿Lo averiguarías por mí si se da cuenta de que he parado?
+—¿Averiguarías si se ha dado cuenta de que he dejado de hacerlo?
 
 * * *
 
@@ -443,69 +443,69 @@ Fen puede darme la fecha.
 
 * * *
 
-La noche que soplan la esclusa me despierto en casa de Jo con el extremo de la cama contra la puerta. Tengo que bajar por el jardín.
+La noche que vuelan la esclusa me despierto en casa de Jo con los pies de la cama contra la puerta. Tengo que bajar por el jardín.
 
-Está en la cocina hirviendo huevos. Hay un fuerte olor a parafina y cada puerta del armario está abierta. Una de las puertas está dando vueltas y vueltas en el extremo de un solo tornillo. Puedo ver a través de un agujero en el suelo a donde los hombres tienen sus espaldas debajo de la casa para mantenerlo.
+Está en la cocina cociendo huevos. Huele mucho a queroseno y están abiertas todas las puertas de los armarios. Una de ellas da vueltas y vueltas colgada de un solo tornillo. Por un agujero en el suelo veo allá abajo a los hombres que han metido la espalda debajo de la casa para sostenerla.
 
-—¿Qué pasó?
+—¿Qué se ha ido abajo?
 
-—El final son cuatro casas. ¿Tienes a alguien en la puerta inferior?
+—Las cuatro últimas casas. ¿Tienes a alguien en la compuerta de abajo?
 
 —Sí.
 
 —Sácalos.
 
-Me agarro de la mujer en la puerta. Ella ya está hasta la cintura en el agua y hay algo que viene en la inundación bajo sus pies que le gustaría que yo echara un vistazo.
+Me pongo en contacto con la mujer que está en la compuerta. Ya tiene el agua a la cintura y con la crecida le viene algo por debajo de los pies a lo que quiere que eche un vistazo.
 
-Una larga curva lisa de madera barnizada pálida. Lo sé. Ayudé a meter ese piano en la casa.
+Una larga curva lisa de madera clara barnizada. La conozco. Ayudé a meter ese piano en la casa.
 
-—¿Todavía hay alguien ahí?
+—¿Queda alguien ahí dentro?
 
-—Daniel —dice Jo—, sácala de aquí.
+—Daniel —dice Jo—, sácala.
 
-Dejé ir la puerta. Es eso o tenerla debajo con la puerta superior y la mayor parte del camino. Un tramo de la pared viene con él y en la larga pendiente del agua mientras se derrama en la tierra, veo a un hombre pasar de espaldas con los brazos extendidos, mirando hacia las estrellas.
+Suelto la compuerta. Es eso o que ella se hunda debajo con la compuerta de arriba y casi todo el camino. Se va con ella un tramo del muro y en la larga pendiente de agua que se derrama tierra adentro veo pasar a un hombre de espaldas, con los brazos en cruz, mirando las estrellas.
 
-Obtengo un instante del placer más espantoso de él.
+Saco de aquello un instante del placer más espantoso.
 
-He estado queriendo saber durante años si podríamos conseguir que la puerta salga limpia en el fondo bajo una cabeza llena de agua.
+Llevaba años queriendo saber si con toda la presión del agua conseguiríamos que la compuerta se desprendiese limpiamente por debajo.
 
-Luego estoy en la oscuridad en la tienda de manzanas con el ruido de las paredes entrando.
+Entonces estoy a oscuras en el almacén de manzanas con el estruendo de las paredes que se nos vienen encima.
 
 * * *
 
-Puedes hacer mucho por un hombre que ha tenido una casa encima de él. Puedes sacarlo de la mayoría de las dificultades en las que probablemente se encuentre sin molestar a un ladrillo. Cuando tengo un bocado de barro, por ejemplo, puedo seguir con el trabajo de abrir una puerta contra el peso del mar sin preocuparme por el barro o los arreglos que he hecho en ese cuello en particular para pasar el aire.
+Se puede hacer mucho por un hombre al que le ha caído una casa encima. Se le puede sacar de casi todos los apuros en que pueda encontrarse sin mover un ladrillo. Cuando se me llena la boca de barro, por ejemplo, puedo seguir tranquilamente con la tarea de abrir una puerta contra el peso del mar sin preocuparme del barro ni de las disposiciones que he tomado en ese cuello en particular para que pase el aire a pesar del barro.
 
-Otra cosa es cuando la casa que cae encima de ti es la casa con la que estás pensando.
+Otra cosa muy distinta es que la casa que se te viene encima sea la casa con la que piensas.
 
-Durante años después, en medio de la conversación más común, estoy a punto de decir algo sobre el precio del pescado en un idioma que ya no conozco.
+Durante años después, en medio de la conversación más corriente, me puede pasar que esté a punto de decir algo sobre el precio del pescado en un idioma que ya no sé.
 
-He tenido una pérdida muy pequeña.
+Yo he perdido muy poco.
 
-Por la mañana, cuando bajamos un poco el agua, encuentro a una joven sentada en el techo del largo edificio, balanceando los pies descalzos. Ella está creciendo muy cuidadosamente el brazo derecho de un hombre para adaptarse a lo que ha encontrado en los restos de abajo. Ella lo sostiene para que yo lo vea. Hay un lugar redondo en el antebrazo, desnudo de pelo, donde durante ochenta años ha tenido un reloj.
+Por la mañana, cuando conseguimos que baje un poco el agua, encuentro a una joven sentada en el tejado del edificio largo, balanceando los pies descalzos. Con muchísimo cuidado se está haciendo crecer un brazo derecho de hombre a la medida de lo que ha encontrado abajo entre los escombros. Lo levanta para que lo vea. En el antebrazo hay un redondel sin pelo donde durante ochenta años ha llevado un reloj.
 
-—¿Sabes de quién es?
+—¿Sabe de quién es esto?
 
-Sí.
+Lo sé.
 
-—¿Tienes más de él?
+—¿Tiene usted algo más de él?
 
-Ella sacude la cabeza.
+Niega con la cabeza.
 
-—¿Te gustaría aferrarte a ella por mí? —pregunto.
+—¿Le gustaría guardármelo? —le pregunto.
 
-Está tan contenta que empieza a llorar.
+Le hace tanta ilusión que se echa a llorar.
 
-Al mediodía hay gente subiendo y bajando por los techos gritando lo que tienen. En la cresta del cobertizo de embalaje hay un hombre con la mayor parte de una calle pequeña en él. Él te puede dar el nombre de cada gato en ella y no sabe el nombre de la calle. Encontramos a alguien que lo sabe y por unos minutos hay la emoción más tremenda allá. Puedes escucharlos animando desde la pared del mar.
+A mediodía hay gente recorriendo los tejados de un lado a otro y pregonando lo que tiene. Allá en la cumbrera del cobertizo de embalaje hay un hombre que lleva dentro la mayor parte de una callecita. Puede decirte el nombre de todos y cada uno de los gatos de la calle y no sabe cómo se llama la calle. Encontramos a alguien que lo sabe y durante unos minutos se arma allá arriba un alboroto tremendo. Desde el malecón se oyen los vítores.
 
-Fen está en el largo edificio.
+Fen está en el edificio largo.
 
-Ella ha tenido el uso de la parte del edificio que funciona la bomba. Puedo conseguir todo lo que ella ha tenido que vivir toda la noche en el hueco de mi mejilla. Cuando la saquemos, quiere a su padre. Voy a sacar a la chica del tejado.
+Ha podido disponer del trozo de edificio que acciona la bomba. Todo lo que ha tenido para vivir dentro esta noche me cabe en el hueco de la mejilla. Cuando la sacamos quiere a su padre. Voy a buscar a la chica del tejado.
 
-Todavía están juntos cuando regrese esa noche. Fen lo tiene de la mano. Han echado un buen vistazo a lo que queda de su conocimiento del mundo y encontraron el uso de una sierra, varias cosas indecentes que hacer con un paquete de cartas y un recuerdo preciso del peso de un niño pequeño dormido a lo largo del brazo.
+Siguen juntas cuando vuelvo al atardecer. Fen lo tiene cogido de la mano. Han repasado a fondo lo que queda de su conocimiento del mundo y han encontrado el manejo de una sierra, varias cosas indecentes que hacer con una baraja y un recuerdo preciso del peso de una criatura dormida a lo largo del brazo.
 
 Fen me dice que es su hermano.
 
-—¿Seguro?
+—¿Estás segura?
 
 —Ah, sí —dice—. Cada vez que va a mirar se le pone por delante mi dichoso pelo.
 
@@ -513,239 +513,239 @@ Fen me dice que es su hermano.
 
 Wim viene a buscarme al final del segundo día.
 
-Tenemos un tablón sobre el agujero en la pared y estoy sentado al final comiendo uno de los huevos de Jo. Algunas de las cosas que estaba haciendo esa noche han comenzado a tener sentido. Tenía ciento dieciséis personas en la casa en el desayuno.
+Hemos tendido un tablón sobre el boquete del muro y estoy sentado en la punta comiéndome uno de los huevos de Jo. Empiezo a entender algunas de las cosas que hacía aquella noche. A la hora del desayuno tenía a ciento dieciséis personas en casa.
 
 Wim se sienta a mi lado.
 
-—Tenemos al hombre que se llevó las casas.
+—Tenemos al hombre que se cargó las casas.
 
 —¿Vivo?
 
 —Sí.
 
-—Muy bien.
+—Bien.
 
-Él me da una mirada lateral. Le doy la mitad del huevo.
+Me mira de reojo. Le doy la mitad del huevo.
 
 —¿Quién es?
 
 Me lo dice.
 
-Me tomo mi tiempo con el resto del huevo. La yema se ha vuelto un poco gris alrededor del borde y hay una gran cantidad de arena en ella. El hombre que solía llevarme a cenar después de mis conferencias tiene un truco para sacar toda la cáscara de un huevo en una larga espiral con el lado de su pulgar.
+Me tomo mi tiempo con el resto del huevo. La yema se ha puesto un poco gris por el borde y tiene bastante arenilla. El hombre que me llevaba a cenar después de mis conferencias tiene un truco para quitarle toda la cáscara a un huevo en una larga espiral con el canto del pulgar.
 
 —¿Se lo has dicho a Fen?
 
 —Está con él.
 
-Me levanto antes de que el tablón esté listo para que yo esté. Wim tiene que ir detrás de mí.
+Me pongo de pie un poco antes de que el tablón esté preparado para ello. Wim tiene que tirarse al agua detrás de mí.
 
 * * *
 
-Su nombre es Huub.
+Se llama Huub.
 
-Hay algunas diferencias de opinión sobre lo que ha hecho. Él mismo me dice, mucho más tarde, que la intención era quitar la parte superior de la esclusa a poca agua y dejarnos sentar y ver el lugar calentarse durante seis horas mientras pensábamos en devolver a algunas personas. Las cuatro casas fueron un accidente. Él me da el uso de sus ojos en la noche en cuestión y ciertamente desde donde está parado las casas son una gran sorpresa para él.
+Hay ciertas discrepancias acerca de lo que ha hecho. Él mismo me dice, mucho después, que la intención era llevarse la parte de arriba de la esclusa con la marea baja y dejarnos sentados seis horas viendo cómo se calentaba aquello mientras pensábamos si devolver a unas cuantas personas. Lo de las cuatro casas fue un accidente. Me deja usar sus ojos la noche en cuestión y lo cierto es que, desde donde está, lo de las casas le pilla de gran sorpresa.
 
 He ido a ver dónde estaba. Habría tenido que desviarse medio kilómetro largo para dar con un sitio desde el que no se vieran las dichosas casas.
 
-Las personas que quería de vuelta eran el turno de noche en el mercado. Los habíamos tomado en su sueño el domingo por la mañana con la palabra de uno de ellos que había estado viniendo a nosotros durante años sobre las condiciones allí arriba. Teníamos un trabajo para obtener una segunda opinión de cualquiera de ellos.
+Los que quería que le devolviésemos eran los del turno de noche del mercado. Nos los habíamos llevado dormidos el domingo por la mañana fiándonos de la palabra de uno de ellos que llevaba años viniendo a vernos por las condiciones de allí arriba. Nos estaba costando sacarles una segunda opinión a los demás.
 
 Para cuando llego, Fen ha terminado con él.
 
-Hay personas en el extremo superior del río que han tenido una mano en esto y ella sabe dónde encontrarlos. Ella tiene una palabra con Wim en la salida y él va con ella.
+Hay gente en el curso alto del río que ha tenido que ver en esto y ella sabe dónde encontrarla. Al salir cambia unas palabras con Wim y él se va con ella.
 
 Entro.
 
-Huub está en la silla en la que solían meter a los chicos para peinarse. Hay un tablero a través de los brazos para que los niños más pequeños se sienten y él tiene sus codos en él. Está en su propia persona, como decimos aquí abajo. Todo lo que pudieron encontrar que fue a hacer Huub ha sido traído y puesto a su disposición. Ha estado aislado de Lise desde las primeras horas de la mañana.
+Huub está en el sillón donde antes sentaban a los chicos para cortarles el pelo. Sobre los brazos hay una tabla para que se sienten los más pequeños y él tiene los codos apoyados en ella. Está en su propia persona, como decimos por aquí abajo. Todo lo que han podido encontrar de lo que constituye a Huub lo han traído y lo han puesto a su disposición. Lleva separado de Lise desde la madrugada.
 
-Una vez, en el taller, quemé el pulgar de Huub. Él estaba sosteniendo un poco de cobre para mí y yo tenía mi calor un poco demasiado lejos a lo largo de él.
+Una vez en el taller le quemé el pulgar a Huub. Me estaba sujetando un trozo de cobre y se me fue el calor un poco más allá de la cuenta.
 
-Fue Wim, en el techo, quien me dijo que mirara bien lo que estaba haciendo.
+Fue Wim, desde el tejado, quien me dijo que a ver si miraba de una puñetera vez lo que hacía.
 
-Me pregunto cuánta advertencia Wim podría habernos dado sobre la compuerta.
+Me pregunto con cuánta antelación habría podido avisarnos Wim de lo de la esclusa.
 
-Durante varios meses después, tuve dificultades para dejar que se pusiera detrás de mí.
+Durante varios meses me cuesta dejar que se ponga a mi espalda.
 
-Huub está muy contento de verme.
+Huub se alegra muchísimo de verme.
 
 —¿Tienes un minuto, Daniel?
 
-Levanto la otra silla.
+Arrimo la otra silla.
 
-Ha estado teniendo problemas con la duración del día. Lo han tenido corriendo rápido para obtener las respuestas de él. Según sus cálculos, ha estado en la silla durante quince días. Él va a mostrarme cómo es. Rechazo.
+Está teniendo problemas con la duración del día. Lo han puesto a funcionar deprisa para sacarle las respuestas. Según sus cuentas lleva quince días en el sillón. Hace ademán de enseñarme lo que se siente. Declino la oferta.
 
-—Tomaré tu palabra.
+—Te creo.
 
-—¿Podrías traerla para mí? ¿Solo por un rato?
+—¿Podrías traérmela? ¿Solo un rato?
 
-Tengo una palabra con la gente de afuera. Parece que puedo. Han tenido a Lise todo el día para dejarla tenerlo. Hay una dificultad sobre lo que podría llevarse de vuelta con él y están trabajando en eso. Puedo dejar que él tenga todo lo que quiera de ella viniendo hacia el otro lado.
+Hablo un momento con los de fuera. Por lo visto puedo. Llevan todo el día con Lise encima para que se lo dejen. Hay una dificultad con lo que podría llevarse de vuelta y están en ello. En sentido contrario puedo dejarle tener de ella todo lo que quiera.
 
-Vuelvo a entrar. Tiene la cabeza baja en sus brazos.
+Vuelvo a entrar. Tiene la cabeza apoyada en los brazos.
 
 —Aquí está —digo.
 
-Nunca había visto a un hombre tan feliz.
+Nunca he visto a un hombre tan feliz.
 
-Hay un momento, mucho antes de que obtengas el beneficio completo, cuando comienzas a recibir noticias de tu hogar. Tal vez hayas venido en una tarde de invierno y hayas oído a alguien moverse arriba en una casa que esperabas encontrar vacía. Levanta la cabeza y las líneas salen de su frente y hay un pequeño movimiento hacia adelante de los labios.
+Hay un momento, mucho antes de que puedas disfrutar de ello en toda su plenitud, en que empiezas a tener noticias de casa. Quizá hayas entrado una tarde de invierno y hayas oído a alguien moverse arriba en una casa que esperabas encontrar vacía. Levanta la cabeza y se le borran las arrugas de la frente y hay un pequeño movimiento de los labios hacia delante.
 
-Me la llevo.
+Se la quito.
 
-Se queda así por algún tiempo.
+Se queda así un rato.
 
-Entonces me mira.
+Luego me mira.
 
 —¿Pasa algo?
 
-—Vamos a tener otro ir —digo.
+—Vamos a probar otra vez —digo.
 
-Esta vez tengo una muy buena visión. Estoy arriba y detrás de él, donde puedo ver su cara en el cristal de aspecto largo y la gente en la puerta tienen una buena vista también.
+Esta vez lo veo de maravilla. Me he levantado y me he puesto detrás de él, desde donde le veo la cara en el espejo de cuerpo entero, y los de la puerta también lo ven muy bien.
 
 Cuando lo hago por tercera vez uno de ellos se ríe.
 
-Hay un espacio de aproximadamente un minuto y medio entre la cuarta y la quinta ocasión en que lo hago, durante el cual tengo que salir a atender un pequeño asunto relacionado con el alquiler de una grúa. Tenemos que pagar por la nariz por cualquier cosa que se levante sobre el agua. Los hago llegar a una figura con la que podamos vivir comprometiéndonos a raspar y pintar el fondo de la cosa mientras lo tengamos.
+Entre la cuarta y la quinta vez que lo hago hay un intervalo de un minuto y medio, poco más o menos, en el que tengo que salir a ocuparme de un pequeño asunto relacionado con el alquiler de una grúa. Nos están cobrando un ojo de la cara por cualquier cosa que pueda levantar peso por encima del agua. Consigo que bajen a una cifra que podemos permitirnos comprometiéndome a que le rasquen y le pinten los bajos al aparato mientras lo tengamos.
 
 Vuelvo a entrar.
 
 * * *
 
-Ojalá pudiera decirte cuántas veces.
+Ojalá pudiera decirles cuántas veces.
 
-Puedo decirte cuántas veces después de que me pida que pare.
+Puedo decirles cuántas veces después de que me pide que pare.
 
 Siete.
 
 * * *
 
-Regresamos con el piano.
+Recuperamos el piano.
 
-Se necesita un verano, dos inviernos y un hombre de bien arriba en las montañas que tiene una idea de lo que podemos hacer con el marco de hierro. Él baja al patio para verlo y se queda por el resto de la guerra. Una de sus hijas viene a ver qué le ha pasado, le echa un vistazo a la mujer de la hamaca y se mete en el negocio de la soldadura.
+Nos cuesta un verano, dos inviernos y un hombre de muy arriba en las montañas que tiene cierta idea de lo que podemos hacer con el armazón de hierro. Baja al patio a verlo y se queda el resto de la guerra. Una de sus hijas viene a ver qué ha sido de él, le echa un vistazo a la mujer de la hamaca y se mete en el negocio de la soldadura.
 
 Para entonces tenemos una flota.
 
-En el río por la noche se puede decir que el viejo barco está muy lejos por el sonido de nosotros. Hemos tenido el cobertizo construido sobre ella para mantener el clima fuera de las nuevas habitaciones y el gran techo alto hará cosas por una voz como la mía que solo había hecho una vez antes, en el pozo de un gasero en Rotterdam.
+De noche en el río se distingue al viejo barco desde muy lejos por el ruido que hacemos. Hemos mandado construirle encima el cobertizo para resguardar de la intemperie las habitaciones nuevas y su gran techumbre alta le hace a una voz como la mía cosas que solo una vez me habían hecho antes, en el foso de un gasómetro de Róterdam.
 
-Recogemos personas a lo largo de la costa. En los pequeños lugares donde no podemos entrar, salen a nosotros en cualquier cosa que flota, a veces toda la familia sale a ver a uno de ellos, a veces una mujer va como el infierno en la oscuridad con la mitad de la ciudad empezando a despertar detrás de ella. Hay personas que han tenido una cama preparada para ellos en la tienda de manzanas durante seis meses para el momento en que llegamos a ellos. Hay otros cuyos nombres no sabemos hasta que hemos pasado por lo que hemos traído y les hemos dado nombres.
+Recogemos gente a lo largo de toda la costa. En los sitios pequeños donde no podemos entrar salen a nuestro encuentro en cualquier cosa que flote, unas veces la familia entera que sale a despedir a uno de los suyos, otras una mujer a toda pastilla en la oscuridad con medio pueblo empezando a despertarse a su espalda. Hay gente que para cuando llegamos a recogerla lleva seis meses con la cama hecha en el almacén de manzanas. De otros no sabemos los nombres hasta que hemos repasado lo que nos hemos llevado y les hemos puesto nombre.
 
-Se hace más fácil todo el tiempo.
+Cada vez es más fácil.
 
-Podemos sacar a un hombre de la cama en el otro lado del río, darle el uso suficiente de sí mismo para responder algunas preguntas simples y tenerlo de nuestro lado antes de que la mujer en la cama con él haya tenido tiempo de bajar las escaleras.
+Podemos sacar de la cama a un hombre en la otra orilla del río, poner a su disposición lo suficiente de sí mismo para contestar unas cuantas preguntas sencillas y tenerlo en nuestra orilla antes de que la mujer que está en la cama con él haya tenido tiempo de bajar la escalera.
 
-Tenemos un excelente historial de llegar antes de que alguien haya tenido tiempo de preguntarnos.
-
-* * *
-
-Hay un juego que juegan en los pubs a lo largo del frente. Me lo encontré una noche cuando estoy buscando a alguien que nos deba una cadena.
-
-Un hombre se sienta en un taburete alto frente a la compañía con las manos sobre las rodillas. Alguien está detrás de él. Usted paga para tener un intento de hacer que lo haga y si a la compañía le gusta su rendimiento, recupera su dinero. También hay un premio para el hombre en el taburete.
-
-El hombre detrás del taburete acaba de tener las manos a cada lado de la cabeza del otro hombre cuando me ve. Él quita sus manos y hay una gran cantidad de darse la vuelta y empujar y empujar y luego, por encima del ruido, alguien grita: "Vamos, Daniel. Muéstranos cómo se hace”.
-
-En el taburete, un hombre muy joven que conozco muy bien tiene los ojos cerrados y los labios abiertos para un beso.
-
-Recibo una bebida gratis en todos los bares en los que voy esa noche.
+Se nos da estupendamente llegar antes de que nadie haya tenido tiempo de pedírnoslo.
 
 * * *
 
-Está detrás de mí en el piano, por supuesto.
+Hay un juego al que se juega en las tabernas del paseo marítimo. Me lo encuentro una tarde que he salido a buscar a uno que nos debe un trozo de cadena.
 
-Sus notas de fondo han estado llegando en un regalo desde que ha estado subiendo a la fuente del río para ver a una chica. Hay un tramo subterráneo donde van en pequeñas embarcaciones en un lago en la oscuridad y tienen que seguir haciendo ruido para que los otros barcos sepan dónde están. Él tiene esta historia de dos personas que se han tomado un gran capricho el uno al otro por la fuerza de los ruidos que hacen y han estado dando vueltas en direcciones opuestas en el lago durante los últimos seis años con el fin de tener el placer de acercarse el uno al otro.
+Un hombre se sienta en un taburete alto de cara a los presentes, con las manos en las rodillas. Alguien se pone detrás de él. Pagas por probar a hacérselo hacer y si a los presentes les gusta tu actuación te devuelven el dinero. También hay un premio para el hombre del taburete.
 
-Creo que algo de esto puede ser cierto.
+El que está detrás del taburete acaba de poner las manos a ambos lados de la cabeza del otro cuando me ve. Retira las manos y hay mucho volverse y darse empujones y codazos y entonces, por encima del ruido, alguien grita «Vamos, Daniel. Enséñanos cómo se hace».
 
-Por la noche, el patio del ferrocarril sube y baja de las colinas para ver si puede llevarnos al casco antiguo.
+En el taburete un hombre muy joven al que conozco bastante bien tiene los ojos cerrados y los labios fruncidos para un beso.
 
-El casco antiguo se encuentra justo al otro lado del agua del patio que hemos hecho de la tienda de manzanas. Desde la pérdida de las islas prácticamente la totalidad de Lise vive bajo ella. Esta tarde la gente ha estado saliendo a la pared del mar con lo que sea que puedan encontrar para llevar una luz.
-
-Tenemos amigos allá arriba. Tenemos gente allá arriba que vino con nosotros en los primeros días y volvió por su cuenta y la gente que hemos tenido que llevar de vuelta, a veces con mucha prisa. Tenemos el uso de un conjunto de habitaciones bajo el mercado donde casi siempre hay alguien esperándonos.
-
-No podemos obtener una respuesta de las habitaciones.
-
-Wim ha estado dos veces en el lanzamiento. La segunda vez que sale, lo espero con Fen en la caseta. Se sienta en el suelo entre nosotros, se sujeta a una rodilla cada uno y se queda allí hasta que haya suficiente de él para decirnos lo que ha pasado.
-
-La gente del mercado ha hecho pedazos las habitaciones. Los están volviendo a juntar debajo de las casas.
-
-—¿Para qué diablos?
-
-—Creen que vamos a por ellos.
-
-—Bueno, maldita sea —digo.
-
-Me mira fijamente.
-
-—Sí —dice—. Les dije eso.
+Esa noche me invitan a una copa en cada taberna en la que entro.
 
 * * *
 
-En el momento en que el barco flota podemos llegar a la ciudad a través de la iluminación a lo largo de la pared del mar.
+El que está detrás de mí al piano es Wim, claro.
 
-Solíamos tener la carrera del río desde aquí. Podría haberme sentado en la tienda de manzanas con una mano en el casco antiguo y otra en las colinas y tener mi elección de una docena de maneras de ir de uno a otro. Hemos pasado los últimos dos años persiguiéndolos y cortándolos. La última vez que tuvimos una puerta abierta durante algún tiempo alguien se acercó y tomó una escuela.
+Sus graves han mejorado una barbaridad desde que sube al nacimiento del río a ver a una chica. Hay allá arriba un tramo subterráneo donde van en barquitas por un lago a oscuras y tienen que ir haciendo ruido para que las otras barcas sepan dónde están. Cuenta la historia de dos personas que se han tomado muchísimo cariño solo por los ruidos que hacen y llevan seis años dando vueltas al lago en sentidos opuestos por el placer de acercarse la una a la otra.
 
-Nos hemos perdido uno.
+Creo que algo de esto puede ser verdad.
 
-El hombre que puso las luces tiene un hijo allá arriba. A lo largo de los años se han encontrado con todas las dificultades imaginables en el curso de conseguir el uno del otro y al final han puesto un arreglo privado propio a lo largo de la pared. Va desde la casa del hijo a un lugar cerca del rellano donde hay un antiguo asiento de hierro con una muy buena vista del envío. Los domingos, cuando el anciano no puede superarse, se sientan allí juntos y fuman.
+La noche que arde la playa de vías baja de las colinas a ver si consigue meternos en el casco antiguo.
 
-Puedes llegar al asiento desde el río si puedes llegar lo suficientemente lejos como para ver la parte posterior alrededor del extremo del muelle.
+El casco antiguo está justo al otro lado del agua, frente a los talleres en que hemos convertido el almacén de manzanas. Desde la pérdida de las islas prácticamente toda Lise vive debajo. Esta tarde ha empezado a salir gente al malecón con lo que ha encontrado a mano para llevar una luz.
 
-Estamos bien en el río con el piano y la gente en el techo colgando de una nota larga y alta cuando el niño deja entrar a su padre.
+Tenemos amigos allí arriba. Tenemos gente que cruzó con nosotros en los primeros tiempos y volvió por su cuenta y gente a la que hemos tenido que llevar de vuelta, a veces a toda prisa. Disponemos de una serie de habitaciones debajo del mercado donde casi siempre hay alguien esperándonos.
 
-Recibo un primer vistazo a lo que está sucediendo en la pared.
+No conseguimos que nos contesten desde las habitaciones.
 
-Dios todopoderoso.
+Wim ha cruzado dos veces en la lancha. La segunda vez que sale lo espero con Fen en la timonera. Se sienta en el suelo entre los dos, se agarra a una rodilla de cada uno y se queda ahí hasta que ha vuelto lo suficiente de él para contarnos lo que ha pasado.
 
-Las luces se encienden en el orden en que el agua entra por debajo de las casas. El río rodea la parte trasera de la ciudad a través del antiguo curso de un canal que llenábamos cuando yo era un niño de ciento cuarenta años. Puedo ver la ordenada procesión de cráteres en su lecho, cada vez más grandes a medida que se acercan a la ciudad. Sé quién lo ha hecho.
+Los del mercado han desmontado las habitaciones. Las están volviendo a montar debajo de las casas.
 
-Nos han dicho durante quince días que si la gente río arriba va a nuestro patio de ferrocarril, nos encargaremos de que no puedan tomar otro tren hacia el casco antiguo. El ferrocarril corre a lo largo del lecho del canal.
+—¿Para qué demonios?
 
-En el extremo interior del mercado el agua sube por los puestos y puedo ver el primero de un gran lío de madera y ropa de cama y artículos blancos que vienen alrededor de la curva donde solíamos dejar las bicicletas.
+—Creen que vamos a ir a buscarlos.
 
-En la timonera cojo una mano en el hombro de Wim y entro con él.
+—Pues claro que vamos a ir, coño —digo.
 
-Wim está a lo largo de la pared delante de mí. Puedo sentirlo cada vez más grande a medida que avanza, entrando por calles enteras, entrando por las puertas traseras, subiendo las escaleras y entrando en las casas en el lado alto de la plaza. Por un instante estoy allí con él, mirando hacia atrás a través de la ciudad en el cielo rojo bajo y el resplandor del patio se refleja en cada ventana de arriba. Ahí está la larga sombra negra de nuestro cobertizo que se arrastra por el agua. Puedo oírnos cantar.
+Levanta los ojos hacia mí.
 
-Una gran franja del techo se levanta, se acurruca en el aire y desciende sobre el pozo de agua de nosotros. Cuando el ruido llega a la ciudad, puedo ver el fuego en el patio a través del costado del cobertizo en dos lugares y hay algo terriblemente malo con el sonido de nosotros.
+—Sí —dice—. Eso ya se lo he dicho.
 
-—Danny —dice Lise, muy cerca de mi oído—. Tienes una voz encantadora.
+* * *
 
-Hay una mano en el pecho de mi chaqueta. Fen me da un gran empujón y salgo del asiento y me pongo en el suelo encima de Wim.
+Para cuando el barco queda a flote podemos acceder al casco antiguo por el alumbrado del malecón.
+
+Antes desde aquí teníamos libre acceso a todo el río. Habría podido sentarme en el almacén de manzanas con una mano en el casco antiguo y la otra en las colinas y elegir entre una docena de caminos para ir de una a otra. Hemos pasado los últimos dos años localizándolos y cortándolos. La última vez que tuvimos una puerta abierta un rato largo alguien metió la mano y se llevó una escuela.
+
+Se nos ha escapado uno.
+
+El hombre que instaló las luces tiene un hijo allí arriba. A lo largo de los años han tropezado con todas las dificultades imaginables para ponerse en contacto y al final se han montado una instalación particular a todo lo largo del malecón. Va desde la casa del hijo hasta un sitio cerca del embarcadero donde hay un viejo banco de hierro desde el que se ve estupendamente el tráfico de barcos. Los domingos que el viejo no puede cruzar, se sientan allí juntos a fumar.
+
+Se puede llegar al banco desde el río si consigues alejarte lo bastante de la orilla para verle el respaldo por detrás del extremo del muelle.
+
+Ya estamos bien adentrados en el río con el piano a todo trapo y los de allá arriba en el techo sosteniendo una larga nota aguda cuando el chico deja entrar a su padre.
+
+Veo por primera vez lo que está pasando en el malecón.
+
+Cristo bendito.
+
+Las luces se encienden en el orden en que entra el agua bajo las casas. El río ha rodeado la ciudad por detrás siguiendo el curso antiguo de un canal que rellenamos cuando yo era un chiquillo de ciento cuarenta años. Veo la pulcra sucesión de cráteres en el lecho, cada vez mayores a medida que se acercan a la ciudad. Sé quién lo ha hecho.
+
+Llevan quince días diciéndonos que si los de río arriba atacan nuestra playa de vías nos ocuparemos de que no puedan meter un tren más en el casco antiguo. La vía pasa por el lecho del canal.
+
+En el extremo del mercado que da a tierra adentro el agua cubre los puestos y veo asomar por la esquina donde antes dejábamos las bicicletas las primeras avanzadillas de una gran confusión de maderos, ropa de cama y electrodomésticos.
+
+En la timonera pongo una mano en el hombro de Wim y entro con él.
+
+Wim se me adelanta por el malecón. Lo siento crecer a medida que avanza, abarcar calles enteras, entrar por las puertas traseras y subir las escaleras y meterse en las casas del lado alto de la plaza. Por un instante estoy allí arriba con él, mirando por encima de la ciudad el cielo bajo y rojo y el resplandor de la playa de vías reflejado en cada ventana de los pisos de arriba. Ahí va la larga sombra negra de nuestro cobertizo deslizándose por el agua. Nos oigo cantar.
+
+Se levanta una gran franja del tejado, se enrosca en el aire y cae al agua muy a popa de nosotros. Para cuando llega el estruendo a la ciudad veo el incendio de la playa de vías por dos sitios a través del costado del cobertizo y algo va terriblemente mal en cómo sonamos.
+
+—Ay, Danny —dice Lise muy cerca de mi oído—. Qué voz tan bonita tienes.
+
+Una mano me agarra por la pechera de la chaqueta. Fen tira de mí con todas sus fuerzas y salgo despedido del asiento y caigo al suelo encima de Wim.
 
 —Sal de ahí —dice.
 
-Todavía estoy dentro. Durante unos segundos muy exquisitos puedo sentir, a ambos lados del canal, las primeras vueltas frías del agua que vienen sobre mis dientes delanteros.
+Sigo dentro. Durante unos segundos absolutamente exquisitos siento a todo lo largo de ambas orillas del canal las primeras lengüetadas frescas del agua que entra por encima de mis dientes delanteros.
 
 Entonces Fen me saca.
 
-Estoy en el suelo con la boca llena de sangre y la parte delantera de la cabeza de Wim está abierta al hueso. He estado tratando de entrar en Lise a través del mismo lugar estrecho que la mitad de la población de la ciudad está tratando de salir. En el curso de salir de su camino he mordido un pedazo de él.
+Estoy en el suelo con la boca llena de sangre y Wim tiene la frente abierta hasta el hueso. He estado intentando entrar en Lise por el mismo sitio estrecho por el que intenta salir media ciudad. Al quitarme de en medio le he arrancado un trozo de un mordisco.
 
-—Lo siento, viejo amor.
+—Perdona, cariño.
 
-Él me da un golpe. Me agacho.
+Me lanza un manotazo. Agacho la cabeza.
 
-—¿Te vas a callar esa maldita cosa?
+—¿Quieres hacer que se calle esa puñetera cosa?
 
-Dejo de cantar.
+Hago cesar el canto.
 
 —Ahora —dice—. Escucha.
 
-Desde algún lugar debajo de la cubierta, bien hacia adelante, hay un sonido sordo arrastrando. Puedo sentirlo subir por mis codos. Va a toda la anchura del barco de una manera y viene a mitad de camino y se pega.
+De algún sitio de debajo de la cubierta, muy a proa, viene un ruido sordo de arrastre. Lo siento subir por los codos. Atraviesa el barco de lado a lado en una dirección y a la vuelta se atasca a mitad de camino.
 
 Hemos encallado.
 
 * * *
 
-¿Recuerdas cómo en los días en que teníamos que tomar un automóvil para que alguien lo mirara, podías recorrer toda la ciudad con el hombre sentado a tu lado y nunca conseguir la cosa para hacer el ruido?
+¿Se acuerdan de cuando había que llevar el coche a que le echasen un vistazo y podía uno dar la vuelta entera a la ciudad con el hombre sentado al lado sin conseguir que el trasto hiciera el ruido?
 
-Puedo oír ese ruido cuando quiera.
+Yo puedo tener ese ruido cuando quiera.
 
-Es una puerta en un par de corredores de acero con una rueda en un extremo. A medida que el bote se acerca a su lado, la puerta retrocede, el borde de ataque baja y la esquina inferior corta un largo afeitado brillante de la cubierta.
+Es una puerta que corre sobre dos guías de acero y ha perdido una rueda en un extremo. Al tumbarse el barco de costado la puerta se desliza hacia atrás, el borde que va por delante baja y la esquina de abajo arranca de la cubierta una larga viruta brillante.
 
-Hay una mujer en el lado bajo. Llego allí a tiempo para llevar algo del peso sobre mi hombro. Ha tenido un mal enamoramiento. A través de la brecha desde el otro lado hay una pierna con un pie descalzo tratando de conseguir una compra en la jamba. Le estoy gritando que se quite del camino, tendremos a alguien en un minuto para levantar la maldita cosa, cuando vea lo que queda de la parte superior de la pierna.
+Hay una mujer del lado que queda más bajo. Llego a tiempo de echarme al hombro parte del peso. La ha aplastado malamente. Por la rendija asoma desde el otro lado una pierna con un pie descalzo que busca apoyo en la jamba. Estoy gritándole al hombre que se quite de en medio, que enseguida va a venir alguien a levantar el dichoso trasto, cuando veo lo que queda de la parte de arriba de la pierna.
 
-Conozco el pie. En un momento el dueño de la misma solía jugar un muy buen juego de billar con los pies, mientras que el resto de él estaba ocupado en la sala de máquinas.
+Conozco el pie. Hubo un tiempo en que su dueño jugaba estupendamente al billar con los pies mientras el resto de él estaba ocupado en la sala de máquinas.
 
-Lo tengo fuera de la sala de máquinas ahora, pidiéndome que eche un vistazo y vea si todavía tenemos el asiento.
+Ahora lo tengo desde la sala de máquinas pidiéndome que mire a ver si aún tenemos el banco.
 
-La mujer tiene un dedo dentro del cuello de mi camisa y está tirando.
+La mujer me ha metido un dedo por el cuello de la camisa y tira.
 
-—Que?
+—¿Qué?
 
 —¿Estamos llenos?
 
@@ -755,204 +755,204 @@ La mujer tiene un dedo dentro del cuello de mi camisa y está tirando.
 
 Voy a ver.
 
-Hay espacio para un partido de cricket en la cubierta. En la planta baja, en la habitación donde solíamos darle a Fen su té, no puedo encontrar más que una caja de repuesto. Tenemos gente en el espacio que tuve el uso de mí mismo esta mañana.
+En la cubierta de popa hay sitio para un partido de críquet. Abajo, en la habitación donde antes le dábamos el té a Fen, no encuentro libre ni una caja de botas. Tenemos gente en el espacio del que disponía yo mismo esta mañana.
 
-El agua sale por debajo de las entradas de la tienda de manzanas. El nivel en el río es la mejor parte de seis pies desde que nos alejamos. La mitad del río se está vertiendo en la ciudad y la anciana está en una orilla en el lado equivocado del canal con un gran tramo de arena húmeda entre nosotros y el desembarco.
+El agua ha bajado por debajo de las tomas del almacén de manzanas. El nivel del río ha descendido casi dos metros desde que soltamos amarras. Medio río se vierte en la ciudad y el viejo barco ha quedado en un banco de arena del lado equivocado del canal de navegación con un largo trecho de arena mojada entre nosotros y el embarcadero.
 
-Todavía vienen a bordo.
+Sigue subiendo gente a bordo.
 
-El final del muelle está llegando. Puedo ver las grandes pilas negras inclinándose una tras otra como una fila de dientes malos. Vamos a perder el asiento.
+El extremo del muelle empieza a desprenderse. Veo inclinarse los grandes pilotes negros uno tras otro como una hilera de dientes en mal estado. Vamos a perder el banco.
 
-—¿Puedes llevar el resto de ellos directamente al patio?
+—¿Puedes pasar a los que faltan directamente a los talleres?
 
-Recibo mi propia voz desde el patio a media milla de distancia preguntándome en qué demonios creo que los va a mantener.
+Me llega de los talleres, a ochocientos metros de distancia, mi propia voz preguntándome dónde coño me creo que los va a meter.
 
 —Danny.
 
 Lise, en el otro extremo.
 
-—¿Te gustaría ver cómo lo hago?
+—¿Quieres ver cómo lo hago yo?
 
-Entonces tengo todo el casco antiguo a la vez.
+Entonces tengo de una vez todo el casco antiguo.
 
-Dura aproximadamente el tiempo que le toma a la mujer meter su dedo debajo de mi cuello por segunda vez.
+Dura más o menos lo que tarda la mujer en volver a meterme el dedo por el cuello.
 
-Sé por qué se han llevado las habitaciones a pedazos. Sé dónde se esconde el chico que tiene el asiento. Estoy de rodillas en la suave arena estriada con una pequeña cabeza amarilla en la palma de mi mano. Me gustaría que toda la longitud del Mar del Norte floreciera en primavera. Va a tomar otros ciento veinte años, hay una dificultad con la duración del día en marzo y tengo una idea muy prometedora sobre lo que me gustaría probar en un lugar que conozco en la costa este de Escocia.
+Sé por qué han desmontado las habitaciones. Sé dónde se esconde el chico al que pertenece el banco. Estoy de rodillas en la arena blanda y ondulada con una cabecita amarilla en la palma de la mano. Me gustaría tener en primavera el mar del Norte entero en flor. Harán falta otros ciento veinte años, hay una dificultad con la duración del día en marzo y tengo una idea muy prometedora al respecto que me gustaría probar en un sitio que conozco frente a la costa este de Escocia.
 
-Estoy en la silla con una tabla a través de los brazos y hay un hombre en el cristal detrás de mí que comienza a sonreír.
+Estoy en el sillón con una tabla sobre los brazos y en el espejo hay un hombre detrás de mí que empieza a sonreír.
 
-Alguien ha quitado el peso de la puerta.
+Alguien ha levantado el peso de la puerta.
 
-Sé dónde poner a todos.
+Sé dónde meter a todo el mundo.
 
-Tuvimos que cruzar media calle para dejar que Fen tuviera una melodía en su cabeza. Acabo de tener ambos lados del canal en el mío.
+Para que Fen tuviera una melodía en la cabeza tuvimos que pasar media calle a la otra orilla. Acabo de tener las dos orillas del canal en la mía.
 
-Llevo diez años sacando a la gente el uno del otro. Puedo hacer todo el hermoso trabajo al revés.
+Llevo diez años sacando a la gente de dentro de otra gente. Puedo hacer toda esa preciosa labor al revés.
 
-Empiezo a reír.
+Me echo a reír.
 
-Tengo tiempo para recibir una advertencia hasta la caseta. Fen se despeja del barco.
+Me da tiempo a mandar un aviso a la timonera. Fen consigue salir del barco.
 
-Empiezo con la gente que ya tenemos a bordo. Ahí está el comienzo de una objeción de un tipo por la popa y lo tengo a mitad de camino antes de averiguar lo que es.
+Empiezo por los que ya tenemos a bordo. Un hombre allá a popa empieza a poner una objeción y para cuando averiguo cuál es ya lo tengo medio dentro.
 
-Ha hecho sus propios arreglos. Prefiere arriesgarse en el río.
+Ha hecho sus propios arreglos. Prefiere probar suerte en el río.
 
-Los dejé entrar.
+Los dejo entrar.
 
-Todo el camino.
+Hasta el fondo.
 
 * * *
 
-Por la mañana estoy en el techo del cobertizo, alto y seco en la orilla, con un dolor espantoso justo detrás de mi ojo izquierdo y una muy buena idea de cómo conseguir una bicicleta para ir hacia atrás.
+Por la mañana estoy en el tejado del cobertizo, en seco sobre el banco de arena, con un dolor atroz justo detrás del ojo izquierdo y una idea muy buena de cómo hacer que una bicicleta ande hacia atrás.
 
-Fen ha vuelto a mí. Ella tiene un extremo de una cinta azul y yo tengo el otro. Ella corre un thumbnail abajo. Siento que va todo el camino por mi espalda.
+Fen ha vuelto a salir a buscarme. Tiene un extremo de una cinta azul y yo tengo el otro. Pasa por ella la uña del pulgar. La siento recorrerme toda la espalda.
 
-—Ese eres tú, entonces —dice.
+—Este eres tú, entonces —dice.
 
 —¿A quién más tenemos?
 
-—Todavía estamos averiguando. ¿Te apetece un desayuno?
+—Todavía estamos averiguándolo. ¿Quieres desayunar?
 
 —¿Dónde está Wim?
 
-Ella me mira largamente.
+Me mira largo rato.
 
-—Creo que primero tendrás que desayunar.
+—Creo que vas a tener que desayunar primero.
 
 * * *
 
-El barco todavía está a media milla en el río. Hemos estado en tierra toda la noche un par a la vez, ya que encontrar espacio para nosotros en el patio. El viejo asiento de hierro está en el barro debajo del muelle. Tenemos el último de la ciudad a bordo con unos buenos tres minutos de sobra.
+El barco sigue a ochocientos metros largos de la orilla. Llevamos toda la noche desembarcando en grupos pequeños, a medida que nos encuentran sitio en los talleres. El viejo banco de hierro está hundido en el fango debajo del muelle. Conseguimos embarcar a los últimos de la ciudad con tres buenos minutos de margen.
 
-Hay alguna disputa después sobre cuántas personas hemos tenido a bordo. Lo tengo en la mejor autoridad que durante once minutos más o menos, en las pequeñas horas, hemos tenido la única.
+Después hay cierta discusión sobre cuánta gente hemos tenido a bordo. Me consta de la mejor fuente que durante unos once minutos, de madrugada, hemos tenido a una sola persona.
 
-Yo.
+A mí.
 
-Hay espacio de sobra. Recuerdo haber dado un paseo por ella, encantado con la economía de la cosa. Hemos estado trayendo los mismos recuerdos a través de los mil. Debe haber sido veinte mil de nosotros que podría tomar la longitud de la calle principal y le mostrará dónde conseguir una buena taza de café. Sólo necesitamos una calle.
+Sobra sitio. Recuerdo haberme dado una vuelta por allí, encantado con la economía del asunto. Hemos estado pasando a la otra orilla los mismos recuerdos por millares. Debíamos de ser veinte mil los que podíamos llevarlos a ustedes de punta a punta de la calle mayor y enseñarles dónde tomar una buena taza de café. Solo nos hace falta una calle.
 
-Y, por supuesto, encontramos, a medida que nos conocemos mejor en el camino a casa, que podemos manejar muy bien con un par de ojos para mirarlo.
+Y claro, a medida que vamos conociéndonos mejor camino de casa descubrimos que para verla nos arreglamos perfectamente con un solo par de ojos.
 
-Es una forma muy agradable de viajar.
+Es una manera muy agradable de viajar.
 
-En el patio hay un hombre cuyo trabajo es sacarnos a todos por separado. Ha tenido una mala noche. Durante más de una hora hacia la mañana tiene el uso de toda la longitud de un muelle lleno de gente con la única preocupación de mantener frescos algunos edificios. Él obtiene las viejas salinas drenadas en los estanques de enfriamiento y un buen movimiento de agua a través de los cobertizos largos. Tiene espacio para los doscientos primeros para cuando alguien piense en decirle lo que he hecho.
+En los talleres hay un hombre cuyo trabajo es sacarnos a todos por separado. Ha pasado una mala noche. Durante más de una hora, ya cerca del amanecer, dispone de todo un muelle lleno de gente con la única preocupación de mantener frescos unos cuantos edificios. Consigue vaciar las antiguas salinas en los estanques de refrigeración y que circule bien el agua por los largos cobertizos. Para cuando a alguien se le ocurre decirle lo que he hecho ya tiene sitio para los doscientos primeros.
 
-Tengo una buena mirada a través del resto de mi noche.
+Repaso detenidamente el resto de mi noche.
 
-Ahí estoy, duro en el muelle, una boca llena de sangre de otra persona que viene a casa conmigo con la primera de las noticias desde el barco. Puedo sentir el comienzo de una idea sobre una bicicleta y hay una sensación bastante agradable a lo largo de mis dientes delanteros. Sé para qué estoy. Hay un tiempo muy corto en el que todavía puedo hacer algo al respecto.
+Ahí estoy, en plena faena en el muelle, y con las primeras noticias del barco me llega una bocanada de sangre ajena. Siento el principio de una idea acerca de una bicicleta y un frescor bastante agradable a lo largo de los dientes delanteros. Sé lo que me espera. Me queda poquísimo tiempo en que todavía puedo hacer algo al respecto.
 
-Tengo a Fen para que me ate en el muelle a mí en el barco. Quiere una línea de regreso a alguien por quien pueda dar fe y quiere poder tenerla en sus manos en la oscuridad. Hay longitudes de cinta azul por todo el suelo y ella está trabajando en sus pies de media para sentir que pasan.
+Hago que Fen me ate, a mí en el muelle, a mí en el barco. Quiere tener un hilo que la lleve de vuelta hasta alguien de quien pueda responder y quiere poder echarle mano en la oscuridad. Hay trozos de cinta azul por todo el suelo y está trabajando en medias para sentir cómo pasan.
 
-—Sácame de aquí en último lugar —le digo—. Empezaré con los que conocemos.
+—Sácame el último —le digo—. Voy a empezar por los que conocemos.
 
-Hay mucho de mí ahí dentro. Puedo entrar con una buena idea de a quién estoy buscando, conseguir un asimiento de él en algún lugar y seguirlo todo el camino de vuelta a través de la noche a un momento en que todavía podía recordar lo que era ser él mismo. Hay un momento, si lo haces bien, en el que te quitará el peso. Lo he hecho cientos de veces.
+Hay mucho de mí ahí dentro. Puedo entrar con una buena idea de a quién busco, agarrarlo por algún sitio y seguirle el rastro toda la noche hacia atrás hasta un momento en que aún podía recordar lo que era ser él mismo. Hay un instante, si lo haces bien, en que te quita el peso de encima. Lo he hecho cientos de veces.
 
-Encuentro a Wim en los últimos compases de la pieza que estamos cantando cuando el barco sale del barro. Volví al piano. Sus manos están en la parte superior de cada lado del plato. Él tiene la cabeza baja, se ríe, y él va cada vez más bajo y más bajo y yo estoy allí con él y la base de mi columna vertebral está empezando a hacer cosquillas.
+Encuentro a Wim en los últimos compases de la pieza que cantamos cuando el barco se despega del fango. Estoy de vuelta al piano. Tiene las manos encima, una a cada lado del platillo. Tiene la cabeza gacha, riéndose, y va bajando más y más y más y yo estoy allí abajo con él y empieza a hacerme cosquillas la base de la columna.
 
-Lo agarro allí.
+Ahí lo agarro.
 
-Él me conoce. Está encantado de verme. Tiene mucho que contarme sobre algo que ha estado sucediendo en el mercado de pescado y está bien informado cuando descubre lo que estoy haciendo.
+Me conoce. Se alegra muchísimo de verme. Tiene un montón de cosas que contarme de algo que ha estado pasando en la lonja y ya va bastante adelantado en el relato cuando descubre lo que me traigo entre manos.
 
-—No, Daniel. Déjame aquí.
+—Ay, no, Daniel. Déjame aquí dentro.
 
-—Tendrás que salir por un poco, viejo amor. Necesitamos la habitación.
+—Vas a tener que salir un rato, cariño. Nos hace falta sitio.
 
-—¿Puedes quitarte a Lise de una vez?
+—¿Puedes sacar a Lise de una pieza?
 
-Ya lo he intentado. No tenemos nada lo suficientemente grande en el muelle. Hay toda la longitud de un nuevo edificio subiendo al otro lado de la carretera y para el martes puedo tenerlo listo.
+Ya lo he intentado. No tenemos nada lo bastante grande en el muelle. Al otro lado de la carretera están levantando un edificio nuevo larguísimo y para el martes puedo tenerlo listo.
 
-—Martes —digo—. La pondremos en el camino.
+—El martes —digo—. La alojaremos al otro lado de la carretera.
 
 —¿Podré volver?
 
-—Por supuesto que sí.
+—Claro que sí.
 
-Estoy tan seguro de ello como lo he estado de cualquier cosa en mi vida. Acabo de entrar. Sé cómo hacerlo. Podría volver a poner todo sobre una mesa con una mano en el culo.
+En mi vida he estado más seguro de nada. Acabo de estar ahí dentro. Sé cómo se hace. Podría volver a montarlo todo encima de una mesa con una mano metida en el culo.
 
-Salió.
+Sale.
 
 * * *
 
-En la tercera tarde baja al patio con un buen traje azul y un par de zapatos de un rojo tan oscuro que el único lugar donde puedes obtener el beneficio completo es en el pliegue sobre los dedos de los pies. Se ha cortado el pelo. Le pregunto a dónde va.
+A la tarde del tercer día baja a los talleres con un buen traje azul y unos zapatos de un rojo tan oscuro que solo se aprecia en todo su esplendor en el pliegue que se forma sobre los dedos. Se ha cortado el pelo. Le pregunto adónde va.
 
-—Para ver a Lise.
+—A ver a Lise.
 
-Le digo que ya será uno o dos días.
+Le digo que aún faltan uno o dos días.
 
-Se queda a tomar una taza de té. Ha tenido una oferta de una habitación al otro lado del río y la va a tomar, piensa, si podemos hacer algo con las escaleras. Él está muy agradecido por lo que hicimos la otra noche. Hay una marca en su frente en la forma de mis dos dientes frontales y él me hace un regalo de la parte de él que se metió en mi boca.
+Se queda a tomar una taza de té. Le han ofrecido una habitación al otro lado del río y cree que se la va a quedar si podemos hacer algo con la escalera. Nos agradece mucho lo que hicimos la otra noche. Tiene en la frente una marca con la forma de mis dos paletas y me regala el trozo de él que se me metió en la boca.
 
-Está en una caja de cerillas, en algodón.
+Está en una caja de cerillas, sobre algodón.
 
-Vuelve a bajar el sábado.
+El sábado vuelve a bajar.
 
-Tenemos a todo el mundo afuera que sabemos cómo buscar. Hay personas que han bajado del barco sin tener más idea de quiénes son que la que tendrías del contenido de una casa que habías pasado a toda velocidad en un tren en la oscuridad. Estamos teniendo cierto éxito con los olores. Uno de los hermanos miércoles tiene la estufa en el cobertizo y toda la longitud del muelle huele a grosellas calientes.
+Hemos sacado a todos los que sabemos buscar. Hay gente que ha bajado del barco con tan poca idea de quién es como la que tendrían ustedes de lo que hay dentro de una casa junto a la que hubieran pasado a toda velocidad en tren en plena noche. Con los olores estamos teniendo cierto éxito. Uno de los hermanos de los miércoles ha encendido el horno en el cobertizo y todo el muelle huele a pasas calientes.
 
-Wim viene a buscarme en la habitación debajo de la cubierta de proa.
+Wim viene a buscarme a la habitación de debajo de la cubierta de proa.
 
-Se sienta junto al puerto abierto. Estoy trabajando para recuperar un poco más de la ciudad para una mujer que ha pasado mucho tiempo en la casa de la esquina. Ella tiene una vista de la cabeza de la calle con un reloj en un soporte que sobresale sobre el pavimento y me puede decir la hora, el clima y lo que viene por la calle en cualquiera de veinte mil tardes. Le gustaría darse la vuelta.
+Se sienta junto al ojo de buey abierto. Estoy intentando recuperar un poco más de ciudad para una mujer que ha pasado mucho tiempo en la casa de la esquina. Tiene una vista del principio de la calle con un reloj en un soporte que sobresale por encima de la acera y puede decirme la hora, el tiempo que hace y lo que viene calle arriba en cualquiera de veinte mil tardes. Le gustaría darse la vuelta.
 
-—¿Qué hay de Lise? —dice.
+—¿Y Lise? —dice.
 
-—Danos una mano, ¿quieres?
+—Échame una mano, ¿quieres?
 
-Se pone a mi lado.
+Se agacha a mi lado.
 
 Es Wim quien descubre lo que hemos hecho.
 
-Puede hacer que la mujer se dé la vuelta. Él puede hacerlo con bastante facilidad. Él llega a la parte posterior de ella mientras ella está de pie en la ventana, pone sus manos en sus caderas y la gira para ver el interior de una habitación muy querida.
+Puede hacer que la mujer se dé la vuelta. Puede hacerlo con toda facilidad. Se pone detrás de ella en la ventana, le pone las manos en las caderas y le da la vuelta para que vea el interior de una habitación muy querida.
 
-Tengo esa habitación. Es donde he estado encendiendo las luces en las ventanas de las casas en el otro lado del canal.
+Yo tengo esa habitación. Es donde he estado consiguiendo que se enciendan las luces en las ventanas de las casas de la otra orilla del canal.
 
-Él también. Es el interior de la habitación en la que lleva a su chica a la cama la primera noche que baja de las colinas para verlo.
+Él también. Es el interior de la habitación donde se acuesta con su chica la primera noche que ella baja de las colinas a verlo.
 
 Miramos bien la cama.
 
-Es el de la casa de Jo en el dique. Ahí está la marca de mi talón en la cabecera donde traté de patear para salir de ella la noche que volaron la compuerta.
+Es la de la casa de Jo en el dique. Ahí está la marca de mi talón en el cabecero, donde intenté abrirme paso a patadas por encima de él la noche que volaron la esclusa.
 
-—Prueba la casa del otro lado de la calle —digo.
+—Prueba en la casa de enfrente —digo.
 
-En el momento en que hemos pasado por una docena de casas podemos encontrar nuestro camino alrededor de la habitación en la oscuridad.
+Para cuando llevamos recorridas una docena de casas sabemos movernos por la habitación a oscuras.
 
-Hemos ahorrado mucho espacio.
+Hemos ahorrado muchísimo espacio.
 
 —¿Dónde la pusiste? —me pregunta.
 
-Sé exactamente dónde la puse. Voy directo allí.
+Sé exactamente dónde la puse. Voy derecho allí.
 
-Pasamos toda la noche por la ciudad buscando a alguien que recuerde haber sido Lise cuando ninguno de los dos estábamos allí.
+Pasamos la noche entera recorriendo la ciudad en busca de alguien que recuerde haber sido Lise cuando ninguno de los dos estaba allí.
 
 * * *
 
-Reunimos a alguien.
+Conseguimos recomponer a alguien.
 
-Estamos en todo durante el invierno y hasta bien entrado el año siguiente. Quedan doscientos nueve de nosotros que pueden recordar ser ella. Algunos llegan muy lejos. Uno ha estado en la Luna durante la mayor parte del siglo y ha mantenido cada cosa bendita que ella le ha enviado.
+Trabajamos en ello todo el invierno y hasta bien entrado el año siguiente. Quedamos doscientos nueve que recordamos haber sido ella. Algunos vienen de muy lejos. Uno lleva casi todo el siglo en la Luna y ha guardado hasta la última cosa que ella le ha mandado en su vida.
 
-En May, una mujer sube de la habitación debajo de la cubierta de proa, mira de arriba abajo del río y me pregunta qué hemos hecho sobre la duración del día en marzo.
+En mayo una mujer sube de la habitación de debajo de la cubierta de proa, mira río arriba y río abajo y me pregunta qué hemos hecho con lo de la duración del día en marzo.
 
-Puse mis brazos alrededor de ella. No puedo evitarlo. Tengo una boca llena de pelo.
+La abrazo. No puedo evitarlo. Se me llena la boca de pelo.
 
-Pasa dos días recorriendo el patio, renovando conocidos, a menudo varias veces con la misma persona. Al tercer día la llevo a ver a Wim.
+Pasa dos días yendo de aquí para allá por los talleres, reanudando viejas amistades, a menudo varias veces con la misma persona. Al tercer día la llevo a ver a Wim.
 
-Ha salido y ha comprado una tercera taza y platillo. Él tiene muchos problemas para abrir la puerta cuando llegamos allí y cuando estoy adentro veo que ha tenido una alfombra abajo y la siesta sube una media pulgada por encima de la parte inferior de la puerta.
+Ha salido a comprar una tercera taza con su platillo. Le cuesta muchísimo abrir la puerta cuando llegamos y una vez dentro veo que ha puesto una alfombra y que el pelo de la alfombra sobresale un centímetro largo por encima del borde inferior de la puerta.
 
-Los tres tenemos té.
+Tomamos el té los tres.
 
-Al final, la mujer me pregunta muy cortésmente si los dejaré solos un rato. Salgo a echar un vistazo a las escaleras. Hemos hecho un buen trabajo con ellos.
+Al terminar, la mujer me pregunta con mucha cortesía si tendría la bondad de dejarlos un rato a solas. Salgo a echarle un vistazo a la escalera. Esa nos ha quedado bastante bien.
 
-En su camino hacia abajo se detiene a mi lado por un momento.
+Al bajar se para un momento a mi lado.
 
 —Quiere que entres —dice.
 
-Luego baja por las escaleras.
+Luego sigue escaleras abajo.
 
-Wim está sentado junto a la ventana con la taza en ambas manos.
+Wim está sentado junto a la ventana con la taza entre las dos manos.
 
 —¿Dónde está Lise? —dice.
 
-Me deja espacio en el asiento, un pequeño movimiento lateral de la parte inferior que sé tan bien que he subido para llenar el espacio antes de que él llegue allí.
+Me hace sitio en el asiento con un pequeño movimiento del trasero hacia un lado que conozco tan bien que ya me he corrido a ocupar el hueco antes de que él acabe de hacérmelo.
 
-—Está muerta, Wim.
+—Ha muerto, Wim.
 
 —Sí —dice.
 
-Puedo escuchar a la mujer al pie de las escaleras llamando a alguien para que venga y le eche una mano.
+Oigo a la mujer al pie de la escalera llamando a gritos a alguien de arriba para que baje a echarle una mano.
 
 —¿Dónde está Lise? —dice.

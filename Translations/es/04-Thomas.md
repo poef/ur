@@ -13,11 +13,11 @@ Teníamos un arreglo bastante bueno. Quien llegaba primero al periódico elegía
 
 Estaba permitido, si a uno le hacía mucha falta una letra, apuntar a lápiz, muy flojito, la respuesta a una de las definiciones del otro. Se consideraba de pésimo gusto poner nada que hubiera habido que consultar.
 
-Una mañana de primavera estoy sentado al sol, a la mesita de la puerta de la cocina, y tengo siete casillas en las que, si me permiten escribirlo sin la primera e, me cabe justo un elefante.
+Una mañana de primavera estoy sentado al sol, a la mesita de la puerta de la cocina, y tengo nueve casillas en las que, si me dejan escribirlo con ph, me cabe justo un elefante.
 
 —Anda —dice Anna—. A ver si alguien protesta.
 
-Pongo la ele.
+Pongo la pe y la hache.
 
 Desayunamos la mar de a gusto. Tiene una queja del hombre que hace el crucigrama de los jueves y por una vez me inclino a darle la razón.
 
