@@ -1,11 +1,11 @@
-"""Make a standalone Dutch prose copy through Rechters for editorial review."""
+"""Make a standalone Dutch prose copy through Ur for editorial review."""
 from html import escape
 from pathlib import Path
 from subprocess import check_output
 
 here = Path(__file__).resolve().parent
 nl = here / "nl"
-order = "01 02 03 03a 06 04 08 07 03b 09 10 11 12".split()
+order = "01 02 03 03a 06 04 08 07 03b 09 10 11 12 13".split()
 numerals = iter("I II III IV V VI".split())
 
 
@@ -45,7 +45,7 @@ font = "\n".join(line.rstrip() for line in font.splitlines())
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Ur · Nederlandse werkversie tot en met Rechters</title>
+<title>Ur · Nederlandse werkversie tot en met Ur</title>
 <style>
 {font}
 :root {{color-scheme:light dark; background:#fbf8f3; color:#272019; --ink:#784129}}
@@ -70,7 +70,7 @@ hr::after {{content:"*  *  *"; white-space:pre}}
 @media print {{body {{font-size:12pt;padding:0}} .back {{display:none}}}}
 </style>
 <header><h1>Ur</h1>Auke, Morgen en Kit<br>
-<small>Nederlandse werkversie · Genesis tot en met Rechters</small></header>
+<small>Nederlandse werkversie · Genesis tot en met Ur</small></header>
 <nav id="inhoud" aria-label="Inhoud"><ol>{''.join(nav)}</ol></nav>
 <main>{''.join(sections)}</main>
 </html>

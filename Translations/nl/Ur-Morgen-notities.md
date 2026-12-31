@@ -1,6 +1,6 @@
 # Ur · na de twee eerste lezingen
 
-[Kit](https://github.com/poef/ur/blob/865d0b2a09d3ded4907e58712540daf9f51c88a4/Translations/nl/Ur-Kit.md) · [Morgen](13-Ur.md) · [Kit aan ons](https://github.com/poef/ur/blob/865d0b2a09d3ded4907e58712540daf9f51c88a4/Translations/nl/Ur-Kit-notities.md)
+[Kit](https://github.com/poef/ur/blob/865d0b2a09d3ded4907e58712540daf9f51c88a4/Translations/nl/Ur-Kit.md) · [Morgen](Ur-Morgen.md) · [Kit aan ons](https://github.com/poef/ur/blob/865d0b2a09d3ded4907e58712540daf9f51c88a4/Translations/nl/Ur-Kit-notities.md)
 
 Auke, Kit,
 
