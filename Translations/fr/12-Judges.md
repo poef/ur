@@ -6,7 +6,7 @@ Il va falloir que je revienne un peu en arrière.
 
 * * *
 
-Le lundi, j’ai mis presque jusqu’à l’heure du déjeuner à me débarrasser de Thomas.
+Le lundi, il m’a fallu presque toute la matinée pour me débarrasser de Thomas.
 
 Nous avions continué à monter au soleil, très contents l’un de l’autre, en discutant de ce que j’allais faire de mon indépendance. J’allais me laisser pousser la moustache. Il en avait porté une quelque temps et quand je l’ai vue je suis monté à quatre pattes sur le talus en riant et il a fallu qu’on m’aide à redescendre.
 
