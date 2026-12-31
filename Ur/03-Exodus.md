@@ -72,7 +72,7 @@ The air smelt of hot pine needles. There was a soft patch in the wood under my b
 
 I went back for the shoes.
 
-A considerable distance down the hill a man in a white shirt was trying to get something out of a tree with a long stick. I recognised Thomas by the way he moved aside to let it fall and then had to move a good deal farther.
+Well down the hill a man in a white shirt was trying to get something out of a tree with a long stick. I recognised Thomas by the way he moved aside to let it fall and then had to move a good deal farther.
 
 I’d had some sleep. I knew what I’d been doing at the clinic and I had a fairly good idea of what had happened to me since. I had signed a form giving the people who were paying for the research permission to keep the results of my examination indefinitely. I remembered thinking, as I worked out how much they were paying me an hour, that I’d be very happy to come in again.
 
@@ -250,7 +250,7 @@ She gave him a kiss on the side of his head. I got some of the benefit of it on 
 
 “Daniel.”
 
-“Hullo, Daniel. If you could stop at the bend I’d be very grateful. That’s as far as I got last time.”
+“Daniel, wait for me at the bend. That’s as far as I got last time.”
 
 “What happens at the bend?”
 
@@ -314,7 +314,7 @@ Ruth was coming up out of the water on all fours, quite out of breath.
 
 “Yes. Did you see?”
 
-“I think so. I’ve been trying to get the little bugger to do that for a fortnight.”
+“I saw him open his mouth. Two weeks I’ve been falling over for him.”
 
 She sat down beside us. Ben reached across and took a handful of her lower lip.
 
@@ -338,7 +338,7 @@ I found the laugh for her. There was a surprising amount of other stuff attached
 
 “Could you do with a bit of wet trouser?”
 
-“I’ll have whatever’s going,” she said.
+“Yes, all of it. I want to hear him start,” she said.
 
 She gave Ben a finger to hang on to and held out her other hand to me.
 

@@ -82,7 +82,7 @@ She let me have a look.
 
 A long way round the world from where we were, in the dark, the birds were coming in to roost. I had the last few feet of the journey down through the reeds, the stalk bending under me, the brief, violent quarrel with the bird below and then the delicious business of getting the feathers up over my ears. In the east the sun was coming through the thin red lids of a great many closed eyes. Somewhere it was snowing into the sea. I had snow on the warm wet inside of my mouth.
 
-I’d have liked a little more of the snow. I went looking for it and in the course of doing so made a discovery which considerably altered my prospects for the evening.
+I’d have liked a little more of the snow. I went looking for it and made a discovery which considerably altered my prospects for the evening.
 
 “Rosa.”
 

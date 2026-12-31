@@ -660,7 +660,7 @@ We were alone on the sofa. Thomas had borrowed the eyes and gone off along the b
 
 “Have you found any?”
 
-“Oh, yes. Heaps. I should think I’m about as brave as the next man.”
+“Yes. In the aggregate I come out quite well.”
 
 He offered me one of a number of very small, very sour apples he’d got in the drawer.
 
@@ -676,7 +676,7 @@ He bit down cautiously on the apple.
 
 “Couldn’t tell him?”
 
-“No. I had a good half hour in which to do it, too. We’d got there early.”
+“No. We were half an hour early. I’ve timed the words since.”
 
 “What happened to the boy?”
 
@@ -686,7 +686,7 @@ I took an apple.
 
 “Did you ever tell him?”
 
-“Oh, yes. I told him the very next day. I was interested to find out what had happened to me in the night.”
+“Next morning, without the least difficulty. Now what happened to me in the night?”
 
 Something came down out of the dark and landed with a small dry tick on the open drawer. Anton put the wet end of a finger to it.
 

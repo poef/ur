@@ -24,11 +24,11 @@ I gave her what I had of myself since I’d got on the bus. It included an excel
 
 “Will that do?”
 
-“Yes, that’s lovely. Now if you wouldn’t mind going outside and doing it again.”
+“Yes. Outside now, please. I want the underside of that step.”
 
 She took me right round to the back and got me to bend down.
 
-“Oh, he has done them,” she said. “I’m sorry. You were saying?”
+“He’s done them! Both of them!” she said. “Now what was it you wanted?”
 
 She’d been waiting three weeks for her husband to get a couple of lights in under the step. She’d got off into the lake in August.
 
@@ -38,11 +38,11 @@ She got me somebody else to do the job. A young man with a very high opinion of 
 
 “Look,” I said in the end, “if you’ll tell me how much of this I actually have to listen to I’ll sit here and listen to it. Otherwise I’d quite like to be getting on.”
 
-“Oh, you needn’t have any of it.”
+“None of it. I’m telling you about the hospital on my own time.”
 
 “Well, will you do it, please?”
 
-“I have done.”
+“You’re separate.”
 
 “When?”
 
@@ -50,7 +50,7 @@ She got me somebody else to do the job. A young man with a very high opinion of 
 
 “Just like that?”
 
-“Well, if you’d asked to be him we’d have been here till the middle of next week.”
+“You asked to be yourself. It’s the applications to be somebody else that take time.”
 
 I’d been sitting on a folding seat just inside the door with one foot up on the wheel arch. I got up and went down the steps into the road. Thomas was over at the drinking trough on the other side, scooping the water up to his mouth in the palm of his hand. He’d got his feet well apart to keep the water off his boots.
 
@@ -68,7 +68,7 @@ I was still on the bottom step working that one out when he said, very gently, �
 
 “And me?”
 
-“Oh, you could go.”
+“You were free to go.”
 
 I got down off the bus and went over to have a drink.
 
@@ -480,7 +480,7 @@ She got the fly out for me. It had got itself into a terrible state up at the kn
 
 “No.”
 
-“Neither do I. We only started keeping decent records of what we’d got and where it all came from about eight thousand years ago. I’ve had a boy upstairs four mornings a week since last winter trying to establish which bit of London you meant by the East End. I could have taken him to the very spot and it wouldn’t have been the least use to him. He wanted somebody who’d lived there to tell him where it stopped.”
+“Neither do I. Our records go back eight thousand years. Before that, ask me anything you like and I’ll invent it for you. Now listen. Since last winter, four mornings a week, I have a boy upstairs with your London spread out on the floor. I put my finger on the East End for him. He takes my finger and puts it back in my lap. He wants a man who lived there to tell him where it stops.”
 
 “I could tell him that.”
 
@@ -488,11 +488,11 @@ She got the fly out for me. It had got itself into a terrible state up at the kn
 
 She got the last of the beef off the iron with her knife.
 
-“Have you ever had the chance to get in at the beginning of something you knew was going to be absolutely splendid, in a line of work you were getting a bit tired of?”
+“Tell me, Daniel. Have you ever been sick of the very smell of your trade in the morning and had somebody walk in with a job you’d pay him to let you do?”
 
 I had.
 
-“Did you get in?”
+“Did you get the work?”
 
 “Yes.”
 
@@ -616,6 +616,28 @@ It was a most unpleasant thing to see.
 
 “To know why you were laughing.”
 
+“Suppose I’d woken up in the night and wanted to be on my own?”
+
+“You’d have sent us away.”
+
+She smiled.
+
+“My father came home in the middle of the night. There were nine of us to sit with him and he sent us all away before we’d got the chairs in. My sister was so angry. She’d come all the way down from the lakes for her turn.”
+
+“And if I’d never said anything?”
+
+“I’d have had to go home in September.”
+
+I was relieved to hear it.
+
+“My sister was coming then.”
+
+I had a look at the little bed inside the book.
+
+“Bianca, how the hell was I to send you away? I didn’t know you were there.”
+
+“I know.”
+
 I took the thing off her again. I wanted to see where he’d been.
 
 There was the passage, the bright open end with the long curve of the stair going up into it, a few small leaves blown in off the tree. There I sat with an expression of the most intense private enjoyment on my face. I’d been under the impression I’d got the house to myself.
@@ -688,7 +710,7 @@ In the end I kept the lot.
 
 “Would he?”
 
-“Oh, he was sweetness itself about that. He showed me how. He had me have a go at it. I could have had you out of there and over here before he could have got across the room to you.”
+“He taught me how. He made me practise. From here to that door, Daniel. In the time it took him to walk that far I could have had you safe in this chair.”
 
 She reached out and gave the arm of my chair a little pat.
 

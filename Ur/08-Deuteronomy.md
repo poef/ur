@@ -134,7 +134,7 @@ I’m afraid I told her it was a cricket field. I’d had a lot of practice late
 
 “Lovely. You go down that end.”
 
-She showed me the limits of my beat. I had the river behind me and a strip of ground about as wide as the front of a house to look after. To my left there was a steep fall in the ground and I could see the heads and shoulders of several people considerably farther down the hill. Up to my right, against the sun, a woman in a big straw hat was undoing the fastenings down the front of her dress.
+She showed me the limits of my beat. I had the river behind me and a strip of ground about as wide as the front of a house to look after. To my left there was a steep fall in the ground and I could see the heads and shoulders of several people well below me. Up to my right, against the sun, a woman in a big straw hat was undoing the fastenings down the front of her dress.
 
 “Am I going to get wet?”
 
@@ -386,7 +386,7 @@ I went back to see how they’d got the pair of them away and there, running alo
 
 “Does she do the whole bloody lot?”
 
-“She’s having a go at it,” Nell said. “She’s got till the water goes down.”
+“She says she will,” Nell said. “I say the water goes down first.”
 
 It was a street game. There were three points for getting a ball clean past us, one if we caught it off the bounce and a very substantial penalty for sending anything through the white rectangle at the end of the street that we couldn’t reasonably be expected to catch. They’d had a piano once in the Rhône valley. The argument about that had gone on for the better part of two thousand years.
 
@@ -406,7 +406,7 @@ The people up here had been playing the people in the market for the best part o
 
 They kept a slice through the water at every high tide to settle bets on how near they’d got. I’d gone up the steps into the first. The people with the flags marked the old corners of the market. Nell could now give me the length of the diagonal to within a couple of inches. She’d been hoping to have the measurements in time to build a copy up here for the return match.
 
-“Four gave up after the second go,” Nell said. “He’d been standing on a chimney. They lit the fire.”
+“We lost Four on the second throw,” Nell said. “See the chimney smoking? That was his post.”
 
 “Couldn’t you have lowered the thing for them?” I asked.
 
@@ -420,7 +420,7 @@ The ball had gone up a good deal farther than I’d have given him credit for.
 
 “Whose idea was the boat?”
 
-“My mother’s. She’s got a list of things she wants seen to before she’ll come over here. That was one.”
+“My mother’s. Every time I ask her to come over she counts off on her fingers what she still has to do there. We’re down to one finger.”
 
 “Getting the ball through?”
 

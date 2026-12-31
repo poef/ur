@@ -64,7 +64,7 @@ I moved my head from side to side. Then I went to the other end of the window an
 
 Whatever it was, it was a very long way up.
 
-I was trying to work out how far apart the bright points would have to be if the thing were in orbit when a considerable length of the lake rose in the air.
+I was trying to work out how far apart the bright points would have to be if the thing were in orbit when a long strip of the lake rose in the air.
 
 It rolled slowly over, showing a pale, faintly ribbed underside, and sank. The water closed along the length of it like a zip. A moment later the surface broke in a hundred places as little silver fish came tumbling out into the air ahead of it.
 

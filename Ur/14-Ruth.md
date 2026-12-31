@@ -632,7 +632,7 @@ There was a notice on the front of the house. I had to hang on to the sill with 
 
 *There is a Thomas living here.*
 
-Under that, in an assortment of hands, a list of the occasions on which he’d be available to people wishing to see him. He was prepared to give considerable time to it. On two days of the week he was practically anybody’s from six in the morning till well after dark.
+Under that, in an assortment of hands, a list of the occasions on which he’d be available to people wishing to see him. On two days of the week he was practically anybody’s from six in the morning till well after dark.
 
 Quite a few of the names I’d had off the view from the stairs were down there already. There was room for a good many more.
 
@@ -1418,7 +1418,7 @@ We lay in the boat for a time, hanging on the current.
 
 “I’ve been having a little difficulty with the stairs.”
 
-I was able to show him most of what I’d got done in the mornings while he was asleep. It was well up off the path, a good deal farther in among the trees than we’d originally intended, with the kitchen still out over the edge and the table considerably shortened at one end to let the door go past it. May had found me a very good bed and had a man up from the river to see what he could do about the gap in the rock where I wanted to put the stairs.
+I was able to show him most of what I’d got done in the mornings while he was asleep. It was well up off the path, a good deal farther in among the trees than we’d originally intended, with the kitchen still out over the edge and a good bit sawn off one end of the table to let the door go past it. May had found me a very good bed and had a man up from the river to see what he could do about the gap in the rock where I wanted to put the stairs.
 
 “Have you been building that house?”
 

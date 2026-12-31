@@ -176,7 +176,7 @@ And one afternoon, in a place where I’ve been expecting something of the kind 
 
 I’m in it.
 
-All the way round the dark, in a great succession of long, curling petals, I can see down into the weather of a star. There’s a disturbance coming up from some considerable depth. I watch the surface swell and go pale. Great ropes of luminous material come loose from one another, tighten, slip, and a whole hillside of the stuff goes over sideways with a leisurely magnificence that makes me want to laugh.
+All the way round the dark, in a great succession of long, curling petals, I can see down into the weather of a star. Something’s coming up from deep down in it. I watch the surface swell and go pale. Great ropes of luminous material come loose from one another, tighten, slip, and a whole hillside of the stuff goes over sideways with a leisurely magnificence that makes me want to laugh.
 
 I turn to see how far it’s got on the other side.
 

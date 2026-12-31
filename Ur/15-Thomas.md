@@ -146,7 +146,7 @@ I go to let her go.
 
 * * *
 
-For a considerable part of my life I made a very good living out of the difficulty of getting two things apart after you’ve had them together for a little while under a load.
+I used to make a very good living out of the difficulty of getting two things apart after you’ve had them together for a little while under a load.
 
 There’s a man on the other side of the river from here who has a piece of work of mine in daily use. He’s had the handle lengthened to get it past his belly. I can get my hand up under the bench and put a thumb on the end of a little hardened pin and feel the two faces come away clean as a whistle, every time.
 
@@ -320,7 +320,7 @@ I’ve been a very long time without news of my feet.
 
 There’s a little of the walk through the pines at the bottom of the last sheet, the feel of the stuff going in over the tops of the boots. I go down the hill twice before I turn back to the beginning to find out who the other man is.
 
-I have the letter by way of a great bank of little cold eyes I had the use of once to look for a particular shade of blue in the light of a star. They’ve had to get the middle of me warm again to read it. I’ve a beautiful view from here of the first of the light coming round the great dark thing between us and the star. By the long way round I’ll get the same performance all over again, rather later.
+I have the letter by way of a great bank of little cold eyes I once used to look for a particular shade of blue in the light of a star. They’ve had to get the middle of me warm again to read it. I’ve a beautiful view from here of the first of the light coming round the great dark thing between us and the star. By the long way round I’ll get the same performance all over again, rather later.
 
 There’s somebody between me and the star.
 
@@ -356,7 +356,7 @@ It takes the first of them nine years to get back into a position to see whether
 
 I’ve had time to think.
 
-I know what they’ll find if they get up as far as the first of the old places. There’s the news of my death going on ahead of me. There’s a very considerable stretch of the journey I made with the river laid up under the floor. I know where they’ll go next. I’ve been there.
+I know what they’ll find if they get up as far as the first of the old places. There’s the news of my death going on ahead of me. A long stretch of the journey I made with the river is laid up under the floor. I know where they’ll go next. I’ve been there.
 
 And here’s somebody obligingly turning the thing over for them.
 

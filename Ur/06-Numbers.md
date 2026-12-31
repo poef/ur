@@ -478,7 +478,7 @@ I got the map.
 
 When they came back I got the map out again.
 
-“We saw one,” said the man who’d had his finger on the cross. “Would your friend mind very much if I got my father down here for a minute?”
+“We saw one,” said the man who’d had his finger on the cross. “My father would give an eye to see your friend. Can I bring him down?”
 
 I leant out over the parapet. I could see a good deal of the seat of Thomas’s trousers and one of May’s feet.
 
@@ -488,11 +488,11 @@ I leant out over the parapet. I could see a good deal of the seat of Thomas’s 
 
 “What did he teach him?”
 
-“Oh, he was the subject. I had the business with the two stars off my father when I was a little boy.”
+“Your friend was the subject. In our house, the first night you’re allowed to stay up till morning, my father gives you the two stars.”
 
 “Three,” said a man well back in the party.
 
-“Oh, you bloody fool,” said the first one. “I’ve got my daughter listening.”
+“Shut up,” said the first one. “My daughter’s listening.”
 
 By six we’d had two women on a single tall wheel and a load of hay. I heard the hay coming a good way off. There was a deep double thump as the front wheels went over the joint and then a much louder one which brought a little shower of dust down into the butter.
 

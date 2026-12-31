@@ -70,7 +70,7 @@ He let me have a look at the current going through the windings. There was a sin
 
 I let him give me about six inches of it in the palm of my hand.
 
-I’ve had the use of a great many electric motors. It was the first time I’d had one unrolled for me. I had my hand flat on the bench, so to speak, with the whole of the pull travelling along it from the heel out to the ends of the fingers.
+I’ve worked with a great many electric motors. It was the first time I’d had one unrolled for me. I had my hand flat on the bench, so to speak, with the whole of the pull travelling along it from the heel out to the ends of the fingers.
 
 I curled the fingers up.
 
@@ -114,7 +114,7 @@ She had a look round the door at me.
 
 “Oh, love. Haven’t you been in the back?”
 
-There was a passage down the side of the house with a little brass handrail on it. I’d got my hand on the rail when I heard somebody say very clearly, a little above my head, “If that’s the man with the steps I’m quite happy to have him in here.”
+There was a passage down the side of the house with a little brass handrail on it. I’d got my hand on the rail when I heard somebody say very clearly, a little above my head, “That’s the man with the steps. I know that walk. Send him in.”
 
 I knew the voice. She’d been next to me in the lorry. She’d had quite a bit to say on the subject of the carving.
 
@@ -124,13 +124,13 @@ I got down on the floor.
 
 “Hullo,” I said.
 
-“Oh, it’s you. Would you do me the most enormous kindness and get that bloody thing off the clapper?”
+“Say that again with your ear against the rim. Then take that thing off the clapper and say it once more.”
 
-On Thursday I’d tied it up with my own scarf.
+On Thursday I’d tied it up with my own scarf. I said hullo twice more, once with the scarf on and once with it off. She made me do the second one again.
 
 * * *
 
-I had a very good account from her of the journey up. There’d been a little difficulty about the weight at the far end of the lake. They’d had to wait for the downward journey of a considerable quantity of rather wet earth. For a time on the way past the ring below us she’d had the use of a pair of eyes on the outside of the next load and a lovely view of the two great ends of the line coming together.
+I had a very good account from her of the journey up. There’d been a little difficulty about the weight at the far end of the lake. They’d had to wait for a load of wet earth to go down. Going past the ring below us she’d borrowed a pair of eyes on the outside of the next load. From there she could see the two great ends of the line coming together.
 
 “Do you have to go with it?” I asked.
 
@@ -142,13 +142,13 @@ She gave me the place. It was the little hole in the back of the carving. I’d 
 
 “I’m terribly sorry,” I said. “Did you feel that?”
 
-“Yes. I was delighted. I’ve been trying to get somebody to have a look on the other side of that bit of iron for years.”
+“Oh, the thumb! I’ve waited years for somebody to feel round the back of that iron. You went right to it.”
 
 I sat down with my back against the cradle. The scarf was much improved by the journey. There was a beautiful band of very fine green running right across the middle of it.
 
 “How long have you been in the bell?”
 
-“Oh, just coming up. I’ve got a carriage of my own. Give us the end of that, will you?”
+“Only for the journey up. I have a carriage of my own. Let me feel the end of that.”
 
 I put the end of the scarf up under the lip.
 
@@ -266,7 +266,7 @@ For a long time he went on cutting little bites off his half and eating them off
 
 “He knows,” he said in the end. “I’ll tell him myself.”
 
-I’d had quite a bit of that sort of thing. I’d also had a little girl up on the wall with a book open at a page where a man whose nose I knew very well was being handed the freedom of a town by a considerable party of women in the most magnificent hats. She was on her way downstairs again before I found out she wanted me to put my name under it.
+I’d had quite a bit of that sort of thing. I’d also had a little girl up on the wall with a book open at a page where a man whose nose I knew very well was being handed the freedom of a town by a party of women in the most magnificent hats. She was on her way downstairs again before I found out she wanted me to put my name under it.
 
 I’d got a very good excuse for leaving the whole business to the spring. There was the church to see to.
 
@@ -302,7 +302,7 @@ We sat there listening to the lid of the pot.
 
 I’d had all the winter to get a piece ready for the people who’d asked me what I made of him. It opened with the words *By now you’ll have heard from my friend how the two of us met.*
 
-I’d been on particularly good terms with him on the strength of the very considerable courage it must have taken him to do it.
+I’d been on particularly good terms with him on the strength of the courage it must have taken him to do it.
 
 “I can tell them,” I said.
 
@@ -500,7 +500,7 @@ I stopped.
 
 * * *
 
-We went down to the valley in the back of the empty lorry with the stove out and a great draught coming up the legs of my trousers. We’d had the use of a sack apiece. At every corner he came sliding down the length of the bench and I had to put a foot out to stop him.
+We went down to the valley in the back of the empty lorry with the stove out and a great draught coming up the legs of my trousers. We’d a sack apiece. At every corner he came sliding down the length of the bench and I had to put a foot out to stop him.
 
 “Will you do something for me?” I asked.
 
@@ -602,7 +602,7 @@ She took my knife out of my hand and did something to the end of one of the hot 
 
 She put a dish down in the middle of the table.
 
-“He showed me what you’d been used to. I’d got something very like it, only the door was in the wrong wall. We had the greatest fun doing the place up for you. Then when we’d finished I came out of the cupboard in the middle of the night and went straight into the lake.”
+“He showed me yours. I had one almost right. You should have seen us trying to decide which wall to put the door in. And the first night after we’d finished I came out of the cupboard half asleep and walked straight into the lake.”
 
 I looked up at the long window.
 
@@ -618,7 +618,7 @@ I got the table back. I’d been holding the knife and fork well up out of the w
 
 “Do you have to do that for everybody who comes?”
 
-“Oh, we can generally get the first meal down in here. After that we go and have a look at one another’s places.”
+“First meal here if we can. Then I eat at yours. You feed me whatever you eat and I find out how to sit down in your house.”
 
 “Did you have to go to a lot of trouble for me?”
 
@@ -668,7 +668,7 @@ I’d done the first bit on the way down in the lorry. The last of it, the one s
 
 *I should be very much obliged if you’d let me know whether I might go on living in the house I’ve shown you on the other side.*
 
-I’d had the use of a little of the back of the paper for the view down into the valley from the kitchen and there was a good view of the house itself from the rock on the other side, drawn to scale with a small figure of myself at the window.
+I’d found room on the back for the view down into the valley from the kitchen. I’d drawn the house itself from the rock on the other side, to scale, with a small figure of myself at the window.
 
 *There’s room for two quite comfortably and I could get four in if two of them would be prepared to go up a ladder.*
 

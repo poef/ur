@@ -309,7 +309,7 @@ We get the room back to the ferry. We get a second one in beside it and by a ver
 
 We put a new pair of gates in an old sluice at the end of Jo’s dyke and bring the tide in through the old salt pans under the buildings. Fen’s father comes to work for us. He brings his chair.
 
-We get the use of a siding at the back of the apple store. For a while we have a very satisfactory arrangement with the railway people by which they let us have the last three carriages off the evening train and we have them back in time for the first one in the morning.
+There’s a siding round the back of the apple store. For a while we have a very satisfactory arrangement with the railway people by which they let us have the last three carriages off the evening train and we have them back in time for the first one in the morning.
 
 In November we buy the train.
 

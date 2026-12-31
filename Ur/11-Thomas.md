@@ -59,7 +59,7 @@ We get the bench back into the kitchen, up against the partition by the door. Th
 
 In the years since I last had an afternoon with Wim I’ve had a good many opportunities of finding out how he is.
 
-We have friends in common. There’s a girl up in the hills who’s as fond of him as I am and with whom I have a long-standing arrangement about the supply of certain cheeses. I’ve seen him twice in the course of getting to the bottom of the business of the sluice. We’ve been to a wedding. At the wedding I heard him ask a man two places down the table from me if he’d mind reaching across and giving him a bit of the brown bread.
+We have friends in common. There’s a girl up in the hills who’s as fond of him as I am and with whom I have a long-standing arrangement about the supply of certain cheeses. I’ve seen him twice over the business of the sluice. We’ve been to a wedding. At the wedding I heard him ask a man two places down the table from me if he’d mind reaching across and giving him a bit of the brown bread.
 
 I did it for him.
 
@@ -399,7 +399,7 @@ He holds up a finger. I wait. He puts the finger down.
 
 “Now,” he says.
 
-In the course of getting up off the floor he’s a fraction late getting his weight across on to his right foot. I’d have missed it altogether if I hadn’t just had a go at getting up on that foot myself.
+He gets up off the floor. His weight goes across on to his right foot a fraction late. I’d have missed it altogether if I hadn’t just had a go at getting up on that foot myself.
 
 “Why in God’s name have you still got the thing going?”
 
@@ -669,7 +669,7 @@ I come down the last few yards in a series of slow, beautifully judged bounds an
 
 By the time I get my feet down she’s come round from behind the little hut on the other side and has the gate open for me.
 
-“I’d like you to go back up and come down again, if you wouldn’t mind.”
+“Back up the hill, please, and once more down.”
 
 “Why?”
 
@@ -735,13 +735,13 @@ There’s a man in a white apron, a boy with his head in under a tap, getting a 
 
 Agnes sweeps an arm round the horizon.
 
-“Well, so far we’ve got the whole of this valley. If you have a look up there where the hills come together you can see a bit of the next one. That’s as far as he’s got with it. He’s had a bad fright. Every time he comes to a place where there ought to be a road he has to go all the way up it to see if he can get back.”
+“This valley. A strip of the next one there in the fork. He’s had a bad fright. Wherever there ought to be a road he has to go right to the end of it and see if he can get back. Even the turnings off the road.”
 
 I’m very still.
 
 “Where’s he come from?”
 
-“We’ve got some washing out on a line up by the house which I think must have come from the ship that left the lakes about a hundred and thirty years ago. A friend of mine did the embroidery on a pair of pillowcases. Would you like a glass?”
+“I’m waiting for the washing to dry. If I’m right about the embroidery on those two pillowcases up by the house, a friend of mine did it for a ship that left the lakes a hundred and thirty years ago. Will you have some juice?”
 
 “Yes, please.”
 
@@ -749,11 +749,11 @@ We stand there drinking pear juice. The boy gets his head out from under the tap
 
 “Does he know we’re in here?”
 
-“He asked us in. He’d like somebody to be here when he gets back. Would you mind taking your glass out with you?”
+“He asked us in. He wants to come back to somebody. Take the glass with you, please.”
 
 I look at her.
 
-“He’s having a lot of trouble with things getting put down in the wrong places.”
+“One of us left a cup on the wall this morning. He’s been back there six times to see how he came to put it there.”
 
 I take the glass.
 
@@ -793,7 +793,7 @@ She looks at me.
 
 “Hadn’t they told him?”
 
-“He’d been born on the ship. He’d got an account of the arrangements from a woman who’d been eight when they left.”
+“Born on the ship. The woman who told him how to get home was eight when they left. He drew me the landing place the way she remembered it. All the way along the bottom of the letter. Hundreds of people waiting. All you see of them is legs.”
 
 The door comes open. She steps over a pair of legs, balances her empty glass for a moment on the heel of a shoe till the man takes it off her and helps me through.
 
@@ -933,7 +933,7 @@ We go on rocking the pipe.
 
 I have a photograph taken in the garden on the day they go.
 
-There’s a place at the top of the yard where in the course of getting the roof open they’ve had to take away a considerable depth of the moon. They’ve had the bottom of the hole glazed over and if you look down through the grass in the photograph you can see a good part of the ship between our feet.
+At the top of the yard they’ve had to dig a long way down into the moon to get the roof open. They’ve had the bottom of the hole glazed over and if you look down through the grass in the photograph you can see a good part of the ship between our feet.
 
 There’s a long table with a prodigious quantity of flowers on it. Some of them are in vases, some in a variety of quite expensive bits of apparatus borrowed from the ship, and a good many just lying there in great wet heaps for people to help themselves. They’ve come in from all over the place. There are people at home who’ve been growing flowers against this day since before I knew there was going to be one.
 

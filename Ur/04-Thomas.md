@@ -485,7 +485,7 @@ There’s a little difficulty with one of the drops.
 
 I call it a drop. I could put the world on which I have my house quite comfortably inside it.
 
-It comes away from the fountain rather early in the proceedings and describes a long, shallow curve which takes it well out over the edge of the hollow. I’ve been trying for some time to establish where it lands. There’s a considerable movement of material coming up the slope in the opposite direction and I have a private theory about what will happen when the two meet.
+It comes away from the fountain rather early in the proceedings and describes a long, shallow curve which takes it well out over the edge of the hollow. I’ve been trying for some time to establish where it lands. There’s a great mass of stuff coming up the slope the other way and I have a private theory about what will happen when the two meet.
 
 The difficulty is that we generally go back to the beginning a little before this happens.
 
