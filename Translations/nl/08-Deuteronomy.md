@@ -94,7 +94,7 @@ Ik ging met mijn thee naar buiten naar May.
 
 ‘Ik zou wel graag willen dat hij wist dat ik hem geschreven had. Dat zij hem krijgt hoeft van mij niet zo nodig.’
 
-Ze schoof wat op op de tree.
+Ze schoof een eindje op om plaats te maken op de tree.
 
 ‘Ruzie gehad?’
 
@@ -402,7 +402,7 @@ Iedere straat had aan onze kant een eigen stuk grond. De velden op steile hellin
 
 Nell gaf hem met haar blote voet een duw.
 
-De mensen hierboven speelden al bijna drieduizend jaar tegen de mensen op de markt. Je mocht gooien als je de bal van de tegenpartij had afgehandeld. Omdat je heel lang op je beurt kon moeten wachten hielden ze een heleboel ballen tegelijk in het spel. We hadden het hier boven bijzonder getroffen met ons speelveld, vertelde ze. Een lekker gemakkelijk worpje in de lengte van een overdekte markt. Toen hadden ze het dak eraf gehaald, was de zee nog eens twaalf meter gestegen en hadden we de laatste zesentachtig jaar met tussenpozen van een kleine elf jaar op de eerste rang gezeten om een paar honderd mensen een bal door zes meter massief groen water omhoog te zien proberen te krijgen.
+De mensen hierboven speelden al bijna drieduizend jaar tegen de mensen op de markt. Je mocht gooien als je de bal van de tegenpartij had afgehandeld. Omdat je heel lang op je beurt kon moeten wachten hielden ze een heleboel ballen tegelijk in het spel. We hadden het hier boven bijzonder getroffen met ons speelveld, vertelde ze. Een lekker gemakkelijk worpje in de lengte van een overdekte markt. Toen hadden ze het dak eraf gehaald, was de zee nog eens twaalf meter gestegen en hadden we de laatste zesentachtig jaar met tussenpozen van een kleine elf jaar op de eerste rang gezeten om te zien hoe een paar honderd mensen een bal door zes meter massief groen water omhoog probeerden te krijgen.
 
 Van iedere vloed bewaarden ze een doorsnede van het water om weddenschappen te kunnen beslechten over hoe ver ze gekomen waren. Ik was de trap op gegaan naar de eerste. De mensen met de vlaggen gaven de vroegere hoeken van de markt aan. Nell kon me nu tot op een paar centimeter nauwkeurig de lengte van de diagonaal geven. Ze had gehoopt de maten op tijd te hebben om hier boven voor de returnwedstrijd een kopie te bouwen.
 

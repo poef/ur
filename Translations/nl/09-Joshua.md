@@ -70,7 +70,7 @@ De rugzak lag open tussen hen in. Over het zijvak waar ik de reine-claudes in ha
 
 Thomas wees naar een dam een eindje naar links waarover een man in een wit schort in snelle draf met een dienblad op zijn schouder kwam aanlopen.
 
-‘De lunch,’ zei mijn gastheer. ‘Heb je vanmiddag al iets aan de hand?’
+‘De lunch,’ zei mijn gastheer. ‘Heb je vanmiddag al wat aan?’
 
 Ik keek bij mezelf omlaag.
 
@@ -174,7 +174,7 @@ Ik wist precies hoe ver ik nog kon voor het gat op de harde nerf midden in het b
 
 Hoog in de boom achter me liet een peer los.
 
-Ik had de hele boom voor me alleen gedurende de fractie van een seconde die het bericht nodig had om beneden te komen.
+De fractie van een seconde die het bericht nodig had om beneden te komen had ik de hele boom voor me alleen.
 
 Toen ging Vink op me zitten.
 
@@ -726,7 +726,7 @@ Hij zette zijn bril af.
 
 Er zat een stukje appelschil tussen twee van mijn achterste kiezen. Ik zat er met mijn tong aan te werken en keek omhoog naar het laatste licht op de twee steden.
 
-‘Weet die man op je vinger dat hij jij is?’
+‘Weet die man op je vinger dat jij het bent?’
 
 ‘Nee.’
 
@@ -936,7 +936,7 @@ Anton stond van de borstwering op en begon zijn kleren uit te trekken.
 
 ‘Ik ben nog niet aan de beurt geweest.’
 
-We moesten een heel eind de heuvels in om om een arm van het meer heen te komen die vanuit het huis niet te zien was geweest. Ik zag de hoge witte weg waarlangs we dinsdag naar beneden waren gekomen en een eindje verderop de bus, nog altijd zonder dak. De voorkant ging de bocht om en even later ging de achterkant erachteraan. Het stuk met de deur erin wachtte op een man die door een boomgaard omhoog kwam. Hij hield op met rennen.
+Om een arm van het meer heen die vanuit het huis niet te zien was geweest moesten we een heel eind de heuvels in. Ik zag de hoge witte weg waarlangs we dinsdag naar beneden waren gekomen en een eindje verderop de bus, nog altijd zonder dak. De voorkant ging de bocht om en even later ging de achterkant erachteraan. Het stuk met de deur erin wachtte op een man die door een boomgaard omhoog kwam. Hij hield op met rennen.
 
 Boven op de heuvel bleef Anton staan om een steentje uit zijn schoen te halen. Ik liep alleen verder naar beneden.
 
@@ -952,7 +952,7 @@ Thomas en ik verlieten het eiland maandagochtend vroeg. We waren bij het bordje 
 
 ‘Ja?’
 
-‘Ben ik voor de wet jij?’
+‘Ben ik voor de wet dezelfde als jij?’
 
 Hij bleef staan.
 
@@ -962,8 +962,8 @@ Hij bleef staan.
 
 Ik schikte de rugzak wat hoger op mijn schouders.
 
-‘Ik zou het graag niet zijn.’
+‘Ik zou het liever niet zijn.’
 
 Hij keek me lang aan. Toen glimlachte hij.
 
-‘Nou, dan moet je het ook niet zijn.’
+‘Nou, dan moet je dat ook niet zijn.’

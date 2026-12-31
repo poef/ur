@@ -186,7 +186,7 @@ Ik had langs de oever een rij platte witte stenen gevolgd. Hier bogen ze landinw
 
 Er zwom een vrouw naar me toe.
 
-Ze had een krachtige, nogal slordige slag. Van de vijf of zes keer dat haar linkerarm uit het water kwam was het er één keer zo ver naast dat ze een klein gevlochten bootje dat haar gezelschap hield een flinke klap gaf. Iets dichter bij de kant draaide ze zich op haar rug en bracht het bootje tussen haar voeten tot stilstand.
+Ze had een krachtige, nogal slordige slag. Om de vijf of zes slagen zwaaide haar linkerarm bij het bovenkomen zo ver opzij dat ze een klein gevlochten bootje dat haar gezelschap hield een flinke klap gaf. Iets dichter bij de kant draaide ze zich op haar rug en bracht het bootje tussen haar voeten tot stilstand.
 
 Met haar tenen deed ze iets aan de bodem.
 

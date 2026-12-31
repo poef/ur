@@ -484,9 +484,9 @@ Ik boog me over de borstwering. Ik kon een flink deel van het zitvlak van Thomas
 
 ‘Kent hij hem?’
 
-‘Hij gaf hem vroeger op school.’
+‘Hij heeft hem nog onderwezen.’
 
-‘Wat gaf hij hem voor les?’
+‘Wat leerde hij hem?’
 
 ‘Je vriend was het vak. Bij ons thuis krijg je de eerste nacht dat je tot de ochtend op mag blijven van mijn vader de twee sterren.’
 
