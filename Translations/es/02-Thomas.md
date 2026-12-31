@@ -82,7 +82,7 @@ Guardo el resto para cuando esté un poco más lejos.
 
 La respuesta a una pregunta que hizo uno de muy joven puede llegar en mitad de una conversación que lleva doscientos años manteniendo con otra persona.
 
-Durante mucho tiempo tuve la costumbre de reservar un poquito de mí con cada pregunta importante para que al llegar la respuesta pudiera tener el gusto de recibirla en un estado parecido al que me encontraba al hacerla.
+Durante mucho tiempo tuve la costumbre de reservar un poquito de mí con cada pregunta importante para que al llegar la respuesta pudiera tener el gusto de recibirla en un estado parecido a aquel en que me encontraba al hacerla.
 
 La dificultad era qué hacer conmigo después.
 
@@ -96,7 +96,7 @@ La leo entera dos veces. Luego repaso la correspondencia para averiguar qué fue
 
 Encuentro la última vez que lo mencioné. Estábamos recogiendo las sillas después de una fiesta. Había llovido un poco y en las más viejas se habían descosido los asientos por donde iban sujetos al armazón. Nos quedamos hasta muy tarde discutiendo si mandarlas arreglar.
 
-Cuando se enfada conmigo se muerde el labio inferior. Lo veo haciéndolo ahí en el jardín con la silla mojada en las manos. Debería haberle dado la vuelta y haberlo abrazado por detrás.
+Cuando se enfada conmigo se muerde el labio inferior. Lo veo haciéndolo ahí en el jardín con la silla mojada en las manos. Debería haberme puesto detrás de él y haberlo rodeado con los brazos.
 
 A lo mejor lo hice.
 
