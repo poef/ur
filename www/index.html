@@ -29,7 +29,6 @@ a {
 strong { font-size: 1.65rem; font-weight: normal }
 span { color: #b6c8d6; font-style: italic; text-wrap: pretty }
 a::after { content: "→"; grid-area: 1 / 2; align-self: center; color: #efc384; font-size: 1.5rem }
-small { grid-column: 1 / -1; color: #efc384; font: .79rem/1.5 system-ui, sans-serif }
 a:hover strong, a:focus-visible strong { color: #efc384 }
 a:focus-visible { outline: 2px solid #efc384; outline-offset: 6px }
 @media (max-width: 46rem) {
@@ -41,13 +40,11 @@ a:focus-visible { outline: 2px solid #efc384; outline-offset: 6px }
   span { font-size:1rem }
 }
 @media (max-width:46rem) and (max-height:980px) {
-  small { display:none }
   a { padding:.25rem 0 }
   span { grid-column:1 / -1; line-height:1.25 }
 }
 @media (max-width:46rem) and (max-height:790px) {
   span { display:none }
-  small { display:block }
   a { padding:.4rem 0 }
 }
 </style>
@@ -63,27 +60,22 @@ a:focus-visible { outline: 2px solid #efc384; outline-offset: 6px }
       <a href="en/" lang="en" hreflang="en">
         <strong>English</strong>
         <span>God, I thought, if it goes on raining like this I’m going to wake up.</span>
-        <small>Illustrated edition</small>
       </a>
       <a href="nl/" lang="nl" hreflang="nl">
         <strong>Nederlands</strong>
         <span>God, dacht ik, als het zo blijft regenen word ik straks nog wakker.</span>
-        <small>Geïllustreerde leesproef · 18 hoofdstukken</small>
       </a>
       <a href="fr/" lang="fr" hreflang="fr">
         <strong>Français</strong>
         <span>Dieu, ai-je pensé, s’il continue à pleuvoir comme ça, je vais me réveiller.</span>
-        <small>Édition illustrée · 18 chapitres et 3 postfaces</small>
       </a>
       <a href="de/" lang="de" hreflang="de">
         <strong>Deutsch</strong>
         <span>Gott, dachte ich, wenn das so weiterregnet, wache ich noch auf.</span>
-        <small>Illustrierte Lesefassung · 18 Kapitel und 3 Nachworte</small>
       </a>
       <a href="es/" lang="es" hreflang="es">
         <strong>Español</strong>
         <span>Dios, pensé, como siga lloviendo así, me voy a despertar.</span>
-        <small>Edición ilustrada · 18 capítulos y 3 posfacios</small>
       </a>
     </nav>
   </div>
