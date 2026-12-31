@@ -21,6 +21,13 @@ def check(browser, lang, book, width):
     expect(page.locator("#words [data-l].on").first).to_be_visible(timeout=10000)
     expect(page.locator(".transcript")).to_have_count(6)
     expect(page.locator("#ur")).to_have_count(1)
+    authors = ["kit", "morgen", "auke"] if lang in ("nl", "en") else []
+    ids = ["afterword-" + author for author in authors]
+    sections = page.locator("section.chapter:not(.intro)").evaluate_all("els => els.map(el => el.id)")
+    assert len(sections) == 18 + len(ids) and sections[17:] == ["thomas-viii", *ids]
+    assert page.locator(".toc-list a").evaluate_all("els => els.map(el => el.dataset.target)") == sections
+    for previous, following in zip(sections[17:], ids):
+        expect(page.locator(f"#{previous} a.next")).to_have_attribute("href", "#" + following)
     count = 40
     expect(page.locator(".plate img")).to_have_count(count)
     assert page.eval_on_selector_all(".plate img", """async imgs => {

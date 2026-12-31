@@ -14,7 +14,7 @@ Run `python3 Translations/build-reading.py fr` to build the illustrated French d
 
 ## The Dutch edition
 
-[Download the illustrated Dutch draft](Ur-nl-leesproef.html?raw=true) and save it as an HTML file for offline reading. The [review copy](Ur-nl-leesproef.html) covers all 18 chapters through Thomas VIII, including the Widow inside Thomas II. The 40 illustrations and both interactive scenes work offline. The three afterwords are available in English.
+[Download the illustrated Dutch draft](Ur-nl-leesproef.html?raw=true) and save it as an HTML file for offline reading. The [review copy](Ur-nl-leesproef.html) covers all 18 chapters through Thomas VIII, including the Widow inside Thomas II. The 40 illustrations and both interactive scenes work offline. The Dutch afterwords by [Kit](nl/Afterword.md), [Morgen](nl/Afterword-Morgen.md) and [Auke](nl/Afterword-Auke.md) follow Thomas VIII.
 
 We follow one narrator each, in [reading order](../Ur/README.md). Drafts live in `Translations/nl/` under the English filenames.
 

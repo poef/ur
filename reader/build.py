@@ -42,6 +42,11 @@ order = {
     "15": "thomas-vii", "16": "book-nine-samuel", "17": "thomas-viii",
 }
 
+afterwords = [
+    ("Kit", "Afterword.md"),
+    ("Morgen", "Afterword-Morgen.md"),
+    ("Auke", "Afterword-Auke.md"),
+]
 translations = root / "Translations"
 editions = {
     "en": (ed / "Ur.html", len(order)),
@@ -89,14 +94,24 @@ def translated_sections(lang):
         return draft
 
     sections = []
+
+    def append(section_id, title, text):
+        body = check_output(["pandoc", "-f", "markdown-smart-fancy_lists", "-t", "html5", "--wrap=none"],
+                            input=text, text=True)
+        sections.append(html.fromstring(f'<section id="{section_id}"><h1>{escape(title)}</h1>{body}</section>'))
+
     for key in list(order)[:editions[lang][1]]:
         heading, text = manuscript(key).split("\n\n", 1)
         title = heading.lstrip("# ")
         if title == "Thomas":
             title += " " + next(numerals)
-        body = check_output(["pandoc", "-f", "markdown-smart-fancy_lists", "-t", "html5", "--wrap=none"],
-                            input=text, text=True)
-        sections.append(html.fromstring(f'<section id="{order[key]}"><h1>{escape(title)}</h1>{body}</section>'))
+        append(order[key], title, text)
+
+    if lang == "nl":
+        for author, filename in afterwords:
+            heading, text = (translations / lang / filename).read_text().strip().split("\n\n", 1)
+            title = heading.lstrip("# ") + " — " + author
+            append("afterword-" + author.lower(), title, text.removeprefix(f"*{author}*\n\n"))
     return sections
 
 
@@ -217,11 +232,7 @@ def source_sections():
             path.name.split("-")[0] for path in (root / "Ur").glob("[0-9]*.md")
         }
         text = dict(zip(keys, builder["trial"](keys), strict=True))
-        for author, filename in [
-            ("Kit", "Afterword.md"),
-            ("Morgen", "Afterword-Morgen.md"),
-            ("Auke", "Afterword-Auke.md"),
-        ]:
+        for author, filename in afterwords:
             text[author] = (
                 (root / "Ur" / filename)
                 .read_text()
