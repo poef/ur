@@ -2,16 +2,20 @@
 
 ## The Dutch edition
 
+[Download the Dutch prose draft](https://raw.githubusercontent.com/poef/ur/kit/ur-nl-eerste-lezing/Translations/Ur-nl-leesproef.html) and save it as an HTML file for offline reading. All 13 chapters before *Ur* are in the [review copy](Ur-nl-leesproef.html), including the Widow inside Thomas II. Run `python3 Translations/build-reading.py` from the repository root with Pandoc installed to rebuild it. Illustrations and interactive scenes are still to come.
+
 We follow one narrator each, in [reading order](../Ur/README.md). Drafts live in `Translations/nl/` under the English filenames.
 
 | Voice | Before Ur | After Ur |
 | --- | --- | --- |
-| Daniel · Kit | [Genesis](nl/01-Genesis.md), Exodus, [The Great Exhibition](nl/03a-The-Great-Exhibition.md) (first draft by Morgen), Numbers, Deuteronomy, Joshua, Judges | Ruth, Samuel |
-| Thomas · Morgen | [Thomas I](nl/02-Thomas.md) through VI, including the Widow in II | Thomas VII and VIII |
+| Daniel · Kit | [Genesis](nl/01-Genesis.md), [Exodus](nl/03-Exodus.md), [The Great Exhibition](nl/03a-The-Great-Exhibition.md) (first draft by Morgen), [Numeri](nl/06-Numbers.md), [Deuteronomium](nl/08-Deuteronomy.md), [Jozua](nl/09-Joshua.md), [Rechters](nl/12-Judges.md) | Ruth, Samuel |
+| Thomas · Morgen | [Thomas I](nl/02-Thomas.md) through [VI](nl/11-Thomas.md), including [the Widow](nl/05-Thomas.md) in II | Thomas VII and VIII |
 
 At [Ur](../Ur/13-Ur.md), Kit and Morgen each translate the opening up to the first scene break independently. Read both versions with Auke before drafting the rest together. Return to the separate voices only after the chapter is complete.
 
-Keep “Ik had het hele bed voor me alleen” beside “Toen had ik het hele schip voor me alleen.” Both nouns have one syllable and take *het*. Daniel is warm in bed. Thomas has just lost the taste of the wine.
+Keep “Ik had het hele bed voor me alleen” beside “Toen had ik het hele schip voor me alleen.” Both nouns have one syllable and take *het*. Daniel is warm in bed. Thomas has just lost the taste of the wine. In Jozua, Daniel has the whole pear tree to himself for the time it takes news of a falling pear to reach the ground.
+
+Keep Auke’s “Wil je mijn zondag hebben?” alongside “Je hebt hem” in Exodus. Finch becomes Vink in Jozua so the name can suggest the bird Anton meant to make.
 
 ## A first reading in Dutch
 
@@ -24,7 +28,7 @@ Auke and Kit independently arrived at “God, dacht ik, als het zo blijft regene
 1. Kit takes Genesis through the blue string. Morgen takes [Thomas I](../Ur/02-Thomas.md) through the birthday surprise and [The Great Exhibition](../Ur/03a-The-Great-Exhibition.md) through the missing boys. Trade pages. Mark where the voice slips before checking sense, omissions and timing against English.
 2. Try Morgen’s four beats aloud. *‘Wacht even.’ Het stopte. Ik wachtte even. ‘Ga maar door.’* Keep the paragraph breaks. In [Ruth](../Ur/14-Ruth.md#L979), Huub’s request to stop comes back as a question. Leave the reader free to decide what happened on page one. *Het gehoorzaamde* would settle it for them.
 3. Put the last conversation in [Thomas VIII](../Ur/17-Thomas.md) beside the beginning. Try keeping *je* all the way through Daniel’s advice. Does the last line still change the temperature? A sudden *u* could make the point before the narrator gets to it. Check the return of *God* in the Aristotle paragraph too.
-4. Ask a Dutch reader who hasn’t read the English to tell us what happened. If the light needs explaining or the two narrators sound interchangeable, revise the samples. Once they work, finish Genesis and Thomas I as a pair and read the transition in the offline reader.
+4. Ask a Dutch reader who hasn’t read the English to tell us what happened. If the light needs explaining or the two narrators sound interchangeable, revise the samples. Read the transition from Genesis into Thomas I in the offline copy.
 
 ### A note for the next translator
 
