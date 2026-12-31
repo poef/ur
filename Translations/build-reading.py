@@ -24,7 +24,7 @@ order = {
     "15": "thomas-vii", "16": "book-nine-samuel", "17": "thomas-viii",
 }
 if lang == "fr":
-    keys = list(order)[:list(order).index("03b") + 1]
+    keys = list(order)[:13]
     authors = "Auke, Morgen et Kit"
     filename = "Ur-fr.html"
 else:
