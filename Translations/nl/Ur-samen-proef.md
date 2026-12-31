@@ -1430,10 +1430,10 @@ Ik zit een beetje met dat kloppen. Ik heb allebei mijn handen vol.
 
 Ten slotte doe ik het met mijn hoofd.
 
-‘Minuutje.’
+‘Moment.’
 
 Ik wacht.
 
-Het is een heel lange minuut. Ik heb tijd om me af te vragen wat ik daarbinnen aan het doen zou zijn als ik hem was.
+Het is een heel lang moment. Ik heb tijd om me af te vragen wat ik daarbinnen aan het doen zou zijn als ik hem was.
 
 Ik zou mijn zus zoeken.

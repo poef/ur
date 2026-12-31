@@ -108,7 +108,7 @@ Ik was vergeten dat we ooit samen zo klein waren geweest.
 
 Er werd op de deur geklopt.
 
-‘Minuutje.’
+‘Moment.’
 
 Ik wilde horen wat ze nu ging zeggen.
 
