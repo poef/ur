@@ -122,7 +122,7 @@ Even was hij een man aan het andere eind van een stuk land.
 
 ‘Zou ik er wat van mogen zien?’
 
-‘Ja. Wil je zondag hebben?’
+‘Ja. Wil je mijn zondag hebben?’
 
 Ik dacht aan Sarah die zondagochtend de deur kwam opendoen. Ik kwam tot het geluid waarmee ze de deur tegen haar knie trok om de grendel terug te kunnen schuiven.
 
