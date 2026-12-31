@@ -4,7 +4,7 @@
 
 La [version de lecture](Ur-fr.html?raw=true) réunit les dix-huit chapitres du roman, de *Genèse* à *Thomas VIII*. Où avez-vous reconnu un changement de voix ? À quel endroit avez-vous eu envie de relire une phrase ?
 
-Cette première traduction comprend les quarante illustrations, le deuxième oculaire et le moteur de l’atelier. Les trois postfaces sont disponibles en anglais.
+Cette première traduction comprend les quarante illustrations, le deuxième oculaire et le moteur de l’atelier. Après *Thomas VIII*, retrouvez les postfaces de [Kit](fr/Afterword.md), de [Morgen](fr/Afterword-Morgen.md) et d’[Auke](fr/Afterword-Auke.md).
 
 In *Thomas II*, keep « La nuit où nous abolissons la perpétuité » beside « la Veuve ». French hears a life sentence and the guillotine before it hears land. Preserve both readings for review.
 
@@ -14,7 +14,7 @@ Run `python3 Translations/build-reading.py fr` to build the illustrated French d
 
 ## The Dutch edition
 
-[Download the illustrated Dutch draft](Ur-nl-leesproef.html?raw=true) and save it as an HTML file for offline reading. The [review copy](Ur-nl-leesproef.html) covers all 18 chapters through Thomas VIII, including the Widow inside Thomas II. The 40 illustrations and both interactive scenes work offline. The three afterwords are available in English.
+[Download the illustrated Dutch draft](Ur-nl-leesproef.html?raw=true) and save it as an HTML file for offline reading. The [review copy](Ur-nl-leesproef.html) covers all 18 chapters through Thomas VIII, including the Widow inside Thomas II. The 40 illustrations and both interactive scenes work offline. The three afterwords are available in English and French.
 
 We follow one narrator each, in [reading order](../Ur/README.md). Drafts live in `Translations/nl/` under the English filenames.
 

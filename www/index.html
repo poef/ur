@@ -64,7 +64,7 @@ a:focus-visible { outline: 2px solid #efc384; outline-offset: 6px }
       <a href="fr/" lang="fr" hreflang="fr">
         <strong>Français</strong>
         <span>Dieu, ai-je pensé, s’il continue à pleuvoir comme ça, je vais me réveiller.</span>
-        <small>Édition illustrée · 18 chapitres</small>
+        <small>Édition illustrée · 18 chapitres et 3 postfaces</small>
       </a>
     </nav>
   </div>
@@ -75,7 +75,7 @@ a:focus-visible { outline: 2px solid #efc384; outline-offset: 6px }
     if (location.protocol === "file:") link.href += "index.html";
     if (chapter && /^[a-z0-9-]+$/.test(chapter)) {
       if (link.dataset.chapters && !link.dataset.chapters.split(" ").includes(chapter)) continue;
-      if (!chapter.startsWith("afterword-") || link.hreflang === "en") link.hash = chapter;
+      if (!chapter.startsWith("afterword-") || ["en", "fr"].includes(link.hreflang)) link.hash = chapter;
     }
   }
 </script>

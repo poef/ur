@@ -16,6 +16,9 @@ def check(browser, lang, book, width):
     page.set_default_timeout(6000)
     page.on("pageerror", lambda e: errors.append(str(e)))
     page.goto(book.as_uri() + "#workshop")
+    expected = ["afterword-kit", "afterword-morgen", "afterword-auke"] if lang in ("fr", "en") else []
+    assert page.locator("section[id^=afterword-]").evaluate_all("els => els.map(el => el.id)") == expected
+    assert page.locator("a[data-target^=afterword-]").evaluate_all("els => els.map(el => el.dataset.target)") == expected
     expect(page.locator("#machine")).to_be_in_viewport()
     expect(page.locator("#words [data-l]")).to_have_count(8)
     expect(page.locator("#words [data-l].on").first).to_be_visible(timeout=10000)

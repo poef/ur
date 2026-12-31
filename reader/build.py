@@ -69,6 +69,20 @@ def translator(lang, filename="reader-labels.tsv"):
     return lambda text: pattern.sub(lambda m: labels[m[0]], text)
 
 
+afterwords = (("Kit", "Afterword.md"), ("Morgen", "Afterword-Morgen.md"), ("Auke", "Afterword-Auke.md"))
+translated_afterwords = {"fr": "Postface"}
+
+
+def afterword_text(path, author, label):
+    # Kit and Auke open with a byline. Morgen signs at the end.
+    heading = f"# {label}"
+    text = path.read_text()
+    if not text.startswith(heading + "\n\n"):
+        raise ValueError(f"Check the heading in {path}")
+    return (text.replace(f"{heading}\n\n*{author}*\n", heading + "\n", 1)
+            .replace(heading, f"{heading} — {author}", 1))
+
+
 def translated_sections(lang):
     numerals = iter("I II III IV V VI VII VIII".split())
 
@@ -88,15 +102,22 @@ def translated_sections(lang):
             draft = draft.replace(f"\n{join}\n", f"\n{join}\n\n* * *\n\n{widow}\n")
         return draft
 
+    texts = [(order[key], manuscript(key)) for key in list(order)[:editions[lang][1]]]
+    if lang in translated_afterwords:
+        for author, filename in afterwords:
+            path = translations / lang / filename
+            texts.append(("afterword-" + author.lower(),
+                          afterword_text(path, author, translated_afterwords[lang])))
+
     sections = []
-    for key in list(order)[:editions[lang][1]]:
-        heading, text = manuscript(key).split("\n\n", 1)
+    for slug, source in texts:
+        heading, text = source.split("\n\n", 1)
         title = heading.lstrip("# ")
         if title == "Thomas":
             title += " " + next(numerals)
         body = check_output(["pandoc", "-f", "markdown-smart-fancy_lists", "-t", "html5", "--wrap=none"],
                             input=text, text=True)
-        sections.append(html.fromstring(f'<section id="{order[key]}"><h1>{escape(title)}</h1>{body}</section>'))
+        sections.append(html.fromstring(f'<section id="{slug}"><h1>{escape(title)}</h1>{body}</section>'))
     return sections
 
 
@@ -217,17 +238,8 @@ def source_sections():
             path.name.split("-")[0] for path in (root / "Ur").glob("[0-9]*.md")
         }
         text = dict(zip(keys, builder["trial"](keys), strict=True))
-        for author, filename in [
-            ("Kit", "Afterword.md"),
-            ("Morgen", "Afterword-Morgen.md"),
-            ("Auke", "Afterword-Auke.md"),
-        ]:
-            text[author] = (
-                (root / "Ur" / filename)
-                .read_text()
-                .replace(f"# Afterword\n\n*{author}*\n", "# Afterword\n", 1)
-                .replace("# Afterword", "# Afterword — " + author, 1)
-            )
+        for author, filename in afterwords:
+            text[author] = afterword_text(root / "Ur" / filename, author, "Afterword")
         path = Path(tmp) / "complete.epub"
         builder["make_epub"](path, text)
         with ZipFile(path) as book:
