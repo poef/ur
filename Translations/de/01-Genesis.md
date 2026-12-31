@@ -126,7 +126,7 @@ Er war etwa so groß wie ich, vielleicht ein bisschen älter, mit nassen Haaren 
 
 »Danke«, sagte er. »Ich dachte, du schläfst vielleicht noch.«
 
-»Du hättest sie doch abstellen können.«
+»Sie hätten die doch abstellen können.«
 
 Er sah den leeren Gang entlang.
 
@@ -138,15 +138,15 @@ Er kam herein und stellte sich neben mich ans Fenster. Wir sahen zu, wie sich da
 
 »Na«, sagte er. »Das ist mir neu.«
 
-»Arbeitest du hier?«
+»Arbeiten Sie hier?«
 
 »Nein.«
 
-»Weißt du, was sie mit mir gemacht haben?«
+»Wissen Sie, was sie mit mir gemacht haben?«
 
 »Ja.«
 
-»Gut. Kannst du den Regen ein bisschen leiser stellen?«
+»Gut. Können Sie den Regen ein bisschen leiser stellen?«
 
 Er sah mich an.
 
@@ -156,11 +156,11 @@ Er stellte die Tassen auf einen kleinen Tisch neben dem Bett. Ich hatte immer no
 
 »Daniel, hörst du mich?«
 
-»Ja. Ich höre dich sogar ausgezeichnet. Wer bist du?«
+»Ja. Ich höre Sie sogar ausgezeichnet. Wer sind Sie?«
 
 »Thomas. Soll ich dir ein bisschen zur Hand gehen?«
 
-»Was würdest du denn machen?«
+»Was würden Sie denn machen?«
 
 »Dir zeigen, wie man die Sachen wegräumt.«
 
