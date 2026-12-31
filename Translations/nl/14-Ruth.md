@@ -1,10 +1,10 @@
 # Boek acht — Ruth
 
-> …maar als een van beiden heel ver weg komt te staan, zoals God, houdt de mogelijkheid van vriendschap op.
+> …maar als een van de twee op heel grote afstand komt te staan, zoals God, houdt de mogelijkheid van vriendschap op.
 >
 > — Aristoteles, *Ethica Nicomachea*, VIII.7, naar de Engelse vertaling van W. D. Ross
 
-De eerste twintig minuten of daaromtrent was ik buitengewoon beleefd tegen Thomas.
+De eerstvolgende twintig minuten was ik buitengewoon beleefd tegen Thomas.
 
 Ik informeerde naar de bloedsomloop in zijn voet. Bij mij was er een gaan slapen en bij het licht van de overloop kon ik zien dat hij de spijl een heel eind in zijn knieholte had zitten. Ik zette mijn bergschoenen wat opzij om hem meer ruimte te geven en stootte er daarbij een van de tree. Hij kwam een heel eind de trap af.
 
@@ -94,7 +94,7 @@ Ik wachtte.
 
 ‘En?’
 
-‘Hij was naar boven gegaan om te zien hoe ik eruitzag als ik eraan kwam.’
+‘Hij was naar boven gegaan om te zien hoe ik eraan kwam.’
 
 Hij gaf me het andere eind.
 
@@ -256,7 +256,7 @@ Daar ging ik even voor naar buiten.
 
 Hij wees.
 
-Ik kon de ster onderscheiden. Ik had hem al eens eerder aangewezen gekregen, op een buitengewoon koude avond met mijn voeten in een paar kaplaarzen van mijn vader. Ik wist nog hoe mijn vader achter me door de knieën ging om zijn oog zo dicht mogelijk op de plaats van het mijne te krijgen en om me heen wees en hoe hij zo heerlijk warm uit de hals van zijn jas omhoog rook.
+Ik kon de ster onderscheiden. Ik had hem al eens eerder aangewezen gekregen, op een buitengewoon koude avond met mijn voeten in een paar kaplaarzen van mijn vader. Ik wist nog hoe mijn vader achter me door de knieën ging om zijn oog zo dicht mogelijk op de plaats van het mijne te krijgen en om me heen wees en de heerlijke warme geur van hem die uit de hals van zijn jas omhoogkwam.
 
 Op de nagel van de vinger waar ik langs keek zat een grijs vlekje.
 
@@ -396,7 +396,7 @@ Langs de hele zijkant van de kamer liep een tapkast van glimmend hout met ondera
 
 Ze bukte zich en haalde de zoom van mijn broek uit het water.
 
-Er kwam een tongetje water om de poot van de tapkast naar binnen, tussen de laarzen door van een gezelschap mannen die bezig waren de inhoud van een klein bruin pakje te pakken te krijgen en door de voordeur weer weg.
+Er kwam een tongetje water om de poot van de tapkast naar binnen. Het ging tussen de laarzen door van een gezelschap mannen die de inhoud van een klein bruin pakje probeerden te bemachtigen en door de voordeur weer naar buiten.
 
 ‘Zit je niet een beetje laag?’ vroeg ik.
 
@@ -670,7 +670,7 @@ Dora greep me vast.
 
 Ik haalde mijn hand weg.
 
-Ik ging in de lengte langs de ring op zoek naar een plek waar het ophield. Ik was al een heel eind tussen de werktuigen in een maantje dat binnenstebuiten gekeerd werd toen ze me inhaalde.
+Ik ging in de lengte langs de ring op zoek naar een plek waar het ophield. Ik was al een heel eind tussen de machines van een maantje dat binnenstebuiten gekeerd werd toen ze me inhaalde.
 
 ‘Probeer het eens zoals die vrouw het hem gevraagd heeft,’ zei ze.
 
@@ -944,7 +944,7 @@ We stonden op om een man door te laten met een grote biezen mand op zijn rug waa
 
 ‘Ik had niet begrepen dat je er al aan begonnen was.’
 
-Hij had een voet tegen de muur achter zich gezet. Hij probeerde het koude natte hemd van zijn onderrug los te krijgen en zijn broek eronder op te trekken zonder meer van zichzelf de kou in te hoeven steken dan strikt nodig was. Het lukte en hij bleef met zijn handen op zijn heupen over de straat uit staan kijken.
+Hij had een voet tegen de muur achter zich gezet. Hij probeerde het koude natte overhemd van zijn onderrug los te krijgen en zijn broek eronder op te trekken zonder meer van zichzelf de kou in te hoeven steken dan strikt nodig was. Het lukte en hij bleef met zijn handen op zijn heupen over de straat uit staan kijken.
 
 ‘Wat had je graag gewild dat ik met jou gedaan had?’
 
@@ -1036,7 +1036,7 @@ Hij liep de trap helemaal af. Ik dacht even dat hij in de auto zou stappen. Toen
 
 Ik voelde het laatste restje olie tussen mijn tenen koud worden.
 
-‘Ik dacht haar van het hemd te vertellen.’
+‘Ik dacht haar van het overhemd te vertellen.’
 
 ‘Welk stuk?’
 
@@ -1044,7 +1044,7 @@ Ik voelde het laatste restje olie tussen mijn tenen koud worden.
 
 ‘Nou, zou je het erg vinden als ik ze dat vertelde?’
 
-Ik spreidde mijn brief uit op mijn knie. Als ik een heel eind in de kantlijn begon kon de hele geschiedenis van het hemd er nog bij.
+Ik spreidde mijn brief uit op mijn knie. Als ik een heel eind in de kantlijn begon kon de hele geschiedenis van het overhemd er nog bij.
 
 ‘Ik doe het wel.’
 
@@ -1054,7 +1054,7 @@ Hij stak even een hand naar me op en liep de hoek om.
 
 Het is een verschrikkelijke opgave iets op papier te krijgen ten behoeve van een man die naar alle waarschijnlijkheid weet op welk woord je het eerst gekomen bent en om welke uitstekende reden je besloten hebt het andere op te schrijven.
 
-Ik had het hemd. Ik had het stukje over de kantine. Ik had een vrij goeie passage over het uitzoeken bij wie een man te rade zou gaan in het geval hij onverhoopt aan een God kwam en hoe je dan verdomd goed zorgde dat je er het eerst was.
+Ik had het overhemd. Ik had het stukje over de kantine. Ik had een vrij goeie passage over het uitzoeken bij wie een man te rade zou gaan in het geval hij onverhoopt aan een God kwam en hoe je dan verdomd goed zorgde dat je er het eerst was.
 
 Ik had wat moeite met het woord *God*. Het zag er heel vreemd uit in mijn handschrift.
 
@@ -1156,7 +1156,7 @@ We stonden er een poosje.
 
 Ik deed mijn mond open. Ik kwam tot een flinke scherpe haal lucht.
 
-Er stond een man op een strand met zijn schoenen aan en een pakje met iets in een blauwe zakdoek geknoopt. Ik had naast hem zitten mokken omdat een vriend van me niet op een afspraak verschenen was.
+Er was een man op een strand met zijn schoenen aan en een pakje met iets in een blauwe zakdoek geknoopt. Ik had naast hem zitten mokken omdat een vriend van me niet op een afspraak verschenen was.
 
 *Nou, dan mis ik iemand die hier niet zit.*
 
@@ -1202,7 +1202,7 @@ Toen ik terugkwam zat hij op de borstwering met zijn voeten aan de andere kant n
 
 Hij gaf me de antwoorden op mijn brief naarmate ze binnenkwamen.
 
-Er waren verscheidene mensen die er heel zeker van wilden zijn wie van ons tweeën het hemd aan gehad had. Een van hen zou me zeer verplicht zijn als ik de naam van de berg goed wilde krijgen.
+Er waren verscheidene mensen die er heel zeker van wilden zijn wie van ons tweeën het overhemd aan gehad had. Een van hen zou me zeer verplicht zijn als ik de naam van de berg goed wilde krijgen.
 
 En na een poosje kwam ik tussen de verzoeken om me even te spreken en een buitengewoon brutale vraag over waar het geld voor het bier gebleven was iets tegen dat me bijzonder aanstond.
 
@@ -1654,7 +1654,7 @@ Ze zette binnen voor het raam een stoel voor me neer.
 
 Ik was het werk van de hele ochtend kwijt.
 
-Ik probeerde het terug te krijgen. Daar was de straal van de zaklantaarn door zijn oren beneden bij het water, de moeite die hij gehad had om van de glijbaan te komen zonder op zijn donder te vallen, de hand achter in mijn hemd. Ik was al een heel eind met de geschiedenis van het hemd toen er beneden op straat opschudding ontstond. Ik zag aan weerskanten jongens de huizen uit komen hollen.
+Ik probeerde het terug te krijgen. Daar was de straal van de zaklantaarn door zijn oren beneden bij het water, de moeite die hij gehad had om van de glijbaan te komen zonder op zijn donder te vallen, de hand achter in mijn overhemd. Ik was al een heel eind met de geschiedenis van het overhemd toen er beneden op straat opschudding ontstond. Ik zag aan weerskanten jongens de huizen uit komen hollen.
 
 De bus was gekomen.
 
