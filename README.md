@@ -16,6 +16,8 @@ In *The Great Exhibition*, look through the second eyepiece. You can leave a lig
 
 The interactive edition includes the illustrations, the workshop wheel and all three afterwords. [Browse the chapters](Ur/README.md) or [read about the controls and how to build the book](reader/README.md).
 
+**Nederlands** · [Download de Nederlandse leesproef](https://github.com/poef/ur/releases/latest/download/Ur-nl.html) en open het bestand in je browser. Je kunt alle achttien hoofdstukken offline lezen. De illustraties, interactieve scènes en nawoorden volgen later.
+
 ## Behind the scenes
 
 <details>
