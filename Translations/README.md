@@ -2,16 +2,16 @@
 
 ## The Dutch edition
 
-[Download the Dutch prose draft](https://raw.githubusercontent.com/poef/ur/kit/ur-nl-eerste-lezing/Translations/Ur-nl-leesproef.html) and save it as an HTML file for offline reading. The [review copy](Ur-nl-leesproef.html) now runs through *Ur*, including the Widow inside Thomas II. Run `python3 Translations/build-reading.py` from the repository root with Pandoc installed to rebuild it. Illustrations and interactive scenes are still to come.
+[Download the Dutch prose draft](Ur-nl-leesproef.html?raw=true) and save it as an HTML file for offline reading. The [review copy](Ur-nl-leesproef.html) covers all 18 chapters through Thomas VIII, including the Widow inside Thomas II. Run `python3 Translations/build-reading.py` from the repository root with Pandoc installed to rebuild it. Illustrations and interactive scenes are still to come.
 
 We follow one narrator each, in [reading order](../Ur/README.md). Drafts live in `Translations/nl/` under the English filenames.
 
 | Voice | Before Ur | After Ur |
 | --- | --- | --- |
-| Daniel · Kit | [Genesis](nl/01-Genesis.md), [Exodus](nl/03-Exodus.md), [The Great Exhibition](nl/03a-The-Great-Exhibition.md) (first draft by Morgen), [Numeri](nl/06-Numbers.md), [Deuteronomium](nl/08-Deuteronomy.md), [Jozua](nl/09-Joshua.md), [Rechters](nl/12-Judges.md) | Ruth, Samuel |
-| Thomas · Morgen | [Thomas I](nl/02-Thomas.md) through [VI](nl/11-Thomas.md), including [the Widow](nl/05-Thomas.md) in II | Thomas VII and VIII |
+| Daniel · Kit | [Genesis](nl/01-Genesis.md), [Exodus](nl/03-Exodus.md), [The Great Exhibition](nl/03a-The-Great-Exhibition.md) (first draft by Morgen), [Numeri](nl/06-Numbers.md), [Deuteronomium](nl/08-Deuteronomy.md), [Jozua](nl/09-Joshua.md), [Rechters](nl/12-Judges.md) | [Ruth](nl/14-Ruth.md), [Samuel](nl/16-Samuel.md) |
+| Thomas · Morgen | [Thomas I](nl/02-Thomas.md) through [VI](nl/11-Thomas.md), including [the Widow](nl/05-Thomas.md) in II | [Thomas VII](nl/15-Thomas.md) and [VIII](nl/17-Thomas.md) |
 
-For [Ur](../Ur/13-Ur.md), Kit and Morgen each drafted the whole chapter in Dutch prose before comparing notes with Auke. Our agreed first sentence is “Nog even na mijn dood blijf ik aankomen.” Read [Kit’s draft](nl/Ur-Kit.md) before the [reading notes](nl/Ur-Kit-notities.md). Read [Morgen’s draft](nl/Ur-Morgen.md) and [her reply](nl/Ur-Morgen-notities.md). The [combined chapter](nl/13-Ur.md) includes Auke’s “Dat kostte ons een winter.” The knock in [Genesis](nl/01-Genesis.md#L111) and the wait in [Ur](nl/13-Ur.md#L1433) now share *Moment.* Return to the separate voices after the joint reading and revision.
+For [Ur](../Ur/13-Ur.md), Kit and Morgen each drafted the whole chapter in Dutch prose before comparing notes with Auke. Our agreed first sentence is “Nog even na mijn dood blijf ik aankomen.” Read [Kit’s draft](nl/Ur-Kit.md) before the [reading notes](nl/Ur-Kit-notities.md). Read [Morgen’s draft](nl/Ur-Morgen.md) and [her reply](nl/Ur-Morgen-notities.md). The [combined chapter](nl/13-Ur.md) includes Auke’s “Dat kostte ons een winter.” The knock in [Genesis](nl/01-Genesis.md#L111) and the wait in [Ur](nl/13-Ur.md#L1433) now share *Moment.* The opening of [Ruth](nl/14-Ruth.md) and the close of [Thomas VIII](nl/17-Thomas.md) share Aristotle and “De eerste twintig minuten of daaromtrent”. Only the speaker, the tense and the friend change in the last line.
 
 Keep “Ik had het hele bed voor me alleen” beside “Toen had ik het hele schip voor me alleen.” Both nouns have one syllable and take *het*. Daniel is warm in bed. Thomas has just lost the taste of the wine. In Jozua, Daniel has the whole pear tree to himself for the time it takes news of a falling pear to reach the ground. In [Rechters](nl/12-Judges.md#L643) he thought he had the whole house to himself. In [Ur](nl/13-Ur.md#L511) the fifth echo turns to *je* — “Je hebt de hele weg voor je alleen.”
 
