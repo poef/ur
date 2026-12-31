@@ -400,9 +400,9 @@ Mittendrin benutze ich lange Zeit die Reserve, um das Bild ruhig zu halten.
 
 Dann fängt das Bild an zu wackeln.
 
-Und wenn du wegen einer bestimmten Stelle irgendwelche Zweifel hast, wenn du schon so weit bist, die Hand an die Scheibe zu legen und zu sagen, *Na, und hier drin?*, kannst du herumgehen und kommst von hinten dran.
+Und wenn du wegen einer bestimmten Stelle irgendwelche Zweifel hast, wenn du schon so weit bist, die Hand an die Scheibe zu legen und zu sagen, *Na, und hier drin?*, kannst du herumgehen und kommst an die Rückseite heran.
 
-Mich hat noch nie etwas so sehr überzeugt, wie wenn man von hinten drankommt.
+Mich hat noch nie etwas so sehr überzeugt, wie wenn man an die Rückseite herankommt.
 
 * * *
 

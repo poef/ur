@@ -144,9 +144,9 @@ Ein Junge an einem Ort, wo wir übernachteten, klärte mich auf. Mir hatte sehr 
 
 »Bis du hier Wind hast, sind wir schon acht Kilometer weiter«, sagte ich.
 
-»Na, du kannst doch mich haben, wenn du willst.«
+»Na, du kannst dir doch mich ausleihen, wenn du willst.«
 
-»Dich haben?«
+»Dich ausleihen?«
 
 »Ja. Mit dem Zahn wirst du was machen müssen.«
 
@@ -564,7 +564,7 @@ Ich stand auf, öffnete den Laden und kriegte auf dem Weg nach unten die Hand um
 
 »Na, dann hattest du ja reichlich Zeit, was zu unternehmen.«
 
-»Ja«, sagte sie. »Ich bin gekommen.«
+»Ja«, sagte sie. »Ich bin zu dir gekommen.«
 
 * * *
 

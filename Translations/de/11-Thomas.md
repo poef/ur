@@ -71,7 +71,7 @@ Für Donnerstag habe ich von dem Brot besorgt.
 
 * * *
 
-Er ist früh dran. Ich habe seit dem Frühstück die Haustür offen und er kommt von hinten herein, legt seine Zeichnungen auf den Küchentisch und geht zur Werkbank hinüber.
+Er ist früh dran. Ich habe seit dem Frühstück die Haustür offen und er kommt durch die Hintertür herein, legt seine Zeichnungen auf den Küchentisch und geht zur Werkbank hinüber.
 
 »Da waren ja die Damen dran.«
 
