@@ -1,7 +1,7 @@
 # Thomas
 
 > Si son dos, lo son como son dos\
-> las dos rígidas patas de un compás.
+> las rígidas patas de un compás.
 >
 > — John Donne, *Despedida en que se prohíbe el duelo*
 
@@ -15,97 +15,97 @@ A los cabrones sé hacerlos reír. Dios sabrá si tengo sus votos.
 
 —Denme una muerte —digo.
 
-Alguien me ofrece el mío.
+Alguien me ofrece la mía.
 
-—Gracias, cariño. Una muerte en el valle. Cualquiera. En cualquier momento de los últimos cincuenta años. Ponte de pie si has ido a un funeral.
+—Gracias, cariño. Una muerte en el valle. De quien sea. En cualquier momento de los últimos cincuenta años. Que se ponga de pie quien haya estado en un entierro.
 
-Una dispersión de personas se levanta, la mayoría de ellos a lo largo del parapeto de la fuente, donde hay una ventaja considerable que se tiene al sentarse de nuevo rápidamente. Los cuento en voz alta. A los diecisiete años, una voz detrás de mí dice: “Dieciocho”, y me giro y hay Neri de pie en el techo del baño público.
+Se levantan unos cuantos aquí y allá, casi todos en el pretil de la fuente, donde tiene considerables ventajas volver a sentarse deprisa. Los cuento en voz alta. Al llegar a diecisiete una voz a mi espalda dice «Dieciocho» y me vuelvo y ahí está Neri de pie en el tejado de los retretes públicos.
 
-—¿Quién murió?
+—¿Quién se murió?
 
 —Mi padre.
 
-Dios. Conocía a su padre.
+Cristo. Yo conocía a su padre.
 
-—Perdóname, Neri. Lo había olvidado.
+—Perdóname, Neri. Se me había olvidado.
 
 —Se lo diré.
 
-Se necesita un momento. Luego todo el lado sur de la plaza sube y tengo que sentarme sobre mis talones y reírme con ellos. Su padre ha ido a su propio funeral tres veces. Él va a las colinas a morir y lo llevan en la primavera en una condición vergonzosa y durante unos años después come como un caballo y hace que las mujeres le presten dinero.
+Tardan un momento. Luego estalla todo el lado sur de la plaza y tengo que sentarme sobre los talones y reírme con ellos. Su padre ha asistido tres veces a su propio entierro. Se va al monte a morir y en primavera lo bajan en un estado vergonzoso y durante unos años después come como una lima y consigue que las mujeres le presten dinero.
 
-Le doy un beso. Lo agarra y falla y va a cuatro patas detrás de él entre las chimeneas.
+Le lanzo un beso a Neri. Echa mano a atraparlo, falla y allá va a cuatro patas detrás de él por entre las chimeneas.
 
-Lo amo. Podría matarlo. Me quedan doce minutos de la mejor multitud que hemos tenido en cuarenta años y para cuando los recupere serán ocho.
+Lo quiero. Lo mataría. Me quedan doce minutos del mejor público que hemos tenido en cuarenta años y para cuando vuelva a tenerlos conmigo me quedarán ocho.
 
 * * *
 
-Aquí está la dificultad.
+La dificultad es esta.
 
-En la ladera oriental del valle, un poco por debajo de la línea donde ceden las castañas, hay nueve hectáreas de tierra negra conocida localmente como la Viuda. Hay un manantial en la parte superior y una casa en la parte inferior y a mitad de camino un soporte de enormes perales en cuya sombra, en septiembre, el mismo día en que las peras comienzan a caer, cada mosca en el distrito se va a la mierda.
+En la ladera oriental del valle, un poco más abajo de donde dejan de darse los castaños, hay nueve hectáreas de tierra negra que por aquí se conocen como la Viuda. Arriba hay un manantial y abajo una casa y a media ladera un grupo de perales enormes a cuya sombra, en septiembre, el mismísimo día en que empiezan a caer las peras, van a follar todas las moscas de la comarca.
 
-Quiero que lo tengas.
+Quiero que te la quedes tú.
 
-Puedes hacer lo que quieras con él dentro de los límites habituales de lo que se puede hacer en una ladera con personas que viven al pie de ella. Puedes desenterrarlo, tumbarlo en la hierba, mantener caballos, cultivar peras, vivir en la casa con tus amantes y sus hijos y sentarte por la noche en el amplio alféizar de piedra de la ventana superior con las piernas colgando en mil pies de aire azul. Usted puede tener el lugar en invierno cuando la niebla llena el valle hasta el borde y hay seis de ustedes en seis pequeñas islas y por Dios se llega a conocer a los seis.
+Puedes hacer con ella lo que te dé la gana, dentro de los límites habituales de lo que se puede hacer con una ladera a cuyo pie vive gente. Puedes roturarla, sembrarla de hierba, criar caballos, cultivar peras, vivir en la casa con tus amantes y sus hijos y sentarte al atardecer en el ancho alféizar de piedra de la ventana de arriba con las piernas colgando sobre trescientos metros de aire azul. Puedes quedártela en invierno, cuando la niebla llena el valle hasta el borde y hay seis personas, tú entre ellas, en seis islitas y por Dios que llegas a conocer a los seis.
 
-¿Cuánto tiempo te gustaría?
+¿Para cuánto tiempo la quieres?
 
-Tómate tu tiempo. Nunca has tenido un lugar propio antes. Vas a cometer algunos errores costosos. Hay un truco para conseguir cualquier cosa para crecer en el extremo inferior que es posible que tenga que trabajar de nuevo si usted ha peleado con los vecinos, que en general le recomiendo que hacer bastante temprano.
+Piénsatelo con calma. Nunca has tenido un sitio tuyo. Vas a cometer errores caros. Conseguir que crezca algo en la parte de abajo tiene su truco y a lo mejor tienes que volver a descubrirlo por tu cuenta si te has peleado con los vecinos, cosa que en general te recomiendo hacer bastante pronto.
 
-¿Cincuenta años lo harás?
+¿Te bastan cincuenta años?
 
 ¿No?
 
-Bueno, estoy de acuerdo, es una oferta sucia. Te diré el otro.
+Bueno, estoy de acuerdo, es una oferta de mierda. Te voy a decir la otra.
 
-Puedes tenerlo cuando haya terminado con él.
+Puedes quedártela cuando haya acabado yo con ella.
 
 * * *
 
-Eso los atrapa. Siento que va a través de la plaza, el pequeño gruñido de reconocimiento, y estoy de nuevo, estoy lejos, tengo todo el valle extendido en el mármol entre mis pies. Aquí está la Viuda, aquí está el largo prado en el que solían aterrizar, aquí están los catorce buenos lugares en el río, aquí, aquí y aquí están las casas con sol de invierno. Estoy de rodillas ofreciendo las bellezas de nuestra herencia común a la primera fila. Una mujer en un delantal harinoso obtiene los baños, un niño con un labio partido obtiene la orilla este del río desde las cataratas hasta los cobertizos de lana y le doy la gran madera del sur en su totalidad a un pequeño visitante exquisitamente vestido que tiene el ingenio de pedirme el ciervo.
+Con eso me los gano. Lo siento correr por la plaza, ese gruñidito de quien sabe de qué le hablan, y ya estoy otra vez de pie, ya he arrancado, tengo el valle entero desplegado sobre el mármol entre los pies. Aquí está la Viuda, aquí el prado largo donde antes aterrizaban, aquí los catorce sitios buenos del río, aquí, aquí y aquí las casas con sol en invierno. Hincada una rodilla, reparto entre los de la primera fila las bellezas de nuestro patrimonio común. A una mujer con el delantal enharinado le tocan los baños, a un chico con el labio partido la orilla este del río desde las cascadas hasta los almacenes de lana y el gran bosque del sur se lo doy entero a una visita de corta estatura y exquisita indumentaria que tiene el acierto de pedirme los ciervos.
 
-Lo tienen todo. Se sientan allí sonriendo, los veinte afortunados, y me levanto y me dirijo al resto de la plaza.
+Ya lo tienen todo. Ahí se quedan sentados sonriendo de oreja a oreja, los veinte afortunados, y yo me levanto y me dirijo al resto de la plaza.
 
-—¿Cuándo volveremos?
+—¿Cuándo volvemos?
 
-Oh, el ruido.
+Ay, qué estruendo.
 
-Podría hacer esto para ganarme la vida. Podría vivir solo en esto, en el gran aliento cálido que viene de ellos y la certeza absoluta, mientras tengo mis dos manos en alto y están esperando que las derribe, que sé lo que debería suceder en el mundo.
+Podría ganarme la vida con esto. Podría vivir solo de esto, de la gran bocanada de aire caliente que me llega de ellos y de la certeza absoluta, mientras tengo las dos manos en alto y esperan a que las baje, de que sé lo que debería pasar en el mundo.
 
-Entonces las campanas van y salto a los brazos de mis amigos.
+Entonces suenan las campanas y salto a los brazos de mis amigos.
 
-Tenemos una larga hora para esperar el resultado. Me devuelvo las botas, pierdo a mis amigos, me besa con fuerza en la boca una mujer que vi por última vez en medio de un negocio muy feo sobre un vertedero, y encuentro a Neri en la parte trasera del mercado lavando mostaza de su buen abrigo.
+Nos queda una hora larga de espera hasta que se sepa el resultado. Recupero las botas, pierdo a mis amigos, me planta un beso de los de verdad en la boca una mujer a la que vi por última vez en medio de un asunto muy feo a cuenta de un azud y encuentro a Neri detrás del mercado lavando una mancha de mostaza de su chaqueta buena.
 
-—¿Lo conseguiste? —le pregunto.
+—¿Lo has conseguido? —le pregunto.
 
-Él sostiene un manguito que gotea.
+Me tiende un puño que gotea.
 
-—El beso.
+—Lo del beso.
 
-—Sí. Había dos allí arriba. Tomé el mejor.
+—Sí. Había dos ahí arriba. Me he quedado con el mejor.
 
-Tiene el pelo levantado para la ocasión, se aprieta el cuello y se fija con un largo alfiler plateado. Hay un hueco detrás de su oreja que en una tarde celebrada en mayo se me permitió poner mi lengua. Hemos hecho muy poco desde mayo, excepto pelear.
+Para la ocasión se ha recogido el pelo, muy tirante en la nuca, sujeto con una larga aguja de plata. Tiene un hueco detrás de la oreja en el que una memorable tarde de mayo se me permitió meter la lengua. Desde mayo apenas hemos hecho otra cosa que pelearnos.
 
-—Ven a tomar una copa conmigo.
+—Ven a tomar algo conmigo.
 
 —Tengo que devolverle esto a mi hermano.
 
-—Déjalo aquí.
+—Trae.
 
-Envié el abrigo a casa con un par de piernas que tengo en la ciudad para hacer recados. Neri lo mira jugar a los bolos por la larga arcada, con las mangas vacías volando detrás.
+Mando la chaqueta a casa en un par de piernas que tengo en el pueblo para los recados. Neri la ve alejarse a buen paso bajo los largos soportales, las mangas vacías al viento.
 
-—¿Llegará allí?
+—¿Llegará?
 
-—Ha estado allí más a menudo que yo.
+—Ha ido más veces que yo.
 
 —Daniel.
 
 —Sí.
 
-—Si vas a ser gracioso toda la noche, iré con el abrigo.
+—Si vas a estar gracioso toda la noche me voy con la chaqueta.
 
-Bajamos por la ciudad en silencio, mi brazo alrededor de su cintura, su mano bien abajo en el bolsillo trasero de mis pantalones. La mitad de la población del valle está llegando al otro lado para escuchar el resultado. Tres veces tengo que meterlo en una puerta para dejar pasar un carrito y la tercera vez nos quedamos allí hasta que las luces se apaguen en la tienda al otro lado de la calle.
+Cruzamos el pueblo de bajada en silencio, yo con el brazo alrededor de su cintura, él con la mano bien metida en el bolsillo de atrás de mi pantalón. Medio valle sube en dirección contraria a enterarse del resultado. Tres veces tengo que meterlo en un portal para dejar pasar un carro y a la tercera nos quedamos allí hasta que se apagan las luces de la tienda de enfrente.
 
-Es una librería. En la oscuridad repentina puedo oler el paño polvoriento caliente del toldo que baja.
+Es una librería. En la oscuridad repentina me llega el olor de la lona caliente y polvorienta del toldo que baja.
 
 —¿Dónde? —digo contra su boca.
 
@@ -113,93 +113,93 @@ Es una librería. En la oscuridad repentina puedo oler el paño polvoriento cali
 
 * * *
 
-Él tiene la llave.
+Tiene la llave.
 
-Eso es lo primero. El segundo es que sabe en la oscuridad dónde poner el pie en la escalera rota. En el momento en que llegamos a la cima he llegado tan lejos como preguntándome si a la anciana le gusta mirar.
+Eso es lo primero. Lo segundo es que sabe a oscuras dónde pisar en el escalón roto. Para cuando llegamos arriba ya he empezado a preguntarme si a la vieja le gustará mirar.
 
-Entonces él tira las persianas hacia atrás y veo la habitación.
+Entonces abre de par en par las contraventanas y veo la habitación.
 
-Tableros desnudos. Un montón de ropa de cama en la esquina. En la pared opuesta a la ventana, un oblongo alto y limpio de papel sin desteñir, donde la familia del difunto esposo se lamentaba, solía mirarte en la cama. Yo mismo he tenido una habitación aquí, un verano cuando estaba poniendo una pipa encima de la primavera. Solíamos tener que poner las camas en el extremo para abrir la puerta.
+Tablas desnudas. Un montón de ropa de cama en un rincón. En la pared de enfrente de la ventana, un alto rectángulo limpio de papel sin desteñir donde antes la familia del llorado difunto esposo te miraba desde lo alto cuando estabas en la cama. Yo mismo he tenido aquí una habitación, un verano en que tendía tuberías más arriba del manantial. Teníamos que poner las camas de pie para abrir la puerta.
 
 —¿Cuándo se fue?
 
-—Marcha.
+—En marzo.
 
-—¿Dónde?
+—¿Adónde?
 
-—Abajo a vivir con las chicas en el molino.
+—Abajo, a vivir con las chicas en el molino.
 
-—¿Y has estado aquí desde marzo?
+—¿Y llevas aquí desde marzo?
 
-—Abril. Teníamos que sacar a las abejas.
+—Desde abril. Hubo que sacar a las abejas.
 
-Saca el alfiler de su cabello. Se lo saco antes de que lo meta en algún lugar del que ambos nos arrepentiremos y lo llevemos al mortero blando entre dos piedras.
+Se saca la aguja del pelo. Se la quito antes de que la clave en algún sitio que los dos vayamos a lamentar y la hinco en la argamasa blanda entre dos piedras.
 
 —¿De quién es, Neri?
 
-—Mío.
+—Mía.
 
-A lo largo de la primavera, a través del calor asesino de julio y agosto, mientras he ido de casa en casa con un mapa y un tazón de mendigar tratando de aumentar el precio de un voto, rogándole entre otros, este hombre ha tenido a la Viuda para siempre.
+Toda la primavera, todo el calor asesino de julio y agosto, mientras yo iba de casa en casa con un mapa y un cuenco de pedir limosna intentando reunir lo que cuesta una votación, pidiéndole a él entre otros, este hombre tenía la Viuda para siempre.
 
-Se está riendo de mí. Puedo sentirlo a través de sus costillas.
+Se está riendo de mí. Lo siento a través de sus costillas.
 
 —Di algo.
 
-—Dejaste que te llevara hasta la cabeza del valle para mostrarte un pedazo de tierra que te gustaría.
+—Dejaste que te llevara hasta la cabecera del valle para enseñarte un terreno que a lo mejor te gustaba.
 
-—Me gustó.
+—Y me gustó.
 
-—Me dejaste llevarte a través del río.
+—Dejaste que te pasara a cuestas al otro lado del río.
 
 —Eso me gustó especialmente.
 
-Lo cojo por el pelo y tiro de su cabeza hacia atrás y hay suficiente luz que viene de la ciudad para ver lo mojado de sus dientes. Abajo, en la plaza, han comenzado a contar el último minuto de votación al revés. Podemos escuchar los números subiendo la colina, cada uno arrastrando una larga cola harapiento de voces de los niños.
+Lo cojo por el pelo y le echo la cabeza atrás y del pueblo llega luz suficiente para verle la humedad de los dientes. Abajo en la plaza han empezado a contar al revés el último minuto de la votación. Oímos subir los números retumbando por la ladera, cada uno con una larga cola deshilachada de voces de niños.
 
-—Vamos a quitártelo de encima —digo.
+—Te la vamos a quitar —digo.
 
 —Lo sé.
 
 —¿Por qué demonios no me lo dijiste?
 
-—Quería que hicieras lo mejor que pudieras.
+—Quería que lo dieras todo.
 
-A las cinco o seis tiene una mano entre nosotros y quita el clavel.
+Por el cinco o el seis mete una mano entre los dos y saca el clavel.
 
 * * *
 
-Nos perdemos el resultado. Echamos de menos los fuegos artificiales sobre el río y la lucha en los baños y la procesión por la colina hasta la casa de la mujer que escribió la mayor parte de la ley, un viejo amigo mío que tiene el buen sentido de estar fuera. Hacia la mañana, cuando el viento se vuelve, un olor a azúcar ardiente sale de la ciudad y con ella la noticia de que hemos ganado por treinta y un votos.
+Nos perdemos el resultado. Nos perdemos los fuegos artificiales sobre el río y la pelea en los baños y la procesión cuesta arriba hasta la casa de la mujer que redactó la mayor parte de la ley, una vieja amiga mía que tiene el buen sentido de no estar en casa. Hacia el amanecer, al cambiar el viento, sube del pueblo un olor a azúcar quemado y con él la noticia de que hemos ganado por treinta y un votos.
 
-Neri está dormido en su cara, una rodilla se acercó casi a su axila. Tengo toda su espalda para jugar. Escribo la mayoría con el extremo húmedo de mi dedo y él lo consigue en el segundo intento.
+Neri duerme boca abajo, una rodilla encogida casi hasta la axila. Tengo toda su espalda para jugar. Le escribo en ella la diferencia de votos con la punta mojada del dedo y la acierta a la segunda.
 
-—Cerrar —dice.
+—Por poco —dice.
 
-—Maldito cierre.
+—Por poquísimo, joder.
 
 —Ven a ver lo que has hecho.
 
-Se levanta y se dirige a la ventana. Me uno a él allí envuelto en un edredón, todavía borracho de victoria, con él, con la gran mañana de bronce que viene sobre el borde de las colinas. Debajo de nosotros, en el empinado campo de la Viuda, las sombras de los perales corren cuesta abajo sobre fila tras fila de pequeñas llamas verdes.
+Se levanta y va a la ventana. Me reúno con él envuelto en una colcha, borracho aún de la victoria, de él, de la gran mañana de bronce que asoma por el filo de las colinas. A nuestros pies, por la empinada cuesta de la Viuda, las sombras de los perales corren ladera abajo sobre hilera tras hilera de llamitas verdes.
 
-Vides. Miles de ellos.
+Cepas. Miles de ellas.
 
-Tengo los dos brazos alrededor de él dentro de la colcha.
+Lo rodeo con ambos brazos por dentro de la colcha.
 
-—Eres un hijo de puta hermoso, tortuoso y asqueroso. ¿Cuántos años tienen?
+—Hijo de puta, guapo, retorcido y podrido de dinero. ¿Qué tiempo tienen?
 
 —Cuatro meses.
 
-—¿Qué tienes ahí abajo?
+—¿Qué has plantado ahí abajo?
 
 Me lo dice. Sé lo bastante de vino para tenerlo hablando diez minutos y lo bastante de él para saber cuándo puedo parar. Ya anda entre las hileras. Lo siento pasar de cepa en cepa en los movimientos rápidos de sus dedos sobre mi brazo. Ha plantado seis variedades de las que no he oído hablar en mi vida y una séptima de la que ni siquiera ahora quiere decirme nada, y cuando llega abajo, donde se encharca el agua, se vuelve entre mis brazos para defender la conveniencia de arrancarlo todo de una puñetera vez y volver a empezar medio metro más a la izquierda.
 
-He estado esperando todo el verano para verlo así. Pensé que iba a ser por mi culpa.
+Llevo todo el verano esperando verlo así. Pensaba que iba a ser por mí.
 
-—¿Quieres hijos? —le pregunto.
+—¿Quieres tener hijos? —le pregunto.
 
-Se detiene muerto.
+Se queda en seco.
 
-—Tengo algunos —añado, útilmente.
+—Yo tengo unos cuantos —añado, por ayudar.
 
-—Lo sé. Uno de ellos vino aquí para ayudarme a plantar.
+—Lo sé. Uno de ellos subió a ayudarme a plantar.
 
 —¿Cuál?
 
@@ -207,326 +207,326 @@ Se detiene muerto.
 
 —Ay, qué *cerdo* eres.
 
-—Trajo a un amigo. Se llevaron el techo del cobertizo.
+—Trajo a una amiga. Desmontaron el tejado del cobertizo.
 
-—¿Todos en el valle saben de este lugar excepto yo?
+—¿Lo sabe todo el valle menos yo, lo de esta casa?
 
-—Bastante bien. ¿Qué pasa con las vides?
+—Más o menos. ¿Qué va a pasar con las cepas?
 
-Todavía estoy tratando de llegar a Alice. Está dormida en algún lugar ruidoso y tengo la puerta cerrada muy firmemente en mi cara.
+Yo sigo intentando dar con Alice. Está dormida en algún sitio ruidoso y me cierran la puerta en las narices con mucha firmeza.
 
-—Que?
+—¿Qué?
 
-—En cincuenta años. Digamos que lo tengo bien para entonces. ¿Qué pasa con las vides?
+—Dentro de cincuenta años. Pongamos que para entonces ya he dado con la manera de hacerlo. ¿Qué pasa con las cepas?
 
-—Si nadie más se mete con la Viuda, puedes tener otros cincuenta años.
+—Si nadie más pide la Viuda, puedes quedarte otros cincuenta años.
 
-—¿Y si alguien más lo quiere?
+—¿Y si la quiere otra persona?
 
-—Lo entienden.
+—Se la queda.
 
-—¿Y si quieren las peras de vuelta?
+—¿Y si quiere que vuelvan las peras?
 
-—Pueden tener las peras de vuelta.
+—Puede volver a tener peras.
 
 —Bien —dice.
 
-Lo dejé ir.
+Lo suelto.
 
 —¿Bien?
 
-—Odiaría pensar que tengo que dejar las peras.
+—Me fastidiaría mucho pensar que estoy obligado a dejar los perales.
 
-Me quita el edredón y baja las escaleras.
+Me quita la colcha y baja.
 
-Lo sigo, recogiendo ropa. La casa está llena de sonidos de gente levantándose, un cubo batiendo un tramo de escalones, un niño practicando una báscula en tercios, el largo ruido de rasgado que hace una gran hogaza cuando te la rompes sobre la rodilla. Todo esto entra por las ventanas abiertas del molino. En la mesa de la cocina lo encuentro sacando los tallos de un plato de pimientos morados con un par de alicates.
+Lo sigo recogiendo ropa. La casa está llena de ruidos de gente que se levanta, un cubo que baja traqueteando por una escalera, una criatura que practica una escala por terceras, el largo ruido de desgarrón que hace una hogaza grande al partirla sobre la rodilla. Todo eso entra por las ventanas abiertas desde el molino. Lo encuentro a la mesa de la cocina quitándoles con unos alicates los rabos a unos pimientos pequeños y morados que tiene en una fuente.
 
-—Entonces, ¿por qué diablos hemos estado peleando todo el verano? —pregunto.
+—Entonces ¿por qué demonios llevamos todo el verano peleándonos? —pregunto.
 
-—Supongamos que nadie quiere a la Viuda.
+—Supón que nadie quiere la Viuda.
 
-—Quédate. Te lo acabo de decir.
+—Te quedas. Acabo de decírtelo.
 
-—Me gustaba más cuando tenía que ir.
+—Me gustaba más cuando tenía que irme.
 
-—Según el primer borrador teníamos que irnos *todos*. Cada cincuenta años, todo el valle la misma noche.
+—Según el primer borrador teníamos que irnos *todos*. Cada cincuenta años, todo el valle a la calle la misma noche.
 
-—Sí —dice—. Estaba deseando que llegara esa noche. Pon el aceite caliente.
+—Sí —dice—. Tenía ganas de que llegara esa noche. Pon a calentar el aceite.
 
-Tengo el aceite caliente. Tiene una quemadura en el interior de su muñeca. Tiene la impresión de una fina cadena y me deja sacar el dolor mientras termina los pimientos.
+Pongo a calentar el aceite. Tiene una quemadura fea en la cara interna de la muñeca. Se ve en ella la huella de una cadenita fina y me deja quitarle el dolor mientras acaba con los pimientos.
 
-—¿Con quién hablaste primero sobre los cincuenta años?
+—¿Con quién hablaste primero de lo de los cincuenta años?
 
-—Leonie en los baños.
+—Con Leonie, la de los baños.
 
 —¿Qué dijo?
 
-—Ella dijo que si podía sacar a los hombres del extremo poco profundo después del almuerzo, podría tener el lugar mañana.
+—Que si conseguía sacar a los hombres de la parte donde se hace pie después de comer, mañana mismo me podía quedar con los baños.
 
 —¿Y después de Leonie?
 
 —Neri, he hablado con cuatro mil personas.
 
-—Lo sé. ¿Cuántos conseguiste que querían la Viuda?
+—Lo sé. ¿Cuántas encontraste que quisieran la Viuda?
 
-—¿En el primer día de escrutinio?
+—¿El primer día de campaña?
 
-—En conjunto.
+—En total.
 
-Puedo darle nombres. Hay una familia en la llanura que ha estado viviendo bajo el vidrio durante tres generaciones y quiere un poco de tiempo. Hay una mujer que construye órganos y quiere la caída de agua de la primavera. Están los chicos que hicieron el trabajo en la cara oeste de la luna y han vuelto a casa con un apetito por el barro. Estoy bien en mi segunda docena cuando él mete los pimientos y tenemos que dar un paso atrás.
+Puedo darle nombres. Hay una familia abajo en la llanura que lleva tres generaciones viviendo bajo cristal y le apetece un poco de intemperie. Hay una mujer que construye órganos y quiere el salto de agua del manantial. Están los chicos que hicieron las obras de la cara oeste de la luna y han vuelto a casa con ganas de barro. Ya he pasado de la docena y media cuando echa los pimientos y tenemos que apartarnos.
 
-—Ahora ve y pregúntales de nuevo —dice.
+—Ahora ve y vuelve a preguntárselo —dice.
 
-Sacudí la sartén. Las pieles están explotando en pequeñas burbujas de plata.
+Sacudo la sartén. En la piel se hinchan burbujitas de plata.
 
 —Diles que soy yo.
 
 * * *
 
-En la primavera del año que conocemos, Neri tiene la mala suerte de conseguir el trabajo de encontrar un lugar para vivir para toda la población de una ciudad que se ha ido al borde de un acantilado. Han tenido muchas advertencias. Han tenido tiempo de mudar la ciudad. Han pasado casi un siglo en un estado de creciente emoción ante la perspectiva de verlo irse y algunos de ellos han tenido asientos en el promontorio opuesto.
+En la primavera del año en que nos conocemos, Neri tiene la mala suerte de que le toque buscar dónde vivir a la población entera de un pueblo que se ha despeñado por un acantilado. Estaban avisados con tiempo de sobra. Han tenido tiempo de trasladar el pueblo. Llevaban casi un siglo cada vez más entusiasmados con la perspectiva de verlo caer y algunos se habían hecho instalar asientos en el promontorio de enfrente.
 
-En el día, baja, torres, terrazas, naranjos, el lote. Hay una ola espléndida. Por la cena la mitad de la ciudad quiere volver a casa.
+Llega el día y allá va, torres, terrazas, naranjos, todo. Se levanta una ola espléndida. A la hora de cenar medio pueblo quiere volver a casa.
 
-Estoy en esto porque construí los asientos.
+Yo ando metido en esto porque hice los asientos.
 
-Vamos con ellos, Neri y yo, por semanas, mirando lugares. Les encontramos una ciudad en las colinas con una plaza muy parecida a la suya y una vista del mar a través de una brecha que podría ampliarse sin hacer mucho daño. Hay un valle al otro lado del mundo donde pueden tener el acantilado y el mar y si lo quieren toda la catástrofe de nuevo en novecientos años. Tenemos un grupo de entusiastas en el ring lo suficientemente interesados como para comenzar a trabajar en una marea.
+Nos pasamos semanas yendo con ellos de un lado a otro, Neri y yo, viendo sitios. Les encontramos un pueblo en las colinas con una plaza muy parecida a la suya y vistas al mar por una abertura que se podría ensanchar sin hacer mucho daño. Al otro lado del mundo hay un valle donde pueden tener el acantilado y el mar y si quieren la catástrofe entera otra vez dentro de novecientos años. Conseguimos interesar lo bastante a un grupo de entusiastas de arriba, del anillo, para que se pongan a trabajar en una marea.
 
-Se escapan de nosotros en dos y tres. Algunos suben, otros pasan por encima del agua, muchos se asientan entre las personas que los pusieron en la noche de la ola. Nos quedamos con un panadero llamado Ia que quiere vivir en Sault.
+Se nos van yendo de dos en dos y de tres en tres. Unos suben, otros cruzan el agua, bastantes se quedan a vivir entre la gente que les dio alojamiento la noche de la ola. Nos queda una panadera que se llama Ia y quiere vivir en Sault.
 
-Hay espacio para Ia en Sault. Ella quiere una tienda en el arcade. Al final del río a medida que baja a la derecha, donde el sol entra bajo los arcos por la tarde y se puede vender pasteles calientes a la gente que sube de los barcos.
+En Sault hay sitio para Ia. Quiere una tienda en los soportales. En el extremo que da al río, a mano derecha según se baja, donde por la tarde entra el sol por debajo de los arcos y se les pueden vender pasteles calientes a los que suben de las barcas.
 
 La llevamos a ver al hombre que la tiene. Hace cometas.
 
-Está encantado. Él ha estado queriendo salir al país durante años. Él le muestra la parte de atrás donde ella puede poner sus hornos y mientras estamos allí, un niño viene con una cometa que ha tenido una discusión con un árbol y él le muestra cómo él saca el papel en una sola pieza. Un largo y delicioso negocio con un hervidor de agua. Todos tenemos una oportunidad. Luego nos sentamos en el mostrador con nuestros talones golpeando contra la madera y nos comemos los pasteles que ha traído para probarlo.
+Está encantado. Hace años que quiere irse al campo. Le enseña la trastienda, donde puede poner los hornos, y mientras estamos allí entra un chico con una cometa que ha tenido sus más y sus menos con un árbol y le enseña a Ia cómo se las arregla para sacar el papel de una pieza. Una operación larga y deliciosa con una tetera. Probamos todos. Luego nos sentamos en el mostrador dando con los talones en la madera y nos comemos los pasteles que le ha traído para que los pruebe.
 
-En el camino a casa ella dice que no podría.
+De vuelta a casa dice que de ninguna manera podría hacerle eso.
 
-Podría haberle retorcido el cuello.
+Le habría retorcido el pescuezo.
 
-Es esa noche, caminando de vuelta por el arcade pasando por las tiendas cerradas, mi cabeza caliente con todas las buenas razones que le he dado por tomar la palabra del hombre, que me hago la idea de los cincuenta años. En el momento en que salimos a la plaza tengo una copia justa de la ley en el interior de una bolsa de papel y Neri tiene su lengua en mi oído.
+Es esa noche, al volver a subir por los soportales por delante de las tiendas cerradas, con la cabeza caliente de todas las buenas razones que le he dado para tomarle la palabra al hombre, cuando se me ocurre lo de los cincuenta años. Para cuando salimos a la plaza tengo la ley pasada a limpio en el interior de una bolsa de papel y Neri tiene la lengua en mi oreja.
 
-Siempre supuse que los dos eventos estaban conectados.
+Siempre he supuesto que había relación entre ambos hechos.
 
 * * *
 
-—Por supuesto que estaban conectados. Lo sacaste de la tienda.
+—Claro que había relación. Habías sacado al hombre de la tienda.
 
-—Todavía está en la tienda.
+—Sigue en la tienda.
 
-—Sí, lo sé. Tú fuiste y lo cambiaste.
+—Sí, ya lo sé. Fuiste y lo cambiaste.
 
-Comemos los pimientos de la sartén, de pie, cada uno con un trozo de pan para atrapar el aceite. Son dulces hasta que te acercas al extremo del tallo donde cada noveno o décimo uno es un pequeño pedazo del infierno. He tenido dos en sucesión y mis ojos están fluyendo.
+Nos comemos los pimientos de pie, de la sartén, cada uno con un mendrugo de pan para recoger el aceite. Son dulces hasta que llegas cerca de donde estaba el rabo, que es donde uno de cada nueve o diez lleva un paquetito de infierno. Me han tocado dos seguidos y me caen las lágrimas a chorros.
 
-Baja la bolsa de la parte superior de un armario.
+Baja la bolsa de lo alto de un armario.
 
-Es un shock verlo. Hay un sol marrón translúcido en el medio por donde pasa la mantequilla y mi gran mano negra que se extiende a través de ella. Soy extravagante con la tierra esa noche. Todo vuelve a la olla, cada cincuenta años a medianoche, y salimos todos a la calle con las camas a nuestras espaldas.
+Me da un vuelco el corazón al verla. En el centro hay un sol pardo y translúcido donde ha calado la mantequilla y mi letraza negra lo cruza de parte a parte. Esa noche soy de una prodigalidad extraordinaria con la tierra. Cada cincuenta años, al dar las doce de la noche, todo vuelve al fondo común y todos a la calle con las camas a cuestas.
 
-—Léeme la parte de abajo —dice.
+—Léeme lo de abajo —dice.
 
-Está escrito por él.
+Es de su puño y letra.
 
-—A la mañana siguiente, la ciudad ofrecerá el desayuno.
+—«A la mañana siguiente el municipio correrá con el desayuno».
 
 —Tuvimos una larga discusión sobre los huevos.
 
 —Y la Biblia. Me hiciste leer un capítulo entero de la dichosa Biblia.
 
-—Bueno, lo ibas a llamar el Jubileo. Pensé que deberías saber lo que le pasó a la tierra.
+—Hombre, ibas a llamarlo el Jubileo. Me pareció que debías saber qué pasaba con la tierra.
 
-En el año cincuenta tocaron un cuerno y todos recuperaron su tierra. Todavía puedo saborear la indignación de descubrir, después de todas esas cosas magníficas sobre la proclamación de la libertad en toda la tierra a todos los habitantes de la misma, que yo había sido tenido por la misma gente que estaba tratando de desposeer.
+Al quincuagésimo año hacían sonar un cuerno y cada cual recobraba sus tierras. Todavía me sabe la boca a la indignación de descubrir, después de todo aquello tan magnífico de proclamar la libertad en toda la tierra a todos sus habitantes, que me la habían jugado las mismas personas a las que yo intentaba desposeer.
 
-—¿Recuerdas lo que decidimos sobre la gente que quisiera despertarse en sus propias camas? —le pregunto.
+—¿Te acuerdas de lo que decidimos para los que quisieran despertarse en su propia cama? —le pregunto.
 
-—Yemas líquidas. Un montón de tostadas.
+—Las yemas poco hechas. Tostadas en abundancia.
 
-—Había muchos de ellos, Neri.
+—Eran muchos, Neri.
 
-—Sí. No dejaste de encontrarlos. Saliste especialmente todos los días durante meses y encontraste más de ellos y cada vez que regresabas habías hecho un poco más difícil para Ia conseguir esa tienda. Ella tiene que comprometerse a hornear allí ella misma, estabas muy caliente en eso. Y ahora tiene que poner su nombre y lo que quiere hacer con el lugar en el registro público.
+—Sí. No parabas de encontrarlos. Durante meses salías todos los días expresamente y encontrabas más y cada vez que volvías le habías puesto un poco más difícil a Ia conseguir esa tienda. Tiene que comprometerse a hacer ella misma el pan allí, en eso pusiste mucho empeño. Y ahora tiene que hacer constar en un registro público su nombre y lo que piensa hacer con el local.
 
-—Claro que sí. ¿Sabes cuántas personas en este valle se pondrían para los baños por el placer de sacar a Leonie de ellos?
+—Ya lo creo que puse empeño, coño. ¿Sabes cuánta gente en este valle pediría los baños por el gusto de sacar de allí a Leonie?
 
-—Novecientos seis. Ella contaba.
+—Novecientas seis personas. Las contó ella.
 
-Está lamiendo la sal de los pliegues de su palma.
+Se está lamiendo la sal de los pliegues de la palma de la mano.
 
-—Ayer fui al molino —dice—. Tenían la mesa larga fuera. Por un lado, había gente que venía a preguntarle a la anciana si le importaba que se metieran en este lugar. Tenía que seguir diciéndoles que era mío. Me senté allí desde el mediodía hasta que las lámparas se encendieron y tuve trece ofertas de ayuda con la cosecha.
+—Ayer fui al molino —dice—. Habían sacado la mesa larga. A todo lo largo de un lado de la mesa había gente que había venido a preguntarle a la vieja si le importaba que pidieran esto. Tenía que repetirles una y otra vez que era mío. Estuve allí sentado desde el mediodía hasta que encendieron las lámparas y recibí trece ofrecimientos de ayuda para la cosecha.
 
-Recuerdo que la mujer en el delantal se acercó para tomarme los baños. El pequeño salto que dio cuando se adelantó de la multitud.
+Me acuerdo de la mujer del delantal alzando las manos para recibir de mí los baños. Del saltito que dio al adelantarse de entre la gente.
 
-—¿Qué les dijiste? ¿Dijiste que estarías feliz de ir?
+—¿Qué les dijiste? ¿Les dijiste que te irías encantado?
 
-—Voy a pelear como un perro para quedarme aquí.
+—Voy a pelear como un perro por quedarme aquí.
 
-—Aquí es donde te pierdo. Quieres que te ponga en la carretera en cincuenta años si alguien quiere el lugar o no y no levantarás un dedo para ayudar a alguien que lo hace.
+—¿Ves? Ahí es donde me pierdo. Quieres que te ponga de patitas en la calle dentro de cincuenta años, quiera alguien la casa o no, y no mueves un dedo por ayudar a quien sí la quiere.
 
-—Los ayudaré a entrar. Les mostraré qué hacer con el agua. Les daré la maldita cama. Quiero los cincuenta años, Daniel. Quiero todo eso. Quiero ser capaz de bajar al molino y emborracharme y llorar en tantos hombros como pueda encontrar sobre el día que tengo que irme de aquí.
+—Les ayudaré a instalarse. Les enseñaré lo que hay que hacer con el agua. Les daré la puñetera cama. Quiero los cincuenta años, Daniel. Los quiero enteros. Quiero poder bajar al molino y emborracharme y llorar en cuantos hombros encuentre por el día en que me tenga que ir de aquí.
 
-Recoge la bolsa y la dobla a lo largo de sus viejos pliegues.
+Recoge la bolsa y la dobla por los pliegues de antes.
 
-—Ahora supongamos que Ia quiere el lugar. Ella llega al molino los jueves. Cuando entra, ¿nos callamos todos? ¿O se sentará allí y escuchará lo que me ha hecho?
+—Ahora supón que es Ia la que quiere la casa. Los jueves sube al molino. Cuando entre, ¿nos callamos todos? ¿O le toca sentarse allí y oír lo que me ha hecho?
 
-—Ella sabe que tendrías que ir en cualquier caso.
+—Sabe que tendrías que irte de todos modos.
 
 —Con mi ley, sí. Con la tuya puedo quedarme hasta el fin de los tiempos con tal de que ella tenga la bondad de borrar su nombre de un papel. ¿En qué hombro lloro? ¿De quién me fío para que cierre la puñetera boca?
 
-—Mío.
+—En el mío.
 
-—¿Y si eres tú el que quiere el lugar?
+—¿Y si eres tú quien quiere la casa?
 
-—Entonces supongo que tendré que pararme allí y tomarlo.
+—Pues supongo que me tocará quedarme ahí y aguantar el chaparrón.
 
 —¿Me harías eso?
 
 —Sí.
 
-—Bien —dice—. ¿Qué crecerías?
+—Bien —dice—. ¿Qué plantarías?
 
-Y ahí estoy con la boca abierta.
+Y ahí me tienes con la boca abierta.
 
 * * *
 
-Nos vestimos. Lavamos los platos. Salimos al resplandor y subimos la colina entre las filas, discutiendo.
+Nos vestimos. Fregamos los platos. Salimos a la luz cegadora y subimos por la ladera entre las hileras de cepas, discutiendo.
 
-Soy bueno en una pelea. Puedo sentir una debilidad en una discusión de la misma manera que puedes sentir un diente flojo con tu lengua y te lo sacaré, con tiempo, lo que sea que tenga que salir con él. También es bueno. Me deja ganar. Me dará todo el valle, aceptará las cosas más monstruosas, me dejará nivelar las colinas y correr el río directamente al mar en una pipa, y luego querrá saber qué vamos a hacer el jueves cuando Ia venga a tomar el té.
+Se me da bien pelear. Noto el punto débil de un argumento como se nota con la lengua un diente que se mueve y si me das tiempo te lo saco, caiga lo que caiga con él. A él también se le da bien. Me deja ganar. Me da el valle entero, consiente en las mayores barbaridades, me deja allanar las colinas y llevar el río derecho al mar por una tubería y luego quiere saber qué vamos a hacer el jueves cuando venga Ia a tomar el té.
 
-A los diez años llegamos a la cima y tengo que admitir que bajo los términos de la ley, como la escribimos por primera vez, el placer muy considerable de pasar su vida en la casa en la que nació es tener sólo muriendo joven.
+A las diez hemos llegado arriba y he conseguido que admita que, según la ley tal como la escribimos al principio, el placer más que considerable de pasarte la vida en la casa donde naciste solo puedes dártelo si te mueres joven.
 
-Al mediodía estamos de vuelta en el fondo y él me tiene que admitir que bajo los términos de la ley como está la forma más segura de mantener un techo sobre su cabeza es ser amado ampliamente.
+A mediodía estamos otra vez abajo y ha conseguido que admita que, tal como está la ley, la manera más segura de conservar un techo es que te quiera mucha gente.
 
-—Y lo que —le pregunto—, ¿Tan terrible es eso?
+—¿Y qué demonios tiene eso de tan terrible? —le pregunto.
 
-Está un poco por delante de mí. Se da la vuelta y camina hacia atrás por la última parte empinada en el patio.
+Va unos pasos por delante de mí. Se vuelve y baja de espaldas el último tramo empinado hasta el patio.
 
 —Piensa en lo bueno que voy a tener que ser.
 
-Hay un grito de la casa. Su padre ha llegado con un montón de pizarras.
+Se oye un grito en la casa. Ha llegado su padre con una carga de pizarras.
 
 * * *
 
-Me quedo a ayudar con el techo. Me quedo con una semana de viento vicioso que se mete debajo de las pizarras y las levanta en ondas como el pelaje de un gato. Me quedo por las peras. Cuando las peras están ahí es el negocio de bajar a su padre del techo. Ha visto lo bien que corre el viento por la ladera y él y el hombre de la tienda de cometas tienen un plan para llegar al siguiente valle sin pasar por el paso.
+Me quedo a ayudar con el tejado. Me quedo una semana de viento feroz que se mete debajo de las pizarras y las levanta en ondas como el pelo de un gato. Me quedo para las peras. Una vez recogidas las peras se plantea el problema de bajar a su padre del tejado. Ha visto lo bien que sube el viento por la pendiente y entre él y el de la tienda de cometas han ideado un plan para llegar al valle de al lado sin pasar por el puerto.
 
-En octubre me voy a casa por una camisa limpia.
+En octubre voy a casa a por una camisa limpia.
 
-Hay una delegación esperándome en los escalones. Han venido de la costa. Han oído hablar de nuestra gran victoria en las colinas y quieren que baje y lo haga de nuevo en los pueblos pesqueros, donde hay familias que han tenido el uso del mismo tramo de costa desde que había hielo en el puerto.
+En los escalones me espera una delegación. Han venido de la costa. Se han enterado de nuestra gran victoria en las colinas y quieren que baje a repetir la hazaña en los pueblos pesqueros, donde hay familias que llevan disfrutando del mismo tramo de costa desde que había hielo en el puerto.
 
-Me voy. Claro que voy. Hay una banda para reunirse conmigo en la parte inferior de la colina.
+Voy. Claro que voy. Al pie de la cuesta hay una banda de música para recibirme.
 
-Durante los próximos seis años tengo el mejor momento de mi vida.
+Durante los seis años siguientes me lo paso como nunca en la vida.
 
 
-Pasé los mismos seis años en la Viuda.
+Esos mismos seis años los paso en la Viuda.
 
 * * *
 
-En el séptimo año tenemos una mala noche.
+Al séptimo año pasamos una mala noche.
 
-Comienza bastante bien. Hemos tenido una fiesta, la última de una larga sucesión de fiestas en las que hemos estado probando el vino en personas que no nos conocían antes de que lo hiciéramos. Esta noche, por primera vez, alguien ha robado una botella. Estamos en la cama repasando a los invitados por orden de partida, tratando de decidir quién va a recibir el caso que hemos estado guardando para la ocasión, cuando recibo la noticia de la costa de que voy a casa.
+Empieza bastante bien. Hemos dado una fiesta, la última de una larga serie de fiestas en las que hemos ido probando el vino con gente que no nos conocía antes de que lo hiciésemos. Esta noche por primera vez alguien ha robado una botella. Estamos en la cama repasando a los invitados por orden de salida, intentando decidir a quién le corresponde la caja que tenemos reservada para la ocasión, cuando me llega aviso de la costa de que vuelvo a casa.
 
 Se lo digo a Neri.
 
-—¿Hasta dónde?
+—¿Por dónde vas?
 
-—En el fondo de la colina.
+—Por el pie de la cuesta.
 
 —¿Tenemos que levantarnos?
 
-—No, vete a dormir. Voy a bajar.
+—No, duérmete. Ya bajo yo.
 
-Me pongo un par de pantalones cortos y voy al camino.
+Me pongo unos pantalones cortos y bajo al camino.
 
-Es una noche tranquila al final del verano, una gran luna baja en el polvo y la hierba seca tan llena del ruido de los grillos que puedes sentirlo en tus rellenos. Subiendo por el camino blanco, caminando rápido, con un buen traje azul y un par de sandalias de cuerda que se desintegran, llega el hombre más popular de la costa.
+Es una noche quieta de finales de verano, una luna grande y baja entre el polvo y la hierba seca tan llena del ruido de los grillos que te lo notas en los empastes. Por el camino blanco sube, a buen paso, con un buen traje azul y unas sandalias de esparto que se caen a pedazos, el hombre más popular de la costa.
 
-He estado esperando esto. Nos hemos mantenido en contacto, por supuesto, pero cada uno tiene días enteros, semanas a veces, para dar el otro y he ahorrado para él la noche de principios de este verano cuando Neri y yo quedamos atrapados en el granizo entre las vides y nos refugiamos bajo un baño invertido. Hay un juego que puedes jugar allí con una piedra contra el esmalte mientras el hielo cae como fuego de ametralladora a tu alrededor. Fuimos tan buenos en eso que todavía estábamos allí golpeando cuando los hombres bajaron de la casa para contar los daños.
+Tenía ganas de que llegara este momento. Hemos seguido en contacto, claro, pero cada uno tiene días enteros, a veces semanas, para darle al otro y yo le he guardado la tarde de principios de verano en que a Neri y a mí nos pilló el granizo abajo entre las cepas y nos refugiamos debajo de una bañera volcada. Ahí dentro se puede jugar a una cosa con una piedra contra el esmalte mientras el hielo cae como fuego de ametralladora por todas partes. Se nos dio tan bien que aún seguíamos allí dentro dale que te pego cuando bajaron los hombres de la casa a hacer recuento de los daños.
 
-Él se acerca a mí y tengo un olor del mar en el paño caliente de su traje.
+Se me acerca y me llega un tufillo a mar de la tela caliente del traje.
 
 —¿Dónde está?
 
 —Arriba. ¿Qué ha pasado?
 
-—Déjame subir allí.
+—Déjame subir.
 
-Lo dejé pasar.
+Le doy paso.
 
-Es como abrir las puertas de un pasillo donde el crush se ha estado acumulando durante horas. Llegan a mí, un verano caluroso y lleno de gritos, un voto ganado aquí y perdido allí, una flota de botes pintados que viene alrededor de un promontorio con mi cara en cada vela, la muerte de un amigo, una noche nadando a través de una mancha de naranjas de un naufragio, el sabor de la sangre, tres semanas en una celda con otros seis hombres y un perro, y debajo de ella todo el paso y el balanceo enferntísimos de los últimos tres días en el mar.
+Es como abrir las puertas de un salón donde la gente lleva horas agolpándose. Salen en tromba dentro de mí, todo un verano de calor y gritos, una votación ganada aquí y otra perdida allá, una flota de barcas pintadas que doblan un cabo con mi cara en cada vela, la muerte de un amigo, un baño nocturno entre las naranjas de un naufragio que cubren el agua, el sabor de la sangre, tres semanas en una celda con otros seis hombres y un perro y por debajo de todo el cabeceo y el balanceo constantes, nauseabundos, de los últimos tres días de travesía en una embarcación rápida que navega contra el viento.
 
-Tengo las dos manos en el poste.
+Me agarro con las dos manos al poste de la verja.
 
-Arriba estoy en la cama con Neri. Me quitó la chaqueta y tiene la boca dura contra el lugar de mi pecho donde me han golpeado con algo pesado. Abajo en la puerta estoy enfermo en la hierba.
+Arriba estoy en la cama con Neri. Me ha quitado la chaqueta y tiene la boca apretada contra el sitio del pecho donde me han dado con algo pesado. Abajo, junto a la verja, estoy vomitando en la hierba.
 
-Y ahora sé lo que ha pasado.
+Y ahora sé qué ha pasado.
 
-Nada. Ganamos. Nos dieron los barcos y la orilla y todo lo que pedimos y me puse de pie en la cubierta con mi buen traje para darles las gracias y llegué a la mitad de la primera frase y quería Neri tanto que tenía que sentarme.
+Nada. Ganamos. Nos dieron las barcas y la costa y todo lo que pedíamos y me puse de pie en cubierta con mi traje bueno para darles las gracias y a mitad de la primera frase me hizo tanta falta Neri que tuve que sentarme.
 
-Durante seis años he podido cruzar las colinas a cualquier hora del día o de la noche y allí está, dormido al sol con la boca abierta o maldiciendo con una manguera podrida o viniendo hacia mí a través de la hierba alta con un plato de algo equilibrado en el piso de su mano. Le he hecho el amor desde quince ciudades a lo largo de esa costa. Una vez, vergonzosamente, durante un discurso.
+Durante seis años me ha bastado con alargar la mano por encima de las colinas a cualquier hora del día o de la noche y ahí está, dormido al sol con la boca abierta o echando pestes de un trozo de manguera podrida o viniendo hacia mí por la hierba alta con un plato de algo en equilibrio en la palma de la mano. Le he hecho el amor desde quince pueblos de esa costa. Una vez, para vergüenza mía, en pleno discurso.
 
-Allí en la cubierta con los vítores todavía pasando pude sentir su mano en la parte baja de mi espalda. Él me estaba sacando de una tienda en Sault antes de comprar algo.
+Allí en cubierta, mientras seguían las aclamaciones, sentía su mano en la parte baja de la espalda. Me estaba sacando de una tienda de Sault antes de que comprara algo.
 
-Iba a tener que llegar a casa con él por mis propios pies.
+Iba a tener que volver a casa, a su lado, por mi propio pie.
 
 * * *
 
-Cuando vuelvo a la habitación, lo peor del cruce ha terminado y Neri está sentado en el borde de la cama con las dos sandalias arruinadas en su regazo. Él me mira en la puerta.
+Para cuando vuelvo a subir al dormitorio ha pasado lo peor de la travesía y Neri está sentado al borde de la cama con las dos sandalias destrozadas en el regazo. Alza los ojos y me ve en la puerta.
 
 —¿Lo sabías?
 
-Sacudí la cabeza.
+Niego con la cabeza.
 
 —Seis años —dice.
 
 —Lo sé.
 
-—Habría venido.
+—Habría ido.
 
 —Lo sé.
 
-—No, no lo haces. Mírate. Todavía estás tratando de averiguar cómo meterme en ese barco hace tres días.
+—No lo sabes. Mírate. Todavía estás intentando averiguar cómo meterme en esa barca hace tres días.
 
-Es verdad. Hay un lugar justo delante del mástil donde podría haberlo tenido bastante seco.
+Es verdad. Hay un sitio justo a proa del mástil donde habría podido tenerlo bien seco.
 
 —Ven aquí.
 
-Me dirijo a mi lado de la cama. Tenemos la sábana encima de nosotros tres y por un tiempo me quedo allí en la oscuridad con mi cara contra la parte posterior de su cuello, mirando por encima de su hombro en mis propios ojos abiertos.
+Doy la vuelta hasta mi lado de la cama. Nos tapamos los tres con la sábana y un rato me quedo en la oscuridad con la cara contra su nuca, mirándome por encima de su hombro a mis propios ojos abiertos.
 
-—¿Te acuerdas —dice—, cuando me llevaste a mirar ese pedazo de tierra?
+—¿Te acuerdas —dice— de cuando me llevaste allá arriba a ver aquel terreno?
 
 —Sí.
 
-—¿Recuerdas lo que me dijiste en medio del río?
+—¿Te acuerdas de lo que me dijiste en mitad del río?
 
-Puedo recuperar todo el río, el fuerte empuje rápido contra mis muslos, el peso caliente de él en lo alto de mi espalda, sus botas atadas por los cordones alrededor de mi cuello. Tengo una muy buena idea de lo que estoy pensando. Puedo sentir las puntas de sus huesos de la cadera a través de mi camisa.
+Puedo recuperar el río entero, el empuje fuerte y rápido del agua contra mis muslos, su peso caliente en lo alto de mi espalda, sus botas atadas por los cordones alrededor de mi cuello. Tengo una idea bastante precisa de en qué estoy pensando. Siento las puntas de los huesos de su cadera a través de la camisa.
 
 —No.
 
-—Dijiste: "Por Dios, Neri, puedes poner tus brazos alrededor de mí. ¿Cómo diablos crees que voy a cruzarte?
+—Dijiste «Por el amor de Dios, Neri, puedes echarme los brazos al cuello. ¿Cómo demonios te crees que voy a pasarte al otro lado?».
 
-Se da la vuelta. Ahora tengo la parte de atrás de su cuello del otro lado.
+Se da la vuelta. Ahora tengo su nuca desde el otro lado.
 
-—Me fui a casa —dice—, y lo escribí.
+—Me fui a casa —dice— y lo apunté.
 
 * * *
 
-Por la mañana me despierto con el sonido de una espantosa fila bajando. Lo estoy subiendo por el suelo y lo estoy sacando de primera mano en la cocina donde trato de explicarle a Neri por qué es absolutamente esencial que regrese a la costa al mediodía.
+Por la mañana me despierta el ruido de una bronca espantosa que hay abajo. Me llega por el suelo y me llega de primera mano en la cocina, donde intento explicarle a Neri por qué es absolutamente imprescindible que esté de vuelta en la costa a mediodía.
 
-Me acuesto en la cama y nos escucho.
+Me quedo en la cama escuchándonos.
 
-Hay un barco que sale a las islas. Hay una reunión esta noche en la gran sala al final del muelle. Hay gente que viene de tan lejos como los bancos exteriores para escucharme hablar y en algunas de esas familias hay un recuerdo vivo de lo que sucedió la última vez que un hombre de las colinas vino a decirles qué hacer con el mar.
+Sale un barco para las islas. Esta noche hay una reunión en el salón grande al final del muelle. Viene gente de tan lejos como los bancos de arena de mar adentro a oírme hablar y en algunas de esas familias está muy vivo el recuerdo de lo que ocurrió la última vez que un hombre de las colinas bajó a decirles qué hacer con el mar.
 
 Neri quiere venir.
 
-Él tiene su bolso lleno, tiene a alguien que se ocupa del prensado, incluso ha estado en el molino y ha pedido prestado el dinero para que su padre lo pase bien en nuestra ausencia. Y le estoy dando un infierno sobre el estado del campo inferior.
+Tiene la bolsa hecha, ha buscado a alguien para que se ocupe del prensado, hasta ha bajado al molino y ha pedido prestado el dinero para que su padre se divierta en nuestra ausencia. Y yo le estoy montando un número a cuenta del estado de la parcela de abajo.
 
-Me levanto de la cama.
+Me levanto.
 
-Es un negocio curioso bajar un tramo de escaleras hacia el sonido de su propia voz levantada en la ira. Con cada paso que doy puedo escuchar un poco mejor cómo le sueno. Llego hasta la escalera rota y me siento.
+Es curioso bajar una escalera al encuentro del sonido de tu propia voz levantada en un arranque de ira. A cada peldaño oigo un poco mejor cómo le sueno a él. Llego al escalón roto y me siento.
 
-—Lo que voy a hacer —estoy gritando—, si miro hacia abajo en medio de ella y ahí estás?
+—¿Qué voy a hacer —estoy gritando— si en mitad del discurso miro abajo y ahí estás tú?
 
-Hay un largo silencio en la cocina.
+Se hace un largo silencio en la cocina.
 
-Entonces Neri comienza a reír.
+Entonces Neri se echa a reír.
 
-Yo también me estoy riendo, en la escalera. En la cocina todavía estoy furioso. Tengo mi espalda contra la cómoda y estoy colgando en el borde de la misma con ambas manos y puedo sentir las cucharas saltando en el cajón.
+Yo también me río, arriba en la escalera. Abajo en la cocina sigo furioso. Tengo la espalda contra el aparador, me agarro al borde con las dos manos y siento saltar las cucharas en el cajón.
 
 —Ay, amor mío —dice—. ¿Cuánto tiempo llevas saliéndote con la tuya?
 

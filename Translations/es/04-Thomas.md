@@ -31,19 +31,19 @@ Voy pensando en esto de vuelta a casa en la barca.
 
 * * *
 
-Hay una pulgada o dos de agua en el fondo cuando la levanto a la playa. Una buena parte de ella sale de mi ropa.
+Cuando consigo sacar la barca a la playa hay tres o cuatro centímetros de agua en el fondo. Buena parte sale de mi ropa.
 
-Voy directo a la casa, arrastrando el agua todo el camino, y envío un breve relato de lo que he encontrado.
+Subo derecho a la casa, dejando un reguero de agua detrás de mí, y mando una breve relación de lo que he encontrado.
 
-Comienza: “Había alguien aquí”.
+Empieza con las palabras «Aquí hubo alguien».
 
-Envío las observaciones bajo cobertura separada para el beneficio de cualquiera que quisiera echarles un vistazo primero. Incluso he tenido la presencia de la mente para dejar las fechas, para que alguien en casa pueda tener el placer de establecer hace cuánto tiempo.
+Mando las observaciones en sobre aparte por si alguien prefiere echarles un vistazo primero. Hasta he tenido la presencia de ánimo de omitir las fechas para que alguien en casa se dé el gusto de averiguar hace cuánto.
 
-Entonces me baño.
+Luego me doy un baño.
 
-En el momento en que salgo he tenido una serie de ideas cada vez más ingeniosas sobre cómo superar la primera de esas dos letras.
+Para cuando salgo se me han ocurrido varias ideas, cada vez más ingeniosas, de cómo adelantar a la primera de esas dos cartas.
 
-Puedo obtener una corrección a las mismas personas veinte minutos después de la llegada del original. Para cuando me he convencido de que esto es lo mejor que puedo hacer, el intervalo ha aumentado a casi tres horas.
+Puedo hacerles llegar a los mismos destinatarios una rectificación veinte minutos después de que les llegue el original. Para cuando me convenzo de que es lo más que puedo hacer, el intervalo ha aumentado a casi tres horas.
 
 Le mando a Alice una relación completa del asunto del crucigrama.
 
@@ -53,337 +53,337 @@ Entra por donde he puesto un tapón para que salga.
 
 * * *
 
-Durante los próximos meses, puedo disfrutar de la experiencia de cambiar de opinión sobre algo con la mejor evidencia, a veces varias veces en el transcurso de una tarde.
+Durante los meses siguientes tengo el placer de cambiar de opinión sobre un asunto con las mejores pruebas del mundo en la mano, a veces varias veces en una misma tarde.
 
-Puedo volver a la fuente con bastante facilidad ahora. Hay un lugar en el camino, justo cuando el primer pliegue brillante llega a la parte superior de la pendiente, donde tengo que dejar pasar algo que quiero seguir. Al final de la segunda semana puedo hacerlo mientras estoy ocupado en otro lugar.
+Ahora vuelvo a la fuente con bastante facilidad. Hay un punto a la entrada, justo cuando el primer pliegue brillante asoma por lo alto de la ladera, en el que tengo que dejar pasar de largo algo que me muero de ganas de seguir. Al cabo de dos semanas ya puedo hacerlo mientras me ocupo de otra cosa en otro sitio.
 
-Ahí está el hueco. Hay un ligero movimiento hacia un lado.
+Ahí está la cavidad. Ahí está el ligero movimiento hacia un lado.
 
-Aquí viene.
+Ya viene.
 
-Tengo una muy buena vista del pie de la fuente cuando me atrae. Puedo acercarme mucho más si atiendo a una u otra de las cosas que suceden allí abajo. Hay un límite para esto. Me gustaría meterme debajo y no puedo.
+Cuando la fuente tira de mí hacia dentro veo estupendamente el pie. Puedo acercarme bastante más con prestar atención a una u otra de las cosas que ocurren ahí abajo. Hasta cierto punto. Me gustaría meterme debajo y no puedo.
 
-Al final hay el mismo deseo pequeño y bastante inconfundible de volver a verlo.
+Al final está el mismo deseo pequeño, inconfundible, de volver a verlo.
 
-Me vuelvo muy inteligente al deslizarme justo a tiempo para sentir que el borde de la misma pasa. Tiene una forma. Puedo poner dos de ellos juntos, tomados en días diferentes, y se ajustan tan bien que incluso un intento bastante serio de encontrar alguna diferencia entre ellos llega a muy poco.
+Le cojo el truco a escabullirme justo a tiempo de sentir pasar el borde del deseo. Tiene una forma. Puedo juntar dos, tomados en días distintos, y encajan tan bien que por más empeño que ponga en encontrarles alguna diferencia apenas saco nada en limpio.
 
-Hay un defecto en la vista de la pendiente. Una cuña estrecha y oscura, con una línea brillante en un borde, aparece por un instante en el mismo lugar cada vez. También está ahí en la impaciencia. No puedo decirte lo que es perder un poco de un deseo. Puedo encontrar el lugar con los ojos cerrados.
+Hay un defecto en la vista de la ladera. Por un instante aparece una estrecha cuña oscura, con una línea brillante a lo largo de uno de los bordes, siempre en el mismo sitio. También está en la impaciencia. Soy del todo incapaz de decirles qué se siente cuando a un deseo le falta un trozo. Puedo dar con el sitio con los ojos cerrados.
 
-Tengo cierta experiencia en reparar cosas de este tipo.
+Tengo cierta experiencia en reparar cosas de esta clase.
 
-Lo dejo solo.
+Lo dejo estar.
 
-Hay otras formas de salir del hueco. Uno me lleva a lo largo de una grieta que se mueve rápidamente en la superficie de la estrella. Lo sigo por un rato, lo pierdo y salgo en medio de una lluvia de lluvia.
+Hay otras salidas de la cavidad. Una me lleva a lo largo de una grieta que avanza a toda velocidad por la superficie de la estrella. La sigo un rato, la pierdo y salgo en medio de un chaparrón.
 
 Sé dónde estoy.
 
-Me toma un momento acostumbrarme a tener tanta agua por encima.
+Tardo un momento en acostumbrarme a tener tanta agua encima de la cabeza.
 
-Estoy en la curva del río, a pocos pasos del sitio de mi casa, al fondo de lo que eventualmente será una cantidad inconveniente de hielo.
+Estoy en el recodo del río, a un paseo del sitio donde se levanta mi casa, en el fondo de lo que con el tiempo llegará a ser una cantidad bastante incómoda de hielo.
 
-Está lloviendo en el río.
+Llueve sobre el río.
 
-Puedo sentirlo en las plantas de mis pies.
+Lo siento en las plantas de los pies.
 
 * * *
 
-Me paso el resto del verano tratando de establecer dónde están mis pies.
+Me paso el resto de aquel verano tratando de averiguar dónde tengo los pies.
 
-Cuando era muy joven y acababa de adquirir los medios de estar en más de un lugar solía jugar un juego. Te dejas dormir en algún extraño rincón del mundo y te arreglas para despertar con lo menos posible para seguir adelante. Un olor, quizás. La presión de un asiento contra la parte posterior de las piernas. Una vez saqué toda la longitud de un viaje en tren de una ligera corriente en un lado de mi cuello.
+De muy joven, recién adquiridos los medios para estar en más de un sitio, solía jugar a un juego. Uno se deja dormir en algún rincón insólito del mundo y se las arregla para tener al despertar el menor número posible de pistas. Un olor, quizá. La presión de un asiento contra la parte de atrás de las piernas. Una vez saqué un viaje entero en tren de una ligera corriente de aire a un lado del cuello.
 
-Lo intento aquí con la lluvia.
+Lo pruebo aquí con la lluvia.
 
-Te puedo decir una cantidad sorprendente sobre el fondo de ese río. Hay lugares donde la arena se ha peinado en largas crestas paralelas y algo así como fieltro crece en los lados protegidos de las piedras más grandes. Si trabajo los dedos de los pies en él, puedo sentir las fibras separadas.
+Podría contarles una cantidad sorprendente de cosas sobre el fondo de ese río. Hay sitios donde la arena está peinada en largos surcos paralelos y al abrigo de las piedras más grandes crece una especie de fieltro. Si hundo en él los dedos de los pies siento ceder las fibras una a una.
 
-Intento levantar un pie.
+Pruebo a levantar un pie.
 
-Alrededor de una milla de ella sube.
+Se levanta cosa de kilómetro y medio.
 
-Estoy fuera de allí tan rápido que molesto un plato de sopa que estoy comiendo en casa.
+Salgo de allí tan deprisa que vuelco un plato de sopa que me estoy tomando en casa.
 
-Por un día o dos me da un placer bastante desproporcionado de manejar las cosas. Una cuchara, por ejemplo. Es muy agradable poder pasar la punta de un dedo alrededor del borde de algo y volver a tu pulgar.
+Durante un par de días saco un placer de lo más desproporcionado de manejar objetos. Una cuchara, por ejemplo. Da mucho gusto poder recorrer con la punta de un dedo todo el borde de una cosa y volver a encontrarse con el pulgar.
 
 Luego vuelvo al río.
 
-La lluvia entra entre las piedras. Puedo sentir la llegada de cada gota sobre un círculo que se ensancha, y en los bordes, donde los círculos son muy grandes y débiles, puedo sentir el viento.
+La lluvia se mete entre las piedras. Siento la llegada de cada gota en un círculo que se ensancha y en los bordes, donde los círculos son ya muy grandes y tenues, siento el viento.
 
-He estado dando por sentado que el río es poco profundo. Tengo una impresión vívida de estar de pie hasta los tobillos con mis pantalones enrollados. De hecho, hay lugares donde tengo cuarenta pies de agua sobre mí. En el exterior de la curva, donde la corriente ha socavado la orilla, puedo llegar hasta la cara expuesta de la roca y un poco más atrás bajo el suelo.
+He dado por sentado que el río tiene poco fondo. Tengo la vivísima impresión de estar de pie con el agua a los tobillos y los pantalones remangados. De hecho hay sitios donde tengo doce metros de agua encima. En la parte de fuera del recodo, donde la corriente ha socavado la orilla, llego hasta arriba del todo por la cara descubierta de la roca y hasta un poco más atrás, por debajo de la tierra.
 
-Intenté de nuevo con el pie.
+Vuelvo a probar lo del pie.
 
-Una larga y lenta ondulación baja por el lecho del río. Comienza muy por encima de la curva y por un tiempo puedo seguirlo por la sucesión de pequeñas piedras que se dan vuelta a medida que pasa. Entre las piedras algo se abre. Una bocanada de amarillo sale al agua.
+Una ondulación larga y lenta recorre el lecho del río corriente abajo. Nace bastante más arriba del recodo y durante un rato puedo seguirla por la serie de piedrecitas que van dándose la vuelta a su paso. Entre las piedras se abre algo. Sale al agua una nubecilla amarilla.
 
-Voy tras él.
+Voy detrás.
 
-Hay un placer peculiar en pasar por un lugar estrecho debajo de un puente.
+Hay un placer peculiar en pasar por un sitio estrecho debajo de un puente.
 
-Salgo al otro lado bajo el sol, extendido por todo el ancho del río, y por primera vez desde que llegué aquí puedo ver.
+Salgo al sol por el otro lado, extendido a todo lo ancho del río, y por primera vez desde que llegué aquí veo.
 
-El puente es hermoso.
+El puente es precioso.
 
-Vuelvo para echarle otro vistazo.
+Vuelvo a verlo.
 
 Es la sombra de una nube.
 
 * * *
 
-Los tramos superiores del río se encuentran en un país de colinas redondeadas bajas. En el transcurso de una tarde, con el sol en el lugar correcto, puedo ver pasar toda una colina en la parte inferior del agua. Hacia la noche, incluso los pequeños huecos en ella están llenos de luz.
+El curso alto del río atraviesa una región de colinas bajas y redondeadas. A lo largo de una tarde, con el sol en el sitio adecuado, puedo ver pasar una colina entera por el envés del agua. Al atardecer hasta los pequeños huecos de la colina están llenos de luz.
 
-A estas alturas ya estoy subiendo la colina.
+A estas alturas yo también he subido ya un buen trecho por la colina.
 
-Es trabajo lento. Hay una parte del negocio de salir del río que implica esperar un año muy húmedo y en algunos lugares tengo bastante distancia para ir entre las duchas. Lo hago muy bien por un tiempo en la fresca oscuridad bajo las piedras. Luego pierdo mucho terreno en una sola tarde calurosa.
+La cosa va despacio. Para salir del río hay una parte en la que hace falta esperar un año de mucha lluvia y en algunos sitios tengo bastante camino que recorrer entre chaparrón y chaparrón. Durante una temporada me va muy bien en la oscuridad fresca de debajo de las piedras. Luego en una sola tarde de calor pierdo muchísimo terreno.
 
-Encuentro una forma de dar la vuelta subiendo bajo la lluvia.
+Encuentro la manera de evitarlo subiendo en la lluvia.
 
-Esa es una mala descripción. Ya estoy ahí arriba. Es la bajada en el lugar correcto que toma un poco de hacer.
+Lo explico mal. Arriba ya estoy. Lo que tiene su dificultad es bajar en el sitio adecuado.
 
-Tengo que ir bien al mar.
+Tengo que adentrarme mucho en el mar.
 
-Oh, la habitación.
+Ah, cuánto sitio.
 
-Es posible, en las aguas profundas, ser casi perfectamente redondo.
+En aguas profundas se puede ser casi perfectamente redondo.
 
-Bajé hasta que pude sentir el comienzo de una objeción al peso sobre mí y me dejé llevar de manera uniforme por todos lados. Hay una lenta caída de polvo frío en medio de mí. Aquí abajo ha estado cayendo desde que puedo recordar. Puedo probar la diferencia entre el polvo de un verano largo y el polvo de uno corto.
+Bajo hasta que empiezo a poner algún reparo al peso que tengo encima y me dejo ir por igual en todas direcciones. Por el centro de mí cae despacio un polvo fino y frío. Aquí abajo lleva cayendo desde que tengo memoria. Distingo por el sabor el polvo de un verano largo del polvo de uno corto.
 
-Me quedo hasta que estoy lleno de un verano particularmente bueno.
+Me quedo hasta estar lleno de un verano especialmente bueno.
 
 Luego subo a través de los años.
 
-Para cuando salgo a la superficie estoy muy delgado. Hay un viento saliendo del agua. Me levanta un poco, me deja caer, me levanta de nuevo, y a lo largo de las crestas está el exquisito desgarro suelto.
+Cuando llego a la superficie soy finísimo. Sopla un viento de mar. Me levanta un poco, me deja caer, vuelve a levantarme y a todo lo largo de las crestas está el exquisito placer de desprenderme de golpe.
 
-Estoy en el tiempo.
+Estoy en el tiempo que hace.
 
-Tengo las formas de todas las olas a la vez y por encima de ellas, moviéndose hacia el interior ahora, las formas de todos los lugares donde va a llover. Puedo sentir las primeras gotas golpeando, muy lejos en el borde de ataque de la sombra, mientras todavía me estoy soltando en el sol un largo camino detrás. Y estoy en un lugar protegido en lo alto de las colinas, muy seco, capaz de distinguir a través del polvo la proximidad de la fría oscuridad.
+Tengo a la vez la forma de todas las olas y encima, ya camino de tierra adentro, la forma de todos los sitios donde va a llover. Siento el impacto de las primeras gotas, allá lejos, en el borde delantero de la sombra, cuando aún sigo desprendiéndome al sol muy por detrás. Y estoy a resguardo en lo alto de las colinas, en un sitio sequísimo, donde apenas alcanzo a distinguir entre el polvo cómo se acerca la oscuridad fresca.
 
-Pasa al otro lado de la colina.
+Pasa de largo por el otro lado de la colina.
 
 Otra vez.
 
 * * *
 
-Hay una isla bien al mar donde una ola puede ir todo el camino y encontrarse.
+Hay una isla muy mar adentro a la que una ola puede dar la vuelta entera y encontrarse consigo misma.
 
-La reunión es un asunto ruidoso. En el tiempo adecuado, en el extremo estrecho de la isla, el agua sube en un ventilador tan alto que puedo coger la parte superior de ella en el viento y llevar un poco de sal al otro lado.
+El encuentro es bastante ruidoso. Si el tiempo acompaña, en el extremo estrecho de la isla el agua sube en un abanico tan alto que puedo recoger la punta con el viento y llevar un poco de sal hasta el otro lado.
 
-Soy muy aficionado a este lugar.
+Le tengo mucho cariño a este sitio.
 
-Hay una diferencia en la duración de los dos viajes sobre la que puedo hacer algo. En el lado corto, un poco por debajo de la superficie, pongo una cama de las cosas blancas duras que hago cuando he tenido un buen verano. Me toma unos cientos de veranos para conseguir una buena pendiente uniforme en él. El agua se ralentiza a medida que llega a la parte superior.
+Hay una diferencia de longitud entre los dos trayectos que está en mi mano remediar. Del lado corto, un poco por debajo de la superficie, deposito una capa de esa materia blanca y dura que fabrico cuando he tenido un buen verano. Tardo unos cientos de veranos en darle una pendiente bien uniforme. Al pasar por encima el agua pierde velocidad.
 
-Tengo un mucho mejor fan.
+Me sale un abanico mucho mejor.
 
-Al tomar un poco del agua alrededor de las arenas planas hacia el sur, puedo hacer que llegue en varias olas tarde. Puedo tener la espalda lisa de un largo oleaje con hoyuelos por todas partes por la llegada, a través de los huecos que he dejado en el blanco, de una multitud de pequeñas olas escarpadas del viento de ayer.
+Desviando parte del agua por los arenales llanos del sur puedo hacerla llegar con varias olas de retraso. Puedo llenar de hoyuelos el lomo liso de una larga ondulación del mar haciendo que por los huecos que he dejado en lo blanco llegue una multitud de olas pequeñas y empinadas del viento de ayer.
 
-Más abajo, donde siempre está tranquilo, empiezo a crecer el interior de una concha.
+Más abajo, donde siempre hay calma, empiezo a hacer crecer el interior de una concha.
 
-Al principio está abierto a lo largo de un lado. Puedo conseguir el sonido del mar en él muy bien y tener algunas dificultades para mantenerlo allí. Lo cierro un poco a la vez hasta que solo queda una ranura estrecha, lo suficientemente ancha como para dejar que el sonido salga en una hoja delgada.
+Al principio está abierta de punta a punta por un lado. Se me da muy bien meter dentro el sonido del mar y me cuesta bastante mantenerlo allí. La voy cerrando poco a poco hasta que solo queda una rendija estrecha, lo justo para dejar salir el sonido en una fina lámina.
 
-Puedo sentir el adelgazamiento de la sábana a medida que avanza. Puse un poco del calor que he puesto en el blanco en cada movimiento sucesivo del agua. Ahora recorrerá un largo camino.
+Siento cómo se adelgaza la lámina a medida que avanza. A cada nuevo movimiento del agua le doy un poco del calor que he ido guardando en lo blanco. Ahora llega bastante lejos.
 
-Crezco otra cáscara a través del camino del sonido.
+Hago crecer otra concha al paso del sonido.
 
 Y otra.
 
-Para cuando la isla se hunda, ya tengo todo el estrecho entre ella y el continente cantando en calma.
+Para cuando la isla se hunde tengo todo el estrecho que la separa de tierra firme cantando en plena calma chicha.
 
-Hay algo que puedo hacer ahora en una noche tranquila. Necesita un buen golpe fuerte desde dos direcciones consecutivas y un largo intervalo después en el que el mar desciende.
+Ahora hay una cosa que puedo hacer en una noche sin viento. Hace falta que antes haya soplado de firme desde dos direcciones, una tras otra, y que luego haya pasado un buen rato en que se aquiete el mar.
 
-Dejo salir el sonido de los lugares profundos un poco a la vez. Surge a través de las bocas que se estrechan en el blanco, cada una a su vez, con las viejas diferencias de tiempo y fuerza restablecidas, y sobre un acre o dos de la superficie negra lisa el viento se levanta de nuevo.
+Voy soltando poco a poco el sonido de las profundidades. Sube por las bocas cada vez más estrechas de lo blanco, por cada una a su vez, recobradas las antiguas diferencias de tiempo y de intensidad, y en una media hectárea de superficie negra y lisa vuelve a levantarse el viento.
 
-Yo guardo una noche como esta durante mucho tiempo.
+Guardo una noche así durante muchísimo tiempo.
 
-Hay una luna en el agua. A medida que el primero del viento sube, se rompe en mil pedazos y cuando el viento baja allí está de nuevo. Puedo enviar el viento a través de él tantas veces como quiera.
+Hay una luna en el agua. Al primer soplo de viento se rompe en mil pedazos y cuando amaina ahí está otra vez. Puedo hacer que le pase el viento por encima cuantas veces quiera.
 
-Pasa mucho tiempo antes de que se me ocurra mantener la luna.
+Pasa mucho tiempo antes de que se me ocurra guardar la luna.
 
 * * *
 
-Salgo del agua tan abruptamente que la silla va hacia atrás.
+Salgo del agua tan de golpe que la silla se vuelca hacia atrás.
 
-Es toda una caída. Tengo tiempo para poner un brazo y preguntarme, en el camino hacia abajo, qué demonios estoy haciendo con uno.
+Es una buena caída. Me da tiempo a sacar un brazo y a preguntarme, mientras caigo, qué demonios hago yo con un brazo.
 
-Me acuesto en el suelo de una habitación que conozco muy bien.
+Estoy tendido en el suelo de una habitación que conozco muy bien.
 
-Hay un libro abierto en el suelo a mi lado. Puedo ver las líneas de impresión corriendo en largas filas hasta el borde de la página y las estoy disfrutando mucho cuando de repente puedo leer de nuevo.
+Hay un libro abierto en el suelo a mi lado. Veo alejarse las líneas impresas en largas hileras que se van afinando hasta el borde de la página y estoy disfrutando muchísimo de ellas cuando de pronto vuelvo a saber leer.
 
-Durante un tiempo, tengo que mantener un dedo en el margen izquierdo para mostrarme a dónde volver.
+Durante un rato tengo que mantener un dedo en el margen izquierdo para saber adónde volver.
 
-Han pasado once minutos desde que salí al mar.
+Han pasado once minutos desde que me hice a la mar.
 
-Tengo un pedazo de esas cosas blancas duras en un cajón en esta misma habitación.
+Tengo un trozo de esa materia blanca y dura en un cajón de esta misma habitación.
 
-Sobre la casa, de una forma u otra, debo tener varias toneladas de ella. Lo he estado cortando y haciendo cosas desde hace años. Es ligero, se necesita un acabado encantador y bajo compresión hay muy poco para vencerlo. Tenía un trabajo endiablado que lo atravesaba de camino al lago.
+Repartidas por la casa, de una forma u otra, debo de tener varias toneladas. Llevo años cortándola y haciendo cosas con ella. Es ligera, admite un acabado precioso y a compresión hay pocas cosas que le ganen. Me costó Dios y ayuda atravesarla al bajar al lago.
 
-Me arrastro hasta el final de la mesa y pongo una oreja contra una de las piernas.
+Voy a gatas hasta el extremo de la mesa y pego la oreja a una de las patas.
 
-Pasa mucho tiempo antes de que pueda levantarme.
+Tardo muchísimo en decidirme a levantarme.
 
 * * *
 
 Quiero irme a casa.
 
-No estoy preparado para la violencia de esto. Me lleva la mayor parte del día llegar tan lejos como establecer a dónde quiero ir.
+Me pilla enteramente desprevenido la violencia de este deseo. Me lleva casi un día averiguar adónde quiero ir.
 
-Hay un tramo de playa en la costa oeste de una isla donde Anna y yo pasamos una quincena mojada con los niños cuando eran pequeños. Un arroyo bajó por la playa y durante varios días pudimos mantener a los niños entretenidos, a muy poco costo para nosotros mismos, haciendo alteraciones en su curso.
+Hay un tramo de playa en la costa oeste de una isla donde Anna y yo pasamos una vez una quincena lluviosa con los niños cuando eran pequeños. Por la playa bajaba un arroyo y durante varios días conseguimos entretener a los niños, con muy poco gasto por nuestra parte, introduciendo modificaciones en su curso.
 
-Nos hicimos muy buenos en eso. Hacia el final de la quincena pasamos toda una tarde haciendo que el arroyo se hundiera. Puedo ver a Anna de rodillas en la arena mojada con la pala roja, haciendo un ajuste final muy delicado hasta el punto en el que el arroyo superior salió del extremo de un viejo canalón que habíamos encontrado entre las rocas. Les habíamos prometido a los niños que cada uno podría enviar un bote hacia abajo y los botes cruzarían sin tocar.
+Llegamos a hacerlo bastante bien. Hacia el final de la quincena dedicamos una tarde entera a conseguir que el arroyo pasara por debajo de sí mismo. Veo a Anna de rodillas en la arena mojada con la pala roja, haciendo un último ajuste muy delicado en el punto en que el arroyo de arriba se desprendía del extremo de un trozo de canalón viejo que habíamos encontrado entre las rocas. Les habíamos prometido a los niños que podrían echar cada uno un barco al agua y que los barcos se cruzarían sin tocarse.
 
 Tuvimos que ir a buscar a los niños.
 
-Quiero ir allí tan mal que puedo saborear la arena en el queso.
+Tengo tantas ganas de ir allí que noto la arena en el queso.
 
-Durante varios días no puedo hacer nada con el río. Trato de entrar en la curva. Está bien la lluvia. Puedo mojarme mucho y en ningún momento tengo la menor dificultad para establecer el paradero de ninguno de mis pies.
+Durante varios días no consigo hacer nada con el río. Pruebo a entrar por el recodo. La lluvia, desde luego, está. Puedo empaparme a conciencia y en ningún momento tengo la menor dificultad para determinar el paradero de ninguno de mis dos pies.
 
 Empiezo a preparar la casa para irme.
 
-Hay muy poco que tengo que hacer. Puedo estar en camino en unas horas. La estación puede cuidar de sí misma. Es cuestión de caminar por la casa, decidir qué va a pasar con las cosas.
+Tengo muy poco que hacer. En unas horas puedo estar en camino. La estación se las arregla sola. Es cuestión de dar una vuelta por la casa e ir decidiendo qué va a ser de las cosas.
 
-Me parece que he hecho un número sorprendente de arreglos para el próximo año.
+Descubro que he hecho una cantidad sorprendente de planes para el año que viene.
 
-En el curso de cancelar un trabajo particularmente ambicioso que tenía la intención de hacer en el lago, me encontré con las notas que hice en el momento en que hundí el pozo.
+Mientras cancelo una obra especialmente ambiciosa que pensaba emprender en el lago doy con las notas que tomé cuando abrí el pozo.
 
-Tengo un dibujo de una sección a través de la capa blanca. Ahí está el eje, una línea recta en rojo. A cada lado he dibujado tanto del curso de los estrechos pasajes a través de la roca como pude seguir. He puesto una marca azul en todos los lugares donde tuve que dejar de trabajar y dejar salir el agua.
+Tengo un dibujo de un corte de la capa blanca. Ahí está el pozo, una línea recta en rojo. A ambos lados he dibujado el recorrido de los estrechos pasadizos que atraviesan la roca hasta donde pude seguirlos. He puesto una marca azul en cada sitio en que tuve que interrumpir el trabajo y dejar salir el agua.
 
-Volteo el dibujo al revés.
+Giro el dibujo ciento ochenta grados.
 
-Corté un agujero redondo a través del labio de una de las grandes bocas.
+He abierto un agujero perfectamente redondo en el labio de una de las grandes bocas.
 
 Me pongo las botas.
 
 * * *
 
-Tomo el largo camino. Hay un descenso bastante fácil ahora al lado del eje, una amplia espiral con el ocasional vuelo corto de pasos en lugares donde me había impacientado con la distancia. Voy más allá de la última de las luces y tengo que volver para una.
+Bajo por el camino largo. Ahora se baja bastante bien por el costado del pozo, por una amplia espiral con algún que otro tramo corto de escalones en los sitios donde se me había acabado la paciencia de tanto dar vueltas. Dejo atrás la última de las luces y tengo que volver a por una.
 
 Aquí está la marca azul.
 
-Me meto en mis manos y rodillas.
+Entro a cuatro patas.
 
-Hay hielo en el fondo. El techo desciende tan bajo hacia el final que tengo que empujar la luz delante de mí y venir detrás de él en mi estómago, usando el interior de mis tobillos para obtener una compra en las paredes. Los últimos pies son muy fáciles. Me deslizo hacia un estante amplio con la cabeza bien hacia el borde.
+Hay hielo en el fondo. Hacia el final el techo baja tanto que tengo que empujar la luz por delante e ir detrás arrastrándome sobre el vientre, haciendo fuerza contra las paredes con la cara interna de los tobillos. El último par de metros es facilísimo. Salgo deslizándome a una cornisa ancha y me quedo con la cabeza muy por fuera del borde.
 
-La luz se dirige hacia la oscuridad.
+La luz sigue navegando hacia la oscuridad.
 
-Golpea algo un largo camino hacia abajo y viene a descansar brillando hacia arriba.
+Choca con algo muy abajo y se queda quieta alumbrando hacia arriba.
 
-El tamaño del lugar.
+El tamaño de este sitio.
 
-Puedo ver la curva de la pared lejana, el largo barrido hasta la estrecha abertura a través de la cual acabo de poner mi cabeza, y todo el camino hacia arriba, a intervalos de unos pocos pies, un ligero arrugamiento de la superficie que parece familiar.
+Veo la curva de la pared de enfrente, el largo arco que sube hasta la estrecha abertura por la que acabo de asomar la cabeza y, a todo lo largo del arco, cada metro o dos, una ligera arruga en la superficie que me resulta familiar.
 
-Sé cómo hice eso.
+Sé cómo las hice.
 
-Hay una forma de dejar el blanco en agua muy fría en la que tengo que dejar un poco de mí sobresaliendo hasta el último momento posible. Hace un fallo que recorre toda la longitud de la costura. Me he tomado algunas molestias por la colocación de las costuras aquí. Dos de ellos se encuentran justo debajo de mí.
+Hay una manera de depositar lo blanco en agua muy fría en la que tengo que dejar que sobresalga un poquito de mí hasta el último momento posible. Queda una falla que recorre la juntura de punta a punta. Me he tomado bastante trabajo en decidir dónde poner aquí las junturas. Dos de ellas se encuentran justo debajo de mí.
 
-Me quito un guante y corro mi pulgar a lo largo de la junta.
+Me quito un guante y paso el pulgar por la unión.
 
-Me queda el pulgar.
+Mi pulgar encaja.
 
-Me quedo allí por un tiempo acariciando el lugar donde salí de la pared.
+Me quedo allí tendido un rato acariciando el sitio por donde salí de la pared.
 
-Entonces tengo que volver a la casa por un martillo.
-
-* * *
-
-El labio da una nota notablemente pobre.
-
-Probamos el otro lado de la apertura. Más o menos lo mismo. Me muevo hacia abajo un poco, me acuesto con mis rodillas y le doy a la roca un buen toque afilado con la bola del martillo.
-
-Hay una decadencia larga y desigual en el sonido, un retorno muy débil desde algún lugar muy por debajo de mí y luego, claramente, la nota que estoy esperando.
-
-Es demasiado alto.
-
-Sé por qué, por supuesto. Le he quitado el mar.
-
-Estoy casi en la cima de la espiral de camino a casa cuando me encuentro tarareando la nota correcta.
-
-Vuelvo a bajar directamente.
-
-Esta vez lo tengo muy claro, justo cuando saco mi brazo hacia atrás para golpear.
+Luego tengo que volver a subir hasta la casa a por un martillo.
 
 * * *
 
-Tengo un sonido en mi poder que ha estado ausente del mundo durante más de ocho millones de años. Lo tengo en el mismo sentido que tengo una melodía que viene después de lo que acabas de silbar.
+El labio da una nota francamente pobre.
 
-Puedo recuperar bastante del resto dando vueltas tocando cosas.
+Pruebo al otro lado de la abertura. Poco más o menos lo mismo. Bajo un poco, me afianzo con las rodillas y le doy a la roca un buen golpe seco con la bola del martillo.
 
-Soy particularmente exitoso en los lugares donde he hecho más daño. Puedo poner una mano a ambos lados del eje donde pasa por la gran curva del labio y tener toda la pieza que falta entre ellos, hasta un punto delgado en la pared que me ha dado problemas durante varios cientos de miles de años.
+El sonido tarda en apagarse, va decayendo a trompicones, de algún sitio muy por debajo de mí me llega un eco debilísimo y luego, con toda claridad, la nota que estoy esperando.
 
-Dedico un tiempo a dibujarlo. Entonces saco las piezas.
+Es mucho más aguda de lo debido.
 
-Los he estado usando por todas partes. Ahí está la mesa, por supuesto. La parte superior de la mesa es casi exactamente del grosor correcto. Dos de los anchos peldaños cerca de la parte superior de las escaleras salen del mismo corte. Encuentro una franja estrecha en un barco que hice y desarmé de nuevo antes de hacer el que tengo ahora.
+Sé por qué, claro. Le he quitado el mar.
 
-Me interesa mucho ajustar los bordes. Una tarde me sorprendo frotando un pedazo de blanco entre mi dedo y el pulgar para sacar un poco más de él para terminar una esquina.
+De vuelta a casa, ya casi en lo alto de la espiral, me sorprendo tarareando la nota justa.
 
-Lo dejé.
+Vuelvo a bajar en el acto.
 
-He estado haciendo esto con mis manos desde hace varios días. Con la maquinaria que tengo a la cabeza del eje podría poner un nuevo labio en una tarde.
+Esta vez la oigo clarísima justo cuando echo el brazo atrás para golpear.
 
-No puedo hacer crecer las cosas.
+* * *
+
+Tengo en mi poder un sonido que lleva más de ocho millones de años ausente del mundo. Lo tengo más o menos en el sentido en que tengo el trozo de una melodía que viene después del que acaban ustedes de silbar.
+
+Puedo recuperar buena parte del resto yendo de un lado a otro dando golpecitos en las cosas.
+
+Donde mejor me sale es en los sitios donde más destrozos he hecho. Puedo poner una mano a cada lado del pozo por donde atraviesa la gran curva del labio y tener entre las dos el trozo que falta entero, hasta un punto de la pared donde el espesor es insuficiente y que lleva varios cientos de miles de años dándome guerra.
+
+Paso un rato dibujándolo. Luego saco los pedazos.
+
+Los he usado por todas partes. Está la mesa, claro. El tablero de la mesa tiene casi exactamente el espesor debido. Dos de los peldaños anchos de arriba de la escalera son del mismo corte. Encuentro una tira estrecha en una barca que hice y volví a desmontar antes de hacer la que tengo ahora.
+
+Me intereso vivamente por el ajuste de los bordes. Una noche, ya tarde, me sorprendo frotando un trozo de blanco entre el índice y el pulgar para sacarle un poquito más y terminar una esquina.
+
+Lo dejo en la mesa.
+
+Llevo ya varios días haciendo esto con las manos. Con la maquinaria que tengo en la boca del pozo podría poner un labio nuevo en una tarde.
+
+No consigo hacer crecer la materia.
 
 Lo he intentado.
 
-Voy y me siento en los escalones. Hay una buena vista del estrecho desde aquí en los viejos tiempos. Bueno, en el medio, una larga mancha amarilla está rondando el extremo de la isla, y debajo de mí, en la oscuridad del pozo, puedo escuchar el mar entrando.
+Salgo a sentarme en los escalones. Desde aquí se ve muy bien el estrecho en los viejos tiempos. Allá lejos, en medio, una larga mancha amarilla está doblando el extremo de la isla y debajo de mí, en la oscuridad del pozo, oigo entrar el mar.
 
-Me levanto. Se va.
+Me levanto. Desaparece.
 
-Me siento de nuevo.
+Vuelvo a sentarme.
 
-Hay una silla perfectamente buena justo dentro de la puerta. Lo saco, tomo un poco de las patas traseras para permitir la diferencia de altura entre un paso y el siguiente, y paso la noche viendo la marea entrar.
+Nada más pasar la puerta hay una silla perfectamente buena. La saco, le corto un poco las patas de atrás para compensar el desnivel entre un escalón y el siguiente y paso la tarde viendo subir la marea.
 
 * * *
 
-Al final del año he vuelto a meter el mar en algunas de las cámaras más pequeñas.
+Para finales de año he vuelto a meter el mar en algunas de las cámaras más pequeñas.
 
-Tengo que hacer algo sobre la temperatura y sobre una ligera tendencia de la parte superior del hielo a bajar y unirse a mí. El peso del océano que puedo arreglar con bastante facilidad. Tengo la sal equivocada. Puedo estar dentro de un poco de la nota correcta y hay un ritmo lento entre lo que escucho y lo que espero escuchar que me despertará de un sueño profundo.
+Tengo que hacer algo con la temperatura y con cierta tendencia del hielo que tengo encima a bajar a hacerme compañía. El peso del océano me resulta bastante fácil de conseguir. La sal que tengo no es la que toca. Me acerco muchísimo a la nota justa y entre lo que oigo y lo que espero oír se produce un batimiento lento capaz de despertarme del más profundo de los sueños.
 
-Para el último de los ajustes finos en los que me mudo.
+Para los últimos retoques me instalo dentro.
 
-He hecho una buena cantidad de trabajo de este tipo en instrumentos musicales. Una vez pasé una noche muy feliz en el vientre de un violonchelo mientras un amigo mío probaba un nuevo arco. Tienes que tener un poco de cuidado de cómo salir después. La voz humana, en particular, puede ser difícil de soportar durante uno o dos días.
+He hecho bastante trabajo de este tipo en instrumentos musicales. Una vez pasé una velada felicísima en el vientre de un violonchelo mientras un amigo probaba un arco nuevo. Después hay que tener un poco de cuidado con la manera de salir. La voz humana, en particular, puede resultar difícil de soportar durante un par de días.
 
-Aquí puedo escuchar la nieve cayendo sobre el hielo a media milla sobre mi cabeza. Es un gran sonido de barajado suave, con el ocasional chirrido agudo como un cristal se desliza por la cara de otro.
+Aquí dentro oigo caer la nieve sobre el hielo ochocientos metros por encima de mi cabeza. Es un gran roce suave, con algún que otro chirrido agudo cuando un cristal resbala por la cara de otro.
 
-Tengo la primera cámara bien. Para mi sorpresa, cuando paso al segundo encuentro que el último ajuste ya se ha hecho. Sé exactamente cuándo lo hice. Estaba tratando de hacer otra cosa y estaba en camino.
+Dejo a punto la primera cámara. Con gran asombro por mi parte, al pasar a la segunda me encuentro con que el último ajuste ya está hecho. Sé exactamente cuándo lo he hecho. Estiré el brazo para hacer otra cosa y me pillaba de paso.
 
-Durante los siguientes treinta años me abrí camino a lo largo del estrecho. De vez en cuando vuelvo a esa segunda cámara para probar un experimento. Saco un poco de la maquinaria y sigo trabajando allí.
+Durante los treinta años siguientes voy avanzando por el estrecho. De vez en cuando vuelvo a la segunda cámara para hacer un experimento. Quito un poco de maquinaria y sigo trabajando allí dentro.
 
-Tomo un poco más.
+Quito otro poco.
 
-En la primavera del año treinta y uno voy a lo largo del estrecho con la ayuda de muy poco más que el agua y el blanco. En las brechas entre los viejos caparazones, donde he tenido que improvisar, hay cosas que suceden que daría mucho por poder hacer a propósito.
+En la primavera del año treinta y uno recorro el estrecho de punta a punta casi sin más ayuda que la del agua y lo blanco. En los huecos entre las antiguas conchas, donde he tenido que improvisar, ocurren cosas que daría bastante por saber hacer adrede.
 
-Tengo algunas dificultades para convencerme a mí mismo de que me ayude.
+Me cuesta un poco decidirme a meter la mano.
 
-Debajo del taller, en una cámara con la forma de una copa de vino volcada y lo suficientemente grande como para acomodar la ciudad en la que fui a la escuela, hay un doble golpe.
+Debajo del taller, en una cámara con la forma de una copa de vino invertida y de tamaño suficiente para albergar la ciudad donde fui a la escuela, suena un golpe doble.
 
-Sé cuál es el primero. Cada cuatro segundos aproximadamente, un pulso de sonido sube por el tallo del vaso, corre alrededor del labio del tazón y se encuentra con el siguiente que viene. Hay un anillo de válvulas en la unión, cada una del tamaño de mi miniatura. Por un instante, entre un pulso y el siguiente, todos se cierran juntos contra la presión del agua profunda.
+Sé qué es el primero. Más o menos cada cuatro segundos sube un pulso de sonido por el tallo de la copa, da la vuelta al borde y sale al encuentro del siguiente que sube. En la unión hay un anillo de válvulas, cada una del tamaño de la uña de mi pulgar. Durante un instante, entre un pulso y otro, todas se cierran a la vez contra la presión del agua de las profundidades.
 
-Estoy muy interesado en el segundo golpe.
+Me interesa muchísimo el segundo golpe.
 
-Viene un poco antes cada vez. Está ganando en la primera, muy lentamente, y de la velocidad a la que lo está haciendo debería ser capaz de averiguar de dónde viene. Recibo una respuesta muy tonta.
+Cada vez llega un poco antes. Muy despacio va ganándole terreno al primero y por la velocidad a que lo hace debería poder calcular de dónde viene. Me sale una tontería muy grande.
 
-Viene del lugar donde estoy escuchando.
+Viene del sitio desde donde escucho.
 
-Me muevo un poco a lo largo del borde.
+Me desplazo un poco a lo largo del borde.
 
-También se mueve.
+También se desplaza.
 
-Espero a que el siguiente pulso suba y gire con él.
+Espero a que suba el pulso siguiente y doy la vuelta con él.
 
-Cuatro segundos es mucho tiempo. Tengo una amplia oportunidad, en el camino alrededor de la copa, para resolver a mi completa satisfacción lo que voy a escuchar cuando regrese.
+Cuatro segundos son muchísimo tiempo. Mientras doy la vuelta a la copa tengo ocasión de sobra de determinar a mi entera satisfacción qué voy a oír cuando vuelva.
 
-No hay nada subiendo por el tallo.
+Por el tallo no sube nada.
 
-Siento que la primera de las válvulas gira al revés.
+Siento volverse del revés la primera de las válvulas.
 
-La puerta del taller se abre.
+La puerta del taller salta hacia dentro.
 
-Por un tiempo estoy muy ocupado. Hay agua subiendo por el pozo. He perdido una sección del techo y el cambio repentino en la presión está haciendo cosas terribles a las partes más delgadas del blanco. Tengo una clara carrera todo el camino desde la casa hasta la antigua desembocadura del río y llegar allí justo a tiempo para sentir el suelo ceder.
+Durante un rato estoy muy ocupado. Sube agua por el pozo. He perdido un trozo de techo y el súbito cambio de presión está haciendo estragos en las partes más delgadas de lo blanco. Tengo el camino libre desde la casa hasta la antigua desembocadura del río y llego justo a tiempo de sentir ceder el suelo.
 
-Puedo salvar las conchas en el lado de la casa de la desembocadura del río si las corto de las aguas profundas ahora.
+Puedo salvar las conchas que quedan del lado de la casa en la desembocadura si las aíslo ahora mismo de las aguas profundas.
 
-Hay una garganta estrecha, de menos de un metro de ancho. He tomado medidas para congelarlo sólido en estas circunstancias. Para cuando llego allí ya he empezado.
+Hay una garganta estrecha, de menos de un metro de ancho. He tomado medidas para congelarla de parte a parte precisamente en estas circunstancias. Para cuando llego ya he empezado.
 
-Puedo sentir el frío que entra de las paredes. Tengo mucho que hacer en el lado de la garganta. Por otro lado, estoy tratando de conseguir algo a través.
+Siento entrar el frío desde las paredes. Del lado de la casa tengo muchísimo que hacer en la garganta. Del otro lado estoy intentando hacer pasar algo.
 
-Todavía hay espacio.
+Todavía cabe.
 
-Viene de un largo camino hacia abajo. Llego tan lejos como puedo. Tengo el comienzo, una rápida sucesión de presiones bastante desconocidas, y por un instante, entre las dos caras que avanzan del hielo, puedo sentir lo mucho que lo estoy intentando.
+Sube de muy abajo. Meto el brazo todo lo que puedo. Me llega el principio, una rápida sucesión de presiones que no reconozco en absoluto, y durante un instante, entre los dos frentes de hielo que avanzan, siento el esfuerzo que estoy haciendo.
 
 Me gustaría disponer de un segundo o dos más.
 
@@ -391,142 +391,142 @@ No me los concedo.
 
 * * *
 
-Es un largo invierno.
+Es un invierno largo.
 
-Recibo una carta de Alice. Ha habido una boda y ella me ha enviado toda la tarde. Lo guardé. Todavía estoy demasiado ocupado para hacer justicia a una boda.
+Me llega una carta de Alice. Ha habido una boda y me ha mandado la tarde entera. La guardo. Sigo demasiado ocupado para hacer justicia a una boda.
 
-Unos días más tarde lo saco de nuevo y voy bien hacia el final cuando puedo estar bastante seguro de que habrá algo de baile en marcha.
+A los pocos días vuelvo a sacarla y entro ya muy hacia el final, cuando puedo estar bastante seguro de que habrá baile.
 
-Quiero escuchar a la gente hablar sobre la música.
+Quiero oír a la gente hablar por encima de la música.
 
-Encuentro un lugar junto a una puerta abierta donde un grupo de hombres está discutiendo los méritos de las diversas formas de llegar a casa. Dos de ellos han estado parados allí el tiempo suficiente para que el sol les haya quemado la nuca. Me quedo con ellos hasta que van en busca de la mujer que tomó sus abrigos.
+Encuentro un sitio junto a una puerta abierta donde un grupo de hombres discute las ventajas de las distintas maneras de volver a casa. Dos llevan allí el tiempo suficiente para que el sol les haya quemado la nuca. Me quedo con ellos hasta que entran a buscar a la mujer que les recogió los abrigos.
 
-Para entonces ya casi soy yo misma.
+Para entonces ya casi vuelvo a ser yo.
 
-Extraño el otro lado del estrecho.
+Echo de menos el otro lado del estrecho.
 
-Hay mucho de mí allí. Puedo conseguir la mayor parte dando vueltas. El largo viaje, a través de las conchas supervivientes en el lado del mar de la antigua isla, toma unos días. Sigo sorprendida por el descubrimiento, en momentos extraños, de que he ido a hacer algo y todavía estoy en camino.
+Hay bastante de mí allí. Casi todo lo tengo al alcance dando un rodeo. El viaje largo, por las conchas que se han salvado del lado de mar abierto de la antigua isla, lleva unos días. No deja de sorprenderme descubrir, en los momentos más inesperados, que he ido a hacer algo y todavía estoy de camino.
 
-Retrocedo, poco a poco, en los últimos segundos en la garganta. Por un lado, tengo un muy buen relato de lo que sucedió. Por otro lado, puedo acercarme bastante en el tiempo. Tengo el comienzo del viaje desde abajo. Sé a dónde voy y sé que a menos que llegue muy rápidamente, de hecho, algo se perderá.
+Vuelvo poco a poco sobre los últimos segundos en la garganta. De un lado tengo una relación muy completa de lo ocurrido. Del otro puedo acercarme bastante en el tiempo. Tengo el principio del viaje desde el fondo hacia arriba. Sé adónde voy y sé que si no llego muy deprisa se va a perder algo.
 
-No tengo idea de qué.
+No tengo ni idea de qué.
 
-Dejo la parte congelada sola.
+Dejo estar la parte helada.
 
-Vuelvo a las piezas de la congregación. He tenido un poco de miedo. Es un consuelo encontrar que la cuña aún falta en el deseo. La fuente se inclina, el rocío baja, la impaciencia viene y sube de nuevo.
+A lo que sí vuelvo es a los pedazos de la congregación. Me daba un poco de miedo. Me consuela descubrir que al deseo le sigue faltando la cuña. La fuente se inclina, caen las gotas, llega la impaciencia y vuelve a subir.
 
-Puedo quedarme por todo y salir fácilmente.
+Puedo quedarme hasta el final y salir sin dificultad.
 
-Hago una pequeña disposición en contra de la próxima ocasión en la que podría querer hacer algo inteligente. Un largo camino hasta la costa, en un alto estante de roca con vistas al viejo mar, me acomodo un poco de mí mismo en un lugar cómodo y fuera del alcance del agua.
+Tomo una pequeña precaución para la próxima vez que se me ocurra hacer alguna genialidad. Muy lejos, costa arriba, en una cornisa de roca que domina desde lo alto el antiguo mar, acomodo un poco de mí en un sitio agradable, bien fuera del alcance del agua.
 
-Cuando los niños eran pequeños y todos queríamos ir a nadar, generalmente se entendía que alguien se quedaría en la playa para cuidar las cosas.
+Cuando los niños eran pequeños y todos queríamos ir a bañarnos, por lo general se daba por sentado que alguien se quedaría en la playa a cuidar de las cosas.
 
 * * *
 
-En la playa son las tres y media. Conozco el tiempo para dentro de unos pocos minutos porque la sombra de la gran roca acaba de llegar a las toallas y es mi turno de moverlas.
+En la playa son las tres y media. Sé la hora con un margen de muy pocos minutos porque la sombra de la roca grande acaba de llegar a las toallas y me toca a mí moverlas.
 
-Anna tiene un bocado de pelo. Está arrodillada en el arroyo con las dos manos ocupadas en sostener el extremo de la alcantarilla. Saco una larga hebra mojada de la esquina de su boca y la coloco detrás de su oreja.
+Anna tiene la boca llena de pelo. Está de rodillas en el arroyo con las dos manos ocupadas en sostener en alto el extremo del canalón. Le saco de la comisura de los labios un largo mechón mojado y se lo pongo detrás de la oreja.
 
-—¿Debo ir a buscar a los niños? —pregunto.
+—¿Voy a buscar a los niños? —pregunto.
 
 —Me gustaría que pusieras debajo la dichosa piedra.
 
 Pongo debajo la dichosa piedra.
 
-Hay un momento, justo cuando ella se va, cuando ambos podemos ver que va a funcionar.
+Hay un momento, justo cuando ella suelta el canalón, en que los dos vemos que va a funcionar.
 
-Tengo un buen relato del resto de la tarde. Voy hasta el lanzamiento de los barcos y regreso un poco hasta donde acabamos de meter la piedra.
+Del resto de la tarde tengo una relación bastante completa. Llego hasta la botadura de los barcos y retrocedo un poco hasta donde acabamos de colocar la piedra.
 
-No tengo ninguna dificultad en entrar al agua.
+No tengo la menor dificultad para meterme en el agua.
 
-Hace frío bajando de la colina. Hay una banda de calor donde me he extendido muy delgada sobre la arena oscura y una concentración repentina y deliciosa de toda mi fuerza donde los niños han estado trabajando con sus espadas.
+Bajo frío de la colina. Hay una franja de calor donde me he extendido en una capa muy fina sobre la arena oscura y una concentración súbita y deliciosa de todas mis fuerzas donde han estado trabajando los niños con las palas.
 
-Primero voy por debajo.
+Primero paso por debajo.
 
-Hay una luz verde a través de los lados de la ola que se curva al final de la canaleta. Entro en el aire brillante debajo de él y hay un gran grito y una estampida de pequeños pies fríos.
+Por los costados de la ola que se curva al salir del canalón se filtra una luz verde. Salgo al aire luminoso de debajo y se levanta un gran griterío y una estampida de piececitos fríos.
 
 Aquí están los niños.
 
-Vuelvo y tomo el camino superior.
+Vuelvo atrás y tomo el camino de arriba.
 
-Hay un lugar a mitad de camino donde el canalón se ha doblado casi el doble en algún momento de su carrera y se enderezó de nuevo con muy poco éxito. Me da un pequeño impulso. Puedo ver más allá del borde.
+Hay un sitio a mitad de camino donde en algún momento de su carrera el canalón se ha doblado casi por la mitad y se ha vuelto a enderezar con muy poco éxito. Me da un pequeño impulso hacia arriba. Veo por encima del borde.
 
 Ahí está Anna.
 
-Está sentada sobre sus talones, mirando hacia el mar. Una manga de su jersey se ha caído y la está empujando hacia arriba con la barbilla.
+Está sentada sobre los talones, mirando al mar. Se le ha bajado una manga del jersey y se la está subiendo con la barbilla.
 
-Tengo una visión muy pobre de ella. Ella es larga y ancha en la parte inferior, disminuyendo a prácticamente nada en la parte superior, y la pierdo por completo por un instante a la sombra de la pala roja.
+La veo muy mal. Por abajo es larga y ancha, por arriba se va afinando hasta quedar en casi nada y por un instante la pierdo del todo en la sombra de la pala roja.
 
 Vuelvo a pasar.
 
-Sé exactamente cuánto de esto he inventado. Puedo encontrar el lugar en la vieja tarde del que he tomado el color de la lana. El negocio con la manga pertenece a otro día completamente, un domingo húmedo por la mañana en la cocina de casa.
+Sé exactamente cuánto hay de invención mía en todo esto. Puedo dar con el punto de aquella vieja tarde de donde he sacado el color de la lana. Lo de la manga es de otro día por completo, una lluviosa mañana de domingo en la cocina de casa.
 
-Lo dejé en pie.
+Lo dejo así.
 
 Quiero verla bien desde aquí abajo.
 
-La próxima vez que pase por el labio voy muy despacio. Hay un momento vacilante en el que puedo ver justo en la franja de pelo en su frente.
+La siguiente vez que paso por encima del labio voy muy despacio. Hay un instante tembloroso en que veo hasta el interior del flequillo que le cruza la frente.
 
-Estoy tan interesado en su cara que voy directamente con los niños.
+Me interesa tanto su cara que paso de largo junto a los niños.
 
-Llego tan lejos como la arena húmeda y plana donde el arroyo casi ha perdido el uso de sus orillas.
+Llego hasta la arena lisa y mojada donde al arroyo ya casi no le sirven de nada las orillas.
 
-Entonces vuelvo.
+Luego vuelvo.
 
-Lo tomo muy suavemente sobre el mal lugar en el canalón. Me mantengo al lado desde el que puedo verla.
+Paso con muchísimo cuidado por el bache del canalón. Me mantengo del lado desde el que puedo verla.
 
-Ella se pone la manga.
+Consigue subirse la manga.
 
-Siento, muy claramente, el placer de haber logrado hacer eso por mí.
+Siento con toda claridad el placer de haber conseguido hacer eso por mí.
 
 * * *
 
-Hay un poco de dificultad con una de las gotas.
+Hay una pequeña dificultad con una de las gotas.
 
-Lo llamo una gota. Podría poner el mundo en el que tengo mi casa muy cómodamente dentro de ella.
+La llamo gota. Dentro me cabría con toda comodidad el mundo en que tengo la casa.
 
-Se aleja de la fuente bastante temprano en el proceso y describe una curva larga y poco profunda que la lleva bien fuera del borde del hueco. He estado tratando durante algún tiempo de establecer dónde aterriza. Hay una gran cantidad de cosas subiendo por la pendiente hacia el otro lado y tengo una teoría privada sobre lo que sucederá cuando los dos se encuentren.
+Se desprende de la fuente bastante al principio y describe una curva larga y poco pronunciada que la lleva mucho más allá del borde de la cavidad. Llevo algún tiempo intentando averiguar dónde cae. Por la ladera sube en sentido contrario una gran masa de materia y tengo mi teoría particular sobre lo que ocurrirá cuando se encuentren.
 
-La dificultad es que generalmente volvemos al principio un poco antes de que esto suceda.
+La dificultad es que solemos volver al principio un poco antes de que esto ocurra.
 
-He intentado acercarme a la cosa desde el otro extremo. He tenido algo de éxito con esto en otros lugares. Aquí puedo volver tan lejos como una deliciosa pieza de turbulencia en la que prácticamente cualquier cosa podría haber sucedido.
+He probado a abordar el asunto por el otro extremo. En otros sitios me ha dado cierto resultado. Aquí puedo retroceder hasta una deliciosa turbulencia en la que podría haber pasado prácticamente cualquier cosa.
 
-Tengo otra oportunidad esta tarde.
+Esta tarde vuelvo a intentarlo.
 
 Ahí está.
 
-Lo sigo por el labio del hueco. Está empezando a perder su forma. Hay un hilo largo y fino de material brillante detrás de él que estoy bastante seguro es responsable de una pequeña discrepancia en mis cálculos.
+La sigo por encima del labio de la cavidad. Empieza a perder la forma. Arrastra un hilo largo y fino de materia brillante al que estoy casi seguro de poder atribuir una pequeña discrepancia en mis cálculos.
 
-Un poco familiar de impaciencia.
+Un pequeño cosquilleo familiar de impaciencia.
 
-Bueno.
+En fin.
 
-El hilo se rompe.
+Se rompe el hilo.
 
-Tengo tiempo para ver el extremo suelto acurrucarse sobre sí mismo, enderezarse de nuevo e ir azotando más allá de la gota a una velocidad bastante sorprendente.
+Me da tiempo a ver cómo el extremo suelto se enrosca sobre sí mismo, vuelve a estirarse y pasa como un látigo junto a la gota a una velocidad verdaderamente asombrosa.
 
-La caída sigue cayendo.
+La gota sigue cayendo.
 
-Estoy tan sorprendido de que casi lo pierdo.
+Me sorprendo tanto que por poco la pierdo.
 
-Abajo, el primero de los grandes pliegues de material brillante está llegando a la cima de la colina. Ya puedo ver que he estado bastante equivocado sobre el ángulo en el que se encontrarán. Hay un momento largo y encantador durante el cual puedo mirar hacia abajo el intervalo de estrechamiento entre las dos superficies, justo en la oscuridad en el otro extremo.
+Allá abajo, el primero de los grandes pliegues de materia brillante asoma por la cima de la colina. Ya veo que me he equivocado de medio a medio en cuanto al ángulo en que van a encontrarse. Hay un momento largo y precioso en que puedo mirar por el espacio cada vez más estrecho entre las dos superficies hasta la oscuridad del otro extremo.
 
-Entonces se cierra.
+Luego se cierra.
 
-Tenía razón en lo de la turbulencia.
+En lo de la turbulencia tenía razón.
 
-Voy un poco más lejos con él por el mero placer de poder hacerlo.
+Sigo un poco más con ella por el puro gusto de poder hacerlo.
 
-Pasa un tiempo antes de que me dé cuenta de que la impaciencia todavía está allí.
+Tardo un rato en darme cuenta de que la impaciencia sigue ahí.
 
-Vuelvo al hueco.
+Vuelvo a la cavidad.
 
-Queda muy poco por ver. Algunos lugares brillantes en el fondo, cada vez más débil. La larga pendiente asentándose de nuevo en sus pliegues acostumbrados.
+Queda muy poco que ver. Unos cuantos puntos brillantes en el fondo, cada vez más débiles. La larga ladera que vuelve a acomodarse en sus pliegues de costumbre.
 
-Te espero.
+Espero.
 
 En algún lugar muy lejos de aquí dejo el libro que estoy leyendo.
 
 —Bueno, sigue —digo.
 
-Las salpicaduras suben al revés.
+Las gotas suben al revés.
