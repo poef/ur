@@ -266,7 +266,7 @@ Ich will morgen wieder in diese Werkstatt gehen können. Ich möchte, dass der M
 
 Ich sehe noch, wie Neri vor mir rückwärts in den Hof hinuntergeht.
 
-*Überleg mal, was für ein guter Mensch ich sein muss.*
+*Überleg mal, was für ein guter Mensch ich dann sein muss.*
 
 Ich weiß ziemlich genau, was passieren wird, wenn ich morgen früh aufstehe und ihnen sage, ich hätte die Sonne gemacht. Unter anderem wird jemand mit einer ganzen Menge Beweismaterial dafür ankommen, dass das verdammte Ding sich sehr schön von allein zusammengesetzt hat. Ich habe das Vergnügen gehabt, ihm dabei zuzusehen.
 

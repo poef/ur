@@ -796,11 +796,11 @@ Ich ging wieder hinauf.
 
 »Das mit September?«
 
-»Das mit der anderen.«
+»Das mit der anderen Person.«
 
 Sie hatte eine Hand im Halsausschnitt ihres Kleides und zupfte sich ein Stück Stoff zurecht, um Ben damit die Nasenspitze trocken zu wischen.
 
-»Die, die hier oben die ganze Nacht überlegt hat, wie viel Regen sie dir geben soll.«
+»Die hier oben die ganze Nacht überlegt hat, wie viel Regen du kriegen sollst.«
 
 Ich stand da, den Korb an die Brust gedrückt.
 

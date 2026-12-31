@@ -397,7 +397,7 @@ Um zwölf sind wir wieder unten und er hat mich so weit, dass ich zugebe, dass m
 
 Er ist mir ein paar Schritte voraus. Er dreht sich um und geht das letzte steile Stück rückwärts hinunter auf den Hof.
 
-»Überleg mal, was für ein guter Mensch ich sein muss.«
+»Überleg mal, was für ein guter Mensch ich dann sein muss.«
 
 Vom Haus her ruft jemand. Sein Vater ist mit einer Fuhre Schieferplatten gekommen.
 

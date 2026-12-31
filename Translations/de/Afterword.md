@@ -150,7 +150,7 @@ Auf der Suche nach Leuten, die vielleicht gute Ansprüche auf einen Wohnsitz auf
 
 Thomas ist so weit, dass er zugegeben hat, das sicherste Mittel, nach geltendem Recht ein Dach über dem Kopf zu behalten, sei, von möglichst vielen Leuten geliebt zu werden. Neri dreht sich um und geht das letzte steile Stück rückwärts in den Hof hinunter.
 
-»Überleg mal, was für ein guter Mensch ich sein muss.«
+»Überleg mal, was für ein guter Mensch ich dann sein muss.«
 
 In Morgens Brief war ein kleiner Zwischenraum.
 

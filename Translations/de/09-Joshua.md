@@ -70,7 +70,7 @@ Der Rucksack lag offen zwischen ihnen. An der Seitentasche, in die ich die Renek
 
 Thomas zeigte ein Stück nach links auf einen Damm, über den ein Mann in weißer Schürze mit einem Tablett auf der Schulter in flottem Trab daherkam.
 
-»Mittagessen«, sagte mein Gastgeber. »Hast du heute Nachmittag schon was vor?«
+»Mittagessen«, sagte mein Gastgeber. »Und wie sieht’s bei dir heute Nachmittag aus?«
 
 Ich sah an mir herunter.
 

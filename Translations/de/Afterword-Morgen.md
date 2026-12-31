@@ -76,7 +76,7 @@ Er wartete darauf, dass ich fertig wurde, damit er mir sagen konnte, dass ich es
 
 Ich bin beim Schreiben dieses Buches sehr ermutigt worden. Meine Fähigkeiten sind zum Teil überaus großzügig eingeschätzt worden. Ich habe mir ganz erstaunliche Freiheiten mit einem Werk herausnehmen dürfen, unter das jemand anders seinen Namen zu setzen gedachte.
 
-Ich glaube, nichts von dem, was er zu mir gesagt hat, hat mir ganz so viel Genugtuung verschafft wie die letzten beiden Wörter dieser Berichtigung.
+Ich glaube, nichts von dem, was er zu mir gesagt hat, hat mir ganz so viel Genugtuung verschafft wie die letzten drei Wörter dieser Berichtigung.
 
 *Ich will deins.*
 
