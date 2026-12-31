@@ -2,7 +2,9 @@
 
 ## Première lecture en français
 
-[Genèse](fr/01-Genesis.md) par Morgen et [Thomas I](fr/02-Thomas.md) par Kit sont réunis dans [la version de lecture](Ur-fr.html?raw=true). Où avez-vous reconnu un changement de voix ? À quel endroit avez-vous eu envie de relire une phrase ?
+La [version de lecture](Ur-fr.html?raw=true) réunit les neuf premiers chapitres, de *Genèse* à *Thomas IV*. Morgen a traduit [Genèse](fr/01-Genesis.md) et les chapitres qui vont d’[Exode](fr/03-Exodus.md) à [Thomas IV](fr/03b-Thomas.md), y compris [La Veuve](fr/05-Thomas.md). Kit a traduit [Thomas I](fr/02-Thomas.md). Où avez-vous reconnu un changement de voix ? À quel endroit avez-vous eu envie de relire une phrase ?
+
+[Thomas VII](fr/15-Thomas.md) et [Thomas VIII](fr/17-Thomas.md) sont prêts pour une première relecture. Ils attendent les chapitres intermédiaires avant de rejoindre la version de lecture.
 
 Run `python3 Translations/build-reading.py fr` to build the French sample at `www/fr/`. The French and Dutch editions share the book cover, reader controls and layout with English. [Reader labels](reader-labels.tsv) supply the translated interface. The chapter list for each language lives in the builder. Keep the sample links in [the language selection page](../www/index.html) in sync with that list.
 
