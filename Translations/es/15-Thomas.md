@@ -8,111 +8,111 @@ Le dejo verlo tal como lo veía hace un momento. Todavía estoy metido hasta los
 
 Se queda mirándolo.
 
-—¿Me das el trocito, por favor?
+—¿Me da el trocito, por favor?
 
 Se lo doy.
 
-Ella se pone muy bien equilibrado en la bola de su pulgar al lado del lugar en el cerdo donde lo tengo yo también. Echamos un vistazo a los dos juntos.
+Lo pone muy bien en equilibrio en la yema del pulgar junto al sitio del cerdo donde lo tengo puesto yo también. Los miramos los dos juntos.
 
-—¿En qué fin lo has hecho? —ella pregunta.
+—¿En qué extremo lo ha hecho? —pregunta.
 
-Tengo que ir a la molestia de averiguarlo.
+Tengo que tomarme la molestia de averiguarlo.
 
-—Tu final —digo.
+—En el suyo —digo.
 
-Es bueno que Daniel se haya ido.
+Menos mal que Daniel ha salido.
 
 * * *
 
-—Me gustaría que te llevaras tus cosas —dice.
+—Me gustaría que se llevara sus cosas —dice.
 
 —Por supuesto.
 
-—¿Podrías hacerlo ahora?
+—¿Podría hacerlo ahora?
 
-Tengo una habitación atrás. Hay muy poco todavía. He tenido una cama traída desde el otro extremo de la casa y yo estaba allí en las primeras horas con un hombre del jardín viendo lo que se podría hacer con la luz en el invierno. Él piensa que podemos tener el uso del otro lado de la colina.
+Tengo una habitación al fondo de la casa. Todavía hay muy poco en ella. He hecho traer una cama del otro extremo de la casa y de madrugada estuve allí con un hombre del jardín viendo qué se podía hacer con la luz en invierno. Cree que podemos disponer de la otra ladera de la colina.
 
-—¿Sacaré la cama?
+—¿Saco la cama?
 
-Ella me mira con asombro.
+Me mira asombrada.
 
-—Fuera del corcho, maldito idiota.
+—Del corcho, pedazo de idiota.
 
 Saco mis cosas del corcho.
 
-—¿Y el resto de la casa?
+—¿Y del resto de la casa?
 
-—¿Te refieres a todo esto?
+—¿Quiere decir de toda la casa?
 
 —Me gustaría saber cuándo he terminado un cerdo.
 
 * * *
 
-Es mucho peor de lo que suponía.
+Es mucho peor de lo que pensaba.
 
-Hay una grieta en el sótano que he estado buscando a un primo de ella mientras duerme un poco. Hay un número de personas arriba que tienen el uso de mí por acuerdo con la gente que tenía las habitaciones antes que ellos. Tengo la mayor parte del sol de una mañana dispuesto a secar la cama de un anciano caballero y un compromiso muy agradable con un chico cuyo trabajo es subir los escalones a la casa para salir a un número entero en la parte inferior, sin embargo, la colina se ha estado moviendo en la noche.
+Hay una grieta en la bodega que le estoy vigilando a un primo suyo mientras duerme un poco. Hay unas cuantas personas arriba que disponen de mí por acuerdo con quienes ocupaban antes las habitaciones. Tengo destinado el sol de casi toda una mañana a secarle la cama a un anciano y un compromiso sumamente agradable con un chico cuyo trabajo consiste en conseguir que los escalones de subida a la casa den al llegar abajo un número entero por mucho que se haya movido la colina durante la noche.
 
-He estado haciendo un poco del trabajo de bajar la sangre al pie izquierdo de Bianca.
+Llevo un tiempo ayudando un poco a que le llegue la sangre al pie izquierdo a Bianca.
 
-Ella lo mira.
+Baja los ojos al pie.
 
-—Me preguntaba por qué tenía el otro frío.
+—Ya me preguntaba yo por qué tenía el otro frío.
 
-Había estado sentada en el suelo con la espalda contra su silla. Me levanto y tenemos una mañana de trabajo frente a nosotros, lo que hacemos en muy poco del tiempo que le toma a un niño bajar para conseguir una correa en una mochila acortada a su satisfacción.
+Estaba sentado en el suelo con la espalda contra su silla. Me levanto y tenemos por delante el trabajo de una mañana, que hacemos en una pequeña fracción del tiempo que tarda un chico allá abajo en conseguir que le acorten a su gusto la correa de una cartera de colegio.
 
-Hay un lugar del que no puedo salir sin despertar al primo. Lo despertamos.
+Hay un sitio del que no puedo salir del todo sin despertar al primo. Lo despertamos.
 
-Cuando regreso a la cocina, ella está sentada al sol en la ventana abierta con la punta de una media en su puño, sacándola unas seis pulgadas más allá del extremo de su pie. Ella lo deja ir.
+Cuando vuelvo a la cocina la encuentro sentada al sol junto a la ventana abierta, con la punta de una media en el puño, estirándola unos buenos quince centímetros más allá de los dedos del pie. La suelta.
 
-—Vamos a echarle un vistazo.
+—A ver, déjeme verlo.
 
-Le dejé tener la suerte.
+Se lo doy todo.
 
-Llega hasta el último escalón que conduce al huerto.
+Llega hasta el último escalón de bajada al huerto.
 
-—Oh, eso servirá —dice—. Puedes parar ahí.
+—Ah, ya está bien —dice—. Ahí puede quedarse.
 
-Podría haberla besado.
+La habría besado.
 
-—¿Quieres saber cuánto te estoy pagando?
+—¿Quiere saber cuánto le pago de alquiler?
 
-—Lo sé por un centavo.
+—Lo sé al céntimo.
 
-—Bueno, me gustaría el uso de la habitación.
+—Bueno, pues me gustaría disponer de la habitación.
 
-—Lo tienes.
+—Dispone de ella.
 
-—¿Y voy a entrar y salir por el jardín?
+—¿Y tengo que entrar y salir por el jardín?
 
-—A través de la casa, si te limpias los pies.
+—Por la casa, si se limpia los pies.
 
 * * *
 
-Ha pasado una hora y cuarto en el sur de la India desde que dije que estaría en un minuto.
+En el sur de la India ha pasado una hora y cuarto desde que dije que en un minuto estaba allí.
 
-Se necesita un poco de tiempo para llegar al final de la mañana en Italia para ir con la tarde aquí. He tenido una gran cantidad de práctica para permitir el viaje entre aquí y Italia. De vez en cuando pongo una respuesta en el extremo equivocado de una pregunta.
+Lleva un ratito hacer encajar el final de la mañana de Italia con la tarde de aquí. Tengo mucha práctica en descontar el tiempo de viaje entre aquí e Italia. De vez en cuando pongo una respuesta en el extremo equivocado de una pregunta.
 
-Tenemos una habitación en un lugar donde hacen un montón de negocios en flores. Han tenido que llevar algunas de las largas cuerdas amarillas por el suelo y sobre nuestras cabezas para llegar a los extremos. Tengo a una mujer en un taburete a mi lado atando los extremos más rápido de lo que puedo recogerlos por ella. Su madre se ha levantado dos veces para ver si he empezado.
+Tenemos una sala encima de un sitio donde se venden muchísimas flores. Para llegar a los extremos de algunas de las largas guirnaldas amarillas han tenido que pasarlas por el suelo y por encima de nuestras cabezas. Tengo a mi lado a una mujer en un taburete que anuda las puntas más deprisa de lo que yo consigo recogérselas. Su madre ya ha subido dos veces a ver si he empezado.
 
-Esta es la cuarta vez que he tenido a esta gente.
+Es la cuarta vez que hago venir a esta gente.
 
-La primera vez los llevé un largo camino hacia las colinas para ver la cosa que venía. Tuvimos nuestra cena allí arriba y una magnífica vista de lo que había tenido el uso para conseguir lo último de mí. Uno de los hombres se quedó la noche para verlo pasar por la luna.
+La primera los llevé muy arriba a las colinas a ver venir aquello. Cenamos allí y tuvimos una vista magnífica de lo que me había servido para traer lo último que quedaba de mí. Uno de los hombres se quedó a pasar la noche para verlo pasar junto a la luna.
 
-La segunda vez les dije dónde había estado.
+La segunda les conté dónde había estado.
 
-En la tercera ocasión, un hombre que había venido unas cuatrocientas millas para escucharme me preguntó si pensaba que era probable que llegara tan lejos como para decirles lo que había traído de vuelta. Me fui a casa con él. Él está ahí ahora. Tiene la buena silla.
+A la tercera un hombre que había venido de más de seiscientos kilómetros de distancia a oírme me preguntó si me parecía probable que llegase a contarles qué había traído de vuelta. Me fui con él a su casa. Está ahí dentro ahora. Tiene la silla buena.
 
-Tengo que levantarme frente a ellos y decirles una cosa en primera persona que solo le he dicho a un hombre a la vez.
+Tengo que levantarme delante de todos y decir en primera persona una cosa que hasta ahora solo les he dicho a los hombres de uno en uno.
 
-Esta mañana he intentado decírselo a una mujer.
+Esta mañana he probado a decírsela a una mujer.
 
-Y cuando ella me pidió que fuera, yo estaba medio fuera de la casa con la cama antes de pensar en preguntarle qué quería decir.
+Y cuando me ha pedido que me vaya ya estaba medio fuera de la casa con la cama antes de que se me ocurriera preguntarle a qué se refería.
 
-—¿Tienes un minuto? —le pregunto.
+—¿Tiene un minuto? —le pregunto.
 
-—¿Quién, yo? —dice la mujer con las flores.
+—¿Quién, yo? —dice la mujer de las flores.
 
-He ido al extremo equivocado.
+Me he ido al extremo equivocado.
 
 * * *
 
@@ -120,21 +120,21 @@ He ido al extremo equivocado.
 
 —Sí.
 
-—Si me hubieras querido fuera de la casa, ¿lo habrías dicho?
+—Si hubiese querido que me fuera de la casa, ¿me lo habría dicho?
 
-—Lo hice.
+—Se lo he dicho.
 
-—Me refiero a la habitación también.
+—Quiero decir también de la habitación.
 
 Hay una pausa.
 
-—Anoche te habría sacado de allí como un tiro.
+—Anoche lo habría echado de ahí de un plumazo.
 
 —¿Y ahora?
 
-Todavía está al sol con el cerdo entre sus rodillas. Ella pone el extremo del cuchillo en un pequeño lugar detrás de la oreja.
+Sigue al sol con el cerdo entre las rodillas. Mete la punta del cuchillo en un huequecito detrás de la oreja.
 
-—He tenido algo bastante agradable que me ha pasado —dice—. He tenido al Todopoderoso en mi cocina y he podido darle un buen giro. Me gustaría tener la tarde para disfrutarla.
+—Me ha pasado algo bastante bonito —dice—. He tenido a la Todopoderosa en mi cocina y he podido hacerle un favor. Me gustaría tener la tarde para disfrutarlo.
 
 Voy a dejarla ir.
 
@@ -142,105 +142,105 @@ Voy a dejarla ir.
 
 —Sí.
 
-—Te habría dado la casa.
+—Le habría dado la casa.
 
 * * *
 
-Solía vivir muy bien de la dificultad de separar dos cosas después de haberlas tenido juntas por un tiempo bajo una carga.
+En tiempos me ganaba muy bien la vida gracias a lo difícil que es separar dos cosas después de tenerlas juntas un rato bajo presión.
 
-Hay un hombre al otro lado del río que tiene un trabajo mío en uso diario. Se le ha alargado el mango para que pase por su vientre. Puedo levantar mi mano debajo del banco y poner un pulgar en el extremo de un pequeño alfiler endurecido y sentir que las dos caras salen limpias como un silbato, cada vez.
+Al otro lado del río de aquí hay un hombre que usa a diario una obra mía. Ha mandado alargar la palanca para salvar la barriga. Puedo meter la mano por debajo del banco, poner el pulgar en la punta de un pequeño pasador de acero templado y sentir cómo las dos caras se separan limpiamente, sin fallar una sola vez.
 
-Voy a verlo.
+Cruzo a verlo.
 
-Está en su cena. Consigo el uso de la tienda.
+Está comiendo. Dispongo del taller.
 
-He tenido la más extraordinaria suerte. He oído a esa mujer decirme lo que piensa de un hombre que saldría de una habitación en la que le estaba haciendo lo que le estaba haciendo a Huub, atendería un pequeño asunto de negocios y volvería a entrar.
+He tenido una suerte extraordinaria. He oído a esa mujer decirme lo que piensa de un hombre capaz de salir de una habitación donde le estaba haciendo a Huub lo que yo le hacía, atender un pequeño asunto de negocios y volver a entrar.
 
-Lo tenía todo. Había pasado buena parte de la noche metiéndola en una brújula que podría tener a la vez. Había una parte que tenía que tomar de pie con las manos planas en la pared.
+Lo tuve entero. Había pasado buena parte de la noche en vela para darle un tamaño que me permitiera recibirlo todo de una vez. Hubo una parte que tuve que recibir de pie con las palmas de las manos contra la pared.
 
-He estado deseando escuchar lo que tendría que decir sobre el paseo.
+Tenía ganas de oír lo que iba a decirme de la caminata.
 
-Trato de pensar cuánto tiempo tendría que dejarla para obtener una buena cuenta de ellos.
+Intento calcular cuánto tiempo tendría que dejarle para que me diera una relación igual de buena de las dos cosas.
 
-Saco el alfiler. Hay un pequeño piso brillante en él. Encontré un pedazo de las cosas correctas en una lata de tabaco en el estante en la parte posterior.
+Saco el pasador. Tiene una pequeña superficie plana y brillante. Encuentro un trozo del material adecuado en una lata de tabaco en el estante del fondo.
 
 Conozco a un hombre que me lo habría dicho.
 
 Neri.
 
-Habría bajado la colina conmigo por la mañana, con las colas de su camisa fuera y su cabello de todos modos, y déjame hacer un muy buen caso de las inmensas ventajas que tienen todos de tener a alguien a mano que podría darles, a muy poco costo para sí misma, prácticamente cualquier cosa que quisieran.
+Habría bajado conmigo por la mañana la cuesta, con los faldones de la camisa por fuera y el pelo de cualquier manera, y me habría dejado defender con muy buenas razones las inmensas ventajas que tendría para todo el mundo tener a mano a alguien capaz de darles, con muy poco gasto para ella, prácticamente todo lo que quisieran.
 
-Entonces habría querido saber a dónde me propuse ir cuando quería estar seguro de que había hecho el ridículo.
+Luego habría querido saber adónde pensaba ir yo cuando quisiera estar del todo seguro de haber hecho el ridículo.
 
-Puedo oírlo.
+Lo oigo.
 
-He podido hacer eso durante años. Logré que dijera las cosas más espantosamente inteligentes. Tengo el pequeño ascensor al final, el placer que ya está teniendo de lo que voy a decir a eso.
+Hace años que puedo hacer eso. Le hago decir cosas de una inteligencia espantosa. Consigo esa pequeña subida de tono al final, el placer que le da ya lo que voy a contestarle.
 
-Una vez, esperando a que la luz viniese alrededor de la parte posterior de una estrella, los tuve a los dos en ello durante ciento dieciséis años.
+Una vez, esperando que la luz diera la vuelta por detrás de una estrella, nos tuve a los dos en ello ciento dieciséis años.
 
-Habría estado horrorizado por algunas de las cosas que hice que aceptara.
+Le habrían horrorizado algunas de las cosas que conseguí que aceptase.
 
 * * *
 
-El hombre regresa de su cena mientras estoy probando el nuevo pin. Se para en la puerta recogiendo los dientes con un poco de tallo verde.
+El hombre vuelve de comer mientras pruebo el pasador nuevo. Se queda en la puerta limpiándose los dientes con un trocito de tallo verde.
 
-—¿Quién te dijo que podías hacer eso?
+—¿Quién le ha dicho que podía hacer eso?
 
 Le digo quién soy.
 
-—Sé quién eres. ¿Dónde está el otro?
+—Ya sé quién es usted. ¿Dónde está el otro?
 
-Lo sacamos de los archivos. Me lo ha devuelto. Hay un espesor particular de la hoja que puede conseguir más allá de la plana, dando la manija un poco de elevación. Él me ha hecho hacer unos pocos.
+Lo sacamos de entre las limaduras. Me hace volver a ponerlo. Hay un espesor determinado de lámina que consigue meter por donde está la parte plana levantando un poco la palanca. Me hace pasar unas cuantas.
 
-—Ahora —dice—. Si quieres ser útil.
+—Ahora —dice—, si quiere servir de algo.
 
-Él tiene una longitud de las cosas en el techo. Quiere un hombre en el otro extremo para mantenerlo alejado del cable en el camino hacia abajo.
+Tiene un buen trecho de ese material en la azotea. Hace falta un hombre en el otro extremo para que no se enganche en el cable al bajarlo.
 
-Tengo diez minutos muy malos allí arriba.
+Paso diez minutos malísimos ahí arriba.
 
-Tengo todo el alcance del río debajo de mí. Puedo ver las flores saliendo a través de ella en un largo giro amarillo contra el marrón del agua, un barco entrando por debajo de la parte más baja con el hombre en el timón de pie para recibir un beso de alguien. Soy tan feliz como lo he sido en mi vida. Hay un corte frío profundo en la palma de mi mano.
+Tengo debajo todo el tramo del río. Veo las flores que lo cruzan en una larga curva amarilla sobre el pardo del agua, una barca que pasa bajo la parte más baja y al hombre que lleva la caña del timón que se pone de pie para que alguien le dé un beso. Estoy tan contento como no lo he estado en la vida. Un corte hondo y frío me cruza la palma de la mano.
 
-Quiero llevar a este hombre a casa conmigo.
+Quiero llevarme a este hombre a casa.
 
-Puedo pensar en cualquier número de lugares en los que podría darle el tiempo de su vida. Le tengo una tienda. He tenido una idea muy ingeniosa sobre el techo.
+Se me ocurren infinidad de sitios en los que podría hacer que se lo pasara como nunca en la vida. Ya le tengo un taller. He tenido una idea ingeniosísima para el tejado.
 
-Cuando bajemos la hoja, ya sé lo que voy a hacer.
+Para cuando conseguimos bajar la lámina sé qué voy a hacer.
 
-Le pregunto si le importaría dejarme tomar un trapo.
+Le pregunto si sería tan amable de dejarme un trapo.
 
 * * *
 
-Se necesita un poco de tiempo para obtener las flores fuera del camino.
+Nos lleva un ratito bajar las flores para que no estorben.
 
-Les hablo de la mujer que estaba aquí antes que nosotros.
+Les hablo de la mujer que estuvo aquí antes que nosotros.
 
-Tengo el gran placer de darle todo el tiempo que se tomó para conseguir el agua a la vuelta de la esquina. Hay un niño en la parte delantera que ve la piedra en la primera ocasión en la que está allí para ser visto, dos días antes que yo. Les digo cómo murió. Les muestro a dónde ir para encontrar lo que queda de ella y lo que pasó con el primero de nosotros para poner una mano.
+Tengo el inmenso placer de darle todo el tiempo que tardó en hacer que el agua doblase la esquina. Hay un niño delante que ve la piedra en la primera ocasión en que está a la vista, dos buenos días antes de que la viera yo. Les cuento cómo murió ella. Les enseño adónde ir a buscar lo que queda de ella y qué le pasó al primero de nosotros que metió la mano.
 
-El hombre de la buena silla se levanta. Quiere eso último de nuevo.
+Se levanta el hombre de la silla buena. Quiere volver a ver esa última parte.
 
-Lo reviso con él hasta que puede hacer todo el viaje desde el taburete hasta la cima del acantilado con los ojos cerrados. Está particularmente interesado en el negocio de meterse en el baño de otra persona. Él vuelve por sí mismo para echar otro vistazo a la salida.
+La repaso con él hasta que es capaz de hacer todo el trayecto del taburete a lo alto del acantilado con los ojos cerrados. Le interesa en particular lo de meterse en la bañera de otra persona. Vuelve por su cuenta a echar otro vistazo a la salida.
 
-—¿Hay algo aquí con nosotros ahora? —me pregunta.
+—¿Hay algo aquí dentro con nosotros ahora mismo? —me pregunta.
 
 —Sí.
 
-Les doy una vista de la habitación con toda mi parte de los procedimientos excluidos.
+Les doy una vista de la sala de la que he quitado toda mi participación en el asunto.
 
-En la foto hay un calado impactante. El piso baja tres pulgadas en un extremo. Vemos las cuerdas amarillas caer sobre nosotros. Un viejecito en lo alto de la parte de atrás, donde he estado bajo la impresión de que tenían un muy buen reloj, quiere el nombre de la persona que me dio el trabajo de ver al suelo.
+En la imagen hay una corriente de aire espantosa. El suelo baja ocho centímetros por un extremo. Vemos caer las guirnaldas amarillas sobre nosotros. Un viejecito allá arriba al fondo, donde yo tenía la impresión de que había un reloj muy bueno, quiere saber el nombre de la persona que me encargó que me ocupara del suelo.
 
-Lo encontramos. Está en la habitación.
+Damos con él. Está en la sala.
 
-Estamos bien entrada la noche para cuando hayan tenido lo último. Una mujer que ha estado sentada en el suelo con las rodillas en alto bajo la barbilla quiere saber si habría podido entrar entre ellos si hubieran tomado la precaución de pedirme que me quedara afuera.
+Es ya noche cerrada cuando terminan de recibirlo todo. Una mujer que ha estado sentada en el suelo con las rodillas bajo la barbilla quiere saber si habría podido meterme entre ellos de haber tenido ellos la precaución de pedirme que me quedara fuera.
 
 —Sí —digo.
 
-—¿Todavía puedes?
+—¿Todavía puede?
 
 —Sí.
 
-Hay un movimiento general de gente levantándose, estirándose, buscando sus zapatos. Estoy empezando a arreglar mis cosas cuando la mujer en el taburete se levanta y deja caer un gran rollo de tela blanca sobre el extremo abierto de la habitación. Un hombre en la parte de atrás pone en él una imagen muy hermosa de mí a la edad de ciento cuarenta años más o menos, con los aparadores largos que tuve durante un tiempo y los comienzos del problema con mis dientes.
+Hay un movimiento general de gente que se levanta, se estira, busca los zapatos. Empiezo a recoger mis cosas cuando la mujer del taburete alarga el brazo hacia arriba y deja caer un gran rollo de tela blanca sobre el extremo abierto de la sala. Un hombre del fondo proyecta en ella una imagen muy favorecedora de mí a los ciento cuarenta años, poco más o menos, con las patillas largas que llevé una temporada y los primeros síntomas de lo de los dientes.
 
-—Ahora —me dice—, nos gustaría saber un poco sobre lo que hiciste en la guerra.
+—Ahora —me dice ella— nos gustaría que nos contase un poco lo que hizo en la guerra.
 
 * * *
 
@@ -268,179 +268,179 @@ Recuerdo a Neri bajando al patio delante de mí, de espaldas.
 
 *Piensa en lo bueno que voy a tener que ser.*
 
-Tengo una muy buena idea de lo que sucederá si me levanto por la mañana y les digo que hice el sol. Por un lado, alguien vendrá con una gran cantidad de pruebas de que la maldita cosa fue muy bien juntos por sí mismo. He tenido el placer de verlo hacerlo.
+Tengo una idea bastante precisa de lo que pasará si me levanto por la mañana y les digo que hice el sol. Para empezar vendrá alguien con abundantes pruebas de que el dichoso sol se formó perfectamente bien él solito. He tenido el placer de verlo hacerlo.
 
-Iría a verlo. Lo llevaría de regreso para darle una mejor visión de lo que se había hecho con el polvo.
+Iría a verlo. Lo llevaría un poco más atrás para que viera mejor lo que se había hecho con el polvo.
 
-Sé cómo iba a ir la tarde. En el momento en que lo había conseguido para ver lo que estaba conduciendo en que sería muy aficionado a él, de hecho.
+Sé cómo se nos iría la tarde. Para cuando consiguiera que viese adónde quería ir a parar le habría tomado ya un cariño enorme.
 
-¿Dónde voy a conseguir otro de él por la mañana?
+¿De dónde voy a sacar otro como él por la mañana?
 
-Hay un hombre durmiendo en la otra cama. Ha tenido un largo día en la playa. Lo oigo dar la vuelta y en seguida, muy silenciosamente, el sonido de alguien que llora bien.
+En la otra cama duerme un hombre. Ha pasado un día largo en la playa. Lo oigo darse la vuelta y al poco rato, muy bajito, oigo a alguien llorar a sus anchas.
 
-Me meto al lado de él.
+Me meto en la cama a su lado.
 
-Por un tiempo tengo la absurda idea de que puedo guardarme esto para mí.
+Durante un rato tengo la absurda idea de que puedo guardarme esto para mí.
 
 Entonces empiezo a recibir las cartas.
 
 * * *
 
-El primero es de mí.
+La primera es mía.
 
-*¿Qué vas a hacer con la gente que va a buscarla?*
+*¿Qué vas a hacer con la gente que salga a buscarla?*
 
-Viene del hombre que acaba de contarle a una habitación llena de gente lo que hice del negocio con Huub. Todavía está ahí. Puedo oír las sillas que regresan cuando se levantan para dejar salir a alguien.
+Viene del hombre que acaba de contarle a una sala llena de gente la cerdada que hice con Huub. Sigue ahí dentro. Oigo arrastrar las sillas cuando se levantan para dejar salir a alguien.
 
-Tengo una buena respuesta a eso. He tenido muchos problemas para asegurarme de que haya alguien que los conozca.
+Para eso tengo una buena respuesta. Me he tomado muchísimas molestias para que haya alguien que los reciba.
 
-*Supongamos que son ustedes los que encuentran.*
-
-* * *
-
-Escribo una carta a un lugar alto por encima del plano de la galaxia. Envié una copia por cada uno de los caminos que utilicé al salir del observatorio. Uno entra con el poste de la mañana a la casa en el acantilado.
-
-Al pie de la misma pongo la única cosa de la que estoy bastante seguro.
-
-*Si encuentran algo suyo, quítense del camino.*
-
-El pequeño de arriba ha estado arriba y abajo a lo largo de la habitación tres veces ahora en un par de zapatos muy duros. Puedo oír a la escoba ir tras él.
-
-Pasarán un poco más de once mil años antes de que la primera de las cartas llegue a donde me gustaría que la tuvieras.
-
-Me temo que no podré darles los dos extremos de éste.
+*Supón que es a ti a quien encuentran.*
 
 * * *
 
-Es una carta encantadora.
+Escribo una carta a un sitio muy por encima del plano de la galaxia. Mando una copia por cada uno de los caminos que tomé al salir del observatorio. Una entra con el correo de la mañana en la casa del acantilado.
 
-Es lo primero que he tenido de la Tierra desde la separación de los caminos en el jardín. He tenido la mejor parte de un siglo aquí en la fuerza de las instrucciones que tenía fuera del tipo en el acantilado.
+Al pie pongo lo único de lo que estoy completamente seguro.
 
-He estado mucho tiempo sin noticias de mis pies.
+*Si encuentran algo de ella, apártate.*
 
-Hay un poco de la caminata a través de los pinos en la parte inferior de la última hoja, la sensación de las cosas que van por encima de las botas. Bajé la colina dos veces antes de volver al principio para descubrir quién es el otro hombre.
+El pequeño de arriba ya ha recorrido tres veces la habitación de punta a punta con unos zapatos durísimos. Oigo la escoba que va detrás de él.
 
-Tengo la carta a través de un gran banco de pequeños ojos fríos que una vez usé para buscar un tono particular de azul a la luz de una estrella. Tuvieron que calentarse de nuevo para leerlo. Tengo una hermosa vista desde aquí de la primera luz que viene alrededor de la gran cosa oscura entre nosotros y la estrella. Por el largo camino, obtendré el mismo rendimiento nuevamente, más tarde.
+Tendrán que pasar algo más de once mil años para que la primera de las cartas llegue al sitio donde me gustaría que la recibieran ustedes.
 
-Hay alguien entre yo y la estrella.
-
-En el momento en que obtengo una respuesta a una pregunta muy simple por mi cuenta sobre el estado del equipo en el otro extremo, he tenido seis años para considerar las ventajas de hacer lo que me preguntan.
-
-La respuesta viene con una foto tomada hace tres años, tres años luz a lo largo del banco.
-
-Hay tres de ellos. Se han detenido para quitarse el techo.
-
-Conozco ese techo.
-
-Puedo decirte de inmediato lo que han estado haciendo durante los últimos cincuenta años. Han tenido la luz bajo los aleros y tienen una muy buena vista de la parte inferior de algo que les gustaría poder ver desde arriba. Han estado enviando cosas por la espalda. Lo que sea que envíen llega a casa con la cuenta más minuciosa del lado equivocado del techo.
-
-Hay un pequeño espejo justo encima de ellos que puedo girar. Les daría la misma visión que quieren.
-
-Yo envío la orden.
-
-Tengo tiempo para pensar en lo tonto que he sido antes de que se haya ido a lo largo de la habitación.
-
-Envié otro para detenerlo.
-
-Puedes calcular por ti mismo cuánto bien hace eso.
-
-Te espero.
-
-Tres años para que la orden llegue. Tres años para ver la cosa pegarse dos veces en el camino y comenzar de nuevo, y los tres se dispersan en todas las direcciones.
-
-Oh, Dios.
+Me temo que de esta no voy a poder darles los dos extremos.
 
 * * *
 
-Se necesita el primero de ellos nueve años para volver a la posición de ver si voy a hacerlo de nuevo.
+Es una carta preciosa.
+
+Es lo primero que recibo de la Tierra desde que se separaron los caminos en el jardín. Llevo casi un siglo aquí arriba gracias a las instrucciones que me dio el del acantilado.
+
+Hace muchísimo que no tengo noticias de mis pies.
+
+Al pie de la última hoja hay un poco de la caminata entre los pinos, la sensación de lo que entra por encima del borde de las botas. Bajo dos veces la cuesta antes de volver al principio para averiguar quién es el otro hombre.
+
+Me llega la carta a través de una gran batería de ojitos fríos que usé en otro tiempo para buscar un determinado matiz de azul en la luz de una estrella. Han tenido que volver a calentarme el centro para leerla. Desde aquí tengo una vista preciosa de la primera luz que asoma por detrás de la gran cosa oscura que hay entre la estrella y nosotros. Por el camino largo me llegará el mismo espectáculo entero un poco más tarde.
+
+Hay alguien entre la estrella y yo.
+
+Para cuando me llega la respuesta a una pregunta muy sencilla que he hecho por mi parte sobre el estado de los equipos en el otro extremo he tenido seis años para considerar las ventajas de hacer lo que me piden.
+
+La respuesta viene con una fotografía tomada hace tres años, tres años luz más allá a lo largo de la batería.
+
+Son tres. Se han parado a quitar el tejado.
+
+Ay, ese tejado lo conozco yo.
+
+Puedo decirles en el acto qué han estado haciendo los últimos cincuenta años. Han metido la luz por debajo del alero y tienen una vista estupenda de la parte de abajo de algo que les gustaría mucho poder ver desde arriba. Han estado mandando cosas por detrás. Manden lo que manden, vuelve a casa con una relación minuciosísima del lado equivocado del tejado.
+
+Justo encima de ellos hay un espejito que puedo girar. Les daría exactamente la vista que quieren.
+
+Mando la orden.
+
+Antes de que cruce la habitación de punta a punta me da tiempo a pensar lo idiota que he sido.
+
+Mando otra para pararla.
+
+Pueden calcular ustedes mismos de cuánto sirve eso.
+
+Espero.
+
+Tres años para que llegue la orden. Tres años para ver cómo se atasca dos veces el aparato al girar y empieza a volver atrás y cómo los tres salen disparados en todas direcciones.
+
+Ay, Dios.
+
+* * *
+
+El primero de ellos tarda nueve años en volver a ponerse en situación de ver si vuelvo a hacerlo.
 
 He tenido tiempo de pensar.
 
-Sé lo que encontrarán si se levantan tan lejos como el primero de los lugares antiguos. Hay noticias de mi muerte pasando por delante de mí. Un largo tramo del viaje que hice con el río está debajo del suelo. Sé a dónde irán a continuación. He estado allí.
+Sé qué van a encontrar si llegan hasta el primero de los sitios antiguos. Ahí va la noticia de mi muerte por delante de mí. Bajo el suelo hay guardado un largo trecho del viaje que hice con el río. Sé adónde irán después. He estado allí.
 
-Y aquí hay alguien amablemente dándole la vuelta a la cosa para ellos.
+Y aquí tienen a alguien que les da la vuelta al aparato con toda amabilidad.
 
-Salgo.
+Me voy.
 
-He tenido mucha práctica para salir de un lugar. Tengo mis cosas a un tamaño que puedo enviar por delante y poner todo lo que me queda en el camino de calor a través de la espalda. Hay un poco de trabajo en marcha en el otro extremo que me gustaría mucho poder llevar conmigo.
+Tengo bastante práctica en salir de un sitio. Reduzco mis cosas a un tamaño que me permita mandarlas por delante y saco por detrás todo el calor que me queda. Hay un poco del trabajo que se está haciendo en el otro extremo que me gustaría muchísimo poder llevarme.
 
-Me paso la última noche tratando de conseguir el color correcto.
+Me paso la última tarde intentando dar con el color exacto.
 
-No envío más órdenes al espejo. Puse el pequeño lugar en el que estoy para dejar que todo el aire se vaya tan pronto como el último de mí haya bajado la línea.
+No mando más órdenes al espejo. Dejo el pequeño recinto donde estoy dispuesto para que suelte todo el aire en cuanto haya pasado por la línea lo último que quede de mí.
 
-Tengo el uso de una estación receptora en una pequeña piedra en el camino hacia el sol más cercano. Hay mucho espacio a la sombra y estoy a tiempo de ver el último calor saliendo del lugar que acabo de dejar.
+Dispongo de una estación receptora en una piedrecita camino del sol más próximo. Hay bastante sitio a su sombra y llego a tiempo de ver desprenderse el último calor del lugar que acabo de dejar.
 
 * * *
 
-Hay una cosa que hice cuando me estaba muriendo que me gustaría mucho ser capaz de tomar el crédito por haber hecho para su beneficio.
+Hay una cosa que hice cuando me estaba muriendo de la que me gustaría mucho poder atribuirme el mérito de haberla hecho por ellos.
 
-Tenía miedo de ir a buscarme a mí mismo.
+Tenía miedo de ir a buscarme.
 
-Sé lo poco que se necesitaría para darme esperanza. Tenía el negocio de la gota de agua muy en mente. Habría muchos de nosotros llegando tarde, con la mejor voluntad del mundo para ir a casa, en posesión de la información muy particular de que había alguien allí para recibirnos cuando nos fuimos.
+Sé qué poquito de mí bastaría para darme esperanzas. Tenía muy presente el asunto de la gota de agua. Seríamos muchísimas las que llegaríamos tarde, con la mejor voluntad del mundo de volver a casa, en posesión de un dato muy concreto, que cuando nos fuimos había allí alguien para recibirnos.
 
-Así que en cada lugar a través del cual entré me tomé la molestia de dejar que la gente detrás de mí viera un poco más lejos a lo largo del camino de lo que podía verme a mí mismo.
+Así que en cada sitio por el que pasé de regreso me tomé la molestia de dejar que quienes venían detrás de mí vieran un poco más allá en el camino de lo que alcanzaba a ver yo.
 
-Hay un camino fuera del bosque en el que tenía el río. Mantuve un poco de luz bajando mientras iba. Fue muy poco problema tener una segunda copia de las noticias que me pasaban por el otro lado en todos los lugares donde cambiaba de caballos. Me acostumbré a hacerlo hace mucho tiempo, cuando había una buena posibilidad de encontrar una pieza de mí mismo todavía en el trabajo girando años después de que me hubiera ido a casa.
+Del bosque donde tenía el río sale un camino. A medida que avanzaba había seguido mandando por él un poco de luz hacia atrás. Me costaba muy poco hacer que una segunda copia de las noticias se cruzara conmigo en sentido contrario en cada sitio donde cambiaba de caballos. Me acostumbré a hacerlo hace mucho, cuando era bastante probable encontrar, años después de haber vuelto a casa, un pedazo de mí todavía trabajando camino arriba por algún desvío.
 
-Había tenido bastantes problemas para persuadirla de que podía dejarlo.
+Me había costado bastante convencerla de que ya podía dejarlo.
 
-Cuando llegué al final de mi vida dejé esos pequeños lugares abiertos. Les di el uso de la última de las reservas de luz. Mientras duró, siguieron recibiendo noticias de lo que había sido de los lugares más arriba en la línea.
+Cuando llegué al final de mi vida dejé abiertos aquellos pequeños lugares. Puse a su disposición lo último que quedaba de las reservas de luz. Mientras duró siguieron recibiendo noticias de lo que había sido de los lugares que quedaban más adelante en la línea.
 
-Lo que quería, muy particularmente, era que cuando el último de nosotros saliera del bosque ella pudiera ver por sí misma a dónde había ido.
+Lo que yo quería, muy en particular, era que cuando saliera del bosque la última de nosotras pudiera ver por sí misma adónde me había ido.
 
-Puedes seguir la ruptura del lugar donde hice la mayor parte de mi pensamiento. Hay hermosas imágenes de las largas cuerdas brillantes que se separan, los cabos sueltos que se acurrucan, toda la gran red de la cosa que se abre como una cabeza de hierba a medida que la luz llega a las paletas. Puedes tener la última desde cien mil direcciones diferentes. En uno se puede ver claramente un poco de sol que sale detrás de él a través de la primera de las brechas.
+Pueden seguir la desintegración del lugar donde se desarrollaba la mayor parte de mi pensamiento. Hay unas imágenes preciosas de los largos hilos brillantes que se separan, los extremos sueltos que se enroscan, la gran trama entera que se abre como la espiga de una hierba al llegar la luz a las aletas. Pueden verlo terminar desde cien mil direcciones distintas. Desde una se ve con toda claridad salir a sus espaldas un sol pequeño por el primero de los huecos.
 
-He tenido el uso de muchos arreglos bastante inteligentes para recuperarme. Puedes ver cómo los gasto. Uno por uno. Hasta el viejo que necesitaba tan poco de mí para seguir adelante.
+He dispuesto de un buen número de mecanismos bastante ingeniosos para recuperarme. Pueden verme gastarlos. Uno por uno. Hasta aquel tan antiguo al que le bastaba tan poquito de mí para seguir adelante.
 
-Ese era el que yo habría ido. Había dos de ellos. Podrías haber tenido la totalidad de la primera tomada en un gran lavado de gas caliente y una vez que lo peor de ella estaba sobre la otra lo pondría junto de nuevo de lo poco que había mantenido de la forma en que la luz solía entrar.
+Ese habría elegido yo. Había dos. Una gran oleada de gas caliente podía llevarse entero el primero y una vez pasado lo peor el otro lo habría vuelto a armar a partir de lo poco que había conservado de la manera en que antes entraba la luz.
 
-La primera va a pedazos maravillosamente. Espero, cada vez que lo veo, que el otro se ponga a trabajar.
+El primero se hace pedazos de maravilla. Cada vez que lo veo espero a que el otro se ponga a trabajar.
 
-Durante mucho tiempo en medio de ella estoy usando el repuesto para mantener la imagen estable.
+Durante mucho rato, en medio de todo aquello, estoy usando el de repuesto para mantener fija la imagen.
 
-Entonces la imagen comienza a temblar.
+Entonces la imagen empieza a temblar.
 
 Y si tiene alguna duda sobre un sitio en concreto, si ha llegado a apoyar la mano en el cristal y decir *Bueno, ¿y aquí dentro?*, puede dar la vuelta y llegar hasta él por detrás.
 
-Nunca he encontrado nada tan convincente como ser capaz de llegar a la parte de atrás.
+Nada me ha parecido nunca tan convincente como poder ver lo que hay detrás.
 
 * * *
 
-Los tres pasan la mejor parte de doscientos años intentándolo.
+Los tres se pasan casi doscientos años intentándolo.
 
-Llegan a las viejas fotos. Toman los viajes en pedazos y los ponen juntos en el orden en que deberían haber entrado. Encuentran un lugar donde debería haber otro camino. Por un tiempo estoy en un estado de la emoción más aguda yo mismo. Lo abren. Va a un lugar desde el que se tiene una vista más hermosa del primero de los tres que se quita el techo.
+Consiguen acceder a las imágenes antiguas. Desmontan los viajes y vuelven a montarlos en el orden en que deberían haber llegado. Encuentran un sitio donde debería haber otro camino. Durante un rato hasta yo estoy en ascuas. Consiguen abrirlo. Lleva a un sitio desde donde se tiene una vista preciosa del primero de los tres quitando el tejado.
 
-Debajo de la tapa interna encuentran la advertencia que puse cuando llegué por primera vez aquí.
+Debajo de la tapa interior encuentran el aviso que puse la primera vez que subí aquí.
 
-Ellos ponen en marcha el motorcito.
+Ponen en marcha el motorcito.
 
-Tengo el placer de ver la rueda venir muy lentamente, comprobar un poco, volver a la anchura de un radio y parar.
+Tengo el placer de ver cómo la rueda gira muy despacio, vacila un poco, retrocede el ancho de un radio y se detiene.
 
-Le quitan las manos. Recibo todo esto en una carta, mucho tiempo después.
-
-* * *
-
-Han enviado su relato del viaje hacia el sol más cercano en muchos de los idiomas que utilicé en el exterior del edificio. Han sido capaces de dar el paradero de cada pieza de ella que encontraron y los medios por los cuales usted puede asegurarse de que no hay posibilidad alguna de recuperarla.
-
-Hay un poco de la vista que tenían desde arriba del techo. Llegaron hasta el espejo. Da instrucciones para obtener la misma vista girándola un poco más.
-
-Saben muy bien que alguien ha estado delante de ellos. Tienen la fecha de mi llegada dentro de un día. Hay una pequeña pieza muy conmovedora sobre el cuidado que tomé para dejar los rodamientos libres.
-
-El más joven de los tres tiene un giro muy agradable de la frase. Tengo bastante afecto por él cuando llego al final de la cuenta.
-
-A él le gustaría saber a dónde enviar su agradecimiento.
-
-Escribo una carta larga y muy cariñosa. Tengo un poco sobre las botas cuando llego a la dificultad de darle una dirección de retorno.
-
-Volví a leer la carta de Italia.
+Retiran las manos. Todo esto lo recibo en una carta, muchísimo tiempo después.
 
 * * *
 
-El siguiente lote de ojos es un buen camino más lejos de la estrella. Lo he resuelto. Si salgo por el camino corto esta noche, puedo estar allí cuando la luz que pasó por el final del banco justo antes de que yo saliera rodee la gran cosa oscura en la curva larga. He esperado mucho tiempo para ver si tenía razón sobre el azul.
+Han mandado su relación del viaje hacia el sol más próximo en muchísimos de los idiomas que usé en el exterior del edificio. Han podido dar la situación de cada pedazo de ella que encontraron y los medios de comprobar por cuenta propia que no hay la menor posibilidad de recuperarla.
 
-Van a subir. Han enviado un mensaje, pidiéndole a cualquiera que esté en el vecindario que deje el aparato tal como lo encuentra.
+Viene un poco de la vista que tuvieron desde encima del tejado. Han llegado hasta el espejo. Dan instrucciones para conseguir la misma vista girándolo un poco más.
 
-Dejé pasar lo último de la noche.
+Saben perfectamente que alguien ha entrado allí antes que ellos. Tienen la fecha de mi llegada con un margen de un día. Hay un pasaje breve y conmovedor acerca del cuidado que puse en dejar libres los cojinetes.
+
+El más joven de los tres tiene mucha gracia escribiendo. Para cuando llego al final de la relación le he tomado bastante cariño.
+
+Le gustaría saber adónde mandar su agradecimiento.
+
+Escribo una carta larga y sumamente afectuosa. Ya he puesto lo de las botas cuando llego a la dificultad de darle una dirección donde contestarme.
+
+Vuelvo a leer la carta de Italia.
+
+* * *
+
+El siguiente grupo de ojos está bastante más lejos de la estrella. Lo he calculado. Si salgo esta noche por el camino corto puedo estar allí cuando la luz que pasó por el extremo de la batería justo antes de que me fuera rodee la gran cosa oscura por la curva larga. Llevo muchísimo tiempo esperando a ver si tenía razón en lo del azul.
+
+Van a subir allí. Han mandado aviso por delante pidiendo a quien por casualidad esté en los alrededores que deje los aparatos tal como los encuentre.
+
+Dejo pasar lo que queda de la tarde.
 
 Si viene usted por el camino, me iré.
 

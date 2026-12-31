@@ -45,7 +45,7 @@ En la ladera oriental del valle, un poco más abajo de donde dejan de darse los 
 
 Quiero que te la quedes tú.
 
-Puedes hacer con ella lo que te dé la gana, dentro de los límites habituales de lo que se puede hacer con una ladera a cuyo pie vive gente. Puedes roturarla, sembrarla de hierba, criar caballos, cultivar peras, vivir en la casa con tus amantes y sus hijos y sentarte al atardecer en el ancho alféizar de piedra de la ventana de arriba con las piernas colgando sobre trescientos metros de aire azul. Puedes quedártela en invierno, cuando la niebla llena el valle hasta el borde y hay seis personas, tú entre ellas, en seis islitas y por Dios que llegas a conocer a los seis.
+Puedes hacer con ella lo que te dé la gana, dentro de los límites habituales de lo que se puede hacer con una ladera a cuyo pie vive gente. Puedes roturarla, sembrarla de hierba, criar caballos, cultivar peras, vivir en la casa con tus amantes y sus hijos y sentarte al atardecer en el ancho alféizar de piedra de la ventana de arriba con las piernas colgando sobre trescientos metros de aire azul. Puedes quedártela en invierno, cuando la niebla llena el valle hasta el borde y solo quedan seis, tú incluido, en seis islitas y por Dios que llegas a conocer a los seis.
 
 ¿Para cuánto tiempo la quieres?
 
@@ -239,7 +239,7 @@ Lo suelto.
 
 Me quita la colcha y baja.
 
-Lo sigo recogiendo ropa. La casa está llena de ruidos de gente que se levanta, un cubo que baja traqueteando por una escalera, una criatura que practica una escala por terceras, el largo ruido de desgarrón que hace una hogaza grande al partirla sobre la rodilla. Todo eso entra por las ventanas abiertas desde el molino. Lo encuentro a la mesa de la cocina quitándoles con unos alicates los rabos a unos pimientos pequeños y morados que tiene en una fuente.
+Lo sigo recogiendo la ropa. La casa está llena de ruidos de gente que se levanta, un cubo que baja traqueteando por una escalera, una criatura que practica una escala por terceras, el largo ruido de desgarrón que hace una hogaza grande al partirla sobre la rodilla. Todo eso entra por las ventanas abiertas desde el molino. Lo encuentro a la mesa de la cocina quitándoles con unos alicates los rabos a unos pimientos pequeños y morados que tiene en una fuente.
 
 —Entonces ¿por qué demonios llevamos todo el verano peleándonos? —pregunto.
 

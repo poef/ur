@@ -257,7 +257,7 @@ He pasado todo el trayecto río arriba intentando ponerme en contacto conmigo mi
 
 —¿Dónde coño te habías metido? —grito.
 
-—Buscando dónde vais a vivir los dos.
+—Buscándote un sitio donde vivir con ella.
 
 Entre los dos disponemos de un edificio largo y bajo con una hilera de persianas de lamas a todo lo largo de un costado y una vista espléndida de las marismas. Metemos a Fen. Tenemos agua fría en el depósito para que aguante hasta las once y media.
 
@@ -543,7 +543,7 @@ Me pongo de pie un poco antes de que el tablón esté preparado para ello. Wim t
 
 Se llama Huub.
 
-Hay ciertas discrepancias acerca de lo que ha hecho. Él mismo me dice, mucho después, que la intención era llevarse la parte de arriba de la esclusa con la marea baja y dejarnos sentados seis horas viendo cómo se calentaba aquello mientras pensábamos si devolver a unas cuantas personas. Lo de las cuatro casas fue un accidente. Me deja usar sus ojos la noche en cuestión y lo cierto es que, desde donde está, lo de las casas le pilla de gran sorpresa.
+Hay ciertas discrepancias acerca de lo que ha hecho. Él mismo me dice, mucho después, que la intención era llevarse la parte de arriba de la esclusa con la marea baja y dejarnos sentados seis horas viendo cómo se calentaba aquello mientras pensábamos si devolver a unas cuantas personas. Lo de las cuatro casas fue un accidente. Me deja usar sus ojos la noche en cuestión y lo cierto es que, desde donde está, lo de las casas lo toma por sorpresa.
 
 He ido a ver dónde estaba. Habría tenido que desviarse medio kilómetro largo para dar con un sitio desde el que no se vieran las dichosas casas.
 
@@ -837,7 +837,7 @@ En los talleres hay un hombre cuyo trabajo es sacarnos a todos por separado. Ha 
 
 Repaso detenidamente el resto de mi noche.
 
-Ahí estoy, en plena faena en el muelle, y con las primeras noticias del barco me llega una bocanada de sangre ajena. Siento el principio de una idea acerca de una bicicleta y un frescor bastante agradable a lo largo de los dientes delanteros. Sé lo que me espera. Me queda poquísimo tiempo en que todavía puedo hacer algo al respecto.
+Ahí estoy, en plena faena en el muelle, y con las primeras noticias del barco se me llena la boca de sangre ajena. Siento el principio de una idea acerca de una bicicleta y un frescor bastante agradable a lo largo de los dientes delanteros. Sé lo que me espera. Me queda poquísimo tiempo en que todavía puedo hacer algo al respecto.
 
 Hago que Fen me ate, a mí en el muelle, a mí en el barco. Quiere tener un hilo que la lleve de vuelta hasta alguien de quien pueda responder y quiere poder echarle mano en la oscuridad. Hay trozos de cinta azul por todo el suelo y está trabajando en medias para sentir cómo pasan.
 
