@@ -250,11 +250,11 @@ Ze hebben me gevraagd uit een aanzienlijk deel van de wereld weg te blijven. Op 
 
 Ik heb de waarschuwingen doorgestuurd. Ik heb ze moeten vertellen wat er gebeurt als ik te laat kom. Je gaat er in je eentje in, je komt eruit met een heel goeie herinnering aan hoe het was om de vrouw te zijn die de zaak gemaakt heeft en je weet ook nog precies hoe ze het gedaan heeft. En dat klopt. We hebben ze het motortje laten gebruiken. Er is een punt waarop je je hand eraf kunt halen terwijl je die nog voor je alleen hebt. Ik zou het bijzonder op prijs stellen als ze voor ze naar binnen gaan uitzoeken waar dat is.
 
-Ik heb drie woorden weggelaten.
+Ik heb zeven woorden weggelaten.
 
 Sinds ik op het idee kwam hierheen te komen heb ik ze al klaar voor het eind van het verhaal van de rivier.
 
-*Ik ben Ur.*
+*Ik ben Ur. Dat is mijn naam.*
 
 Ik word Thomas.
 

@@ -250,13 +250,13 @@ I’ve been asked to keep out of a considerable part of the world. In one place 
 
 I’ve sent the warnings on. I’ve had to tell them what will happen if I get there too late. You’ll go in on your own, you’ll come out with a very good recollection of being the woman who made the place and you’ll be perfectly right about the way she did it. We’ve given them the use of the little engine. There’s a place where you can take your hand off while you’ve still got the sole use of it. I’d be very glad if they’d find out where it is before they go in.
 
-I’ve left out two words.
+I’ve left out seven words.
 
 I’ve had them ready for the end of the business with the river ever since I had the idea of coming down here.
 
-*I’m Ur.*
+*I am Ur. That is my name.*
 
-I’m going to be Thomas.
+I am going to be Thomas.
 
 I’ve let them believe that the most a man can bring out of one of those places is a great many of her recollections and some exceedingly dangerous abilities. I’ve just had the use of a whole roomful of people to find out whether I can get away with it.
 
