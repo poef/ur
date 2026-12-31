@@ -26,7 +26,7 @@ Hay también muchísimas ocasiones en que no tengo ni idea de cómo llegamos has
 
 Me gustaría hablarles del padre.
 
-Hay un pasaje que Kit propuso para el libro en el que unos hombres que han venido a ver los peces le preguntan a Daniel si a su amigo le importaría mucho que uno de ellos hiciera bajar un momento a su padre. El padre enseñaba a Thomas. Daniel tarda un poco en averiguar que Thomas era la materia.
+Hay un pasaje que Kit propuso para el libro en el que unos hombres que han venido a ver los peces le preguntan a Daniel si a su amigo le importaría mucho que uno de ellos hiciera bajar un momento a su padre. El padre enseñaba a Thomas. Daniel tarda un poco en averiguar que Thomas era la asignatura.
 
 Hay cierto descubrimiento acerca de un par de estrellas que aquel hombre recibió de su padre cuando era niño y que ahora está transmitiendo a su hija.
 

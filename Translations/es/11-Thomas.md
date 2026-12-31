@@ -9,15 +9,15 @@ Consigo una tarde con Wim contándole una mentira pequeña y, según resulta, pe
 
 Está al fondo de mi jardín con un rollo de planos bajo el brazo. He llegado hasta la ventana en camiseta y hay un montón de ropa tendida entre los dos. De vez en cuando veo estupendamente un par de pies desnudos extraordinariamente largos en unas sandalias marrones.
 
-—¿Todavía tienes el banco grande, Daniel?
+—¿Todavía tienes el banco de trabajo grande, Daniel?
 
 —Sí.
 
-—¿Podría usarlo durante un par de horas el jueves?
+—¿Podría usarlo un par de horas el jueves?
 
 —Por supuesto.
 
-—¿Estarás aquí?
+—¿Estarás en casa?
 
 —No.
 
@@ -25,9 +25,9 @@ Está al fondo de mi jardín con un rollo de planos bajo el brazo. He llegado ha
 
 Se va.
 
-Me meto a mitad de camino en un par de pantalones, salgo de ellos otra vez y bajo al jardín a correr. Ha ido tan lejos como el pequeño puente de hierro y está volviendo.
+Llego a ponerme a medias unos pantalones, vuelvo a quitármelos y salgo corriendo por el jardín. Ha llegado hasta el puentecito de hierro y viene de vuelta.
 
-—Podría salir de eso —digo.
+—Podría librarme —digo.
 
 —¿Te importaría?
 
@@ -35,431 +35,431 @@ Me meto a mitad de camino en un par de pantalones, salgo de ellos otra vez y baj
 
 Es martes. Tengo dos días para recuperar el banco.
 
-En la actualidad está en posesión de una sociedad de damas que se dedican a hacer un modelo de trabajo exacto de la ciudad como lo fue en la mañana del gran viento. Tienen el viejo mercado de pescado bien avanzado en un extremo del mismo y están teniendo una gran dificultad para establecer la altura sobre el nivel del mar del escalón en la puerta lateral de la iglesia.
+En la actualidad obra en poder de una sociedad de señoras que están haciendo una maqueta exacta y en pleno funcionamiento de la ciudad tal como era la mañana del vendaval. En un extremo del banco tienen ya muy adelantada la antigua lonja y les está costando mucho determinar a qué altura sobre el nivel del mar estaba el escalón de la puerta lateral de la iglesia.
 
-Sé que dentro del espesor de una buena capa de pintura. Tuve un nivel en ella la noche anterior. Había una propuesta para traer un suministro de agua fresca a través de las colinas y habíamos estado de rodillas a lo largo de ese lado de la plaza en busca de un lugar para ponerlo.
+Yo lo sé con un margen de error del espesor de una buena mano de pintura. La tarde anterior tuve un nivel encima. Se había propuesto traer agua dulce de las colinas y habíamos recorrido de rodillas todo ese lado de la plaza buscando por dónde meterla.
 
-He estado teniendo un tiempo maravilloso verlos tratar de sacarlo de las piernas de un caballo en una fotografía.
+Me lo estoy pasando en grande viéndolas intentar deducirlo de las patas de un caballo en una fotografía.
 
-A cambio del uso del banco les doy la noche. Son salvajes conmigo. Lo consiguen todo, incluyendo veinte minutos muy valiosos en el bar público de la Grulla, de los cuales nunca han tenido una vista satisfactoria desde el interior.
+A cambio de que me dejen usar el banco les doy la tarde. Se ponen furiosas conmigo. Se la doy entera, incluidos veinte minutos de incalculable valor en la barra de la taberna de la Grulla, de la que nunca han tenido una vista satisfactoria por dentro.
 
-A la mañana siguiente, dos de ellos vienen con el banco en un carrito. Estamos de pie en el camino durante algún tiempo discutiendo la cuestión de quién debe pagar por el daño.
+A la mañana siguiente se presentan dos de ellas con el banco en un carro. Nos quedamos un buen rato en medio de la calle discutiendo la cuestión de quién va a pagar los desperfectos.
 
-—¿Qué pensaste que iba a pasar con ella? —dice uno de ellos—, ¿Cuándo nos lo prestaste?
+—¿Qué creías que iba a pasarle —dice una— cuando nos lo prestaste?
 
-Hay un agujero en la parte superior del tamaño y la forma del puerto en aguas bajas.
+En el tablero hay un agujero del tamaño y la forma del puerto en bajamar.
 
-—Pensé que ibas a poner la ciudad en ello.
+—Creía que iban a poner la ciudad encima.
 
-—Lo hicimos.
+—Y eso hicimos.
 
-Llevamos el banco de vuelta a la cocina, contra la partición junto a la puerta. Todavía hay un poco de arena mojada en los accesos al puerto.
+Volvemos a meter el banco en la cocina, contra el tabique de al lado de la puerta. Todavía queda un poco de arena mojada en la bocana del puerto.
 
 * * *
 
-En los años transcurridos desde la última vez que tuve una tarde con Wim, he tenido muchas oportunidades de averiguar cómo está.
+En los años que han pasado desde la última vez que tuve una tarde con Wim he tenido muchísimas ocasiones de saber cómo está.
 
-Tenemos amigos en común. Hay una chica en las colinas que es tan aficionada a él como yo y con quien tengo un acuerdo de larga data sobre el suministro de ciertos quesos. Lo he visto dos veces por el negocio de la compuerta. Hemos estado en una boda. En la boda le oí preguntar a un hombre dos lugares más abajo de la mesa de mí si le importaría llegar a través y darle un poco de pan marrón.
+Tenemos amigos en común. Hay una chica en las colinas que lo quiere tanto como yo y con quien tengo un acuerdo de hace mucho tiempo acerca del suministro de ciertos quesos. Lo he visto dos veces por lo de la esclusa. Hemos ido a una boda. En la boda le oí pedirle a un hombre que se sentaba dos puestos más allá del mío si sería tan amable de alargar el brazo y pasarle un poco del pan moreno.
 
-Lo hice por él.
+Se lo pasé yo.
 
 —Gracias, Daniel.
 
 Eso fue en septiembre, hace once años.
 
-Tengo algo de pan para el jueves.
+He comprado un poco de ese pan para el jueves.
 
 * * *
 
-Llega temprano. He tenido la puerta principal abierta desde el desayuno y él entra por la parte de atrás, pone sus dibujos en la mesa de la cocina y se acerca al banco.
+Llega temprano. Tengo la puerta de la calle abierta desde el desayuno y entra por la de atrás, deja los planos en la mesa de la cocina y se acerca al banco.
 
-—Has tenido a las damas.
+—Has tenido aquí a las señoras.
 
-—¿Cómo lo supiste?
+—¿Cómo lo sabes?
 
-—Puedo ver la bicicleta del capitán del puerto. ¿Alguna vez metieron el agua en la iglesia?
+—Veo la bicicleta del capitán del puerto. ¿Al final consiguieron que entrase el agua en la iglesia?
 
-—¿Has tenido una mano en ello?
+—¿Has tenido algo que ver en esto?
 
-—Yo hice el caballo.
+—Hice el caballo.
 
 Lo hago reír de buena gana con la historia del escalón. Tardo un poco en acostumbrarme a que nos separe todo el largo de la cocina. Últimamente hago una cosa un tanto curiosa cuando tengo ocasión de recordar el aspecto de Wim. Llego hasta los ojos y dejo que el resto se las arregle solo.
 
-Tiene una camiseta con muchos botones pequeños hechos de la manera incorrecta desde la cuarta hacia abajo. Hay un lugar en su barbilla donde se perdió con la maquinilla de afeitar y mientras saca la cuerda de los dibujos tiene una oportunidad con su miniatura. El pelo sale. Lo coloca con mucho cuidado en el papel blanco y coloca un pulgar en cada extremo.
+Lleva una camisa con infinidad de botoncitos mal abrochados del cuarto para abajo. Tiene un sitio en la barbilla por donde se le ha olvidado pasar la cuchilla y mientras desata el cordel de los planos lo intenta con la uña del pulgar. Sale el pelo. Lo deposita con mucho cuidado sobre el papel blanco y pone un pulgar en cada extremo.
 
-—Deberíamos ser capaces de salirnos con la nuestra —dice.
+—Con esto, más o menos, deberíamos poder salir del paso —dice.
 
-Me agacho para echar un vistazo.
-
-* * *
-
-Lo que me ha traído es un dibujo, de unas cincuenta veces el tamaño completo, de una curva de retorno de la parte posterior de un refrigerador.
-
-Puedo mostrarte el original en la cocina de mi madre. Si tuvieras la escoba más allá del punto en el que fuera útil para ti y te diera un buen tirón, podrías conseguir que todo el asunto negro en la parte posterior se alejara de los pequeños montajes de goma en la parte superior y cayera hacia adelante contra la pared. Me tocó a mí entrar atrás y ponerlo de nuevo.
-
-La curva en la mesa de la cocina entraría en un bolsillo del chaleco. Hay varios millones de ellos en el curso de la construcción y a Wim le gustaría saber por qué, cuando tiene un buen número de ellos yendo bien juntos, tiene que hacer que alguien vaya y le dé una patada a la tubería.
-
-—¿Qué pasa si no lo haces?
-
-—Se sale de la pared.
-
-Yo lo miro.
-
-—¿Has estado en la nevera de mi madre?
-
-—¿Eso fue lo que fue? Me he estado preguntando durante años qué diablos estaba haciendo allí abajo con mi cabeza en una bolsa de compras.
-
-Hay un período de unos once minutos en la noche que perdemos el casco antiguo durante el cual Wim y yo tenemos la carrera de la infancia del otro. Ha sido muy costoso resolver la mayor parte. Hay mucho que nos han aconsejado dejar solos.
-
-—¿Era una bolsa de cuerdas?
-
-—Asas rojas. Hay un olor a cebolla.
-
-—Ese es el indicado. Puedes tener eso.
-
-—Muchas gracias. ¿Puedo recuperar mi cabello?
-
-Tengo un pulgar sobre él.
+Me agacho a mirar.
 
 * * *
 
-La tarde pasa a una velocidad bastante indecente.
+Lo que me ha traído es un dibujo, a unas cincuenta veces su tamaño natural, de una curva de retorno de la parte de atrás de una nevera.
 
-Tenemos una longitud de su pipa en el banco, colgar una fila de pequeñas paletas negras de él en un lado y poner el calor en el otro con la ayuda de una tira de cosas que ha enrollado alrededor de él debajo de su camisa. Tiene las marcas a su alrededor. Para las dos últimas vueltas tengo que seguirlo alrededor de la cocina con la pipa.
+Puedo enseñarles el original en la cocina de mi madre. Si metías la escoba más allá del punto en que podía servirte de algo y dabas un buen tirón conseguías que todo aquel tinglado negro de atrás se soltara de los pequeños soportes de goma de arriba y cayera hacia delante contra la pared. Me tocaba a mí meterme ahí detrás y volver a colocarlo.
 
-Tenemos nuestra primera diferencia de opinión sobre la conveniencia de almorzar antes de comenzar. Ganó. Comemos el pan de pie en el banco, con arenques en escabeche y un cuenco de las pequeñas cebollas rosadas que se suben al río en esta época del año.
+La curva de la mesa de la cocina cabría en el bolsillo de un chaleco. Hay varios millones en fabricación y a Wim le gustaría saber por qué, cuando tiene un buen número de ellas funcionando estupendamente juntas, tiene que mandar a alguien a darle una patada al tubo.
 
-Hay una válvula en cada una de las curvas. A cierta temperatura, levanta una sombra de su asiento para dejar pasar un poco más de cosas frías, se enfría y se sienta de nuevo. Puedes escuchar uno si pones el extremo duro de un lápiz en la tubería y colocas el otro extremo contra el pequeño colgajo frente a tu oreja.
+—¿Qué pasa si no?
 
-Tengo una buena escucha.
+—Se desprende de la pared.
 
-—¿Los has probado al revés?
+Lo miro.
+
+—¿Has andado en la nevera de mi madre?
+
+—¿Era eso? Llevo años preguntándome qué demonios hacía yo ahí abajo con la cabeza metida en una bolsa de la compra.
+
+Hay un intervalo de unos once minutos la noche en que perdemos el casco antiguo durante el cual Wim y yo podemos movernos a nuestras anchas por la infancia del otro. Nos ha salido muy caro poner en orden la mayor parte. Hay mucho que nos han aconsejado dejar como está.
+
+—¿Era una bolsa de red?
+
+—Asas rojas. Huele a cebolla.
+
+—Esa misma. Eso te lo puedes quedar.
+
+—Muchísimas gracias. ¿Me devuelves el pelo?
+
+Tengo un pulgar encima.
+
+* * *
+
+La tarde pasa a una velocidad francamente indecente.
+
+Montamos en el banco un tramo de su tubo, le colgamos de un lado una hilera de aletitas negras y por el otro le damos calor con ayuda de una tira de algo que lleva enrollada al cuerpo debajo de la camisa. Tiene las marcas todo alrededor de la cintura. Las dos últimas vueltas tengo que seguirlo con el tubo por la cocina.
+
+Tenemos nuestra primera discrepancia acerca de la conveniencia de comer antes de ponerlo en marcha. Gana él. Nos comemos el pan de pie junto al banco, con arenques en escabeche y un cuenco de esas cebollitas rosadas que se encuentran río arriba en esta época del año.
+
+En cada curva hay una válvula. A cierta temperatura se levanta una pizca del asiento para dejar pasar un poco más de líquido frío, se enfría, vuelve a sentarse. Puedes oír funcionar una si apoyas el extremo duro de un lápiz en el tubo y te pegas el otro a la aletita que tienes delante del oído.
+
+Escucho atentamente.
+
+—¿Has probado a ponerlas boca abajo?
 
 —Sí.
 
-—Bueno, es una lástima.
+—Vaya, qué lástima.
 
-Me vuelve a poner la fría nariz húmeda del lápiz en la oreja.
+Me vuelve a meter en la oreja la nariz fría y húmeda del lápiz.
 
-Hay un leve golpeteo irregular, bastante agradable, como el comienzo de la lluvia en una tienda de campaña. Uno de ellos es mucho más fuerte que el resto y lo estoy buscando con el lápiz cuando recibo un segundo igual de fuerte un poco más adelante. Durante un tiempo, los dos van juntos. Estoy empezando a tener la idea.
+Hay un golpeteo tenue e irregular, bastante agradable, como cuando empieza a llover sobre una tienda de campaña. Una de ellas suena bastante más que las demás y ando tanteando con el lápiz en su busca cuando un poco más allá doy con otra que suena igual de fuerte. Durante un rato las dos van a la par. Empiezo a hacerme una idea.
 
-Bajé el lápiz.
+Dejo el lápiz.
 
-Hay un golpe muy satisfactorio desde el otro extremo del banco.
+Se oye una palmada muy satisfactoria en la otra punta del banco.
 
 Luego otra.
 
-—Aquí vamos —dice Wim.
+—Allá vamos —dice Wim.
 
-A mitad del jardín, el gato se detiene con un pie trasero en el aire.
+A mitad de camino por el jardín la gata se queda parada con una pata trasera en el aire.
 
-La tercera vez que la tubería baja por toda la pared detrás del banco da una patada y una larga grieta blanca corre a través del yeso hasta la pequeña ventana sobre la puerta.
+La tercera vez que baja el tubo, toda la pared de detrás del banco da una coz y una larga grieta blanca sube por el yeso hasta la ventanita de encima de la puerta.
 
-Me quito el calor. Wim tiene una mano en la pared sobre su cabeza.
+Quito el calor. Wim tiene una mano en la pared por encima de la cabeza.
 
-—¿Quién vive por ahí? —él pregunta.
+—¿Quién vive ahí al otro lado? —pregunta.
 
-—Sí.
+—Yo.
 
-Le quita la mano. Un buen pie cuadrado de yeso lo sigue y tenemos una vista a través de los listones en la habitación donde he estado poniendo las cosas que no quería que viera.
+Retira la mano. Con ella se viene un buen trozo de yeso de un palmo largo de lado y entre los listones vemos la habitación donde he ido poniendo las cosas que no quería que viera.
 
-Hay cinco panes marrones diferentes en la cómoda, cada uno con una rebanada del extremo. He tenido muchos problemas para decidir de qué panadero se trataba.
+En el aparador hay cinco hogazas distintas de pan moreno, a cada una de las cuales le falta una rebanada de la punta. Me ha costado mucho decidir de qué panadero era.
 
 * * *
 
-A las tres tenemos el peor de los problemas bien centrados sobre el puerto.
+Para las tres hemos conseguido centrar lo peor del problema justo encima del puerto.
 
-Hay una hermosa vista hacia el interior de una curva que se tiene desde allí si obtienes la luz detrás de ella. Estoy tumbado en el suelo boca arriba con los botones de la camisa de Wim bajando por el costado de mi cara y el calor entrando un poco a la vez mientras lo deja salir a través de sus dedos. Ha tenido el uso de un par de ojos lo suficientemente pequeños como para entrar a través de la válvula y he pedido prestado uno.
+Desde ahí dentro, si consigues poner la luz detrás, hay una vista preciosa hacia arriba por el interior de una curva. Estoy tumbado de espaldas en el suelo con los botones de la camisa de Wim a lo largo de un lado de la cara y el calor que va llegando poco a poco a medida que él lo deja salir por entre los dedos. Le han prestado un par de ojos lo bastante pequeños para entrar por la válvula y yo le he pedido prestado uno.
 
-—Ahí —digo—. Espera ahí.
+—Ahí —digo—. Mantenlo ahí.
 
-Está el pequeño labio pulido que sube del asiento. El pasaje se abre. Todavía se está abriendo cuando un débil hoyuelo corre alrededor de la parte inferior de la misma y una gota de agua que he puesto allí para el propósito va plana y surge de nuevo.
+Ahí va el labio pulido levantándose del asiento. Se abre el paso. Aún se está abriendo cuando una leve depresión recorre todo el contorno por debajo y una gota de agua que he puesto ahí para eso se aplana y vuelve a levantarse de un salto.
 
-—¿Puedes darme eso más despacio?
+—¿Me lo puedes pasar bastante más despacio?
 
-Él lo hace. Tengo un intento de seguir la perturbación de nuevo a lo largo de la tubería.
+Lo hace. Intento seguir la perturbación tubo atrás hasta su origen.
 
-¿Sabes el placer que hay en ir a un concierto y llegar al final de una actuación particularmente buena y tener el gran rugido de aplausos a tu alrededor? Y luego, en algún lugar de los puestos, una pequeña compañía de entusiastas comienza a aplaudir a tiempo y en muy pocos minutos tienen toda la casa, incluso aquellos de nosotros que hemos tenido nuestras manos en nuestros bolsillos durante algún tiempo.
+¿Conocen ese placer de ir a un concierto y llegar al final de una interpretación particularmente buena y tener alrededor todo el estruendo de los aplausos? Y entonces en algún sitio allá abajo en el patio de butacas un grupito de entusiastas empieza a aplaudir al compás y en muy pocos minutos han puesto a toda la sala a hacer lo mismo, incluso a los que hace un rato que tenemos las manos en los bolsillos.
 
-Tengo un buen asiento en los puestos. Puedo ver a los dos primeros buggers haciéndolo.
+Tengo una buena localidad en el patio de butacas. Veo a los dos primeros cabrones que lo hacen.
 
-Me llevo uno de ellos.
+Agarro a uno.
 
-Wim deja escapar un grito y se sienta debajo del banco.
+Wim suelta un alarido y se incorpora debajo del banco.
 
-—Disculpa —digo—. ¿Fuiste tú?
+—Perdona —digo—. ¿Eras tú?
 
 —Sí.
 
-—¿Qué demonios estabas haciendo ahí?
+—¿Qué demonios hacías ahí dentro?
 
-—Tengo una mano alrededor para sentirlo.
+—La tenía cogida con la mano para sentir cómo funcionaba.
 
-Me estoy riendo tanto que tengo que salir de debajo. Me levanto la cabeza sobre el borde justo a tiempo para ver los últimos cuatro pies de pipa salir del banco y tomar la mostaza con él.
+Me río tanto que tengo que salir de debajo del banco. Asomo la cabeza por encima del borde justo a tiempo de ver cómo el último metro largo de tubo se baja andando del banco y se lleva la mostaza.
 
-A las cuatro y media podemos conseguir dos de ellos que nos guste, bastante separados. Estamos en la tercera olla de té y la habitación de al lado ha sido muy útil.
+A las cuatro y media ya podemos hacer que lo hagan dos cualesquiera, a bastante distancia la una de la otra. Vamos por la tercera tetera y la habitación de al lado nos ha venido de maravilla.
 
-—¿Qué sucede? —pregunto.
+—¿Dónde va a ir montado? —pregunto.
 
-—Un barco.
+—En una nave.
 
-—¿Qué barco?
+—¿Qué nave?
 
-—Aún no tiene nombre.
+—Todavía no tiene nombre.
 
-—¿Dónde la están construyendo?
+—¿Dónde la construyen?
 
-Él me da un poco de la vista desde una ventana.
+Me deja ver un poco de lo que se ve por una ventana.
 
 Conozco esa ventana.
 
-—¿Quién diablos te dejó entrar ahí?
+—¿Quién coño te ha dejado entrar ahí?
 
-—Yo trabajo allí, Daniel.
+—Trabajo ahí, Daniel.
 
 * * *
 
-Durante la mayor parte de dos años durante la guerra tengo un hombre en esa ventana con un buen par de gafas. Hay un patio en el interior de la luna adicional de Marte, donde en un momento hicieron una línea muy agradable en pequeñas naves rápidas para el uso de personas con prisa por alejarse de la Tierra. Hemos tenido un número de ellos en el río en el curso de la guerra y uno de ellos a lo largo de la longitud de la misma a una altura por encima del agua debería pensar en unos seis pies.
+Durante casi dos años de la guerra tengo a un hombre en esa ventana con unos buenos prismáticos. Hay un astillero en el interior de la más lejana de las lunas de Marte donde en otro tiempo hacían unas naves pequeñas y veloces muy apreciadas por la gente que tenía prisa por alejarse de la Tierra. Durante la guerra hemos tenido unas cuantas abajo en el río y una de ellas lo recorrió de punta a punta a unos dos metros del agua, calculo yo.
 
-El hombre con las gafas tiene la costumbre de darme, al final de su día, una pequeña explicación de lo que han estado haciendo. Hay uno que tengo a mi lado por el placer de los últimos segundos. Alguien tiene un equipo muy grande y muy caro que entra muy lentamente por el extremo abierto del patio. Tiene los pies en el alféizar para verlo. Sobre la parte superior de sus botas veo una línea brillante corriendo a lo largo del suelo, toda la gran mandíbula del lugar sube y toma un bocado de ella, y a través de la enorme nube de pedacitos y pedazos que vienen hacia mí a toda velocidad un hombre con una bata blanca en el acto de abrir un paraguas.
+El hombre de los prismáticos tiene por costumbre pasarme al final del día una pequeña relación de lo que han estado haciendo. Hay una que siempre tengo a mano por el placer de los últimos segundos. Alguien está metiendo muy despacio un aparato muy grande y muy caro por el extremo abierto del astillero. Mi hombre tiene los pies en alto en el alféizar para verlo. Por encima de sus botas veo recorrer el suelo de punta a punta una línea brillante, veo alzarse la gran mandíbula del astillero y darle un bocado al aparato y entre la enorme nube de pedazos que viene a toda velocidad hacia mí a un hombre de bata blanca en el acto de abrir un paraguas.
 
-Hemos estado esperando la mejor parte del año para que intenten cerrar la puerta.
+Llevamos casi un año esperando que intenten cerrar la puerta.
 
-En la vista Wim me trajo esas mismas botas están en el alféizar.
+En la vista que me ha traído Wim están esas mismas botas en alto en el alféizar.
 
-—¿Todavía está allí?
-
-—Sí.
-
-—¿Se han enterado de él?
-
-—Le han hecho capataz.
-
-Tengo otra mirada en el patio.
-
-Tienen el barco en el costado. Tengo que salir bien por la ventana para llegar al final de ella. Ella está abierta a lo largo de la parte superior y puedo ver las grandes costillas grises bajando en pares en la oscuridad, un poco de dispersión de luces muy abajo y aquí y allá a lo largo del borde donde capta la luz desde el final del patio la fina franja de cobre de un bosque muy a finales de año.
-
-Yo me meto en ello.
-
-He llegado hasta el primero de los árboles cuando la vista cede.
-
-—¿Hay algo más de esto?
+—¿Sigue ahí?
 
 —Sí.
 
-—¿Puedo tomarlo?
+—¿Lo han descubierto?
 
-—¿Vas a hacer el trabajo?
+—Lo han hecho capataz.
 
-—Por supuesto que haré el trabajo. ¿Para quién es?
+Vuelvo a mirar el astillero.
 
-Wim tiene la parte superior de nuevo en la mostaza. Me saca la olla boca abajo y por un instante los dos estamos esperando.
+Tienen la nave de costado. Para llegar a la punta tengo que asomarme muchísimo por la ventana. Está abierta por arriba de un extremo a otro y veo las grandes costillas grises bajar de dos en dos a la oscuridad, unas pocas luces desperdigadas muy abajo y aquí y allá a lo largo del borde, donde le da la luz del fondo del astillero, la fina franja cobriza de un bosque muy avanzado el otoño.
 
-—Nosotros —dice.
+Bajo al bosque.
 
-—¿Quién somos nosotros?
+He llegado al primero de los árboles cuando se me acaba la vista.
 
-Me deja tener los nombres. Tengo un largo camino por una lista de personas que he conocido en el otro lado del río antes de llegar a uno que he estado esperando a medias y con muchas esperanzas de estar equivocado.
+—¿Hay más de esto?
+
+—Sí.
+
+—¿Me lo dejas?
+
+—¿Harás el trabajo?
+
+—Claro que haré el trabajo. ¿Para quién es?
+
+Wim ha vuelto a ponerle la tapa a la mostaza. Me tiende el frasco boca abajo y durante un instante los dos esperamos.
+
+—Para nosotros —dice.
+
+—¿Quiénes somos nosotros?
+
+Me pasa los nombres. Avanzo un largo trecho por una lista de gente que he conocido en la otra orilla del río antes de llegar a uno que en parte me esperaba y en el que tenía muchas esperanzas de equivocarme.
 
 —¿Huub?
 
 —Sí.
 
-—¿Sabrá que vas a ir?
+—¿Sabrá que te vas?
 
-—Lo hemos estado probando juntos durante los últimos dieciocho años.
+—Llevamos dieciocho años ensayándolo juntos.
 
-Puse la olla cuidadosamente sobre la mesa.
+Dejo el frasco con cuidado en la mesa.
 
-—¿Vas a tener otra oportunidad de ser Lise?
+—¿Van a volver a intentar ser Lise?
 
-—Dios, espero que no —dice—. Hay toda una multitud de nosotros que nunca has conocido. Me gustaría que nos conocieras, si pudieras dedicar un poco de tiempo.
+—Dios, espero que no —dice—. Somos un montón a los que no conoces. Me gustaría que nos conocieras, si pudieras dedicarnos un poco de tiempo.
 
 * * *
 
-Hay una hora más o menos de esa tarde que no me da ningún placer recordar.
+Hay una hora, más o menos, de aquella tarde que no me da el menor placer recordar.
 
-Me paso la mayor parte diciéndole a Wim lo que puede esperar haberle hecho la gente que lo ha convencido de ir. Conozco algunos de ellos. He tenido gente fuera de sus casas. Sé los medios que tienen a su disposición para conseguir que un hombre haga lo que quiera, y lo que hagan cuando hayan terminado con él.
+Me paso casi toda la hora contándole a Wim lo que puede esperar que le hagan las personas que lo han convencido de que vaya. Conozco a algunas. He sacado gente de sus casas. Sé de qué medios disponen para conseguir que un hombre haga lo que quieren y qué hacen cuando han acabado con él.
 
-Wim me escucha. Una vez que se levanta y sale al baño. Cuando vuelva, tendrá al gato con él.
+Wim me escucha. Una vez se levanta y sale a hacer pis. Cuando vuelve trae a la gata.
 
-Estoy bien en una cuenta del último invierno en las colinas cuando noto la posición del gato.
+Voy ya muy adelantado en el relato del último invierno en las colinas cuando me fijo en cómo está acomodada la gata.
 
-Ella está en su espalda a lo largo de su antebrazo con su cabeza en su mano y sus pies delanteros bastante sueltos en el aire en la forma en que he pasado la mayor parte del año pasado tratando de conseguir que se acueste conmigo.
+Está boca arriba a lo largo de su antebrazo, con la cabeza en la mano de él y las patas delanteras completamente sueltas en el aire, tal como llevo casi un año intentando que se me ponga a mí.
 
-—¿Me vas a extrañar? —él pregunta.
+—¿Me vas a echar de menos? —pregunta.
 
 Me siento.
 
 —Sí.
 
-Puso un dedo entre las suaves almohadillas grises de un pie. Ella amablemente le deja tener las garras.
+Mete un dedo entre las suaves almohadillas grises de una pata. Ella tiene la amabilidad de clavarle las uñas.
 
-—Yo también te extrañaré —dice.
+—Yo también te voy a echar de menos —dice.
 
-Hay un largo silencio en la cocina.
+Se hace un silencio larguísimo en la cocina.
 
-—¿Qué estabas proponiendo hacer al respecto? —le pregunto al final.
+—¿Y qué pensabas hacer al respecto? —le pregunto al fin.
 
-—Bueno, yo preferiría que pudiéramos tener los jueves.
+—Bueno, tenía cierta esperanza de que pudiéramos quedarnos con los jueves.
 
 * * *
 
 Acepto.
 
-El viernes puse permiso para subir al patio y el lunes una mujer viene a verme por una omisión bastante grave en la cuenta que he dado de mis actividades en el vecindario de Marte.
+El viernes solicito permiso para subir al astillero y el lunes baja una mujer a verme a propósito de una omisión bastante grave en la relación que he dado de mis actividades en las inmediaciones de Marte.
 
-Tengo una buena idea de lo que viene. Saco al hombre con el paraguas y lo corro hasta el final por ella.
+Me hago una idea de lo que viene. Saco al hombre del paraguas y se lo paso hasta el final.
 
-—Hay un poco después de eso —dice.
+—Hay un poco más después de eso —dice.
 
-Lo hay. Lo tengo fuera de ella. El hombre del paraguas agarra firmemente el mango con ambas manos, sale del suelo hacia atrás y se pone a descansar con los pies contra la ventana a través de la cual lo he estado observando. La pequeña férula de latón en el extremo de uno de los radios pasa a través del vidrio.
+Lo hay. Me lo pasa. El hombre del paraguas se agarra bien al mango con las dos manos, se despega del suelo de espaldas y va a parar con los pies contra la ventana por la que he estado mirándolo. El remate de latón de una de las varillas atraviesa el cristal.
 
-Espero a que se vaya.
+Espero a que salte el cristal.
 
-—Se celebró —dice—. ¿Cómo conseguiste la puerta para hacer eso?
+—Aguantó —dice—. ¿Cómo consiguió que la puerta hiciera eso?
 
 Se lo digo.
 
-—¿Podrías venir unos días antes? Tenemos que volver a abrir la maldita cosa.
+—¿Podría subir unos días antes? Tenemos que volver a abrir el dichoso trasto.
 
 * * *
 
-Me han preguntado cómo es posible acercarme lo más posible al final de una guerra como lo hago sin darme cuenta.
+Me han preguntado cómo es posible llegar tan cerca del final de una guerra como llego yo sin darme cuenta.
 
-Bueno, tómate esa semana.
+Bueno, tomen por ejemplo esa semana.
 
-El lunes, mientras estoy sentado en el jardín con la mujer del patio, soy uno de un grupo de unas cuarenta personas tratando de conseguir un tren de hospital las últimas seis millas hasta el mar en una línea de la que hemos sido capaces de encontrar un poco menos de un tercio. Hay una gran extensión de país en el interior de nosotros en la que ninguno de los dos tendrá al otro para reparar nada, y como el hospital fue construido por personas de ambos bancos, hay una buena posibilidad de sacarlo si podemos mantenerlo sobre sus ruedas.
+El lunes, mientras estoy sentado en el jardín con la mujer del astillero, formo parte de un grupo de unas cuarenta personas que intenta hacer recorrer a un tren hospital los últimos diez kilómetros hasta el mar por una vía de la que hemos conseguido encontrar algo menos de un tercio. Tierra adentro hay una gran extensión de país donde ninguno de los dos bandos deja entrar al otro a arreglar nada y como el hospital lo construyó gente de ambas orillas hay bastantes posibilidades de sacarlo de allí si conseguimos que se mantenga sobre las ruedas.
 
-El martes estoy en problemas con la gente del hospital por dejar que un hombre vuelva a la línea para conseguir sus gansos.
+El martes tengo problemas con los del hospital por dejar que un hombre vuelva vía arriba a buscar sus gansos.
 
-El miércoles voy a ver cómo van con el puente. Hay una mujer joven alta en medio del río, hasta las tetas en el agua marrón, que quiere saber si soy yo la que está haciendo todo el alboroto sobre el puente. Lo estoy. Tengo el uso de una tarde de ella en la que va a ver a su madre en un lugar que conozco muy bien en el otro lado. Solía haber una larga calle de casas allí, encaladas todo el camino, incluidas las chimeneas, y se podían ver reflejadas en el río desde millas de distancia.
+El miércoles voy a ver cómo van con el puente. En medio del río, con el agua parda hasta las tetas, hay una joven alta que quiere saber si soy yo el que está armando tanto jaleo con lo del puente. Soy yo. Dispongo de una tarde suya en la que va a ver a su madre a un sitio que conozco muy bien al otro lado. Antes había allí una larga calle de casas encaladas de arriba abajo, chimeneas incluidas, que se veían reflejadas en el río desde kilómetros de distancia.
 
-Tiene que preguntarle a un hombre con un túmulo dónde estaba la calle.
+Tiene que preguntarle a un hombre con una carretilla dónde estaba la calle.
 
-Estoy de acuerdo en venir y darle una mano con el puente.
+Quedo en venir a echarle una mano con el puente.
 
-Para el miércoles por la noche he tenido un vientre lleno de todo el asunto sucio y estoy acostado en la cama completamente despierto, escuchando el reloj de la iglesia girar, deseando que fuera el jueves.
+Para el miércoles por la noche estoy hasta la coronilla de todo el puñetero asunto y me paso las horas en la cama con los ojos como platos, escuchando al reloj de la iglesia dar la vuelta a la esfera, deseando que sea jueves.
 
-Me doy cuenta bastante después de que el último de los acuerdos que se supone que han puesto fin a la guerra se firmó el lunes. Mi copia va a una habitación en el viejo patio donde durante los últimos nueve meses un par de golondrinas han estado criando a una familia a la sombra de mi sombrero.
+Me entero bastante después de que el último de los acuerdos que se supone pusieron fin a la guerra se firmó el lunes. Mi copia va a parar a un cuarto de los viejos talleres donde desde hace nueve meses una pareja de golondrinas está sacando adelante a su familia a la sombra de mi sombrero.
 
 * * *
 
 El jueves Wim me deja entrar en el bosque.
 
-Ha tenido un pedazo de jueves enviado delante de él desde Marte. La luz tarda casi un cuarto de hora en llegar aquí. Vamos juntos hasta donde él lo tiene listo para mí, con el resto de la mañana viniendo detrás. Hay una parte larga, bastante desnuda subiendo la colina, con raíces húmedas justo al otro lado del camino, una buena profundidad de haya de cobre deja sobre ellos y aquí y allá un pequeño montón extremadamente resbaladizo de peras amarillas brillantes. Digo algo sobre las peras.
+Ha hecho que le manden por adelantado desde Marte un trozo de jueves. Ahora mismo la luz tarda casi un cuarto de hora en llegar hasta aquí. Entramos juntos hasta donde lo tiene preparado para mí, con el resto de la mañana de camino detrás de nosotros. Hay un trecho largo y bastante pelado cuesta arriba, con raíces mojadas que cruzan el sendero de lado a lado, una buena capa de hojas de haya de color cobre encima y aquí y allá un montoncito resbaladísimo de peras de un amarillo vivo. Digo algo de las peras.
 
-—Pensé que te gustarían —dice—. Toma uno.
+—Pensé que te gustarían —dice—. Toma una.
 
-Sí. Se acabó un poco, con olor a cerveza. Cuando llego al medio voy a poner mi lengua al lugar donde ha salido un pip y encuentro que estoy de alguna manera arriba de la colina y la pera todavía está abajo por el árbol.
+La tomo. Está un poco pasada, con un olorcillo a cerveza. Al llegar al centro voy a poner la lengua en el hueco que ha dejado una pepita y me encuentro con que ya estoy un buen trecho cuesta arriba y la pera sigue abajo junto al árbol.
 
-Vuelvo a ello con la sensación más agradable de ir cuesta abajo muy rápido en una bicicleta sin necesidad de atender la carretera.
+Vuelvo a ella con la agradabilísima sensación de bajar una cuesta a toda velocidad en bicicleta sin necesidad alguna de estar pendiente del camino.
 
 —¿Dónde estás? —pregunto.
 
-—Danos un mordisco.
+—Dame un bocado.
 
-Estoy ocupado buscándolo un poco de la pera sin ningún marrón en ella cuando siento que los pequeños bordes afilados de sus dientes delanteros bajan en el interior de mi labio inferior.
+Ando ocupado buscándole un trozo de pera que no tenga nada marrón cuando siento los filos de sus paletas clavárseme por dentro en el labio inferior.
 
-—Eso es bastante bueno —digo.
+—No está nada mal —digo.
 
-—Sube.
+—Sigue subiendo.
 
-—¿A dónde voy?
+—¿Adónde voy?
 
-—A ver si puedes encontrar dónde duele.
+—A ver si encuentras dónde duele.
 
-Me levanto más allá del final del camino trillado. Hay mucho más de mí aquí de lo que he subido la colina. Puedo sentir las cosas sueltas que bajan bajo el peso de un animal, bastante lejos, corriendo con una zancada larga y fácil. Hay un parche de frío intenso, no más grande que seis peniques, que tengo la mayor dificultad de traer al frente de mí para echar un vistazo. Es el extremo húmedo de una ramita. He tenido el final esta mañana y una gota de agua ha entrado bajo la corteza.
+Subo mucho más allá de donde se acaba el sendero trillado. Aquí hay bastante más de mí de lo que he subido por la cuesta. Siento ceder la tierra suelta bajo el peso de un animal que corre a cierta distancia con una zancada larga y fácil. Hay una zona de frío intenso, no más grande que una moneda de seis peniques, que me cuesta horrores traerme delante para verla. Es la punta mojada de una ramita. Esta mañana le he roto la punta y se le ha metido una gota de agua por debajo de la corteza.
 
-Dejé que la gota bajara al bosque.
+Dejo que la gota penetre en la madera.
 
-Ahí está el animal otra vez, yendo más lento ahora, con un largo negocio pasando en las piernas sobre un salto que va a tener que hacer. Estoy muy entusiasmado con el salto. Tengo un poco de una carrera en él yo mismo. Me lleva hacia arriba de la madera sobre una zanja profunda con un banco de tierra roja en el otro lado y por el tiempo que estoy en el aire tengo el ancho de toda la colina debajo de mí, cada hoja bendita en ella dando un poco en el paso del viento.
+Ahí está otra vez el animal, ahora bastante más despacio, con un largo debate en las patas sobre un salto que va a tener que dar. Me entusiasma bastante lo del salto. Yo mismo tomo un poco de carrerilla. Salgo del bosque por los aires por encima de una zanja profunda con un talud de tierra roja al otro lado y durante el tiempo que estoy en el aire tengo debajo todo el ancho de la colina, hasta la última hoja cediendo un poquito al paso del viento.
 
-En la orilla más alejada puse un pie.
+En la otra orilla adelanto un pie.
 
 Ahí está.
 
-Una pequeña línea recta de dolor, subiendo la colina hasta donde puedo sentir y bajando a través del bosque hasta el peral y más allá de él por millas. Otro un poco más adelante, y otro más. Subo bastante alto para una mejor mirada. Están dispuestos con la regularidad más hermosa a través del largo oleaje de la tierra.
+Una rayita recta de dolor que sube por la colina hasta donde me alcanza el tacto y baja por el bosque hasta el peral y sigue más allá kilómetros y kilómetros. Un poco más allá otra y otra más. Subo bastante alto para verlo mejor. Están dispuestas con una regularidad preciosa a través de la larga ondulación del terreno.
 
-He visto ese espaciado antes.
+Ya he visto antes esa separación.
 
-Salgo de ella para encontrar a Wim sentado en el suelo de mi cocina sacando la piel de una pera en una tira larga y delgada con los dientes.
+Salgo de allí y me encuentro a Wim sentado en el suelo de mi cocina quitándole con los dientes la piel a una pera en una tira larga y fina.
 
-—Esos son mis pipas.
+—Esos son mis tubos.
 
 —Sí.
 
-—¿Quién tiene el dolor de cabeza?
+—¿A quién le duele la cabeza?
 
-—Yo.
+—A mí.
 
 —¿Incluso ahora?
 
-Levantó un dedo. Te espero. Él baja el dedo.
+Levanta un dedo. Espero. Baja el dedo.
 
 —Ahora —dice.
 
-Se levanta del suelo. Su peso va a través de su pie derecho una fracción tarde. Me lo habría perdido por completo si no hubiera tenido la oportunidad de levantarme en ese pie yo mismo.
+Se levanta del suelo. El peso pasa al pie derecho con una fracción de segundo de retraso. Se me habría escapado por completo si no acabase de probar yo mismo a levantarme sobre ese pie.
 
-—¿Por qué en el nombre de Dios todavía tienes la cosa en marcha?
+—Por el amor de Dios, ¿por qué sigues teniendo eso en marcha?
 
-—Me gusta estar ahí arriba. La mayoría de las veces es encantador.
+—Me gusta estar allí arriba. Casi todo el tiempo es una delicia.
 
-—¿Sólo eres tú?
+—¿Estás tú solo?
 
-—Oh, no.
+—Ah, no.
 
 —¿Cuántos?
 
-Él me mira.
+Me mira.
 
-—Disculpa —digo.
+—Perdona —digo.
 
-—En cuanto al dolor de cabeza, creo que puedes tomarlo, somos unánimes.
+—En lo tocante al dolor de cabeza creo que puedes dar por sentado que hay unanimidad.
 
-Vuelvo a subir la colina. Han tenido las raíces al otro lado del camino a propósito. Hay una larga discusión en el borde del bosque sobre una propuesta para dejar que el camino se cuide por sí solo a partir de ahora, y durante unos minutos se me permite participar en él.
+Vuelvo a subir por la colina. Han hecho que las raíces crucen el sendero a propósito. Al borde del bosque hay una larga discusión sobre una propuesta de dejar que en adelante el sendero se las arregle solo y durante unos minutos me dejan participar.
 
 Me gustaría que entendieran cómo se las arregla uno para discrepar de alguien cuando dispone de todas las razones que tiene el otro para tomarlo por idiota. Sigo en plena posesión de mis facultades. Tengo una clara preferencia por seguir subiendo por el bosque con las raíces mojadas bajo los pies. Y al mismo tiempo estoy en la excelente situación de ser el hombre que lleva treinta años teniendo que volver a poner las dichosas raíces en su sitio.
 
-Estoy teniendo una discusión perfectamente espléndida. Voy a probar un poco particularmente bueno en Wim y descubro que tendré que ir un buen camino de regreso cuesta abajo para llegar al hombre al que se lo iba a decir.
+Estoy disfrutando de una discusión verdaderamente espléndida. Voy a probar con Wim una parte que me ha salido especialmente bien y descubro que tendré que volver a bajar un buen trecho por la ladera para dar con el hombre al que iba a decírsela.
 
-Voy todo el camino de vuelta.
+Bajo hasta el final.
 
-Está en la cocina sacando el papel de un trozo de queso.
+Está en la cocina desenvolviendo un trozo de queso.
 
-—¿Cómo saliste? —pregunto.
+—¿Cómo has salido? —pregunto.
 
-—Tú me querías.
+—Me querías a mí.
 
-—¿Y si no lo hubiera hecho?
+—¿Y si no te hubiera querido?
 
-—Todavía estaría allí contigo, supongo.
+—Supongo que seguiría ahí arriba contigo.
 
-—Supongamos que me gustaría hablar con Huub.
+—Supón que quiero hablar un momento con Huub.
 
-Él deja el papel.
+Deja el papel.
 
-—¿Lo harías?
+—¿Quieres?
 
-Saco un cuchillo del cajón y nos corto un pedazo de queso.
+Saco un cuchillo del cajón y corto un trozo de queso para cada uno.
 
 —Creo que debería ser posible —digo.
 
-—Sé que sí.
+—Ya sé que lo crees.
 
-—¿Y crees que me voy a enamorar de la idea de lo que estás haciendo porque te lo llevaste unos miles de millones de millas por la carretera?
+—¿Y crees que me va a hacer más gracia lo que estás haciendo porque te lo hayas llevado unos cuantos miles de millones de kilómetros camino adelante?
 
-—Espero a Cristo que vayamos mucho más lejos que eso.
+—Por Dios, espero que vayamos bastante más lejos.
 
-Espero que diga algo sobre las distancias involucradas. Es uno de los temas en los que hemos podido contar para pasar una buena noche.
+Espero a que diga algo de las distancias en juego. Es uno de los temas en que hemos podido contar el uno con el otro para pasar una buena velada.
 
-—Te digo lo que me gustaría —dice—. Me gustaría ir a la cama esta noche con esa gente y levantarme por la mañana y ver quiénes somos.
+—Te voy a decir lo que me gustaría —dice—. Me gustaría acostarme esta noche con esa gente y levantarme mañana y ver quiénes somos.
 
-Daría mucho por la capacidad de mantener la boca cerrada durante el tiempo que le toma conseguir el resto del papel alrededor del queso.
+Daría mucho por saber tener la boca cerrada el tiempo que tarda en acabar de envolver el queso con el papel.
 
-—¿Y si por la mañana vengo a verte?
+—¿Y si mañana por la mañana vengo a verte?
 
-—Hay una larga lista, Daniel, de gente que tiene que hablar con nosotros por la mañana. Nos hemos levantado temprano para obligarlos durante los últimos ochenta años.
+—Hay una lista muy larga, Daniel, de gente que por la mañana tiene que hablar un momento con nosotros. Llevamos ochenta años madrugando para complacerlos.
 
 Se lame un poco de queso del pulgar.
 
@@ -467,443 +467,443 @@ Se lame un poco de queso del pulgar.
 
 * * *
 
-Es en el curso de descubrir cuán separados están los dos lugares dolorosos que comienzo a tener una idea de lo que nos hemos comprometido a hacer el uno por el otro.
+Es al averiguar qué distancia hay entre los dos puntos doloridos cuando empiezo a hacerme una idea de lo que nos hemos comprometido a hacer el uno por el otro.
 
-Me he permitido tres días en el patio. Al final tengo que dejar a un hombre allí por quince días. Llega a casa con muchas sugerencias para hacer sobre lo que he estado haciendo en su ausencia. Pierdo la primera mañana en compañía de una mujer que ha estado esperando para mostrarme un conjunto de plantillas que ha hecho para doblar la tubería. Tenemos muchos problemas para establecer en qué extremo de la nave he entrado.
+Me he dado tres días en el astillero. Al final tengo que dejar allí a un hombre quince días. Vuelve a casa con muchísimas sugerencias acerca de lo que he estado haciendo en su ausencia. La primera mañana la pierdo en compañía de una mujer que lleva un rato esperándome para enseñarme un juego de plantillas que ha hecho para doblar el tubo. Nos cuesta mucho determinar por qué extremo de la nave he entrado.
 
-Estoy en el barco equivocado.
+Me he equivocado de nave.
 
-Se van a ir en parejas.
+Se van de dos en dos.
 
-Si alguna vez has tenido el techo de una casa, sabrás el pequeño comienzo de reconocimiento que obtienes al ver, desde una dirección muy improbable, el lugar donde cuelgas tu bata. Lo entiendo a mitad de camino del segundo barco, en la gran profundidad del encuadre debajo de la madera. Hay un largo pórtico amarillo con un par de taburetes de tres patas, uno de ellos con un poco de alambre, y en el extremo del pórtico nuestra vieja máquina para sacar una tubería para obtener una segunda tubería dentro de ella.
+Si alguna vez le han quitado el tejado a una casa conocerán el pequeño sobresalto que da reconocer, desde la dirección más insospechada, el sitio donde cuelgan la bata. Me pasa hacia la mitad de la segunda nave, en lo hondo del armazón bajo el bosque. Hay una larga plataforma amarilla con dos taburetes de tres patas, uno de ellos remendado con un poco de alambre, y en el extremo de la plataforma nuestra vieja máquina de ensanchar tubos para meterles dentro un segundo tubo.
 
-Llego allí abajo.
+Bajo allí.
 
-Hay un nick en el borde de la rueda grande donde dejé que un perro se resbale, pasando hace trescientos años. He estado ofreciendo venir y hacer algo al respecto desde entonces.
+En el borde de la rueda grande hay una muesca donde se me escapó una brida de arrastre hace ya casi trescientos años. Desde entonces llevo ofreciéndome a venir a arreglarla.
 
-Las heces aún están calientes.
+Los taburetes aún están calientes.
 
-Me paso un cuarto de hora muy feliz hurgando en los armarios de atrás y luego los dos jóvenes que han estado en la puesta en escena arriba de mí bajan a ver de qué se trata la alarma.
+Paso un cuarto de hora felicísimo hurgando en las taquillas del fondo y entonces bajan los dos jóvenes que estaban en el andamio de encima a ver por qué ha sonado la alarma.
 
-Me dejaron hacer una.
+Me dejan hacer uno.
 
-Todavía estoy allí cuando las luces se apagan por la noche, un pie arriba en el riel inferior, la rueda gira suavemente bajo mi mano con el viejo cheque familiar cada vez que sube el peso. Uno de los chicos se fue a la cama. El otro se sienta en el riel hablando conmigo sobre el río.
+Cuando bajan las luces para la noche sigo allí, con un pie en la barra inferior y la rueda girando con toda suavidad bajo mi mano, con el viejo y familiar tropiezo cada vez que le cae el peso encima. Uno de los chicos se ha ido a la cama. El otro está sentado en la barra hablándome del río.
 
-Le gustaría saber cuándo puede tener el resto de las cosas del patio.
+Le gustaría saber cuándo puede llevarse el resto de las cosas de los talleres.
 
 —¿Qué cosas?
 
-Él me da la lista.
+Me pasa la lista.
 
-Estoy empezando a ser bastante corto con él en el momento en que llego al final de la primera página. Tenemos un montón de trabajo en casa. Si puedo conseguir un hospital roto seis millas en un lunes es en gran parte debido a las personas que han tenido el ingenio para mantener algunas de estas cosas en orden bajo circunstancias que estaría muy contento de darle una muestra de si le gustaría venir por una semana.
+Para cuando llego al pie de la primera página empiezo a hablarle con cierta brusquedad. En casa tenemos un trabajo de mil demonios. Si un lunes consigo que un hospital desvencijado recorra diez kilómetros es en gran parte gracias a la gente que ha tenido el buen juicio de mantener en funcionamiento algunas de estas cosas en unas circunstancias de las que me encantaría darle una muestra si le apetece bajar una semana.
 
-Dice que bajará el viernes. ¿Me gustaría venir y echar un vistazo al nuevo lugar?
+Dice que baja el viernes. ¿Quiero ir a ver las instalaciones nuevas?
 
-—¿Qué nuevo lugar?
+—¿Qué instalaciones nuevas?
 
-—El que hemos tenido que construir para sacarte del viejo.
-
-* * *
-
-Parece que les hemos dado el patio.
-
-Le escribo a Fen en casa. En la media hora o así que se necesita para obtener la primera respuesta de vuelta tengo la totalidad de la segunda página de la lista para ir a alguien.
-
-Me envía la tarde. Está en los pisos con un par de botas largas con una fiesta de escolares que están aburridos y les gustaría entrar. Está lloviendo.
-
-Me planteo las preguntas y tengo el placer de verla anticiparlas, hasta el lenguaje en el que puse la primera.
-
-—¿Sabías que le hemos dado a esa gente todo el maldito patio?
-
-—Sí. Y antes de que me preguntes por la rueda grande, les dije que pasaría por la pendiente.
-
-—Fen, ¿quién va a hacer el trabajo por nosotros?
-
-—Lo somos. ¿Te gustaría ver lo que tienes?
-
-Ella pone a un niño pequeño a cargo de un trozo de cuerda y me lleva adentro.
-
-Tengo un lugar junto al río donde puedo conseguir una longitud de ochenta pies entre los centros. Puedo voltear toda la cama con el trabajo todavía en ella y tener una oportunidad desde abajo. Hay un hombre en el momento poniendo en el suelo en el que voy a ser capaz de estar de pie mientras lo hago.
-
-Lo conozco. Nos hemos estado sacando el uno al otro de la cama en medio de la noche durante la mayor parte de treinta años para atender el daño que nos hemos hecho durante el día.
-
-—¿Tienen uno de estos? —le pregunto.
-
-—Tienen dos. Uno en cada uno.
-
-—Pensaba que estaban teniendo el viejo.
-
-—Lo son. ¿Con qué crees que están haciendo los nuevos?
-
-Ella tiene que salir y rescatar su pedazo de cuerda.
-
-Miro el resto de la lista.
-
-He tenido problemas para arreglar con una empresa en la Luna el suministro de los pequeños labios pulidos. He permitido el doble de vida de la nave. En la última página de la lista está el nombre del hombre que me mostró cómo conseguir ese acabado en la parte inferior del labio.
-
-Lo encuentro en el patio de al lado, teniendo una diferencia de opinión con una mujer joven sobre la conveniencia de ir a la cama con el abrasivo todavía en sus manos.
-
-—¿Adónde vas? —le pregunto.
-
-Me muestra.
-
-Es un pequeño sol rojo con una familia de siete y un octavo saliendo bien en la oscuridad en el borde de la imagen. Tengo una idea clara de dónde encontrarlo en el cielo. Desde el final del jardín de Jo se puede poner el extremo de un dedo sobre él y tener espacio de sobra para las dos estrellas brillantes a cada lado.
-
-—¿En cuál vas a vivir?
-
-—Oh, me quedo aquí. Tengo una clase que sale en primavera. ¿Te gustaría venir el viernes y ver si pueden hacerlo?
-
-Ha tenido la clase durante nueve años. Durante los últimos tres años han estado sin la Luna. Al final de esta semana se proponen prescindir de él.
-
-Me voy el viernes.
-
-Ellos pueden hacerlo.
+—Las que hemos tenido que construirles para sacarlos de las viejas.
 
 * * *
 
-Me toma un tiempo encontrar el otro extremo del negocio. Hay un lugar más allá de la órbita de Saturno donde han estado poniendo las naves juntas, siempre y cuando haya estado hasta el cuello en los asuntos de un corto tramo de un río. Sé de asentamientos alrededor de sesenta o setenta soles. He estado escribiendo a alguien en uno de ellos durante años sobre una propiedad particularmente tediosa de arena en el frío. Es una gran sorpresa para mí saber de qué lado estaba.
+Por lo visto les hemos dado los talleres.
 
-La primera de las personas en salir en parejas ha tenido tiempo de enviar una pequeña noticia a casa. Hay algunas fotografías muy bonitas del interior de un hueco largo en un trozo de roca con una gran profundidad de agua clara en medio de ella y a lo largo de toda la longitud de una pared, a la luz de un sol que no puedo encontrar en ninguna carta que haya usado, las sombras de la gente bailando.
+Escribo a Fen a casa. En la media hora, poco más o menos, que tarda en llegar la primera respuesta he anotado ya la segunda página entera de la lista para ir a pedirle explicaciones a alguien.
 
-En el camino de regreso del patio me meto en conversación con una mujer cuya madre tuvo una mano en la primera de las salidas.
+Me manda la tarde. Está en las marismas con unas botas altas y un grupo de escolares que se aburren como ostras y quieren entrar. Llueve.
+
+Me hago las preguntas y tengo el placer de verla adelantarse a ellas, hasta en los términos en que formulo la primera.
+
+—¿Sabías que les hemos dado a esos los puñeteros talleres enteros?
+
+—Sí. Y antes de que me preguntes por la rueda grande, les dije que de canto pasaba.
+
+—Fen, ¿quién nos va a hacer el trabajo a nosotros?
+
+—Nosotros. ¿Quieres ver lo que tienes?
+
+Deja a un niño a cargo de un trozo de cordel y me lleva dentro.
+
+Tengo un sitio a la orilla del río donde puedo montar entre puntos una pieza de veinticuatro metros. Puedo darle la vuelta a la bancada entera con la pieza todavía montada y trabajarla por debajo. En este momento hay un hombre instalando el suelo en el que voy a poder estar de pie mientras lo hago.
+
+Lo conozco. Llevamos casi treinta años sacándonos el uno al otro de la cama a medianoche para reparar los destrozos que nos hemos hecho durante el día.
+
+—¿A ellos les dan uno de estos? —le pregunto.
+
+—Tienen dos. Uno en cada nave.
+
+—Creía que se quedaban con el viejo.
+
+—Y se lo quedan. ¿Con qué crees que están haciendo los nuevos?
+
+Tiene que salir a rescatar su trozo de cordel.
+
+Repaso el resto de la lista.
+
+Me he tomado bastantes molestias para concertar con una empresa de la Luna el suministro de los pequeños labios pulidos. He hecho el cálculo para el doble de la vida útil de la nave. En la última página de la lista está el nombre del hombre que me enseñó a darle ese acabado a la parte inferior del labio.
+
+Lo encuentro en el astillero de al lado, en plena discrepancia con una joven acerca de la conveniencia de irse a la cama con el abrasivo aún en las manos.
+
+—¿Adónde va? —le pregunto.
+
+Me lo enseña.
+
+Es un sol pequeño y rojo con una familia de siete y un octavo que va muy bien encaminado allá en la oscuridad al borde de la imagen. Tengo una idea bastante clara de dónde buscarlo en el cielo. Desde el fondo del jardín de Jo podrías taparlo con la punta de un dedo y te sobraría sitio para las dos estrellas brillantes de los lados.
+
+—¿En cuál va a vivir?
+
+—Ah, yo me quedo aquí. Tengo una clase que sale en primavera. ¿Quiere venir el viernes a ver si saben hacerlo?
+
+Lleva nueve años con la clase. Los tres últimos han prescindido de la Luna. A finales de esta semana se proponen prescindir de él.
+
+El viernes voy.
+
+Saben hacerlo.
+
+* * *
+
+Tardo un tiempo en encontrar el otro extremo del asunto. Hay un lugar más allá de la órbita de Saturno donde llevan montando naves tanto tiempo como llevo yo metido hasta el cuello en los asuntos de un tramo corto de un río. Sé de colonias en torno a sesenta o setenta soles. Llevo años escribiéndome con alguien que está en una de ellas sobre una propiedad particularmente molesta de la arena cuando hace frío. Me llevo una sorpresa considerable al descubrir de qué lado estaba.
+
+Los primeros que salieron de dos en dos han tenido tiempo de mandar unas pocas noticias a casa. Hay unas fotografías preciosas del interior de una larga cavidad en un pedazo de roca, con una gran profundidad de agua clara por el centro y a todo lo largo de una pared, a la luz de un sol que no encuentro en ninguna de las cartas que he usado en mi vida, las sombras de gente que baila.
+
+De vuelta del astillero entablo conversación con una mujer cuya madre intervino en la primera de las partidas.
 
 —¿Se fue? —pregunto.
 
-—Dios, no. Ella quería que la mayoría de ellos fuera lo más rápido posible. Ella había estado en ello durante años tratando de que los guardaran en algún lugar. ¿Alguna vez tuviste algo que ver con el negocio en el polo sur?
+—Por Dios, no. Quería que se largaran todos cuanto antes. Llevaba años intentando que los encerraran en algún sitio. ¿Tuvo usted algo que ver con lo del polo sur?
 
 —¿Qué polo sur?
 
-—Exactamente —dice.
+—Eso es —dice.
 
-Ella me dice algo de lo que habían tenido que hacer para conseguir el primer lote. Hubo una gran discusión sobre la propiedad de una pequeña luna. Había gente viviendo en ella que iba y gente viviendo en ella a la que le hubiera gustado mucho quedarse donde estaban. Una anciana acostumbrada a tomar un baño muy grande los había sostenido durante la mejor parte de un invierno.
+Me cuenta parte de lo que tuvieron que hacer para que salieran los primeros. Hubo una gran discusión sobre la propiedad de una luna pequeña. Vivía en ella gente que se iba y gente a la que le habría gustado mucho quedarse donde estaba. Una anciana con la costumbre de darse unos baños de enormes proporciones los había tenido parados casi todo un invierno.
 
-—¿Lo han arreglado?
+—¿Lo arreglaron?
 
-—No. Todavía tenemos la luna. Les hemos construido otra.
+—No. Todavía tenemos la luna. Les hicimos otra.
 
-Ella tiene una fotografía de su madre en el trabajo en la luna nueva. Una pequeña mujer robusta con un abrigo amarillo dando vueltas a un pedazo de terreno áspero con un palo en la mano y un hombre de aproximadamente su propia altura que viene detrás poniendo clavijas. Se ha tomado un montón de problemas para encontrar un camino para dar la vuelta a tres lados de una piedra cuando perfectamente bien podría haber sacado la piedra.
+Tiene una fotografía de su madre trabajando en la luna nueva. Una mujer menuda y robusta de abrigo amarillo que recorre un terreno accidentado con un palo en la mano y un hombre de su estatura, más o menos, que la sigue clavando estacas. Se ha tomado un trabajo enorme para que un sendero rodee una piedra por tres lados cuando habría podido quitar la piedra sin más.
 
-—¿Eran como las dos lunas?
+—¿Se parecían mucho las dos lunas?
 
-—Podrías notar la diferencia —dice—. Podías ver dónde solían estar los árboles en el nuestro.
+—Ah, se notaba la diferencia —dice—. En la nuestra se veía dónde habían estado los árboles.
 
-Saldrá en la siguiente parada. He tenido un tiempo encantador con ella. A medida que nos alejamos de la plataforma, veo a un grupo de personas corriendo a lo largo de ella con un gran ramo de flores que viajan muy por delante de ellos a la altura de la cintura.
+Se baja en la parada siguiente. He pasado un rato delicioso con ella. Al alejarnos del andén veo a un grupo de personas que lo recorren a toda prisa con un gran ramo de flores que viaja muy por delante de ellas a la altura de la cintura.
 
-Me hubiera gustado preguntarle cómo lo hicieron.
+Me habría gustado preguntarle cómo lo hacían.
 
 * * *
 
-En mi primer jueves en casa bajé al patio nuevo a eso de las seis de la mañana. Tengo una idea sobre las pequeñas válvulas que depende para su éxito de la posibilidad de hacer un trabajo bastante malo de terminar la parte inferior de los labios.
+El primer jueves de vuelta en casa bajo a los talleres nuevos a eso de las seis de la mañana. Tengo una idea acerca de las válvulas pequeñas cuyo éxito depende de la posibilidad de dar un acabado bastante malo a la parte inferior de los labios.
 
-Wim está allí delante de mí.
+Wim ha llegado antes que yo.
 
-Hay una gran cantidad de alambre extendido entre las dos máquinas con una serie de pequeñas etiquetas blancas en él y aquí y allá, en todos los espacios intermedios, un dibujo notablemente bueno de un poco de tubería en el aire.
+Hay una cantidad tremenda de alambre tendido entre las dos máquinas con una serie de etiquetitas blancas y aquí y allá, en todos los huecos que quedan entre medias, un dibujo extraordinariamente bueno de un trozo de tubo en el aire.
 
-—Ven aquí —dice.
+—Métete aquí —dice.
 
-Me hace entrar con un trozo de alambre a cada lado de mi cabeza.
+Me mete con un alambre a cada lado de la cabeza.
 
 —Ahora aplaude.
 
 Aplaudo.
 
-—Adelante.
+—Sigue.
 
-Sigo así. Después de un tiempo tengo compañía. Mucho de eso. Tengo que hacerlo cada vez más rápido para mantenerme al día cuando Wim tira del cable y toda la casa se cae en pedazos sobre mí en una confusión muy agradable de personas que se ponen sus abrigos y se pisan los dedos de los pies y quieren saber si alguien tiene el programa.
+Sigo. Al cabo de un rato tengo compañía. Bastante compañía. Tengo que ir cada vez más deprisa para no quedarme atrás cuando Wim da un tirón del alambre y la sala entera se deshace a mi alrededor en una confusión agradabilísima de gente que recoge sus abrigos y se pisa los pies y quiere saber si alguien tiene el programa.
 
-Tengo que salir y echar un vistazo a lo que ha hecho.
+Tengo que salir a ver qué ha hecho.
 
-Es una mella.
+Es una abolladura.
 
-Cada vez que uno de los pequeños se va, hay un golpe que sube por la tubería para alentar al siguiente. Tiene ese golpe que sale de la abolladura para atrapar el labio en el camino hacia abajo y hacerlo fuera de una buena mitad de su rebote.
+Cada vez que uno de los puñeteros bichitos se suelta hay un golpe que se transmite por el tubo para animar al siguiente. Ha hecho que el golpe rebote en la abolladura y pille al labio de bajada y le quite por lo menos la mitad del bote.
 
-—Bastardo —digo—. Bastardo absoluto.
+—Cabrón —digo—. Serás cabrón.
 
-He tenido todo el viaje a casa para averiguar cómo hacerlo.
+He tenido todo el viaje de vuelta para pensar cómo hacerlo.
 
-Tiene su pulgar en la boca. Lo saca lo suficiente como para mostrarme qué hacer con él y va en busca de un poco de trapo. Tengo una oportunidad. Puede poner la abolladura con el pulgar si obtiene las cosas justo cuando salen de la máquina, mientras aún puede oler el calor. Si te aferras un poco demasiado, obtienes una impresión muy bonita de los verticilos en la bola.
+Tiene el pulgar en la boca. Lo saca el tiempo justo para enseñarme qué hacer con él y se va en busca de un trapo. Pruebo. Se puede hacer la abolladura con el pulgar si pillas el material según sale de la máquina, cuando aún le hueles el calor. Si aguantas un poquito de más te queda una impresión preciosa de las espirales de la yema.
 
-Durante muchos años después, si sabes dónde buscar, puedes obtener la mejor parte de un conjunto de huellas dactilares de Wim de un barco de cuatro millas de largo.
+Durante muchísimos años después, si sabes dónde buscar, puedes sacar de una nave de seis kilómetros de largo un juego casi completo de las huellas dactilares de Wim.
 
 * * *
 
-Tenemos jueves desde hace seis años.
+Tenemos los jueves durante seis años.
 
-Puedo darte una muy buena cuenta de la primera y una cuenta aceptable de la última. Del resto, todos los que quiero están en el medio en alguna parte y tengo la mayor dificultad para resolverlos. Hay uno en el que hacemos que el gato suba por el puerto con una señal de la habitación de al lado. Hay uno terrible en el que tenemos que ir a mirar al caballo. Hay uno en el que nos sentamos a hablar hasta que oímos el carro pasar con el pan.
+Puedo darles muy buena cuenta del primero y una versión pasable del último. Del resto, todos los que quiero están en algún sitio de en medio y me cuesta horrores ponerlos en orden. Está aquel en que conseguimos que la gata suba por el puerto a una señal desde la habitación de al lado. Está aquel espantoso en que tenemos que ir a ver el caballo. Está aquel en que nos quedamos hablando hasta que oímos pasar el carro del pan.
 
-Hay tres en los que nos peleamos tan mal que se va a casa antes del almuerzo. En uno de ellos tiene que volver a buscar el almuerzo.
+Hay tres en que nos peleamos de tal manera que se va a casa antes de comer. En uno de ellos tiene que volver a buscar la comida.
 
-Hacemos mucho trabajo.
+Trabajamos bastante.
 
-Hay un punto sobre la abolladura que me gustaría que apreciaras. Lo quieres en un lugar diferente en cada curva y de alguna manera de estar seguro de que, por mucho que suban uno al lado del otro, no conseguirás una tanda larga de ellos por igual. Tenemos mujeres que vienen al final del día con una bolsa sobre cada brazo haciendo un comercio rugiente en intercambios. Una vez que encuentro a un joven en el camino afuera con todo el trabajo de su mañana colocado a lo largo del bordillo, buscando dos o tres agradables profundos bien hacia la corona de la curva.
+Hay un detalle de la abolladura que me gustaría que apreciasen. Conviene hacerla en un sitio distinto en cada curva y tener alguna manera de asegurarse de que, por muchas que se monten una al lado de otra, no haya una larga serie de ellas iguales. A última hora vienen mujeres con una bolsa en cada brazo que hacen un negocio redondo con los intercambios. Una vez encuentro a un joven en la calle con todo el trabajo de la mañana dispuesto en fila a lo largo del bordillo, buscando dos o tres bien hondas bastante arriba, hacia la coronación de la curva.
 
-Ha hecho una flauta de uno. Nos lo dará si podemos encontrarle los otros tres.
+Con una ha hecho una flauta. Nos la dará si le encontramos las otras tres.
 
 Todavía tengo la flauta.
 
 * * *
 
-En el cuarto año una delegación viene a vernos desde casa.
+Al cuarto año viene a vernos una delegación de casa.
 
-Todavía estoy lo suficientemente anticuado en estos asuntos como para pensar que el hogar está a una milla y media de distancia detrás de mí. Han venido de un lugar en la parte posterior de la Luna donde reciben a personas que regresan a casa desde las estrellas.
+Sigo lo bastante chapado a la antigua en estas cuestiones para pensar que mi casa está a unos dos kilómetros y medio camino arriba a mi espalda. Vienen de un lugar en la cara oculta de la Luna donde reciben a los que vuelven a casa de las estrellas.
 
-Les gustaría que hablemos con la gente que hace la pipa. Hay una orden suya que se ha deslizado por la lista a un ritmo de aproximadamente un lugar a la semana desde la primavera. En un momento tuvieron una perspectiva razonable de entrega en el transcurso del presente siglo. Estarían muy agradecidos si fuéramos a ver su instalación y diéramos una opinión sobre la conveniencia de tenerla vacía durante los próximos ochenta años.
+Les gustaría que hablásemos con los que hacen el tubo. Tienen un pedido que desde la primavera va bajando en la lista a razón de un puesto por semana, poco más o menos. Hubo un tiempo en que tenían esperanzas razonables de recibirlo en el transcurso del presente siglo. Nos agradecerían mucho que fuéramos a ver sus instalaciones y opinásemos sobre la conveniencia de que permanecieran vacías los próximos ochenta años.
 
-—¿Por dónde vas? —preguntó Wim.
+—¿En qué dirección van? —pregunta Wim.
 
-—Nos quedaremos donde estamos.
+—Ah, nosotros nos quedamos donde estamos.
 
-Estoy bastante contento con esto. Hay una gran cantidad de ir y venir en nuestra parte del mundo en este momento y estoy empezando a sentir que debería tener algo que mostrar para quedarme en casa.
+Me alegro bastante. En nuestra parte del mundo hay últimamente mucho ir y venir y empiezo a pensar que yo debería tener algo que enseñar como fruto de quedarme en casa.
 
-Yo subo con ellos.
+Subo con ellos.
 
 * * *
 
-La mujer de turno se llama Agnes. Me va a dar una oportunidad para volver a casa. Puedo tenerlo tan cerca como ella pueda manejarlo como lo tendría si hubiera estado fuera mil años. ¿Me gustaría empezar por la puerta?
+La mujer que está de guardia se llama Agnes. Va a dejarme probar lo que es volver a casa. Puede dármelo lo más parecido que sea capaz a cómo sería si llevara mil años fuera. ¿Quiero empezar en la verja?
 
-Digo que me gustaría el paseo hasta allí.
+Le digo que me gustaría el paseo de bajada hasta la verja.
 
-Es una tarde encantadora afuera. Con eso quiero decir que el sol está en mi espalda, lo suficientemente bajo como para poner una larga sombra azul en el fondo de cada pequeño agujero en el suelo delante de mí, y me he estado divirtiendo en el camino desde el rellano corriendo un pie a lo largo de los bordes iluminados por el sol de los agujeros para dejar entrar un poco de luz. Ya he tenido una queja de un hombre a una milla y media de distancia.
+Fuera hace una tarde preciosa. Con esto quiero decir que tengo el sol a la espalda, lo bastante bajo para poner una larga sombra azul en el fondo de cada hoyito del suelo que tengo por delante y que al bajar desde el lugar de aterrizaje me he entretenido pasando el pie por los bordes soleados de los hoyos para que entre un poco de luz. Ya he recibido una queja al respecto de un hombre que está a unos dos kilómetros y medio de distancia.
 
-Bajé los últimos metros en una serie de límites lentos y bellamente juzgados y me encontré con una pequeña valla blanca.
+Bajo los últimos metros en una serie de saltos lentos, maravillosamente calculados, y voy a dar contra una valla blanca baja.
 
-En el momento en que baje los pies, ella ha venido por detrás de la pequeña choza del otro lado y tiene la puerta abierta para mí.
+Para cuando pongo los pies en el suelo ella ha salido de detrás de la caseta que hay al otro lado y me tiene abierta la puerta.
 
-—Regresa a la colina, por favor, y una vez más baja.
+—Haga el favor de volver a subir la cuesta y bajar otra vez.
 
 —¿Por qué?
 
-—Te tenía de espaldas. Deberías haber estado en el interior.
+—Estaba de espaldas a usted. A estas horas ya debería estar dentro.
 
 Vuelvo a subir.
 
-Estoy a mitad de camino con los dos pies del suelo cuando recibo una gran sorpresa.
+Estoy a mitad de la bajada con los dos pies en el aire cuando me llevo una sorpresa mayúscula.
 
-Ahí está todo yo bajando la colina hacia mí, hasta la pequeña ráfaga de polvo brillante cayendo en una curva debajo de la punta de mi bota. Estoy de su lado de la cerca, con el sol en mis ojos y una mano contra ella. También estoy bajando la colina y, mucho más lejos, estoy sentado en el borde de una silla en una habitación muy lejos bajo tierra con el comienzo de una disculpa en mis labios.
+Ahí vengo yo entero cuesta abajo hacia mí, hasta el pequeño remolino de polvo brillante que cae en una curva por debajo de la punta de mi bota. Estoy de su lado de la valla, con el sol en los ojos y una mano en alto para taparlo. También bajo por la cuesta y, bastante más lejos, estoy sentado en el borde de una silla en una habitación muy honda bajo tierra con el principio de una disculpa en los labios.
 
 Entonces estoy en la silla.
 
-—Lo siento —dice—. Por lo general, te meto antes de que llegues a la valla.
+—Lo siento —dice—. Suelo meterlos dentro antes de que se den contra la valla.
 
-Hay una taza de algo caliente frente a mí y una tremenda fila en la habitación de al lado sobre un movimiento que alguien ha hecho en una tabla. Le puse una mano a la taza. Es una buena mano. Tiene la cicatriz de un trabajo que hice cuando tenía diecinueve años. Hay un lugar bajo el clavo del índice que todavía está palpitando un poco por algo que hice ayer por la tarde.
+Tengo delante una taza de algo caliente y en la habitación de al lado hay una bronca tremenda a cuenta de una jugada que ha hecho alguien en un tablero. Alargo una mano hacia la taza. Es una buena mano. Tiene la cicatriz de un trabajo que hice a los diecinueve años. Hay un sitio debajo de la uña del índice donde todavía siento un leve latido por una cosa que hice ayer por la tarde.
 
-—¿Te gustaría conservarlo? —ella pregunta.
+—¿Quiere quedársela? —pregunta.
 
-—¿Me devuelves el otro?
+—¿Puedo recuperar la otra?
 
-—Cuando quieras. Te has sentado en el escalón con él. Te estabas riendo tanto que temía que te lastimaras.
+—Cuando quiera. Se ha sentado con ella en el escalón. Se reía tanto que me ha dado miedo que se hiciera daño.
 
-—¿Es así como consigues que todos entren?
+—¿Es así como hacen entrar a todo el mundo?
 
-—Oh, Dios no. Sabíamos que vendrías. Nos hemos estado preparando desde el martes.
+—Ay, no, qué va. Sabíamos que venía usted. Llevamos desde el martes preparándonos.
 
-Agnes me deja tomar mi taza de té.
+Agnes me deja tomarme mi taza de té.
 
 * * *
 
-Pasamos por encima de la gente con la tabla a una puerta al final del pasaje.
+Pasamos con cuidado por encima de los del tablero hasta una puerta al final del pasillo.
 
-Hay una gran cantidad de la Luna que falta en el otro lado de la puerta.
+Al otro lado de la puerta falta una cantidad enorme de Luna.
 
-Me quedo allí agarrado a la perilla, mirando avenida tras avenida de columnas grises altas y esbeltas, cada una en un pequeño charco de luz propio. Muy lejos puedo ver las oscuras partes inferiores de un segundo lote viniendo a su encuentro. Un pequeño tren de camiones vacíos se está alejando de nosotros por el pasillo central. Mientras estoy allí, los camiones siguen viniendo alrededor del borde de la puerta.
+Me quedo ahí agarrado al pomo, con la vista puesta en avenida tras avenida de altas y esbeltas columnas grises, cada una en su propio charquito de luz. Muy a lo lejos distingo las bases oscuras de una segunda serie que baja a su encuentro. Un trenecito de vagonetas vacías se aleja de nosotros por el pasillo central. Todo el tiempo que estoy allí siguen asomando vagonetas por el borde de la puerta.
 
-Hay un olor a concreto nuevo.
+Huele a hormigón fresco.
 
 —¿Hasta dónde llega?
 
-Ella me da un poco del viaje en el camión. Tengo tiempo para salir y caminar un poco y volver. Hay un lugar a mitad de camino donde el hombre que conduce se detiene, saca un palo largo y lo extiende para dar un golpecito a la parte inferior de una de las columnas. Algo ha estado haciendo un nido allí.
+Me da un trozo del viaje en la vagoneta. Tengo tiempo de bajar, andar un poco y volver a subir. A mitad de camino hay un sitio donde el conductor para, saca un palo largo y lo levanta para darle un golpecito a la base de una de las columnas de arriba. Algo ha estado haciendo un nido ahí dentro.
 
-—¿Cuántos esperas a la vez?
+—¿Cuántos esperan a la vez?
 
-—No tendríamos suerte si consiguiéramos dos.
+—Ah, muy mala suerte sería que nos llegaran dos.
 
-Ella me muestra dónde va la pipa. He estado mirando los meros comienzos de los medios para alejar el calor de alguien lo suficientemente grande como para tener el uso de este lugar para pensar.
+Me enseña por dónde va el tubo. Lo que he visto es apenas el principio de los medios para disipar el calor de alguien lo bastante grande para disponer de este sitio para pensar.
 
-—¿Tienes algo como esto en uso?
+—¿Tienen algo así en funcionamiento?
 
-—Sí. Pasa.
+—Sí. Pase.
 
-El suelo bajo nuestros pies da un poco y estamos en un lugar cálido con un olor que conocería en cualquier lugar. Peras. Los pequeños amarillos con sabor a cerveza para ellos. Me siento con un pie por las raíces húmedas de los árboles.
+El suelo cede un poco bajo nuestros pies y estamos en un sitio cálido con un olor que reconocería en cualquier parte. Peras. Las amarillas pequeñas con sabor a cerveza. Tanteo con un pie en busca de las raíces mojadas de los árboles.
 
-—Cuidado con el paso —dice.
+—Cuidado con el escalón —dice.
 
-Hay un hombre en un delantal blanco, un niño con la cabeza en un grifo, conseguir una bebida, y una larga mesa con un enorme montón de peras en ella. El hombre los levanta seis a la vez en la falda de su delantal y le retuerce el cuello para sacar el jugo.
+Hay un hombre de delantal blanco, un chico con la cabeza debajo de un grifo bebiendo agua y una mesa larga con una pila enorme de peras encima. El hombre las envuelve de seis en seis en el faldón del delantal y retuerce el cuello del hatillo para sacarles el zumo.
 
-—Él vino esta mañana —dice—. Pensé que te gustaría ver cómo nos llevamos cuando no sabemos.
+—Ha llegado esta mañana —dice—. Pensé que le gustaría ver cómo nos las arreglamos cuando no sabemos que vienen.
 
-—¿Cuál?
+—¿Cuál de ellos?
 
-Agnes barre un brazo alrededor del horizonte.
+Agnes abarca el horizonte con un gesto del brazo.
 
-—Este valle. Una tira de la siguiente allí en el tenedor. Ha tenido un mal susto. Dondequiera que haya un camino, tiene que ir hasta el final y ver si puede regresar. Incluso los giros de la carretera.
+—Este valle. Una franja del de al lado ahí en la horquilla. Se ha llevado un buen susto. Dondequiera que tenga que haber un camino se ve obligado a ir hasta el final y ver si puede volver. Hasta en los desvíos del camino.
 
-Estoy muy quieto.
+Me quedo muy quieto.
 
 —¿De dónde viene?
 
-—Estoy esperando a que se seque el lavado. Si estoy en lo cierto sobre el bordado de esas dos fundas de almohada en la casa, un amigo mío lo hizo por un barco que salió de los lagos hace ciento treinta años. ¿Quieres tomar un poco de jugo?
+—Estoy esperando a que se seque la ropa. Si no me equivoco, el bordado de aquellas dos fundas de almohada de allí arriba junto a la casa lo hizo una amiga mía para una nave que salió de los lagos hace ciento treinta años. ¿Quiere zumo?
 
-—Sí, por favor.
+—Sí, gracias.
 
-Estamos allí bebiendo jugo de pera. El niño saca la cabeza de debajo del grifo y cruza el patio, oscureciendo el polvo con una sucesión de fuertes gotas en el extremo de su nariz.
+Nos quedamos allí de pie bebiendo zumo de pera. El chico saca la cabeza de debajo del grifo y cruza el patio oscureciendo el polvo con una sucesión de gotas gruesas que le caen de la punta de la nariz.
 
-—¿Sabe que estamos aquí?
+—¿Sabe que estamos aquí dentro?
 
-—Nos invitó a entrar. Quiere volver con alguien. Llévate el vaso, por favor.
+—Nos invitó a entrar. Quiere que al volver haya alguien. Llévese el vaso, por favor.
 
-Yo la miro.
+La miro.
 
-—Uno de nosotros dejó una taza en la pared esta mañana. Ha estado allí seis veces para ver cómo llegó a ponerlo allí.
+—Esta mañana uno de nosotros se ha dejado una taza en la tapia. Ya ha vuelto allí seis veces a ver cómo se le ocurrió dejarla ahí.
 
-Tomo el vaso.
+Me llevo el vaso.
 
 * * *
 
-Hay una observación que he estado proponiendo hacer, desde que me mostró la longitud del edificio, sobre los requisitos probables de una población de emigrantes con la mayoría de los cuales todavía estamos en condiciones de hablar y de los cuales podríamos esperar razonablemente una pequeña advertencia de una intención de volver a casa.
+Desde que me enseñó lo largo que era el edificio tengo pensado hacer una observación sobre las necesidades probables de una población de emigrantes con la mayoría de los cuales todavía nos hablamos y de los que razonablemente podríamos esperar que nos avisaran con alguna antelación de su intención de volver a casa.
 
-Tengo el buen sentido de guardarlo para mí mismo.
+Tengo el buen sentido de guardármela.
 
-Le pregunto cuánto tiempo ha tenido el trabajo.
+Sí le pregunto cuánto tiempo lleva en el puesto.
 
-—Continuando durante nueve años. Hacemos tres meses a la vez y luego puedes tener todo el tiempo que quieras. Mi marido ha salido a intentarlo.
+—Voy para nueve años. Hacemos turnos de tres meses y luego puede uno tomarse todo el tiempo libre que quiera. Mi marido ha venido a probar.
 
 —¿Le gusta?
 
-—No he tenido oportunidad de preguntarle. Ha estado en el valle desde las siete y media.
+—No he tenido ocasión de preguntárselo. Lleva en el valle desde las siete y media.
 
-—¿El hombre del delantal?
+—¿El del delantal?
 
-—Sí. Es un buen hombre para tener sobre ti cuando has tenido miedo. Me vuelve loco cuando no hay nada.
+—Sí. Viene muy bien tenerlo cerca cuando uno ha pasado un susto. Cuando no pasa nada me saca de quicio.
 
-Tenemos que esperar unos minutos para volver al pasaje. Hay alguien tumbado contra la puerta. Puedo escuchar el clic de los pequeños objetos duros que se mueven sobre el tablero.
+Tenemos que esperar unos minutos para volver a salir al pasillo. Hay alguien tumbado de cuerpo entero contra la puerta. Oigo el chasquido de los pequeños objetos duros que mueven por el tablero.
 
-—¿Tienes muchos? —le pregunto.
+—¿Les llegan muchos? —le pregunto.
 
-—El año pasado tuvimos once. Un año antes teníamos una carta.
+—El año pasado nos llegaron once. El anterior nos llegó una carta.
 
-—¿Qué dijo?
+—¿Qué decía?
 
-—¿Podríamos darle un ascensor?
+—Que si podíamos acercarlo.
 
-—¿Lo consiguió?
+—¿Y lo acercaron?
 
-Ella me mira.
+Me mira.
 
-—Su barco había puesto en un lugar a treinta y ocho años luz de aquí. Había estado sentado en una cosa del tamaño de un baño de hojalata durante seis días cuando escribió. Podía obtener una carta de ella, pero le habría tomado casi un siglo bajar el mismo trozo de alambre. Quería saber a dónde ir para coger el barco.
+—Su nave había hecho escala en un sitio a treinta y ocho años luz de aquí. Cuando escribió llevaba seis días sentado en una cosa del tamaño de una bañera de hojalata. Podía mandar una carta desde allí pero habría tardado casi un siglo en pasar él mismo por ese trozo de cable. Quería saber adónde ir a tomar el barco.
 
 —¿No se lo habían dicho?
 
-—Nacido en el barco. La mujer que le dijo cómo llegar a casa tenía ocho años cuando se fueron. Me trajo el lugar de rellano de la forma en que ella lo recordaba. Todo el camino hasta la parte inferior de la carta. Cientos de personas esperando. Todo lo que ves de ellos son piernas.
+—Nació en la nave. La mujer que le explicó cómo volver a casa tenía ocho años cuando se fueron. Me dibujó el embarcadero tal como lo recordaba ella. Todo a lo largo del borde inferior de la carta. Cientos de personas esperando. Solo se les ven las piernas.
 
-La puerta se abre. Ella camina sobre un par de piernas, equilibra su vaso vacío por un momento en el talón de un zapato hasta que el hombre se lo quita y me ayuda a atravesarlo.
+Se abre la puerta. Agnes pasa por encima de un par de piernas, deja un momento su vaso vacío en equilibrio sobre el tacón de un zapato hasta que el hombre se lo recoge y me ayuda a pasar.
 
-—¿Qué le dijiste?
+—¿Qué le dijo?
 
-—Le dije lo que podíamos hacer. Le envié una foto del lugar y un poco de mi jardín. Y el hombre de allí le dio una serie de instrucciones para apoderarse de nosotros con algo que solían tener en esos barcos para averiguar hasta dónde habían llegado.
+—Le dije lo que podíamos hacer. Le mandé una foto de esto y un trozo de mi jardín. Y aquel hombre de ahí le preparó unas instrucciones para ponerse en contacto con nosotros con una cosa que antes tenían en esas naves para averiguar cuánto camino habían hecho.
 
 —¿Y?
 
-—Tengo sesenta y tres, Daniel. Mi carta ha tenido un año y un poco para llegar allí. Si todavía está en la misma dirección cuando llega, y no tarda mucho en responder, podríamos echar un vistazo juntos en mi cumpleaños ciento treinta y ocho.
+—Tengo sesenta y tres años, Daniel. Mi carta ha tenido un año y pico para llegar. Si él sigue en la misma dirección cuando llegue y no tarda mucho en contestar, podríamos echar un vistazo juntos el día que cumpla ciento treinta y ocho.
 
-Ella mete un pie debajo de uno de los hombres en el suelo y hace que se mueva.
+Mete un pie debajo de uno de los hombres del suelo y consigue que se haga a un lado.
 
-—En realidad —dice—, me alegraría mucho si lo hicieras.
+—La verdad —dice— es que me gustaría mucho que viniera.
 
 * * *
 
-El jueves le cuento a Wim sobre la pipa.
+El jueves le cuento a Wim lo del tubo.
 
-Podemos dejar que tengan la totalidad de nuestra próxima entrega si estamos preparados para pasar un largo invierno cada vez que queremos llegar al otro lado de la madera. He pasado por todas las cifras. Voltea la primera página y echa un vistazo al dibujo en la parte posterior de la misma.
+Podemos cederles entera nuestra próxima entrega si estamos dispuestos a pasarnos un invierno dando un rodeo largo cada vez que queramos llegar al otro lado del bosque. He repasado todas las cifras. Le da la vuelta a la primera hoja y echa un vistazo al dibujo del dorso.
 
 —¿Ya se lo has dicho?
 
 —No.
 
-—¿Por qué?
+—¿Por qué no?
 
-—Te hará retroceder un poco.
+—Te va a retrasar un poco.
 
-—¿Cuánto cuesta?
+—¿Cuánto?
 
-—Aproximadamente un año.
+—Un año, más o menos.
 
-Tiene otra mirada.
+Vuelve a mirar.
 
-—Daniel, nos ha llevado casi cien años ponernos de acuerdo sobre la anchura de una puñetera zanja. Puede quedarse con la tubería.
+—Daniel, nos ha llevado casi cien años ponernos de acuerdo sobre la anchura de una puñetera zanja. Quédate con el tubo.
 
-Lo guardo cuando me pregunta qué más tengo en la lista.
+Estoy guardándolo cuando me pregunta qué más llevo en el rollo.
 
-Hay tres dibujos. Uno de ellos es un poco fantasioso. He tenido un poco de ayuda con él de un amigo mío que en un momento tenía una gran reputación de entrar y salir de los lugares.
+Hay tres planos. Uno es un poco fantasioso. Me ha ayudado con él un amigo mío que en su día tuvo cierta fama por su facilidad para entrar y salir de los sitios.
 
-Los aplasto en el banco y pongo la mostaza en un extremo y mi codo en el otro.
+Los extiendo sobre el banco y pongo en un extremo la mostaza y en el otro el codo.
 
-En el barco de Wim, será bastante fácil enviarte a casa. Tienes que estar preparado para que alguien en el barco sepa que vas. Me gustaría darte un medio para hacerlo en silencio. El amigo que me ayudó con el tercer dibujo es el hombre que nos arregló la puerta en Marte. Me ha hecho una lámpara de lectura muy agradable.
+En la nave de Wim será bastante fácil mandarte a casa. Tienes que estar dispuesto a que alguien de la nave sepa que te vas. Me gustaría darte la manera de hacerlo sin llamar la atención. El amigo que me ayudó con el tercer plano es el hombre que nos arregló lo de la puerta en Marte. Me ha hecho una lámpara de lectura preciosa.
 
-Wim tiene un buen vistazo a los dibujos. Da la vuelta al otro lado de la banca y mira desde allí.
+Wim mira bien los planos. Da la vuelta al banco y los mira desde el otro lado.
 
-—¿Dónde lo pondrías?
+—¿Dónde la pondrías?
 
-Le enseño.
+Se lo enseño.
 
 —¿Quién lo sabría?
 
-—Bueno, lo harías. Tendría que tener la ayuda de alguien para meterlo.
+—Bueno, tú. Me haría falta la ayuda de alguien de allí arriba para instalarla.
 
-—¿Y cómo lo sabría?
+—¿Y él cómo lo sabría?
 
-—¿A quién?
+—¿Quién?
 
-—El hombre que quería salir.
+—El que quisiera bajarse.
 
-Me levanto en el banco para mostrarle. Se levanta conmigo. Estamos mirando por encima de la sombra en la parte posterior de la cabeza de un niño pequeño. Alguien ha hecho un trabajo muy fino cortando el pelo en línea recta a través de la nuca. Si gira un poco la cabeza hacia la derecha, podemos llegar al final del hueso detrás de su oreja.
+Me subo al banco para enseñárselo. Se sube conmigo. Miramos por encima de la pantalla la coronilla de un niño. Alguien ha hecho un trabajo magnífico cortándole el pelo en una línea perfectamente recta a la altura de la nuca. Si vuelve un poco la cabeza a la derecha llegamos a la punta del hueso de detrás de la oreja.
 
-Wim espera a que gire la cabeza.
+Wim espera a que vuelva la cabeza.
 
-—¿Dónde lo conseguiste?
+—¿De dónde lo has sacado?
 
-—Es uno de los míos —digo—. Ese soy yo a las nueve. ¿Alguna vez tuviste una de esas cosas que podías oír en tus dientes?
-
-—Sí.
-
-—Pon tu cabeza debajo y oirás cómo hacerlo. Nadie más obtendría una palabra de ello.
-
-Dejé que lo intentara.
-
-—Entonces sabrías qué hacer.
+—Ah, es de los míos —digo—. Soy yo a los nueve años, más o menos. ¿Tuviste alguna vez uno de esos aparatos que se oían por los dientes?
 
 —Sí.
 
-Te espero.
+—Metes la cabeza ahí debajo y oyes cómo hacerlo. Nadie más se entera de una palabra.
 
-—¿Funcionaría de la otra manera? —me pregunta.
+Le dejo probar.
 
-—¿Qué, poner a alguien?
+—Así que sabrías qué hacer.
 
-—Saca a alguien.
+—Sí.
 
-—Tiene que preguntar.
+Espero.
 
-—Muéstrame la parte donde tiene que preguntar.
+—¿Funcionaría en el otro sentido? —me pregunta.
 
-* * *
+—¿Cómo, meter a alguien?
 
-Llevamos mucho tiempo tomando el té esa tarde.
+—Sacar a alguien.
 
-El gato viene por el alféizar y entra por la ventana, cruza la habitación a través de los respaldos de las sillas, baja al puerto y sale por el otro lado con una bola de pelusa gris unida a un pie trasero.
+—Tiene que pedirlo.
 
-Me oigo decir algo sobre el carácter de las personas que tendríamos a cargo en este extremo.
-
-Wim tiene la decencia de dejarme llegar al final de la frase.
+—Enséñame la parte en que tiene que pedirlo.
 
 * * *
 
-Al final colocamos los dibujos con el resto de las cosas subiendo a la nave. En el exterior del rollo Wim escribe en una mano grande, muy legible para qué es la cosa y en el interior puse una pequeña cuenta de cómo sacarla de nuevo.
+Tardamos mucho en ponernos a tomar el té esa tarde.
 
-Recibo muchas cartas al respecto. Uno de ellos, de un hombre que sabe bastante sobre las dificultades de alejarse de las personas que te aman, tengo en mi bolsillo durante los próximos dos años. Sigo pensando que encontraré algo que decirle.
+La gata viene por el alféizar y entra por la ventana, cruza la habitación por los respaldos de las sillas, baja al puerto y sale por el otro lado con una bola de pelusa gris pegada a una pata trasera.
 
-Ellos deciden en contra.
+Me oigo decir algo sobre la calidad humana de las personas que pondríamos a cargo de eso en este extremo.
 
-Recibo la noticia un jueves. Estoy tan enojado que tengo que ir un buen cinco millas por la costa en ir bastante pesado antes de que pueda confiar en mí mismo en la misma habitación con Wim.
+Wim tiene la decencia de dejarme terminar la frase.
+
+* * *
+
+Al final metemos los planos con las demás cosas que van a subir a la nave. En la parte de fuera del rollo Wim escribe con letra grande y muy legible para qué sirve el aparato y yo pongo dentro una breve explicación de cómo volver a quitarlo.
+
+Recibo bastantes cartas al respecto. Una de ellas, de un hombre que sabe mucho de las dificultades de alejarse de la gente que te quiere, la llevo en el bolsillo los dos años siguientes. No dejo de pensar que se me ocurrirá algo que decirle.
+
+Deciden que no.
+
+Me llega la noticia un jueves. Estoy tan furioso que tengo que hacerme ocho kilómetros largos de costa arriba por terreno bastante duro antes de fiarme de mí mismo en la misma habitación que Wim.
 
 Se ha tomado la tarde libre para subir a las colinas a ver a su chica.
 
@@ -911,160 +911,160 @@ No se me había ocurrido que pudiera hacer eso.
 
 * * *
 
-Hay una noche, bastante tarde en los procedimientos, cuando estamos sentados en el suelo con la espalda contra la parte delantera del banco y un par de tuberías a través de nuestras rodillas. Hemos estado sacando lo último del aire de ellos, meciéndolos de un lado a otro entre nosotros, dejando que la burbuja corra hasta el extremo superior, llevándolo un poco más lejos cada vez alrededor de la curva. Hay la luz mantecosa más hermosa entrando por la ventana y puedo ver la sombra de la burbuja en la pared detrás de la cabeza de Wim.
+Hay una tarde, ya bastante avanzado el asunto, en que estamos sentados en el suelo con la espalda contra el frente del banco y un par de tubos sobre las rodillas. Llevamos un rato sacándoles lo último que queda de aire, meciéndolos entre los dos, dejando que la burbuja suba al extremo que queda en alto, haciéndola avanzar un poco más por la curva cada vez. Entra por la ventana una luz baja preciosa, del color de la mantequilla, y veo en la pared detrás de la cabeza de Wim la sombra de la burbuja.
 
-—¿Crees que —digo—, si me lo hubieras dicho claramente esa noche, que querías quedarte allí con Lise, ¿habría encontrado alguna manera de manejarlo?
+—¿Crees —digo— que si aquella noche me hubieras dicho con toda claridad que querías quedarte ahí dentro con Lise habría encontrado alguna manera de conseguirlo?
 
-—Te lo dije muy claramente, Daniel.
+—Te lo dije con toda claridad, Daniel.
 
-La burbuja se nos escapa. Puedo sentirlo bajando por la larga pendiente de la tubería hacia mi pie derecho.
+Se nos escapa la burbuja. La siento bajar por la larga pendiente del tubo hacia mi pie derecho.
 
 —Sí —digo.
 
-Me levanto el pie. Wim consigue el otro extremo hacia abajo y lo atrapamos justo antes del lugar donde hubiéramos tenido que tomar el final para llegar a él de nuevo.
+Levanto el pie. Wim baja el otro extremo y la atrapamos justo antes del punto a partir del cual habríamos tenido que desmontar el extremo para volver a alcanzarla.
 
-—Iba a preguntarte algo más —digo.
+—Iba a preguntarte otra cosa —digo.
 
 —Lo sé.
 
-Seguimos meciendo la pipa.
+Seguimos meciendo el tubo.
 
 * * *
 
-Tengo una foto tomada en el jardín el día que van.
+Tengo una fotografía tomada en el jardín el día que se van.
 
-En la parte superior del patio han tenido que cavar un largo camino hacia la luna para abrir el techo. Han tenido el fondo del agujero acristalado y si miras hacia abajo a través de la hierba en la fotografía puedes ver una buena parte de la nave entre nuestros pies.
+En lo alto del astillero han tenido que excavar muy hondo en la luna para conseguir abrir el techo. Han acristalado el fondo del agujero y si miran hacia abajo por entre la hierba de la fotografía verán buena parte de la nave entre nuestros pies.
 
-Hay una larga mesa con una prodigiosa cantidad de flores en ella. Algunos de ellos están en jarrones, algunos en una variedad de pedazos de aparatos bastante caros tomados del barco, y muchos simplemente yaciendo allí en grandes montones mojados para que la gente se ayude a sí misma. Han venido de todas partes. Hay personas en casa que han estado cultivando flores contra este día desde antes de que supiera que iba a haber uno.
+Hay una mesa larga con una cantidad prodigiosa de flores encima. Algunas en jarrones, otras en una variedad de aparatos bastante caros tomados en préstamo de la nave y muchísimas simplemente ahí tendidas en grandes montones húmedos para que la gente se sirva. Han llegado de todas partes. En casa hay gente que lleva cultivando flores para este día desde antes de que yo supiera que iba a haber tal día.
 
-Hay algunos niños pequeños corriendo dentro y fuera de la mesa. El niño que tiene el extremo de la tela sobre su cabeza tiene una muy buena oportunidad de derribar todo el lote encima de él. En un minuto tendré que ir y hacer algo al respecto.
+Hay niños pequeños que entran y salen corriendo por debajo de la mesa. El que tiene la punta del mantel sobre la cabeza tiene muchas posibilidades de tirárselo todo encima. Dentro de un momento tendré que ir a hacer algo al respecto.
 
-En el otro extremo del jardín, una mujer con un buen vestido azul está hablando con las personas que van.
+Allá al fondo del jardín una mujer con un buen vestido azul les dirige unas palabras a los que se van.
 
-Me gustaría que vieras los problemas que ha tomado. Hay una gran multitud a su alrededor, muchos de ellos muy ansiosos por escapar, y ella tiene algo que decir a la gente que todavía está en el barco también. Ella trae el jardín a su alrededor, a una altura a la que cualquiera que pase debajo en el bosque puede verla con bastante comodidad contra el cielo.
+Me gustaría que vieran las molestias que se ha tomado. Hay una multitud a su alrededor, muchos con bastantes ganas de ponerse en marcha, y también tiene algo que decirles a los que siguen en la nave. Levanta el jardín a su alrededor hasta una altura en que cualquiera que pase por debajo, por el bosque, pueda verla cómodamente recortada contra el cielo.
 
-Tiene un poco de papel en la mano.
+Tiene un papelito en la mano.
 
-—Me han pedido que te lo diga —dice—, ¿Qué vamos a hacer si cambias de opinión?
+—Me han pedido que les diga —dice— qué vamos a hacer si cambian de opinión.
 
-Alguien dice que ya ha cambiado el suyo.
+Alguien grita que él ya la ha cambiado.
 
-—Bueno, ven y siéntate aquí conmigo, entonces, amor.
+—Pues entonces ven a sentarte aquí conmigo, cariño.
 
-Ella hace un lugar para él en la pared baja y espera mientras él viene todo el camino alrededor del jardín para tomarlo.
+Le hace sitio en la tapia baja y espera mientras él da toda la vuelta al jardín para ir a ocuparlo.
 
-Lo conozco. Es una de las personas que han estado al final de la nave durante meses tratando de obtener unos últimos metros de buena tierra más allá de las peras.
+Lo conozco. Es uno de los que llevan meses en el extremo de la nave intentando meter unos últimos metros de tierra buena más allá de los perales.
 
-Ella se pone sus gafas.
+Se pone las gafas.
 
-—No podemos ir a buscarte. Hicimos un intento de averiguar cómo podríamos hacer eso, y si tienen una quincena de sobra, tengo todas las razones por las que no podemos, con una escritura muy pequeña, en la parte posterior de esta hoja.
+—No podemos ir a buscarlos. Sí intentamos averiguar cómo hacerlo y si tienen quince días libres tengo todos los motivos por los que no podemos, en letra muy pequeña, en el dorso de esta hoja.
 
-Ella lo gira para dejarles ver.
+Le da la vuelta para que lo vean.
 
-—Si puedes llegar tan lejos como nosotros, te tendremos.
+—Si ustedes consiguen llegar hasta aquí, los recibiremos.
 
-Hay un momento en el que creo que ese es el lote. Mira hacia abajo el pedazo de papel y hay algo en él que la hace sonreír.
+Hay un momento en que creo que eso es todo. Baja la vista al papel y hay algo en él que la hace sonreír.
 
-—Ahora ha habido una gran cantidad de correspondencia sobre la palabra "usted".
+—Ahora bien, ha habido bastante correspondencia sobre la palabra «ustedes».
 
-Hay un gran rugido de risa de la gente en el bosque. Viene a través de mis pies. El hombre en la pared a su lado toma su cara en sus manos.
+De la gente de abajo, del bosque, sube una gran carcajada. Me llega por los pies. El hombre de la tapia a su lado se tapa la cara con las manos.
 
-—Hemos tenido el beneficio del consejo del caballero de mi derecha —dice—. Ha sido lo suficientemente bueno como para proporcionarnos una lista de las personas a las que razonablemente podríamos objetar. Le tomó nueve años. Hemos dicho sí al lote.
+—Hemos tenido la suerte de contar con el asesoramiento del caballero de mi derecha —dice—. Ha tenido la bondad de facilitarnos una lista de las personas a las que cabría razonablemente esperar que pusiésemos reparos. Le llevó nueve años. A todas les hemos dicho que sí.
 
-Alguien hace una pregunta que no puedo escuchar.
+Alguien hace una pregunta que no alcanzo a oír.
 
-—Sí, por supuesto. Trae a los niños. Que vengan solos si quieren. Podrías darles la dirección.
+—Sí, claro. Traigan a los niños. Dejen que vengan solos si quieren. Podrían darles la dirección.
 
-Ella deja el pedazo de papel. Todavía está mirando a quien se le hizo la pregunta.
+Deja el papel. Sigue mirando a quienquiera que haya hecho la pregunta.
 
-—¿Le gustaría tener eso por escrito?
+—¿Quiere que se lo dé por escrito?
 
-Ella está fuera de la pared a la vez y lejos a través de la multitud en la dirección de la voz, yendo a un buen lame, sacando la tapa de su pluma con los dientes en el camino.
+Se baja de la tapia en el acto y sale a buen paso entre la gente en dirección a la voz, quitándole por el camino el capuchón a la pluma con los dientes.
 
-Nunca he podido ver quién lo ha querido por escrito.
+Nunca llego a ver quién quería que se lo diera por escrito.
 
 * * *
 
-Estoy parado un poco atrás de la mesa en la fotografía. Tengo un brazo alrededor de Wim y su cabeza se volvió hacia mí y lo que sea que nos estemos riendo, he tenido que cerrar los ojos.
+En la fotografía estoy de pie un poco apartado de la mesa. Tengo un brazo alrededor de Wim y él tiene la cabeza vuelta hacia mí y sea lo que sea eso de lo que nos reímos he tenido que cerrar los ojos.
 
-Puedo decirte de qué nos reímos.
+Puedo decirles de qué nos reímos.
 
-Hemos estado hasta el final del bosque en una última visita. He corrido por la zanja y lo he limpiado generosamente y por primera vez en mi relación con el lugar no me ha dado ningún dolor poner mi pie en el otro lado. Hay toda una ladera que sube allí en la primavera que he tenido un poco de antelación y en el momento en que subimos al jardín estoy en un estado de la envidia más abyecta.
+Hemos ido hasta el otro extremo del bosque en una última visita. He tomado carrerilla para saltar la zanja, la he pasado de sobra y por primera vez desde que conozco el sitio no me ha dolido absolutamente nada poner el pie al otro lado. Ahí en primavera va a brotar toda una ladera de la que he tenido un pequeño anticipo y para cuando subimos al jardín estoy en un estado de la envidia más abyecta.
 
-—Oh, ella es un barco encantador —digo—. Prefiero ir con ella.
+—Ay, qué nave tan bonita —digo—. Me gustaría bastante ir en ella.
 
-—¿Por qué no tú?
+—¿Y por qué no vienes?
 
-—No quiero vivir de la manera que tú lo haces.
+—No tengo especial interés en vivir como viven ustedes.
 
-—Le has dado un juicio justo —dice Wim.
+—Le has dado una buena oportunidad —dice Wim.
 
-Yo lo miro. Tiene ese aspecto terrible e inocente suyo, el que tenía cuando vino detrás de mí en la cubierta del ferry con un hielo en cada mano.
+Lo miro. Tiene esa espantosa cara de inocencia suya, la que tenía cuando se me acercó por detrás en la cubierta del transbordador con un helado en cada mano.
 
 —Once minutos —dice.
 
-Ahí es cuando toman la fotografía.
+Ahí es cuando hacen la fotografía.
 
 * * *
 
-Sacamos al niño de debajo de la mesa. Se necesitan los dos. Él ha herido el extremo de la tela y alrededor de sí mismo y tenemos que darle la vuelta cuerpo en la otra dirección, mientras que él se aferra a una gran flor de color rosa que ha estado en algunos esfuerzos para adquirir para su madre.
+Sacamos al niño de debajo de la mesa. Hacemos falta los dos. Se ha dado vueltas y vueltas con la punta del mantel alrededor del cuerpo y tenemos que girarlo todo entero en sentido contrario mientras se aferra a una gran flor rosa que le ha costado bastante conseguir para su madre.
 
 Wim lo lleva de vuelta con ella.
 
-Un primer vistazo a la fotografía.
+Veo la fotografía por primera vez.
 
-Me viene con una velocidad bastante extraordinaria la cantidad de personas que me gustaría tener una copia de ella.
+Se me ocurre con una rapidez extraordinaria a cuánta gente me gustaría darle una copia.
 
-Tengo que averiguar dónde viven dos de ellos ahora cuando Wim vuelva. Vuelve a poner un brazo sobre mi hombro para ver lo que tengo.
+He llegado a averiguar dónde viven ahora dos de ellos cuando vuelve Wim. Vuelve a pasarme un brazo por los hombros para ver lo que tengo.
 
-—Oh, esa es buena —dice—. ¿Me lo permites?
+—Ah, qué buena —dice—. ¿Me la das?
 
-Le dejé tenerlo.
+Se la doy.
 
-—¿Te importa si se lo envío a algunas personas? —pregunto.
+—¿Te importa que se la mande a unas cuantas personas? —pregunto.
 
-Él me mira bien. Te puedo decir a la pulgada donde el sol tiene que detrás de mi cabeza por la forma en que tiene que mover la suya para ver mi cara.
+Me mira detenidamente. Por cómo tiene que mover la cabeza para verme la cara podría decirles al centímetro hasta dónde ha llegado el sol detrás de la mía.
 
-—Sí —dice—. Sí.
+—Sí —dice—. Me importa.
 
-Estoy tan fuera que casi le pregunto por qué.
+Me quedo tan desconcertado que por poco le pregunto por qué.
 
-—Por supuesto —digo.
+—Claro —digo.
 
-Lo guardé. Por un tiempo estoy muy ocupado sacándolo. Hay una bolsa para encontrar y le ha dejado un paquete en algún lugar y hay algo que alguien me ha pedido que le recuerde sobre lo que ninguno de nosotros puede recordar. Llegamos a la cima del largo tramo de escalones que bajan hacia la nave.
+La guardo. Durante un rato estoy muy ocupado despidiéndolo. Hay que encontrar una bolsa y le han dejado un paquete en alguna parte por aquí y hay una cosa que alguien me ha pedido que le recuerde y de la que no conseguimos acordarnos ninguno de los dos. Llegamos a lo alto de la larga escalinata que baja a la nave.
 
 —Daniel.
 
 —¿Sí?
 
-—Me gustaría que tú también tuvieras uno.
+—Me gustaría que tú también tuvieras una.
 
-—Tengo uno.
+—Tengo una.
 
-—Oh, bien.
+—Ah, bien.
 
-Baja unos pasos y vuelve a subir.
+Baja unos escalones y vuelve a subir.
 
-—¿Te lo quedarás?
+—¿La guardarás?
 
 * * *
 
-El jueves las damas vienen al banquillo.
+El jueves vienen las señoras a por el banco.
 
-Nos quitamos las piernas, lo sacamos por la ventana y lo llevamos al carrito. Hay un poco de dificultad en el desvío hacia el puente. Salgo a darles una mano y termino yendo todo el camino de regreso con ellos.
+Le quitamos las patas, lo sacamos por la ventana y lo subimos al carro. Hay una pequeña dificultad al girar para entrar en el puente. Salgo a echarles una mano y acabo haciendo todo el camino de vuelta con ellas.
 
-Tienen el techo en el mercado. Es un golpe de gracia. Cada una de las pequeñas baldosas rojas se ha colgado en sus propias dos clavijas y en el lado hacia el río donde han tenido que cortarlas en la inclinación que han hecho con la parte posterior de un cuchillo y una buena parte del curso inferior está astillado.
+Han puesto el tejado de la lonja. Es una maravilla. Cada una de las tejas rojas diminutas cuelga de sus propias dos clavijas y del lado del río, donde han tenido que cortarlas al sesgo, lo han hecho con el lomo de un cuchillo y buena parte de la hilada de abajo está desportillada.
 
-Me paso la tarde en un taburete alto mirando hacia la ciudad.
+Paso la tarde subido a un taburete alto mirando la ciudad a mis pies.
 
-Están teniendo problemas con el agua en la puerta lateral de la iglesia. Han tenido el viento en el noroeste dos veces mientras he estado sentado allí y en ninguna ocasión tienen tanto como una gota sobre el escalón.
+Tienen problemas con el agua en la puerta lateral de la iglesia. Desde que estoy aquí sentado han hecho virar dos veces el viento al noroeste y ni una ni otra han conseguido que pase el escalón una sola gota.
 
-Sé lo que han hecho. Puedo verlo claramente desde aquí.
+Sé qué han hecho. Lo veo clarísimo desde aquí arriba.
 
-Me bajé del taburete y me dirigí a donde la mujer que hacía el techo guardaba sus herramientas.
+Bajo del taburete y voy a donde está guardando sus herramientas la mujer que hizo el tejado.
 
-—¿Quieres una mano con eso? —pregunto.
+—¿Quiere que le eche una mano con eso? —pregunto.
 
-Ella mira a la ciudad.
+Levanta los ojos hacia la ciudad.
 
-—Oh, creo que sí —dice—. ¿Cuándo puedes venir?
+—Ah, ya lo creo —dice—. ¿Cuándo puede venir?

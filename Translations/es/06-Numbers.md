@@ -484,11 +484,11 @@ Me asomé por encima del pretil. Veía buena parte del trasero de los pantalones
 
 —¿Lo conoce?
 
-—Lo enseñaba.
+—Enseñaba a Thomas.
 
 —¿Qué le enseñaba?
 
-—La materia era su amigo. En casa, la primera noche que te dejan quedarte despierto hasta la mañana, mi padre te da las dos estrellas.
+—Su amigo era la asignatura. En casa, la primera noche que te dejan quedarte despierto hasta la mañana, mi padre te da las dos estrellas.
 
 —Tres —dijo un hombre que estaba muy atrás en el grupo.
 

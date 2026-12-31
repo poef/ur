@@ -400,9 +400,9 @@ Entraba una lengüecita de agua que rodeaba la pata de la barra, se metía entre
 
 —¿No están un poco bajos? —pregunté.
 
-—Estamos treinta centímetros demasiado altos —dijo—. Le espera una caída de mil demonios.
+—Estamos treinta centímetros demasiado altos —dijo—. Le espera un salto de mil demonios.
 
-Estaba intentando averiguar cómo subirme al tubo de latón sin apoyar una mano en una cabeza muy calva cuando una voz que conocía tan bien como la mía me dijo casi al oído.
+Estaba intentando averiguar cómo subirme al tubo de latón sin apoyar una mano en una cabeza muy calva cuando oí casi pegada a mi oído una voz que conocía tan bien como la mía.
 
 —¿Quiere ver cómo me matan?
 
@@ -422,7 +422,7 @@ Tenía las dos trenzas en las manos y estaba deshaciéndolas con los dientes. El
 
 Levantó un pie hacia atrás. Él le soltó el pelo, le quitó un zapato y lo puso boca abajo sobre la palma de su mano.
 
-Salió un hombrecito mojado, diminuto, aferrado a un par de remos.
+Salió un hombrecito diminuto y mojado, aferrado a un par de remos.
 
 —Ay, qué maravilla —dijo.
 
@@ -1084,7 +1084,7 @@ Estaba sentada a la mesa de la cocina con el chico del rellano, un largo tramo d
 
 —El suyo.
 
-Le di el mío. Al otro lado de la mesa se produjo una discrepancia tremenda y tuve que dejarlos en ello.
+Le di el mío. Al otro lado de la mesa se armó una discusión tremenda y tuve que dejarlos con ella.
 
 Había tenido todo el relato de la mañana de Bianca doblado en la mano. Volví a sacarlo en la escalera y taché la manzana.
 
@@ -1422,7 +1422,7 @@ Pude enseñarle casi todo lo que había hecho por las mañanas mientras él dorm
 
 —¿Ha estado construyendo esa casa?
 
-Me dio un gusto exquisito oír el asombro en su voz.
+Qué gusto me dio oír el asombro en su voz.
 
 —Lo he intentado. He pasado una noche en ella. Hay un ruido de mil demonios a primera hora de la mañana.
 

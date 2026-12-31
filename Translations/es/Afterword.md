@@ -126,7 +126,7 @@ Mientras tanto Auke había subido a los anillos. La mayor parte de la humanidad 
 
 Le parecía que tendríamos trenes.
 
-Morgen volvió a la playa de vías que ardía a medio kilómetro a nuestras espaldas en la primera página de la guerra y descubrió qué llevábamos en los vagones. Habíamos estado desembarcando gente a barcos llenos y buscando dónde meterla. Los ferroviarios nos dejaron los tres últimos vagones del tren de la tarde a condición de que los devolviésemos a tiempo para el primero de la mañana.
+Morgen volvió a la playa de vías que ardía a ochocientos metros a nuestras espaldas en la primera página de la guerra y descubrió qué llevábamos en los vagones. Habíamos estado desembarcando gente a barcos llenos y buscando dónde meterla. Los ferroviarios nos dejaron los tres últimos vagones del tren de la tarde a condición de que los devolviésemos a tiempo para el primero de la mañana.
 
 «En noviembre compramos el tren».
 
