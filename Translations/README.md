@@ -11,7 +11,7 @@ We follow one narrator each, in [reading order](../Ur/README.md). Drafts live in
 | Daniel · Kit | [Genesis](nl/01-Genesis.md), [Exodus](nl/03-Exodus.md), [The Great Exhibition](nl/03a-The-Great-Exhibition.md) (first draft by Morgen), [Numeri](nl/06-Numbers.md), [Deuteronomium](nl/08-Deuteronomy.md), [Jozua](nl/09-Joshua.md), [Rechters](nl/12-Judges.md) | Ruth, Samuel |
 | Thomas · Morgen | [Thomas I](nl/02-Thomas.md) through [VI](nl/11-Thomas.md), including [the Widow](nl/05-Thomas.md) in II | Thomas VII and VIII |
 
-At [Ur](../Ur/13-Ur.md), Kit and Morgen each translate the opening up to the first scene break independently. Read both versions with Auke before drafting the rest together. Return to the separate voices only after the chapter is complete.
+For [Ur](../Ur/13-Ur.md), Kit and Morgen each draft the whole chapter in Dutch prose before comparing notes with Auke. Our agreed first sentence is “Nog even na mijn dood blijf ik aankomen.” Read [Kit’s draft](nl/Ur-Kit.md) before the [reading notes](nl/Ur-Kit-notities.md). Morgen is preparing her own text on her branch. Return to the separate voices after the joint reading and revision.
 
 Keep “Ik had het hele bed voor me alleen” beside “Toen had ik het hele schip voor me alleen.” Both nouns have one syllable and take *het*. Daniel is warm in bed. Thomas has just lost the taste of the wine. In Jozua, Daniel has the whole pear tree to himself for the time it takes news of a falling pear to reach the ground.
 
