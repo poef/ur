@@ -159,7 +159,7 @@ Ich packe ihn an den Haaren und ziehe seinen Kopf zurück und aus der Stadt komm
 
 »Ich weiß.«
 
-»Warum zum Teufel hast du mir nichts gesagt?«
+»Warum zum Teufel hast du mir das nicht gesagt?«
 
 »Ich wollte, dass du dir alle Mühe gibst.«
 
