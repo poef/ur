@@ -66,6 +66,11 @@ a:focus-visible { outline: 2px solid #efc384; outline-offset: 6px }
         <span>Dieu, ai-je pensé, s’il continue à pleuvoir comme ça, je vais me réveiller.</span>
         <small>Édition illustrée · 18 chapitres et 3 postfaces</small>
       </a>
+      <a href="de/" lang="de" hreflang="de">
+        <strong>Deutsch</strong>
+        <span>Gott, dachte ich, wenn das so weiterregnet, wache ich noch auf.</span>
+        <small>Illustrierte Lesefassung · 18 Kapitel und 3 Nachworte</small>
+      </a>
     </nav>
   </div>
 </main>
@@ -75,7 +80,7 @@ a:focus-visible { outline: 2px solid #efc384; outline-offset: 6px }
     if (location.protocol === "file:") link.href += "index.html";
     if (chapter && /^[a-z0-9-]+$/.test(chapter)) {
       if (link.dataset.chapters && !link.dataset.chapters.split(" ").includes(chapter)) continue;
-      if (!chapter.startsWith("afterword-") || ["en", "fr"].includes(link.hreflang)) link.hash = chapter;
+      if (!chapter.startsWith("afterword-") || ["en", "fr", "de"].includes(link.hreflang)) link.hash = chapter;
     }
   }
 </script>

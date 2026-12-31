@@ -16,7 +16,7 @@ def check(browser, lang, book, width):
     page.set_default_timeout(6000)
     page.on("pageerror", lambda e: errors.append(str(e)))
     page.goto(book.as_uri() + "#workshop")
-    expected = ["afterword-kit", "afterword-morgen", "afterword-auke"] if lang in ("fr", "en") else []
+    expected = ["afterword-kit", "afterword-morgen", "afterword-auke"] if lang in ("fr", "en", "de") else []
     assert page.locator("section[id^=afterword-]").evaluate_all("els => els.map(el => el.id)") == expected
     assert page.locator("a[data-target^=afterword-]").evaluate_all("els => els.map(el => el.dataset.target)") == expected
     expect(page.locator("#machine")).to_be_in_viewport()
@@ -74,6 +74,8 @@ with sync_playwright() as pw:
     browser = pw.chromium.launch()
     for lang, file, width in [("nl", "Translations/Ur-nl-leesproef.html", 390),
                               ("fr", "Translations/Ur-fr.html", 1280),
+                              ("de", "Translations/Ur-de.html", 390),
+                              ("de", "Translations/Ur-de.html", 1280),
                               ("en", "Editions/Ur.html", 390)]:
         check(browser, lang, root / file, width)
     browser.close()
