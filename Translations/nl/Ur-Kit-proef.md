@@ -1,6 +1,6 @@
 # Ur
 
-Als ik dood ben blijf ik nog een poosje aankomen.
+Nog even na mijn dood blijf ik aankomen.
 
 Ik heb een bijzonder goede reis naar huis van een plek ver weg, waar een van de armen dun begint te worden en ik geprobeerd heb een kleine hoeveelheid water de hoek om te krijgen.
 
