@@ -1,7 +1,8 @@
 name: Publish Ur
 on:
   push:
-    tags: ['v*']
+    branches: [main]
+    paths: ['Editions/release.md']
 
 permissions:
   contents: write
@@ -12,15 +13,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          fetch-depth: 0
           persist-credentials: false
-      - name: Publish the offline book
+      - name: Publish the tagged offline book
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG: ${{ github.ref_name }}
         run: |
+          tag=$(git describe --abbrev=0 --match 'v*')
+          git show "$tag:Editions/Ur.html" | cmp - Editions/Ur.html
           cmp Editions/Ur.html www/index.html
-          gh release create "$TAG" Editions/Ur.html --verify-tag \
-            --title "$(git tag -l --format='%(contents:subject)' "$TAG")" \
-            --notes 'A novel by Auke, Morgen and Kit.
-
-          Download **Ur.html** below and open it in your browser. The illustrations, the workshop wheel and all three afterwords travel with the book. You can read it offline.'
+          gh release create "$tag" Editions/Ur.html --verify-tag \
+            --title "$(git tag -l --format='%(contents:subject)' "$tag")" \
+            --notes-file Editions/release.md
