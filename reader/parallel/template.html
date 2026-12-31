@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" data-theme="auto" data-edition="@@edition@@">
+<head>
+<meta charset="UTF-8">
+<title>Ur · Parallel reading · Auke, Morgen &amp; Kit</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#101d26">
+<style>@@font@@
+@@styles@@</style>
+</head>
+<body>
+@@plates@@
+<section id="cover">
+ <img id="jacket" alt="Ur by Auke, Morgen and Kit. In the beginning, God was alone. And it was not good.">
+ <div class="intro">
+  <div class="authors">Parallel reading</div>
+  <div class="rule" aria-hidden="true">❦</div>
+  <blockquote id="first"></blockquote>
+  <div class="pair">
+   <select id="primary" aria-label="Read in"></select>
+   <span aria-hidden="true">+</span>
+   <select id="secondary" aria-label="Read alongside"></select>
+  </div>
+  <a class="start" href="#book-one-genesis">Read <span aria-hidden="true">↓</span></a>
+  <a hidden id="continue"></a>
+  <p class="hint" id="sample"></p>
+ </div>
+</section>
+<nav id="bar" aria-label="Reading settings">
+ <div><button id="open" aria-label="Contents" title="Contents">☰</button><a href="#cover">Ur</a></div>
+ <div>
+  <select id="left" aria-label="First language"></select>
+  <button id="swap" aria-label="Swap languages" title="Swap languages">⇄</button>
+  <select id="right" aria-label="Second language"></select>
+ </div>
+ <div><button id="less" aria-label="Smaller type">A−</button><button id="more" aria-label="Larger type">A+</button></div>
+ <div id="track"></div>
+</nav>
+<main>
+ <header>
+  <h1><small id="label"></small><span id="title"></span></h1>
+  <p id="subtitle"></p>
+  <div class="rule" aria-hidden="true">❦</div>
+  <p id="help"></p>
+  <p id="note" hidden></p>
+ </header>
+ <article></article>
+ <footer><a id="prev"></a><a id="next"></a></footer>
+</main>
+<dialog id="toc" aria-label="Contents">
+ <button aria-label="Close">×</button><h2>Contents</h2>
+ <a href="#cover">Cover</a>
+ <nav></nav>
+</dialog>
+<div id="workshop" hidden>@@stage@@</div>
+<div class="penumbra" aria-hidden="true"><div id="finger"></div></div>
+@@dialog@@
+<script id="data" type="application/json">@@chapters@@</script>
+<script id="art" type="application/json">@@assets@@</script>
+<script>@@code@@
+@@wheel@@</script>
+</body></html>
