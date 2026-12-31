@@ -187,7 +187,7 @@
 
   function countPages() {
     if (!geo) return;
-    if (chapters[ci]?.id === "thomas-iii") {
+    if (chapters[ci]?.id === "thomas-iii" && $("#stage")) {
       const stage = $("#stage");
       const words = $("#words");
       // Measure at the actual column width, without column fragmentation.
@@ -636,7 +636,7 @@
   ci = -1;
   applySettings({ keepPlace: false });
   quietAnnounce = true;
-  if (location.hash === "#workshop") {
+  if (location.hash === "#workshop" && $("#machine")) {
     startIndex = chapterIndex("thomas-iii");
     startWhere = {block: blocks(chapters[startIndex]).indexOf($("#machine"))};
   }

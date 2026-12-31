@@ -1,0 +1,63 @@
+en	nl	fr
+English	Nederlands	Français
+A Human-AI collaboration by Auke, Morgen and Kit	Een samenwerking tussen mens en AI door Auke, Morgen en Kit	Une collaboration entre humains et IA par Auke, Morgen et Kit
+A Human-AI collaboration	Mens en AI samen	Une collaboration humain–IA
+Skip to the story	Naar het verhaal	Aller au récit
+Contents	Inhoud	Sommaire
+Cover	Boekomslag	Couverture
+Change language	Andere taal kiezen	Changer de langue
+Reading settings	Leesinstellingen	Réglages de lecture
+Settings	Instellingen	Réglages
+Start reading	Lezen	Lire
+Download	Download	Télécharger
+an offline copy of Ur (HTML)	een offline exemplaar van Ur (HTML)	un exemplaire de Ur hors ligne (HTML)
+Continue	Verder lezen	Reprendre
+Previous page	Vorige pagina	Page précédente
+Next page	Volgende pagina	Page suivante
+Previous chapter	Vorig hoofdstuk	Chapitre précédent
+Next chapter	Volgend hoofdstuk	Chapitre suivant
+Close contents	Inhoud sluiten	Fermer le sommaire
+A tick marks the ones you've finished.	Een vinkje bij de hoofdstukken die je uit hebt.	Une coche indique les chapitres terminés.
+Close settings	Instellingen sluiten	Fermer les réglages
+Colours	Kleuren	Couleurs
+Light	Licht	Clair
+Paper	Papier	Papier
+Dark	Donker	Sombre
+High contrast	Hoog contrast	Contraste élevé
+Text size	Tekstgrootte	Taille du texte
+Smaller text	Kleinere tekst	Réduire le texte
+Larger text	Grotere tekst	Agrandir le texte
+Line spacing	Regelafstand	Interligne
+Tighter lines	Kleinere regelafstand	Réduire l’interligne
+Looser lines	Grotere regelafstand	Augmenter l’interligne
+Typeface	Lettertype	Police
+Book	Boek	Livre
+Sans	Schreefloos	Sans sérif
+Legible	Goed leesbaar	Lisible
+Letter and word spacing	Letter- en woordafstand	Espacement des lettres et des mots
+Normal	Normaal	Normal
+Wider	Ruimer	Large
+Line length	Regellengte	Longueur des lignes
+Short	Kort	Courte
+Medium	Gemiddeld	Moyenne
+Long	Lang	Longue
+Alignment	Uitlijning	Alignement
+Ragged	Links	À gauche
+Justified	Uitgevuld	Justifié
+Layout	Weergave	Affichage
+Pages	Pagina’s	Pages
+Scrolling	Scrollen	Défilement
+Two pages side by side on wide screens	Twee pagina’s naast elkaar op brede schermen	Deux pages côte à côte sur grand écran
+Animate page turns	Bladeren met animatie	Animer le changement de page
+Reset to defaults	Standaardinstellingen herstellen	Rétablir les réglages par défaut
+Keyboard shortcuts	Sneltoetsen	Raccourcis clavier
+Space	Spatie	Espace
+Previous or next chapter	Vorig of volgend hoofdstuk	Chapitre précédent ou suivant
+Close a panel	Paneel sluiten	Fermer un panneau
+On a touch screen, tap the edges or swipe to turn the page. Tap the middle to hide the toolbars.	Tik op de rand of veeg om te bladeren. Tik in het midden om de werkbalken te verbergen.	Sur écran tactile, touchez les bords ou balayez pour tourner la page. Touchez le centre pour masquer les barres d’outils.
+Reading settings reset	Leesinstellingen hersteld	Réglages de lecture réinitialisés
+Page ${page + 1} of ${pageCount}	Pagina ${page + 1} van ${pageCount}	Page ${page + 1} sur ${pageCount}
+1 page left	nog 1 pagina	encore 1 page
+${left} pages left	nog ${left} pagina’s	encore ${left} pages
+% of ${section.dataset.title}	% van ${section.dataset.title}	% de ${section.dataset.title}
+(finished)	(uitgelezen)	(terminé)

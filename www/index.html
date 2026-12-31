@@ -15,17 +15,11 @@ body {
   margin: 0; background: #091628; color: #ffefd2;
   font: 1.15rem/1.45 Georgia, "Times New Roman", serif;
 }
-main { display: grid; grid-template-columns: 1fr 1fr; min-height: 100svh }
-.art {
-  position: sticky; top: 0; height: 100svh;
-  background:
-    linear-gradient(to right, transparent 82%, #091628),
-    linear-gradient(transparent 88%, #091628),
-    url("art/b2c622cbd0eeb057.webp") center 78% / max(100%, 119svh) auto no-repeat;
-}
-.book { width: min(25rem, 80%); margin: auto; padding: 3rem 0 }
-h1 { margin: 0; font: normal clamp(5.5rem, 12vw, 9.5rem)/.95 Georgia, serif; letter-spacing: -.055em }
-p { margin: .9rem 0 2.8rem; font: .78rem/1.6 system-ui, sans-serif; letter-spacing: .22em; text-transform: uppercase }
+main { display: flex; align-items: center; justify-content: center; gap: 7vw; min-height: 100svh; padding: 2rem 5vw; background:radial-gradient(ellipse at 30% 45%,#1d3b52,transparent 60%) }
+figure { margin: 0; text-align:center }
+img { display:block; width:min(38vw, 48svh, 27rem); margin:auto; box-shadow:0 12px 48px #02091688 }
+figcaption { margin-top:.85rem; font-size:1rem; letter-spacing:.03em }
+.book { width:min(25rem, 44vw) }
 nav { border-top: 1px solid #ffefd241 }
 a {
   display: grid; grid-template-columns: 1fr auto; gap: .45rem 1rem;
@@ -38,23 +32,24 @@ a::after { content: "→"; grid-area: 1 / 2; align-self: center; color: #efc384;
 small { grid-column: 1 / -1; color: #efc384; font: .79rem/1.5 system-ui, sans-serif }
 a:hover strong, a:focus-visible strong { color: #efc384 }
 a:focus-visible { outline: 2px solid #efc384; outline-offset: 6px }
-@media (max-width: 46rem), (min-aspect-ratio: 23/10) {
-  main { display: block }
-  .art { position: static; height: min(36svh, 70vw); background-size: cover, cover, max(100%, min(45svh, 87vw)) auto;
-         background-image: linear-gradient(transparent 72%, #091628), none, url("art/b2c622cbd0eeb057.webp") }
-  .book { width: min(26rem, 85%); padding: 0 0 2rem; margin-top: -1rem }
-  h1 { font-size: 4.5rem }
-  p { margin: .5rem 0 1.4rem; font-size: .71rem }
-  a { padding: .9rem 0 }
+@media (max-width: 46rem) {
+  main { flex-direction:column; gap:1.3rem; padding:1.25rem 0 }
+  img { width:min(52vw, 27svh) }
+  .book { width:min(26rem, 85%) }
+  a { padding:.7rem 0; gap:.2rem .75rem }
+  strong { font-size:1.35rem }
+  span { font-size:1rem }
 }
+@media (max-width:46rem) and (max-height:740px) { span { display:none } }
 </style>
 </head>
 <body>
 <main>
-  <div class="art" aria-hidden="true"></div>
+  <figure>
+    <img src="art/b2c622cbd0eeb057.webp" width="960" style="height:auto" alt="Ur · Auke, Morgen and Kit">
+    <figcaption>A Human-AI collaboration</figcaption>
+  </figure>
   <div class="book">
-    <h1>Ur</h1>
-    <p>Auke, Morgen &amp; Kit</p>
     <nav aria-label="Choose a language">
       <a href="en/" lang="en" hreflang="en">
         <strong>English</strong>
@@ -66,6 +61,11 @@ a:focus-visible { outline: 2px solid #efc384; outline-offset: 6px }
         <span>God, dacht ik, als het zo blijft regenen word ik straks nog wakker.</span>
         <small>Leesproef · alle 18 hoofdstukken</small>
       </a>
+      <a href="fr/" lang="fr" hreflang="fr" data-chapters="book-one-genesis">
+        <strong>Français</strong>
+        <span>Dieu, ai-je pensé, s’il continue à pleuvoir comme ça, je vais me réveiller.</span>
+        <small>Extrait · Genèse</small>
+      </a>
     </nav>
   </div>
 </main>
@@ -74,6 +74,7 @@ a:focus-visible { outline: 2px solid #efc384; outline-offset: 6px }
   for (const link of document.querySelectorAll("nav a")) {
     if (location.protocol === "file:") link.href += "index.html";
     if (chapter && /^[a-z0-9-]+$/.test(chapter)) {
+      if (link.dataset.chapters && !link.dataset.chapters.split(" ").includes(chapter)) continue;
       if (!chapter.startsWith("afterword-") || link.hreflang === "en") link.hash = chapter;
     }
   }

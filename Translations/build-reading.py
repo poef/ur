@@ -1,10 +1,19 @@
-"""Make a standalone Dutch prose copy through Thomas VIII for editorial review."""
+"""Build a standalone review copy, defaulting to Dutch."""
+from argparse import ArgumentParser
+from base64 import b64encode
+import csv
+import json
+import re
 from html import escape
 from pathlib import Path
 from subprocess import check_output
 
 here = Path(__file__).resolve().parent
-nl = here / "nl"
+parser = ArgumentParser(description=__doc__)
+parser.add_argument("language", nargs="?", choices=("nl", "fr"), default="nl")
+lang = parser.parse_args().language
+drafts = here / lang
+
 # Shared URL fragments for switching editions. Keep cNN for existing review links.
 order = {
     "01": "book-one-genesis", "02": "thomas-i", "03": "book-two-exodus",
@@ -14,12 +23,21 @@ order = {
     "12": "book-seven-judges", "13": "ur", "14": "book-eight-ruth",
     "15": "thomas-vii", "16": "book-nine-samuel", "17": "thomas-viii",
 }
+if lang == "fr":
+    keys = ["01"]
+    authors = "Auke, Morgen et Kit"
+    filename = "Ur-fr.html"
+else:
+    keys = list(order)
+    authors = "Auke, Morgen en Kit"
+    filename = "Ur-nl-leesproef.html"
+
 numerals = iter("I II III IV V VI VII VIII".split())
 
 
 def manuscript(key):
     source, = (here.parent / "Ur").glob(f"{key}-*.md")
-    path = nl / source.name
+    path = drafts / source.name
     draft = path.read_text().strip()
     if source.read_text().count("* * *") != draft.count("* * *"):
         raise ValueError(f"Check scene breaks in {path}")
@@ -34,79 +52,79 @@ def manuscript(key):
     return draft
 
 
+reader = here.parent / "reader"
+with (here / "reader-labels.tsv").open() as stream:
+    labels = {row["en"]: row[lang] for row in csv.DictReader(stream, delimiter="\t")}
+
+# Replace only UI copy, before inserting the novel, CSS and artwork.
+pattern = re.compile(r"(?<!\w)(?:" + "|".join(map(re.escape, sorted(labels, key=len, reverse=True))) + r")(?!\w)")
+
+
+def translate(text):
+    return pattern.sub(lambda m: labels[m[0]], text)
+
+
 nav, sections = [], []
-for key, slug in order.items():
+for n, key in enumerate(keys, 1):
+    slug = order[key]
     heading, text = manuscript(key).split("\n\n", 1)
-    title = heading.removeprefix("# ")
+    title = heading.lstrip("# ")
     if title == "Thomas":
         title += " " + next(numerals)
-    nav.append(f'<li><a href="#{slug}">{escape(title)}</a></li>')
+    label, _, short = title.partition(" — ")
+    if not short:
+        short, label = title, ""
+    nav.append(f'<li><a href="#{slug}" data-target="{slug}"><span class="num">{n:02}</span>'
+               f'<span class="t">{escape(title)}</span></a></li>')
     body = check_output(["pandoc", "-f", "markdown-smart", "-t", "html5", "--wrap=none"],
                         input=text, text=True)
-    sections.append(f'<section id="{slug}"><h2 id="c{key}">{escape(title)}</h2>\n{body}'
-                    '<a class="back" href="#inhoud">Terug naar de inhoud</a></section>')
+    sections.append((slug, escape(label), escape(short), body))
 
-font = (here.parent / "reader/book-font.css").read_text()
-font = "\n".join(line.rstrip() for line in font.splitlines())
-book = f"""<!doctype html>
-<html lang="nl">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Ur · Nederlandse werkversie tot en met Thomas VIII</title>
-<style>
-{font}
-:root {{color-scheme:light dark; background:#fbf8f3; color:#272019; --ink:#784129}}
-@media(prefers-color-scheme:dark) {{
-  :root {{background:#171513; color:#f0e8da; --ink:#ddb596}}
-}}
-body {{margin:auto; background:inherit; padding:0 6vw 5rem; max-width:30em;
-      font:clamp(1.25rem,1rem + .6vw,1.5rem)/1.48 "EB Garamond",Georgia,serif}}
-header, h2 {{text-align:center}}
-h1, h2 {{font-weight:normal; line-height:1.15}}
-h1 {{font-size:4em; margin:.2em 0 0}}
-nav {{max-width:18em; margin:2em auto}}
-a {{color:var(--ink); text-underline-offset:.18em}}
-li {{padding:.15em 0}}
-.tools {{position:sticky; top:0; background:inherit; display:flex; justify-content:space-between;
-        font: .9rem/1.5 system-ui,sans-serif; padding:.75rem 0}}
-.tools[hidden] {{display:none}}
-section, h2, nav {{scroll-margin-top:3rem}}
-section {{padding-top:2em; break-before:page}}
-p {{margin:0; widows:2; orphans:2}}
-p+p {{text-indent:1.25em}}
-blockquote {{margin:1em 4% 2em; font-size:.94em}}
-hr {{border:none; text-align:center; height:1.5em; margin:1.2em auto}}
-hr::after {{content:"*  *  *"; white-space:pre}}
-.back {{display:block; text-align:center; margin:3em 0; font-size:.85em}}
-@media print {{body {{font-size:12pt;padding:0}} .back, .tools {{display:none}}}}
-</style>
-<div class="tools" hidden>
-<a id="languages" href="../" aria-label="Andere taal kiezen">← Taal</a>
-<a href="#inhoud">Inhoud</a>
-<a href="./index.html" download="Ur-nl.html">Download</a>
-</div>
-<header><h1>Ur</h1>Auke, Morgen en Kit<br>
-<small>Nederlandse werkversie · Genesis tot en met Thomas VIII</small></header>
-<nav id="inhoud" aria-label="Inhoud"><ol>{''.join(nav)}</ol></nav>
-<main>{''.join(sections)}</main>
-<script>
-if (/^https?:$/.test(location.protocol)) {{
-  const link = document.getElementById("languages");
-  document.querySelector(".tools").hidden = false;
-  const chapters = [...document.querySelectorAll("main section")];
-  function updateLanguageLink() {{
-    const chapter = chapters.findLast(item => item.getBoundingClientRect().top <= innerHeight / 3);
-    link.href = chapter ? "../?chapter=" + chapter.id : "../";
-  }}
-  addEventListener("scroll", updateLanguageLink, {{passive:true}});
-  addEventListener("pageshow", updateLanguageLink);
-  updateLanguageLink();
-}}
-</script>
-</html>
-"""
-(here / "Ur-nl-leesproef.html").write_text(book)
-web = here.parent / "www/nl"
+chapters = []
+for i, (slug, label, title, body) in enumerate(sections):
+    end = ""
+    if i + 1 < len(sections):
+        nxt, _, name, _ = sections[i + 1]
+        end = (f'<a class="next" href="#{nxt}"><span class="small">{labels["Next chapter"]}</span>'
+               f'<span class="t">{name} →</span></a>')
+    chapters.append(f'''<section class="chapter" id="{slug}" data-title="{title}" data-label="{label}" aria-labelledby="heading-{slug}">
+<header class="chapter-head"><p class="chapter-label">{label}</p><h2 id="heading-{slug}">{title}</h2></header>
+<div class="chapter-body">{body}</div><nav class="chapter-end">{end}</nav></section>''')
+
+template = (reader / "template.html").read_text().replace('lang="en-GB"', f'lang="{lang}"')
+template = template.replace("<head>", '<head>\n<meta name="robots" content="noindex">')
+# The prose drafts have no picture sequences yet.
+template = re.sub(r'<div class="row switch-row">\s*<label for="transcript">.*?</div>', '', template, flags=re.S)
+js = (reader / "reader.js").read_text()
+for key in ("position", "read"):
+    js = js.replace(f"ur:{key}", f"ur:{lang}:{key}")
+aliases = {"#c" + key: "#" + order[key] for key in keys}
+js = f"""(() => {{
+  const aliases = {json.dumps(aliases)};
+  if (aliases[location.hash]) history.replaceState(null, "", aliases[location.hash]);
+}})();
+""" + js
+cover = b64encode((here.parent / "www/art/b2c622cbd0eeb057.webp").read_bytes()).decode()
+download = '''(() => {
+  const button = document.querySelector("#download-book");
+  button.hidden = false;
+  const source = "<!doctype html>\\n<html lang=\\"" + document.documentElement.lang + "\\">" + document.documentElement.innerHTML + "</html>";
+  button.onclick = () => {
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(new Blob([source], {type:"text/html;charset=utf-8"}));
+    link.download = "Ur-" + document.documentElement.lang + ".html";
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(link.href), 30000);
+  };
+})();
+'''
+values = dict(BOOK_TITLE="Ur", FIRST_ID=sections[0][0], MASKS="",
+              CSS=(reader / "book-font.css").read_text() + "\n" + (reader / "reader.css").read_text(),
+              COVER=f'<img class="cover-art" src="data:image/webp;base64,{cover}" alt="Ur · {authors}">',
+              TOC='<ol class="toc-list">' + "".join(nav) + "</ol>",
+              CHAPTERS="\n".join(chapters), JS=download + translate(js))
+book = re.sub(r"{{(\w+)}}", lambda m: values[m[1]], translate(template))
+(here / filename).write_text(book)
+web = here.parent / "www" / lang
 web.mkdir(parents=True, exist_ok=True)
 (web / "index.html").write_text(book)
