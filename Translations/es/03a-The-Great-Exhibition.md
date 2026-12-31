@@ -92,7 +92,7 @@ La tercera llegué tarde a casa y los encontré a los cuatro sentados en fila en
 
 Me gustaba encontrarnos así de pronto.
 
-Sin quitar los ojos del cielo Alice se corrió un poco para hacerme sitio.
+Sin quitar los ojos del cielo, Alice se apartó un poco para hacerme sitio.
 
 Desde el barco veía cuánto quedaba aún por construir.
 
@@ -146,7 +146,7 @@ Anna abrió la puerta. Por ella entró de espaldas un hombre igual de cargado.
 
 Entre todos nos las arreglamos para perder un sombrero.
 
-Cuando alcancé a Sophie ya se llevaba de maravilla con el niño. Le había enseñado a meter los pies en las lazadas dispuestas al efecto y la ayudaba a ajustar el ocular a la distancia más bien pequeña que había entre sus ojos.
+Cuando alcancé a Sophie, ya se llevaba de maravilla con el niño. Le había enseñado a meter los pies en las lazadas dispuestas al efecto y la ayudaba a ajustar el ocular a la distancia más bien pequeña que había entre sus ojos.
 
 —¿Cuántos son ustedes? —le pregunté.
 

@@ -151,7 +151,7 @@ Abajo en el río pasa el viejo barco por el fondo del jardín. La cama se estrem
 
 —Espera un momento.
 
-Se ha ido. Sé adónde. Esa noche, a todo lo largo del dique, hay gente en la cama con una mano contra una pared o un pie en una tabla del suelo. Cuando vuelve Jo tengo a mi disposición tres kilómetros de casas. En la última punta, en una habitación donde un hombre se ha quedado hasta las tantas haciéndole algo a un vestido, hay unas tijeras abiertas sobre la mesa. A cada vuelta de la rueda las puntas de las tijeras se juntan con un doble clic leve y dulce.
+Se ha ido. Sé adónde. Esa noche, a todo lo largo del dique, hay gente en la cama con una mano contra una pared o un pie en una tabla del suelo. Cuando vuelve Jo, tengo a mi disposición tres kilómetros de casas. En la última punta, en una habitación donde un hombre se ha quedado hasta las tantas haciéndole algo a un vestido, hay unas tijeras abiertas sobre la mesa. A cada vuelta de la rueda las puntas de las tijeras se juntan con un doble clic leve y dulce.
 
 —Ay —digo—. Por favor, déjame oír eso otra vez.
 
@@ -163,11 +163,11 @@ En este momento buena parte de mí está en un sitio a unos diez kilómetros rí
 
 Podría salir de la cama de Jo, bajar andando por el dique y caerme al mar sin llevarme nada de eso. Igualmente, si quisiera llevármelo todo a la cama podría hacer que me instalaran debajo de ella lo que me hiciese falta. Lo hemos hecho un par de veces. Conviene tener la ventana abierta.
 
-Ahora supongamos que quieres que ese trocito de ti que tan a gusto está en la cama con Jo se levante y se vaya por su cuenta.
+Ahora supongamos que quieren que ese trocito de ustedes que tan a gusto está en la cama con Jo se levante y se vaya por su cuenta.
 
-¿Por dónde haces el empalme?
+¿Por dónde hacen el empalme?
 
-Mi respuesta a eso te la doy gratis. Unos dos centímetros más allá de Jo.
+Mi respuesta a eso se la doy gratis. Unos dos centímetros más allá de Jo.
 
 Pasamos un verano feliz averiguando cuánto de Lise tiene que llevarse Fen para poder levantarse por la mañana y hacerse una taza de té.
 
@@ -369,11 +369,11 @@ Duerme hasta las tres y media. Llevo ya bastante adelantada la tarea de renovar 
 
 Me vuelvo. Ha levantado una mano para protegerse los ojos de la luz que entra por el ojo de buey.
 
-—¿Cómo lo supieron?
+—¿Cómo lo supo?
 
 * * *
 
-El último año nos baja muchísima gente de los anillos. Una vez, cuando hemos tenido que cederles la mayor parte del almacén y los demás tenemos que ir corriéndonos un poco para hacerles sitio, descubro que recuerdo una feliz media hora en la bañera con una mujer a la que no he visto en mi vida.
+El último año nos baja muchísima gente de los anillos. Una vez, cuando hemos tenido que cederles la mayor parte del almacén y los demás tenemos que ir apretándonos un poco para hacerles sitio, descubro que recuerdo una feliz media hora en la bañera con una mujer a la que no he visto en mi vida.
 
 Voy a llevársela al hombre al que pertenece.
 
@@ -499,7 +499,7 @@ A mediodía hay gente recorriendo los tejados de un lado a otro y pregonando lo 
 
 Fen está en el edificio largo.
 
-Ha podido disponer del trozo de edificio que acciona la bomba. Todo lo que ha tenido para vivir dentro esta noche me cabe en el hueco de la mejilla. Cuando la sacamos quiere a su padre. Voy a buscar a la chica del tejado.
+Ha podido disponer del trozo de edificio que acciona la bomba. Todo lo que ha tenido para vivir dentro esta noche me cabe en el hueco de la mejilla. Cuando la sacamos, quiere a su padre. Voy a buscar a la chica del tejado.
 
 Siguen juntas cuando vuelvo al atardecer. Fen lo tiene cogido de la mano. Han repasado a fondo lo que queda de su conocimiento del mundo y han encontrado el manejo de una sierra, varias cosas indecentes que hacer con una baraja y un recuerdo preciso del peso de una criatura dormida a lo largo del brazo.
 
@@ -599,7 +599,7 @@ Luego me mira.
 
 Esta vez lo veo de maravilla. Me he levantado y me he puesto detrás de él, desde donde le veo la cara en el espejo de cuerpo entero, y los de la puerta también lo ven muy bien.
 
-Cuando lo hago por tercera vez uno de ellos se ríe.
+Cuando lo hago por tercera vez, uno de ellos se ríe.
 
 Entre la cuarta y la quinta vez que lo hago hay un intervalo de un minuto y medio, poco más o menos, en el que tengo que salir a ocuparme de un pequeño asunto relacionado con el alquiler de una grúa. Nos están cobrando un ojo de la cara por cualquier cosa que pueda levantar peso por encima del agua. Consigo que bajen a una cifra que podemos permitirnos comprometiéndome a que le rasquen y le pinten los bajos al aparato mientras lo tengamos.
 
@@ -675,7 +675,7 @@ Levanta los ojos hacia mí.
 
 * * *
 
-Para cuando el barco queda a flote podemos acceder al casco antiguo por el alumbrado del malecón.
+Para cuando el barco queda a flote, podemos acceder al casco antiguo por el alumbrado del malecón.
 
 Antes desde aquí teníamos libre acceso a todo el río. Habría podido sentarme en el almacén de manzanas con una mano en el casco antiguo y la otra en las colinas y elegir entre una docena de caminos para ir de una a otra. Hemos pasado los últimos dos años localizándolos y cortándolos. La última vez que tuvimos una puerta abierta un rato largo alguien metió la mano y se llevó una escuela.
 
@@ -701,7 +701,7 @@ En la timonera pongo una mano en el hombro de Wim y entro con él.
 
 Wim se me adelanta por el malecón. Lo siento crecer a medida que avanza, abarcar calles enteras, entrar por las puertas traseras y subir las escaleras y meterse en las casas del lado alto de la plaza. Por un instante estoy allí arriba con él, mirando por encima de la ciudad el cielo bajo y rojo y el resplandor de la playa de vías reflejado en cada ventana de los pisos de arriba. Ahí va la larga sombra negra de nuestro cobertizo deslizándose por el agua. Nos oigo cantar.
 
-Se levanta una gran franja del tejado, se enrosca en el aire y cae al agua muy a popa de nosotros. Para cuando llega el estruendo a la ciudad veo el incendio de la playa de vías por dos sitios a través del costado del cobertizo y algo va terriblemente mal en cómo sonamos.
+Se levanta una gran franja del tejado, se enrosca en el aire y cae al agua muy a popa de nosotros. Para cuando llega el estruendo a la ciudad, veo el incendio de la playa de vías por dos sitios a través del costado del cobertizo y algo va terriblemente mal en cómo sonamos.
 
 —Ay, Danny —dice Lise muy cerca de mi oído—. Qué voz tan bonita tienes.
 
@@ -735,7 +735,7 @@ Hemos encallado.
 
 Yo puedo tener ese ruido cuando quiera.
 
-Es una puerta que corre sobre dos guías de acero y ha perdido una rueda en un extremo. Al tumbarse el barco de costado la puerta se desliza hacia atrás, el borde que va por delante baja y la esquina de abajo arranca de la cubierta una larga viruta brillante.
+Es una puerta que corre sobre dos guías de acero y ha perdido una rueda en un extremo. Al tumbarse el barco de costado, la puerta se desliza hacia atrás, el borde que va por delante baja y la esquina de abajo arranca de la cubierta una larga viruta brillante.
 
 Hay una mujer del lado que queda más bajo. Llego a tiempo de echarme al hombro parte del peso. La ha aplastado malamente. Por la rendija asoma desde el otro lado una pierna con un pie descalzo que busca apoyo en la jamba. Estoy gritándole al hombre que se quite de en medio, que enseguida va a venir alguien a levantar el dichoso trasto, cuando veo lo que queda de la parte de arriba de la pierna.
 
@@ -833,7 +833,7 @@ Y claro, a medida que vamos conociéndonos mejor camino de casa descubrimos que 
 
 Es una manera muy agradable de viajar.
 
-En los talleres hay un hombre cuyo trabajo es sacarnos a todos por separado. Ha pasado una mala noche. Durante más de una hora, ya cerca del amanecer, dispone de todo un muelle lleno de gente con la única preocupación de mantener frescos unos cuantos edificios. Consigue vaciar las antiguas salinas en los estanques de refrigeración y que circule bien el agua por los largos cobertizos. Para cuando a alguien se le ocurre decirle lo que he hecho ya tiene sitio para los doscientos primeros.
+En los talleres hay un hombre cuyo trabajo es sacarnos a todos por separado. Ha pasado una mala noche. Durante más de una hora, ya cerca del amanecer, dispone de todo un muelle lleno de gente con la única preocupación de mantener frescos unos cuantos edificios. Consigue vaciar las antiguas salinas en los estanques de refrigeración y que circule bien el agua por los largos cobertizos. Para cuando a alguien se le ocurre decirle lo que he hecho, ya tiene sitio para los doscientos primeros.
 
 Repaso detenidamente el resto de mi noche.
 
@@ -909,7 +909,7 @@ Es la de la casa de Jo en el dique. Ahí está la marca de mi talón en el cabec
 
 —Prueba en la casa de enfrente —digo.
 
-Para cuando llevamos recorridas una docena de casas sabemos movernos por la habitación a oscuras.
+Para cuando llevamos recorridas una docena de casas, sabemos movernos por la habitación a oscuras.
 
 Hemos ahorrado muchísimo espacio.
 
@@ -939,7 +939,7 @@ Al terminar, la mujer me pregunta con mucha cortesía si tendría la bondad de d
 
 Al bajar se para un momento a mi lado.
 
-—Quiere que entres —dice.
+—Quiere que entre usted —dice.
 
 Luego sigue escaleras abajo.
 
@@ -947,7 +947,7 @@ Wim está sentado junto a la ventana con la taza entre las dos manos.
 
 —¿Dónde está Lise? —dice.
 
-Me hace sitio en el asiento con un pequeño movimiento del trasero hacia un lado que conozco tan bien que ya me he corrido a ocupar el hueco antes de que él acabe de hacérmelo.
+Me hace sitio en el asiento con un pequeño movimiento del trasero hacia un lado que conozco tan bien que ya he ocupado el hueco antes de que él acabe de hacérmelo.
 
 —Ha muerto, Wim.
 

@@ -62,7 +62,7 @@ Estaba sentado en el suelo con la espalda contra su silla. Me levanto y tenemos 
 
 Hay un sitio del que no puedo salir del todo sin despertar al primo. Lo despertamos.
 
-Cuando vuelvo a la cocina la encuentro sentada al sol junto a la ventana abierta, con la punta de una media en el puño, estirándola unos buenos quince centímetros más allá de los dedos del pie. La suelta.
+Cuando vuelvo a la cocina, la encuentro sentada al sol junto a la ventana abierta, con la punta de una media en el puño, estirándola unos buenos quince centímetros más allá de los dedos del pie. La suelta.
 
 —A ver, déjeme verlo.
 
@@ -136,7 +136,7 @@ Sigue al sol con el cerdo entre las rodillas. Mete la punta del cuchillo en un h
 
 —Me ha pasado algo bastante bonito —dice—. He tenido a la Todopoderosa en mi cocina y he podido hacerle un favor. Me gustaría tener la tarde para disfrutarlo.
 
-Voy a dejarla ir.
+Estoy a punto de dejarla en paz.
 
 —Thomas.
 
@@ -160,7 +160,7 @@ Lo tuve entero. Había pasado buena parte de la noche en vela para darle un tama
 
 Tenía ganas de oír lo que iba a decirme de la caminata.
 
-Intento calcular cuánto tiempo tendría que dejarle para que me diera una relación igual de buena de las dos cosas.
+Intento calcular cuánto tiempo tendría que dejarla en paz para que me diera una relación igual de buena de los dos.
 
 Saco el pasador. Tiene una pequeña superficie plana y brillante. Encuentro un trozo del material adecuado en una lata de tabaco en el estante del fondo.
 
@@ -204,7 +204,7 @@ Quiero llevarme a este hombre a casa.
 
 Se me ocurren infinidad de sitios en los que podría hacer que se lo pasara como nunca en la vida. Ya le tengo un taller. He tenido una idea ingeniosísima para el tejado.
 
-Para cuando conseguimos bajar la lámina sé qué voy a hacer.
+Para cuando conseguimos bajar la lámina, sé qué voy a hacer.
 
 Le pregunto si sería tan amable de dejarme un trapo.
 
@@ -262,7 +262,7 @@ Les he dejado creer que lo más que puede sacar un hombre de uno de esos lugares
 
 Puedo.
 
-Quiero poder volver mañana a esa tienda. Me gustaría que el hombre me enseñara a meter la lámina debajo de la cuchilla sin tener que hacerlo en dos intentos. Si le he estropeado las cizallas, me gustaría que tuviese toda la tarde para decirme lo que piensa de mí.
+Quiero poder volver mañana a ese taller. Me gustaría que el hombre me enseñara a meter la lámina debajo de la cuchilla sin tener que hacerlo en dos intentos. Si le he estropeado las cizallas, me gustaría que tuviese toda la tarde para decirme lo que piensa de mí.
 
 Recuerdo a Neri bajando al patio delante de mí, de espaldas.
 
@@ -272,7 +272,7 @@ Tengo una idea bastante precisa de lo que pasará si me levanto por la mañana y
 
 Iría a verlo. Lo llevaría un poco más atrás para que viera mejor lo que se había hecho con el polvo.
 
-Sé cómo se nos iría la tarde. Para cuando consiguiera que viese adónde quería ir a parar le habría tomado ya un cariño enorme.
+Sé cómo se nos iría la tarde. Para cuando consiguiera que viese adónde quería ir a parar, le habría tomado ya un cariño enorme.
 
 ¿De dónde voy a sacar otro como él por la mañana?
 
@@ -324,7 +324,7 @@ Me llega la carta a través de una gran batería de ojitos fríos que usé en ot
 
 Hay alguien entre la estrella y yo.
 
-Para cuando me llega la respuesta a una pregunta muy sencilla que he hecho por mi parte sobre el estado de los equipos en el otro extremo he tenido seis años para considerar las ventajas de hacer lo que me piden.
+Para cuando me llega la respuesta a una pregunta muy sencilla que he hecho por mi parte sobre el estado de los equipos en el otro extremo, he tenido seis años para considerar las ventajas de hacer lo que me piden.
 
 La respuesta viene con una fotografía tomada hace tres años, tres años luz más allá a lo largo de la batería.
 
@@ -362,7 +362,7 @@ Y aquí tienen a alguien que les da la vuelta al aparato con toda amabilidad.
 
 Me voy.
 
-Tengo bastante práctica en salir de un sitio. Reduzco mis cosas a un tamaño que me permita mandarlas por delante y saco por detrás todo el calor que me queda. Hay un poco del trabajo que se está haciendo en el otro extremo que me gustaría muchísimo poder llevarme.
+Tengo bastante práctica en salir de un sitio. Reduzco mis cosas a un tamaño que me permita mandarlas por delante y saco por la parte de atrás todo el calor que me queda. Hay un poco del trabajo que se está haciendo en el otro extremo que me gustaría muchísimo poder llevarme.
 
 Me paso la última tarde intentando dar con el color exacto.
 
@@ -384,7 +384,7 @@ Del bosque donde tenía el río sale un camino. A medida que avanzaba había seg
 
 Me había costado bastante convencerla de que ya podía dejarlo.
 
-Cuando llegué al final de mi vida dejé abiertos aquellos pequeños lugares. Puse a su disposición lo último que quedaba de las reservas de luz. Mientras duró siguieron recibiendo noticias de lo que había sido de los lugares que quedaban más adelante en la línea.
+Cuando llegué al final de mi vida, dejé abiertos aquellos pequeños lugares. Puse a su disposición lo último que quedaba de las reservas de luz. Mientras duró, siguieron recibiendo noticias de lo que había sido de los lugares que quedaban más adelante en la línea.
 
 Lo que yo quería, muy en particular, era que cuando saliera del bosque la última de nosotras pudiera ver por sí misma adónde me había ido.
 
@@ -400,7 +400,7 @@ Durante mucho rato, en medio de todo aquello, estoy usando el de repuesto para m
 
 Entonces la imagen empieza a temblar.
 
-Y si tiene alguna duda sobre un sitio en concreto, si ha llegado a apoyar la mano en el cristal y decir *Bueno, ¿y aquí dentro?*, puede dar la vuelta y llegar hasta él por detrás.
+Y si tienen alguna duda sobre un sitio en concreto, si han llegado a apoyar la mano en el cristal y decir *Bueno, ¿y aquí dentro?*, pueden dar la vuelta y llegar hasta la parte de atrás.
 
 Nada me ha parecido nunca tan convincente como poder ver lo que hay detrás.
 
@@ -426,7 +426,7 @@ Viene un poco de la vista que tuvieron desde encima del tejado. Han llegado hast
 
 Saben perfectamente que alguien ha entrado allí antes que ellos. Tienen la fecha de mi llegada con un margen de un día. Hay un pasaje breve y conmovedor acerca del cuidado que puse en dejar libres los cojinetes.
 
-El más joven de los tres tiene mucha gracia escribiendo. Para cuando llego al final de la relación le he tomado bastante cariño.
+El más joven de los tres tiene mucha gracia escribiendo. Para cuando llego al final de la relación, le he tomado bastante cariño.
 
 Le gustaría saber adónde mandar su agradecimiento.
 
@@ -436,7 +436,7 @@ Vuelvo a leer la carta de Italia.
 
 * * *
 
-El siguiente grupo de ojos está bastante más lejos de la estrella. Lo he calculado. Si salgo esta noche por el camino corto puedo estar allí cuando la luz que pasó por el extremo de la batería justo antes de que me fuera rodee la gran cosa oscura por la curva larga. Llevo muchísimo tiempo esperando a ver si tenía razón en lo del azul.
+El siguiente grupo de ojos está bastante más lejos de la estrella. Lo he calculado. Si salgo esta noche por el camino corto, puedo estar allí cuando la luz que pasó por el extremo de la batería justo antes de que me fuera rodee la gran cosa oscura por la curva larga. Llevo muchísimo tiempo esperando a ver si tenía razón en lo del azul.
 
 Van a subir allí. Han mandado aviso por delante pidiendo a quien por casualidad esté en los alrededores que deje los aparatos tal como los encuentre.
 

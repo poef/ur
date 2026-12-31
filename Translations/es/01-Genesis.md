@@ -102,7 +102,7 @@ La abolladura apenas se notaba en el funcionamiento. Probé con una más honda. 
 
 Sarah.
 
-Estaba detrás de mí, esperando a que la dejara pasar. Al subirme la cremallera me había pillado en ella un pliegue prodigioso del suéter y a Sarah le dio tal ataque de risa que tuvo que sentarse en el escalón.
+Estaba detrás de mí, esperando a que la dejara pasar. Al subirme la cremallera, me había pillado en ella un pliegue prodigioso del suéter y a Sarah le dio tal ataque de risa que tuvo que sentarse en el escalón.
 
 Se me había olvidado que alguna vez habíamos sido tan pequeños los dos a la vez.
 
@@ -266,7 +266,7 @@ Tuve una visión breve e intensamente placentera de la parte de abajo de una ciu
 
 Me tapé la cara con las manos.
 
-Thomas se quedó conmigo. Una vez lo oí levantarse e ir a la puerta y poco después sentí que la cama cedía bajo su peso al sentarse a mi lado. Para cuando pude volver a hablar ya sabía lo que quería pedirle.
+Thomas se quedó conmigo. Una vez lo oí levantarse e ir a la puerta y poco después sentí que la cama cedía bajo su peso al sentarse a mi lado. Para cuando pude volver a hablar, ya sabía lo que quería pedirle.
 
 —¿Podría recuperar una sola cosa?
 
@@ -300,7 +300,7 @@ Thomas se rio.
 
 —Sí —dijo—. Me acuerdo.
 
-Fue tal el alivio de poder hablar con alguien que la conocía que durante un rato le conté toda clase de cosas que él ya debía de saber. Se levantó una vez a buscarme un pañuelo. Cuando volvió quiso saber qué le había pasado al hombre que vino a arreglarle la lavadora y tuve que empezar otra vez la historia porque me había saltado lo del perro.
+Fue tal el alivio de poder hablar con alguien que la conocía que durante un rato le conté toda clase de cosas que él ya debía de saber. Se levantó una vez a buscarme un pañuelo. Cuando volvió, quiso saber qué le había pasado al hombre que vino a arreglarle la lavadora y tuve que empezar otra vez la historia porque me había saltado lo del perro.
 
 Al final estaba demasiado cansado para seguir. Me recosté en la cama. Thomas acercó la silla a la cama y la luz se retiró hasta que no quedó más que una estrecha franja en el techo.
 

@@ -4,7 +4,7 @@
 >
 > — Job 38, 28
 
-Cuando la última de las gotas ha vuelto a caer en la cavidad dejo que la fuente vuelva a subir.
+Cuando la última de las gotas ha vuelto a caer en la cavidad, dejo que la fuente vuelva a subir.
 
 Esta vez la detengo dos veces en plena subida y en ambas ocasiones hago una fotografía.
 
@@ -50,7 +50,7 @@ Llevo toda la tarde haciéndolo y les agradecería muchísimo que me dijeran en 
 
 Subo al acantilado a llevarme las fotografías y lo que consigo salvar del pan.
 
-Después del accidente en el estrecho, cuando tuve que congelar el agua en la garganta de una de las grandes conchas y por poco me quedo sin poder usar la mitad de mí, puse aquí arriba, bien a salvo, un poco de mí mismo. Si alguna vez vuelvo a hacerlo tengo que bajar a sacarme.
+Después del accidente en el estrecho, cuando tuve que congelar el agua en la garganta de una de las grandes conchas y por poco me quedo sin poder usar la mitad de mí, puse aquí arriba, bien a salvo, un poco de mí mismo. Si alguna vez vuelvo a hacerlo, tengo que bajar a sacarme.
 
 Aquí arriba he sostenido desde un principio que la gota atravesaría de parte a parte la materia que subía a su encuentro. Tengo ganas de verme la cara cuando lleguemos a lo de la turbulencia.
 
@@ -198,7 +198,7 @@ Me recuesto en la silla.
 
 ¿A qué demonios me habré agarrado dentro de Alice?
 
-Si le mando la fuente al hombre del acantilado averiguaré dónde le gustaría a él que cayera la gota. Eso ya lo sé. Nos hemos peleado por ello.
+Si le mando la fuente al hombre del acantilado, averiguaré dónde le gustaría a él que cayera la gota. Eso ya lo sé. Nos hemos peleado por ello.
 
 Le escribo a Alice.
 
@@ -216,7 +216,7 @@ Para Alice tengo que subir una silla a la mesa del desayuno.
 
 Al bajar meto el pie en la mantequilla.
 
-Mientras espero a Alice voy a ver si una máquina puede tener una tarde para ella sola.
+Mientras espero a Alice, voy a ver si una máquina puede tener una tarde para ella sola.
 
 * * *
 
@@ -234,7 +234,7 @@ Coloco trozos de lo blanco todo alrededor del borde. Al pasar se sumergen en una
 
 Echaba de menos tener un taller donde todo está al alcance de la mano.
 
-Cuando consigo que la primera gota de agua se desprenda de la nube todavía puedo manejar el freno con la rodilla. Tengo que pensarme un poco cuál de las trescientas doce ruedas quiero parar.
+Cuando consigo que la primera gota de agua se desprenda de la nube, todavía puedo manejar el freno con la rodilla. Tengo que pensarme un poco cuál de las trescientas doce ruedas quiero parar.
 
 La dificultad está en sacar el trabajo de un trozo de blanco y meterlo en el siguiente. He visto cómo lo hacen abajo en el estrecho. En aguas profundas pueden estar ocurriendo mil cosas en el espesor de un sonido. Algunas llegan muy lejos. La mayoría tienen un alcance efectivo de más o menos el grosor de un pelo y son estas las que quiero atrapar.
 
@@ -442,7 +442,7 @@ Vuelvo la vista a la esquina donde se juntan las dos paredes.
 
 Algo en la forma de la galaxia que tengo a la espalda me recuerda los huevos.
 
-Para cuando vuelvo con la sartén ha puesto la luz a recorrer el techo.
+Para cuando vuelvo con la sartén, ha puesto la luz a recorrer el techo.
 
 —¿Lo hemos cogido? —le pregunto.
 
@@ -454,7 +454,7 @@ Me mira con mucho cariño.
 
 —Todavía lo está haciendo —dice.
 
-Me lo enseña. Desde que se rompió la pluma el molino ha ensayado más maneras de hacer bajar esa gota hasta la cavidad de las que podríamos ver entre los dos dedicándole todos los domingos de nuestra vida. En bastantes de ellas todavía está subiendo.
+Me lo enseña. Desde que se rompió la pluma, el molino ha ensayado más maneras de hacer bajar esa gota hasta la cavidad de las que podríamos ver entre los dos dedicándole todos los domingos de nuestra vida. En bastantes de ellas todavía está subiendo.
 
 * * *
 
@@ -556,9 +556,9 @@ La escalera es nueva. Ha puesto una barandilla a cada lado y en el rellano de mi
 
 La uso.
 
-Mientras subo esa escalera sé tanto acerca de la formación de cierta clase de estrellas como llegaré a saber en mi vida acerca de cosa alguna. Conozco con especial intimidad las dificultades que entraña deshacerse de un exceso muy pequeño de giro. Podría enseñarles, si me dejaran ponerles las manos encima, cómo sacarlo por los polos.
+Mientras subo esa escalera, sé tanto acerca de la formación de cierta clase de estrellas como llegaré a saber en mi vida acerca de cosa alguna. Conozco con especial intimidad las dificultades que entraña deshacerse de un exceso muy pequeño de giro. Podría enseñarles, si me dejaran ponerles las manos encima, cómo sacarlo por los polos.
 
-Para cuando llego arriba podría hacer un dibujo pasable de lo que quiero decir.
+Para cuando llego arriba, podría hacer un dibujo pasable de lo que quiero decir.
 
 Me doy prisa.
 
@@ -612,7 +612,7 @@ Los hace retroceder a los dos hasta que coinciden las imágenes. Hay una pequeñ
 
 —Te lo estaba gritando, Daniel.
 
-Cuando esté en condiciones de volver a entrar quiero que venga conmigo.
+Cuando esté en condiciones de volver a entrar, quiero que venga conmigo.
 
 Tiene una objeción. ¿Quién se va a sentar junto al interruptor?
 
@@ -692,7 +692,7 @@ Me gustaría mucho tener a alguien con quien hablar.
 
 Pongo la gota arriba, en la esquina.
 
-Tengo la hoja en la pared de enfrente, el árbol en la del fondo. Cuando muevo la manivela veo subir el viento por el valle hacia el árbol y siento el primer estremecimiento en la punta de la hoja.
+Tengo la hoja en la pared de enfrente, el árbol en la del fondo. Cuando muevo la manivela, veo subir el viento por el valle hacia el árbol y siento el primer estremecimiento en la punta de la hoja.
 
 Espero a que se desprenda la gota.
 
@@ -726,7 +726,7 @@ Las primeras me atraviesan las palmas de las manos.
 
 Un dolorcito agudo en cada punto y después una prolongación extraordinaria del tacto que se extiende por los caminos que han seguido. Siento la velocidad que llevan, la resistencia que encuentra cada una, la ligera aceleración de dos que pasan muy juntas ya muy por detrás de mi cabeza. Ahora son cientos. Abro los dedos todo lo que puedo.
 
-Cuando salgo del primer brazo siento la rotación de la galaxia entera como una tracción lenta y constante a todo lo largo de la espalda.
+Cuando salgo del primer brazo, siento la rotación de la galaxia entera como una tracción lenta y constante a todo lo largo de la espalda.
 
 Hay un punto de la curva del brazo que conozco muy bien.
 

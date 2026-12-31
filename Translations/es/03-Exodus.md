@@ -58,7 +58,7 @@ En un cajón junto a la cama había encontrado un lápiz, uno muy bueno, de mina
 
 Encabecé la lista con mi madre y mi padre. Hacía ya algunos años que habían muerto los dos y era un consuelo tener un par de nombres junto a los que ya podía poner una marca.
 
-Para cuando llegué a la gente del trabajo empezaba a dudar de la conveniencia de toda aquella empresa. Había un hombre con quien almorzaba prácticamente a diario y de cuyo apellido no conseguía acordarme. Buscándolo pasé casi media hora en un comedor de fábrica extraordinariamente completo, comiendo guisantes con el dorso del tenedor para fastidiarlo.
+Para cuando llegué a la gente del trabajo, empezaba a dudar de la conveniencia de toda aquella empresa. Había un hombre con quien almorzaba prácticamente a diario y de cuyo apellido no conseguía acordarme. Buscándolo pasé casi media hora en un comedor de fábrica extraordinariamente completo, comiendo guisantes con el dorso del tenedor para fastidiarlo.
 
 El apellido lo tenía, claro. Lo había tenido casi desde el primer momento.
 
@@ -264,7 +264,7 @@ Me apresuré a bajar los escalones.
 
 Era como bajar andando al interior de una botella.
 
-Cuando llegué al fondo tenía el lago muy por encima de la cabeza a ambos lados. Podía apoyar la mano en él. Había allí una pared bastante dura que cedía un poco bajo la base del pulgar. Arriba a mi izquierda las olas rompían contra los últimos centímetros de pared y de vez en cuando echaban un puñado de agua al sendero.
+Cuando llegué al fondo, tenía el lago muy por encima de la cabeza a ambos lados. Podía apoyar la mano en él. Había allí una pared bastante dura que cedía un poco bajo la base del pulgar. Arriba a mi izquierda las olas rompían contra los últimos centímetros de pared y de vez en cuando echaban un puñado de agua al sendero.
 
 Había contado con ver bastante más del fondo del lago. Desde allí abajo la luz que atravesaba el agua parda era de un precioso rojo oscuro y aparte de unos tallos pálidos de plantas acuáticas pegados a la pared veía muy poco.
 
@@ -302,7 +302,7 @@ Tenía la cara muy seria. Estaba esperando.
 
 Ruth había subido a tomar aire.
 
-Cuando volvió a bajar yo ya estaba preparado. Lo tenía a la altura de mi mejilla y le veía un poco la cara reflejada en la pared sobre el pelo oscuro de Ruth. Ella se puso de pie sobre un dedo, se tambaleó, extendió la otra mano para recobrar el equilibrio y se cayó muy despacio de espaldas.
+Cuando volvió a bajar, yo ya estaba preparado. Lo tenía a la altura de mi mejilla y le veía un poco la cara reflejada en la pared sobre el pelo oscuro de Ruth. Ella se puso de pie sobre un dedo, se tambaleó, extendió la otra mano para recobrar el equilibrio y se cayó muy despacio de espaldas.
 
 Esta vez sí que se soltó a reír en serio. A mitad de la risa le dio hipo. El resto de la travesía lo pasó alternativamente encantado y profundamente ofendido.
 
@@ -544,7 +544,7 @@ Se había cortado unos quince centímetros. Se le rizaba por debajo de las oreja
 
 Se me había olvidado el absoluto desorden en que vivía.
 
-Para cuando llegó el té había sacado el tornillo y en el cuarto olía mucho a pintura caliente. Entre los dos quitamos la ventana. Sarah miró el hueco que habíamos hecho para el armario.
+Para cuando llegó el té, había sacado el tornillo y en el cuarto olía mucho a pintura caliente. Entre los dos quitamos la ventana. Sarah miró el hueco que habíamos hecho para el armario.
 
 —¿Te acuerdas de cómo metieron el piano en casa? —dijo.
 
@@ -576,7 +576,7 @@ El bufido tenía un detalle más de lo que yo recordaba. Una brusca aspiración 
 
 Me llevé la mano a la nuca.
 
-—Ahí —dijo—. Si alguna vez me dejaras cortarte el pelo podría enseñártelo.
+—Ahí —dijo—. Si alguna vez me dejaras cortarte el pelo, podría enseñártelo.
 
 Estaba a punto de decirle algo. Aún siento cómo se me preparaba la boca para decirlo.
 
@@ -608,7 +608,7 @@ Thomas estaba tendido boca arriba con las manos bajo la cabeza y de vez en cuand
 
 Durante un rato, por la fuerza de la costumbre, había estado buscando a Thomas en el dormitorio.
 
-Mientras trabajaba en la bisagra tuve varias oportunidades de mirar bien a mi alrededor. Por la puerta abierta veía casi todo el descansillo y había un espejo alto y estrecho apoyado de medio lado contra el saliente de la chimenea. La primera vez que me vi en él me alegró tanto ver el viejo suéter verde con las coderas de cuero que por poco no vi a Sarah.
+Mientras trabajaba en la bisagra, tuve varias oportunidades de mirar bien a mi alrededor. Por la puerta abierta veía casi todo el descansillo y había un espejo alto y estrecho apoyado de medio lado contra el saliente de la chimenea. La primera vez que me vi en él me alegró tanto ver el viejo suéter verde con las coderas de cuero que por poco no vi a Sarah.
 
 Retrocedí un poco.
 
@@ -630,7 +630,7 @@ Se quedó callado un momento.
 
 Se incorporó.
 
-Había pasado un mal momento al meter la segunda pierna por la ventana. Se me había resbalado el pie del peldaño y la escalera había dado un pequeño salto separándose de la pared. Para cuando volvió a dar contra los ladrillos yo ya estaba dentro y a salvo.
+Había pasado un mal momento al meter la segunda pierna por la ventana. Se me había resbalado el pie del peldaño y la escalera había dado un pequeño salto separándose de la pared. Para cuando volvió a dar contra los ladrillos, yo ya estaba dentro y a salvo.
 
 Sarah estaba allá junto a la puerta. Para acercarse siquiera a mí habría tenido que rodear los pies de la cama y pasar por encima de un par de cajas de cartón.
 

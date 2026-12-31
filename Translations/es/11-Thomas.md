@@ -49,7 +49,7 @@ A la mañana siguiente se presentan dos de ellas con el banco en un carro. Nos q
 
 En el tablero hay un agujero del tamaño y la forma del puerto en bajamar.
 
-—Creía que iban a poner la ciudad encima.
+—Creía que ibais a poner la ciudad encima.
 
 —Y eso hicimos.
 
@@ -95,7 +95,7 @@ Me agacho a mirar.
 
 Lo que me ha traído es un dibujo, a unas cincuenta veces su tamaño natural, de una curva de retorno de la parte de atrás de una nevera.
 
-Puedo enseñarles el original en la cocina de mi madre. Si metías la escoba más allá del punto en que podía servirte de algo y dabas un buen tirón conseguías que todo aquel tinglado negro de atrás se soltara de los pequeños soportes de goma de arriba y cayera hacia delante contra la pared. Me tocaba a mí meterme ahí detrás y volver a colocarlo.
+Puedo enseñarles el original en la cocina de mi madre. Si metías la escoba más allá del punto en que podía servirte de algo y dabas un buen tirón, conseguías que todo aquel tinglado negro de atrás se soltara de los pequeños soportes de goma de arriba y cayera hacia delante contra la pared. Me tocaba a mí meterme ahí detrás y volver a colocarlo.
 
 La curva de la mesa de la cocina cabría en el bolsillo de un chaleco. Hay varios millones en fabricación y a Wim le gustaría saber por qué, cuando tiene un buen número de ellas funcionando estupendamente juntas, tiene que mandar a alguien a darle una patada al tubo.
 
@@ -271,7 +271,7 @@ Me pasa los nombres. Avanzo un largo trecho por una lista de gente que he conoci
 
 Dejo el frasco con cuidado en la mesa.
 
-—¿Van a volver a intentar ser Lise?
+—¿Vais a volver a intentar ser Lise?
 
 —Dios, espero que no —dice—. Somos un montón a los que no conoces. Me gustaría que nos conocieras, si pudieras dedicarnos un poco de tiempo.
 
@@ -351,7 +351,7 @@ Ha hecho que le manden por adelantado desde Marte un trozo de jueves. Ahora mism
 
 —Pensé que te gustarían —dice—. Toma una.
 
-La tomo. Está un poco pasada, con un olorcillo a cerveza. Al llegar al centro voy a poner la lengua en el hueco que ha dejado una pepita y me encuentro con que ya estoy un buen trecho cuesta arriba y la pera sigue abajo junto al árbol.
+La tomo. Está un poco pasada, con un olorcillo a cerveza. Al llegar al centro, voy a poner la lengua en el hueco que ha dejado una pepita y me encuentro con que ya estoy un buen trecho cuesta arriba y la pera sigue abajo junto al árbol.
 
 Vuelvo a ella con la agradabilísima sensación de bajar una cuesta a toda velocidad en bicicleta sin necesidad alguna de estar pendiente del camino.
 
@@ -475,7 +475,7 @@ Me he equivocado de nave.
 
 Se van de dos en dos.
 
-Si alguna vez le han quitado el tejado a una casa conocerán el pequeño sobresalto que da reconocer, desde la dirección más insospechada, el sitio donde cuelgan la bata. Me pasa hacia la mitad de la segunda nave, en lo hondo del armazón bajo el bosque. Hay una larga plataforma amarilla con dos taburetes de tres patas, uno de ellos remendado con un poco de alambre, y en el extremo de la plataforma nuestra vieja máquina de ensanchar tubos para meterles dentro un segundo tubo.
+Si alguna vez le han quitado el tejado a una casa, conocerán el pequeño sobresalto que da reconocer, desde la dirección más insospechada, el sitio donde cuelgan la bata. Me pasa hacia la mitad de la segunda nave, en lo hondo del armazón bajo el bosque. Hay una larga plataforma amarilla con dos taburetes de tres patas, uno de ellos remendado con un poco de alambre, y en el extremo de la plataforma nuestra vieja máquina de ensanchar tubos para meterles dentro un segundo tubo.
 
 Bajo allí.
 
@@ -487,7 +487,7 @@ Paso un cuarto de hora felicísimo hurgando en las taquillas del fondo y entonce
 
 Me dejan hacer uno.
 
-Cuando bajan las luces para la noche sigo allí, con un pie en la barra inferior y la rueda girando con toda suavidad bajo mi mano, con el viejo y familiar tropiezo cada vez que le cae el peso encima. Uno de los chicos se ha ido a la cama. El otro está sentado en la barra hablándome del río.
+Cuando bajan las luces para la noche, sigo allí, con un pie en la barra inferior y la rueda girando con toda suavidad bajo mi mano, con el viejo y familiar tropiezo cada vez que le cae el peso encima. Uno de los chicos se ha ido a la cama. El otro está sentado en la barra hablándome del río.
 
 Le gustaría saber cuándo puede llevarse el resto de las cosas de los talleres.
 
@@ -495,7 +495,7 @@ Le gustaría saber cuándo puede llevarse el resto de las cosas de los talleres.
 
 Me pasa la lista.
 
-Para cuando llego al pie de la primera página empiezo a hablarle con cierta brusquedad. En casa tenemos un trabajo de mil demonios. Si un lunes consigo que un hospital desvencijado recorra diez kilómetros es en gran parte gracias a la gente que ha tenido el buen juicio de mantener en funcionamiento algunas de estas cosas en unas circunstancias de las que me encantaría darle una muestra si le apetece bajar una semana.
+Para cuando llego al pie de la primera página, empiezo a hablarle con cierta brusquedad. En casa tenemos un trabajo de mil demonios. Si un lunes consigo que un hospital desvencijado recorra diez kilómetros, es en gran parte gracias a la gente que ha tenido el buen juicio de mantener en funcionamiento algunas de estas cosas en unas circunstancias de las que me encantaría darle una muestra si le apetece bajar una semana.
 
 Dice que baja el viernes. ¿Quiero ir a ver las instalaciones nuevas?
 
@@ -587,7 +587,7 @@ Tiene una fotografía de su madre trabajando en la luna nueva. Una mujer menuda 
 
 —Ah, se notaba la diferencia —dice—. En la nuestra se veía dónde habían estado los árboles.
 
-Se baja en la parada siguiente. He pasado un rato delicioso con ella. Al alejarnos del andén veo a un grupo de personas que lo recorren a toda prisa con un gran ramo de flores que viaja muy por delante de ellas a la altura de la cintura.
+Se baja en la parada siguiente. He pasado un rato delicioso con ella. Al alejarnos del andén, veo a un grupo de personas que lo recorren a toda prisa con un gran ramo de flores que viaja muy por delante de ellas a la altura de la cintura.
 
 Me habría gustado preguntarle cómo lo hacían.
 
@@ -621,7 +621,7 @@ Cada vez que uno de los puñeteros bichitos se suelta hay un golpe que se transm
 
 He tenido todo el viaje de vuelta para pensar cómo hacerlo.
 
-Tiene el pulgar en la boca. Lo saca el tiempo justo para enseñarme qué hacer con él y se va en busca de un trapo. Pruebo. Se puede hacer la abolladura con el pulgar si pillas el material según sale de la máquina, cuando aún le hueles el calor. Si aguantas un poquito de más te queda una impresión preciosa de las espirales de la yema.
+Tiene el pulgar en la boca. Lo saca el tiempo justo para enseñarme qué hacer con él y se va en busca de un trapo. Pruebo. Se puede hacer la abolladura con el pulgar si pillas el material según sale de la máquina, cuando aún le hueles el calor. Si aguantas un poquito de más, te queda una impresión preciosa de las espirales de la yema.
 
 Durante muchísimos años después, si sabes dónde buscar, puedes sacar de una nave de seis kilómetros de largo un juego casi completo de las huellas dactilares de Wim.
 
@@ -667,7 +667,7 @@ Fuera hace una tarde preciosa. Con esto quiero decir que tengo el sol a la espal
 
 Bajo los últimos metros en una serie de saltos lentos, maravillosamente calculados, y voy a dar contra una valla blanca baja.
 
-Para cuando pongo los pies en el suelo ella ha salido de detrás de la caseta que hay al otro lado y me tiene abierta la puerta.
+Para cuando pongo los pies en el suelo, ella ha salido de detrás de la caseta que hay al otro lado y me tiene abierta la puerta.
 
 —Haga el favor de volver a subir la cuesta y bajar otra vez.
 
@@ -759,7 +759,7 @@ Me llevo el vaso.
 
 * * *
 
-Desde que me enseñó lo largo que era el edificio tengo pensado hacer una observación sobre las necesidades probables de una población de emigrantes con la mayoría de los cuales todavía nos hablamos y de los que razonablemente podríamos esperar que nos avisaran con alguna antelación de su intención de volver a casa.
+Desde que me enseñó lo largo que era el edificio, tengo pensado hacer una observación sobre las necesidades probables de una población de emigrantes con la mayoría de los cuales todavía nos hablamos y de los que razonablemente podríamos esperar que nos avisaran con alguna antelación de su intención de volver a casa.
 
 Tengo el buen sentido de guardármela.
 
@@ -773,7 +773,7 @@ Sí le pregunto cuánto tiempo lleva en el puesto.
 
 —¿El del delantal?
 
-—Sí. Viene muy bien tenerlo cerca cuando uno ha pasado un susto. Cuando no pasa nada me saca de quicio.
+—Sí. Viene muy bien tenerlo cerca cuando uno ha pasado un susto. Cuando no pasa nada, me saca de quicio.
 
 Tenemos que esperar unos minutos para volver a salir al pasillo. Hay alguien tumbado de cuerpo entero contra la puerta. Oigo el chasquido de los pequeños objetos duros que mueven por el tablero.
 
@@ -789,7 +789,7 @@ Tenemos que esperar unos minutos para volver a salir al pasillo. Hay alguien tum
 
 Me mira.
 
-—Su nave había hecho escala en un sitio a treinta y ocho años luz de aquí. Cuando escribió llevaba seis días sentado en una cosa del tamaño de una bañera de hojalata. Podía mandar una carta desde allí pero habría tardado casi un siglo en pasar él mismo por ese trozo de cable. Quería saber adónde ir a tomar el barco.
+—Su nave había hecho escala en un sitio a treinta y ocho años luz de aquí. Cuando escribió, llevaba seis días sentado en una cosa del tamaño de una bañera de hojalata. Podía mandar una carta desde allí pero habría tardado casi un siglo en pasar él mismo por ese trozo de cable. Quería saber adónde ir a tomar el barco.
 
 —¿No se lo habían dicho?
 
@@ -821,7 +821,7 @@ Podemos cederles entera nuestra próxima entrega si estamos dispuestos a pasarno
 
 —¿Por qué no?
 
-—Te va a retrasar un poco.
+—Os va a retrasar un poco.
 
 —¿Cuánto?
 
@@ -855,7 +855,7 @@ Se lo enseño.
 
 —El que quisiera bajarse.
 
-Me subo al banco para enseñárselo. Se sube conmigo. Miramos por encima de la pantalla la coronilla de un niño. Alguien ha hecho un trabajo magnífico cortándole el pelo en una línea perfectamente recta a la altura de la nuca. Si vuelve un poco la cabeza a la derecha llegamos a la punta del hueso de detrás de la oreja.
+Me subo al banco para enseñárselo. Se sube conmigo. Miramos por encima de la pantalla la coronilla de un niño. Alguien ha hecho un trabajo magnífico cortándole el pelo en una línea perfectamente recta a la altura de la nuca. Si vuelve un poco la cabeza a la derecha, llegamos a la punta del hueso de detrás de la oreja.
 
 Wim espera a que vuelva la cabeza.
 
@@ -995,7 +995,7 @@ Hemos ido hasta el otro extremo del bosque en una última visita. He tomado carr
 
 —¿Y por qué no vienes?
 
-—No tengo especial interés en vivir como viven ustedes.
+—No tengo especial interés en vivir como vivís vosotros.
 
 —Le has dado una buena oportunidad —dice Wim.
 
@@ -1057,7 +1057,7 @@ Han puesto el tejado de la lonja. Es una maravilla. Cada una de las tejas rojas 
 
 Paso la tarde subido a un taburete alto mirando la ciudad a mis pies.
 
-Tienen problemas con el agua en la puerta lateral de la iglesia. Desde que estoy aquí sentado han hecho virar dos veces el viento al noroeste y ni una ni otra han conseguido que pase el escalón una sola gota.
+Tienen problemas con el agua en la puerta lateral de la iglesia. Desde que estoy aquí sentado, han hecho virar dos veces el viento al noroeste y ni una ni otra han conseguido que pase el escalón una sola gota.
 
 Sé qué han hecho. Lo veo clarísimo desde aquí arriba.
 

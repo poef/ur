@@ -6,7 +6,7 @@ Tenía mis dudas acerca de la propiedad del animal. En una casa donde paramos a 
 
 Pasé silbando, con la vista puesta en el valle, y me acertó de lleno en los riñones.
 
-Para cuando bajamos al lago me la había jugado cinco veces. A Thomas se la había jugado una y Thomas lo había estropeado todo atrapándolo.
+Para cuando bajamos al lago, me la había jugado cinco veces. A Thomas se la había jugado una y Thomas lo había estropeado todo atrapándolo.
 
 Era más o menos del color del interior de un champiñón. Tenía muchísimas patas, en ciertos momentos de la marcha más a un lado que al otro, y una disposición especial de dos de ellas que le permitía sentarse con toda comodidad en una pendiente bastante pronunciada. Nos sentamos uno al lado del otro en lo alto de una larga pedrera de guijarros sueltos, mirando una isla allá abajo.
 
@@ -28,7 +28,7 @@ A esas alturas ya tenía bastante idea de cómo aceptar una invitación de ese t
 
 Le di el hombre de la escalinata.
 
-Hubo un instante de deliciosa incertidumbre. Sentí que las piedras empezaban a correrse bajo todos nuestros pies.
+Hubo un instante de deliciosa incertidumbre. Sentí que las piedras empezaban a moverse bajo todos nuestros pies.
 
 —Bueno, anda.
 
@@ -104,7 +104,7 @@ Se sentó de golpe en los adoquines.
 
 Había olvidado lo agradable que era que le dijeran a uno algo así al cabo de una jornada de trabajo.
 
-Quitamos la tabla y le dimos la vuelta a la mesa. Salió de casa una mujer muy vieja con un cuenco de judías verdes para limpiar y nos sentamos todos a ayudarla, incluido Pinzón, que se comió las hebras. Iba de camino a una boda. Para cuando acabamos con las judías ya había visto al novio a sus anchas y estaba de vuelta camino de casa.
+Quitamos la tabla y le dimos la vuelta a la mesa. Salió de casa una mujer muy vieja con un cuenco de judías verdes para limpiar y nos sentamos todos a ayudarla, incluido Pinzón, que se comió las hebras. Iba de camino a una boda. Para cuando acabamos con las judías, ya había visto al novio a sus anchas y estaba de vuelta camino de casa.
 
 —¿No le gustó? —pregunté.
 
@@ -408,7 +408,7 @@ No le cogí la mano.
 
 Bajamos por el agujero de la cerveza.
 
-Ahora había una barca ahí debajo. Thomas disponía de un remo y un señor mayor en camiseta hacía maravillas con el otro para meter la barca de lado en una hendidura de la roca apenas más ancha que la barca y quince centímetros largos más baja de lo que le convenía al señor mayor. En cuanto me acomodé me puso la cabeza en el regazo y allí la dejó hasta que salimos al otro lado. Anton, a proa, se tumbó boca arriba con los pies en el aire.
+Ahora había una barca ahí debajo. Thomas disponía de un remo y un señor mayor en camiseta hacía maravillas con el otro para meter la barca de lado en una hendidura de la roca apenas más ancha que la barca y quince centímetros largos más baja de lo que le convenía al señor mayor. En cuanto me acomodé, me puso la cabeza en el regazo y allí la dejó hasta que salimos al otro lado. Anton, a proa, se tumbó boca arriba con los pies en el aire.
 
 Hay una clase de paisaje al que se llega quitando el papel de una pared. En cuanto se baja un poco por detrás del rodapié aparece un barranco inmenso, una sucesión de acantilados de colores, eras geológicas enteras del gusto ajeno en materia de flores.
 
@@ -524,7 +524,7 @@ El señor mayor de la barca subió resoplando los escalones. Me quitó los ojos,
 
 —¿Ese también es usted? —pregunté.
 
-—No. Es mi tío. Si le hubiera dejado habría hecho entrar la luz media hora antes.
+—No. Es mi tío. Si le hubiera dejado, habría hecho entrar la luz media hora antes.
 
 Levanté la vista hacia los dos pilares blancos.
 
@@ -890,7 +890,7 @@ El pez no estaba en casa. Había en la arena un hermoso hueco redondo, bien barr
 
 Solté un trecho de la vieja cuerda de la cerveza y bajé a pulso, mano a mano.
 
-Para cuando conseguí subir a la habitación la piedra y a mí mismo ya sabía dónde la había visto antes. Le daba la vuelta entera una veta blanca y en un extremo tenía una muesca poco profunda con una motita de óxido. La habíamos estado guardando debajo de la almohada.
+Para cuando conseguí subir a la habitación la piedra y a mí mismo, ya sabía dónde la había visto antes. Le daba la vuelta entera una veta blanca y en un extremo tenía una muesca poco profunda con una motita de óxido. La habíamos estado guardando debajo de la almohada.
 
 Encontré a Anton en la playita, buscando algo.
 

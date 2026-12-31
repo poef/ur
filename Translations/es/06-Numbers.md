@@ -4,7 +4,7 @@
 
 Lo menciono porque durante buena parte de la noche fue en quien más esperanzas tuve puestas.
 
-Para empezar era joven. Había estado a cuatro patas buscando el armario y cuando la mujer del mostrador le indicó dónde estaba se levantó sin apoyar en el suelo ninguna de las dos manos. Pruébenlo. Además ya le habían hecho bastantes trabajos. Cuando estiró el brazo por encima de la puerta para coger la llave le vi la pulcra hilerita de tomas de latón que le subía por la cara interna del brazo.
+Para empezar era joven. Había estado a cuatro patas buscando el armario y cuando la mujer del mostrador le indicó dónde estaba se levantó sin apoyar en el suelo ninguna de las dos manos. Pruébenlo. Además ya le habían hecho bastantes trabajos. Cuando estiró el brazo por encima de la puerta para coger la llave, le vi la pulcra hilerita de tomas de latón que le subía por la cara interna del brazo.
 
 De los demás, tres estábamos allí por nuestra edad, dos habían acompañado a alguien, una era una niña con un resfriado tremendo y la octava, una mujer guapa y grande con mucho cuero verde encima, había entrado de la calle a usar el baño.
 
@@ -226,7 +226,7 @@ Thomas alargó el brazo por encima de la mesa con el plato y llegó a tiempo de 
 
 Conseguí que me contara qué había sido de aquel lugar.
 
-Había vuelto dos veces más a la clínica. Por la segunda visita le habían dado cincuenta libras y en la tercera le habían dado de almorzar y le habían enseñado lo que podían hacer con una rata. Para cuando estuvo en condiciones de tomarse un interés muy vivo por los resultados del trabajo habían muerto los que lo hicieron y el edificio era un sitio donde uno podía dejar al perro cuando se iba al extranjero.
+Había vuelto dos veces más a la clínica. Por la segunda visita le habían dado cincuenta libras y en la tercera le habían dado de almorzar y le habían enseñado lo que podían hacer con una rata. Para cuando estuvo en condiciones de tomarse un interés muy vivo por los resultados del trabajo, habían muerto los que lo hicieron y el edificio era un sitio donde uno podía dejar al perro cuando se iba al extranjero.
 
 Los archivos habían ido a parar a Italia.
 
@@ -390,7 +390,7 @@ Volvió a subir la cuesta.
 
 —Bueno, tal vez con un poco más de vista. Allí arriba donde sobresale la roca.
 
-Subimos a ver. Había mucho que decir en favor de dejar la cocina en voladizo sobre el borde y en la roca de atrás había una grieta profunda donde se podía tener la despensa más fría del sur de Francia. Para cuando pusimos la mesa en su sitio yo ya me había tomado cierto trabajo en averiguar si se podía ir de la puerta de atrás a la escalera sin pasar por la cocina.
+Subimos a ver. Había mucho que decir en favor de dejar la cocina en voladizo sobre el borde y en la roca de atrás había una grieta profunda donde se podía tener la despensa más fría del sur de Francia. Para cuando pusimos la mesa en su sitio, yo ya me había tomado cierto trabajo en averiguar si se podía ir de la puerta de atrás a la escalera sin pasar por la cocina.
 
 Dejé la cruz donde estaba. Era la primera marca que hacía en el mapa que no tenía nada que ver con llegar a ninguna parte.
 
@@ -546,7 +546,7 @@ El hombre de la compañía de aguas estaba sentado en el muro con la cabeza entr
 
 El resto lo tenía May.
 
-Las tapas habían ido subiendo por orden, empezando por el semáforo, a intervalos de un minuto y medio aproximadamente. Cada una se había elevado unos treinta centímetros en el aire sobre una gruesa columna de agua parda, se había quedado allí dando vueltas despacio y después había caído de lado con un gran chapuzón. Para cuando saltó la cuarta ya había gente en pijama en la calle corriendo a la siguiente para verla bien.
+Las tapas habían ido subiendo por orden, empezando por el semáforo, a intervalos de un minuto y medio aproximadamente. Cada una se había elevado unos treinta centímetros en el aire sobre una gruesa columna de agua parda, se había quedado allí dando vueltas despacio y después había caído de lado con un gran chapuzón. Para cuando saltó la cuarta, ya había gente en pijama en la calle corriendo a la siguiente para verla bien.
 
 Las tres últimas las había visto a hombros de su hermano mayor.
 

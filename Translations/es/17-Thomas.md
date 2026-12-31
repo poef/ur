@@ -36,7 +36,7 @@ Voy a buscarle un imán.
 
 Da gusto verlo. Las cositas grises se ponen de punta y lo siguen en masa a todas partes. Ha encontrado una que hace un poco de curva. La ponemos entre los dos, tan grande como la mesa, y recorremos la curva por dentro hasta el punto donde empezó a ir mal la cosa.
 
-Falta un diente, muy arriba, dentro del molinillo. Para cuando conseguimos sacar el de al lado para echarle un vistazo he pasado una hora deliciosa con él y los de la desembocadura del río han mandado a alguien a ver si me he caído al agua.
+Falta un diente, muy arriba, dentro del molinillo. Para cuando conseguimos sacar el de al lado para echarle un vistazo, he pasado una hora deliciosa con él y los de la desembocadura del río han mandado a alguien a ver si me he caído al agua.
 
 —¿Va a volver? —me pregunta.
 
@@ -56,7 +56,7 @@ A mitad de camino tengo que volver.
 
 Esa noche me pasa la carta.
 
-Es una buena carta. Salgo de su lectura con gravísimas dudas acerca de la prudencia de dejar que me acerque siquiera a la casa. Me disgusta en particular un pasaje en el que describe lo agradable que es bajar a desayunar y encontrarme tan interesado en lo que he encontrado para que haga hoy. Viene entero un día que se me había olvidado, en que salimos al lago en una barquita y me dejó meterla en los juncos tres veces seguidas antes de que se le ocurriera que yo quería que viese el nido.
+Es una buena carta. Salgo de su lectura con gravísimas dudas acerca de la prudencia de dejar que me acerque siquiera a la casa. Me disgusta en particular un pasaje en el que describe lo agradable que es bajar a desayunar y encontrarme tan interesado en la tarea que le he buscado para hoy. Viene entero un día que se me había olvidado, en que salimos al lago en una barquita y me dejó meterla en los juncos tres veces seguidas antes de que se le ocurriera que yo quería que viese el nido.
 
 *No habría vuelto a acordarme de aquel día*, dice, *de no haber tenido ocasión de salir solo al lago. Quería ver adónde habría llevado yo la barca.*
 

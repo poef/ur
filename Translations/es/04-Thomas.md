@@ -31,7 +31,7 @@ Voy pensando en esto de vuelta a casa en la barca.
 
 * * *
 
-Cuando consigo sacar la barca a la playa hay tres o cuatro centímetros de agua en el fondo. Buena parte sale de mi ropa.
+Cuando consigo sacar la barca a la playa, hay tres o cuatro centímetros de agua en el fondo. Buena parte sale de mi ropa.
 
 Subo derecho a la casa, dejando un reguero de agua detrás de mí, y mando una breve relación de lo que he encontrado.
 
@@ -61,7 +61,7 @@ Ahí está la cavidad. Ahí está el ligero movimiento hacia un lado.
 
 Ya viene.
 
-Cuando la fuente tira de mí hacia dentro veo estupendamente el pie. Puedo acercarme bastante más con prestar atención a una u otra de las cosas que ocurren ahí abajo. Hasta cierto punto. Me gustaría meterme debajo y no puedo.
+Cuando la fuente tira de mí hacia dentro, veo estupendamente el pie. Puedo acercarme bastante más con prestar atención a una u otra de las cosas que ocurren ahí abajo. Hasta cierto punto. Me gustaría meterme debajo y no puedo.
 
 Al final está el mismo deseo pequeño, inconfundible, de volver a verlo.
 
@@ -93,7 +93,7 @@ De muy joven, recién adquiridos los medios para estar en más de un sitio, sol�
 
 Lo pruebo aquí con la lluvia.
 
-Podría contarles una cantidad sorprendente de cosas sobre el fondo de ese río. Hay sitios donde la arena está peinada en largos surcos paralelos y al abrigo de las piedras más grandes crece una especie de fieltro. Si hundo en él los dedos de los pies siento ceder las fibras una a una.
+Podría contarles una cantidad sorprendente de cosas sobre el fondo de ese río. Hay sitios donde la arena está peinada en largos surcos paralelos y al abrigo de las piedras más grandes crece una especie de fieltro. Si hundo en él los dedos de los pies, siento ceder las fibras una a una.
 
 Pruebo a levantar un pie.
 
@@ -149,7 +149,7 @@ Me quedo hasta estar lleno de un verano especialmente bueno.
 
 Luego subo a través de los años.
 
-Cuando llego a la superficie soy finísimo. Sopla un viento de mar. Me levanta un poco, me deja caer, vuelve a levantarme y a todo lo largo de las crestas está el exquisito placer de desprenderme de golpe.
+Cuando llego a la superficie, soy finísimo. Sopla un viento de mar. Me levanta un poco, me deja caer, vuelve a levantarme y a todo lo largo de las crestas está el exquisito placer de desprenderme de golpe.
 
 Estoy en el tiempo que hace.
 
@@ -183,7 +183,7 @@ Hago crecer otra concha al paso del sonido.
 
 Y otra.
 
-Para cuando la isla se hunde tengo todo el estrecho que la separa de tierra firme cantando en plena calma chicha.
+Para cuando la isla se hunde, tengo todo el estrecho que la separa de tierra firme cantando en plena calma chicha.
 
 Ahora hay una cosa que puedo hacer en una noche sin viento. Hace falta que antes haya soplado de firme desde dos direcciones, una tras otra, y que luego haya pasado un buen rato en que se aquiete el mar.
 
@@ -239,7 +239,7 @@ Tengo muy poco que hacer. En unas horas puedo estar en camino. La estación se l
 
 Descubro que he hecho una cantidad sorprendente de planes para el año que viene.
 
-Mientras cancelo una obra especialmente ambiciosa que pensaba emprender en el lago doy con las notas que tomé cuando abrí el pozo.
+Mientras cancelo una obra especialmente ambiciosa que pensaba emprender en el lago, doy con las notas que tomé cuando abrí el pozo.
 
 Tengo un dibujo de un corte de la capa blanca. Ahí está el pozo, una línea recta en rojo. A ambos lados he dibujado el recorrido de los estrechos pasadizos que atraviesan la roca hasta donde pude seguirlos. He puesto una marca azul en cada sitio en que tuve que interrumpir el trabajo y dejar salir el agua.
 
@@ -365,7 +365,7 @@ También se desplaza.
 
 Espero a que suba el pulso siguiente y doy la vuelta con él.
 
-Cuatro segundos son muchísimo tiempo. Mientras doy la vuelta a la copa tengo ocasión de sobra de determinar a mi entera satisfacción qué voy a oír cuando vuelva.
+Cuatro segundos son muchísimo tiempo. Mientras doy la vuelta a la copa, tengo ocasión de sobra de determinar a mi entera satisfacción qué voy a oír cuando vuelva.
 
 Por el tallo no sube nada.
 

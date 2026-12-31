@@ -12,11 +12,11 @@ Habíamos seguido cuesta arriba al sol, muy contentos el uno con el otro, discut
 
 Arriba, donde la carretera se desviaba a la derecha, dimos con el autobús. Le habían puesto techo. Había una hilera de piececitos rosados en la rejilla de encima del conductor y un olor tremendo a goma caliente. Subí a ver de qué medios se valía el trasto para doblar las esquinas. Lo había visto tomar la curva desde el otro lado del lago.
 
-Mientras estaba dentro presenté mi solicitud para ser persona por derecho propio.
+Mientras estaba dentro, presenté mi solicitud para ser persona por derecho propio.
 
 Se me daba ya bastante bien encontrar a quién preguntar. Se podía entrar por casi cualquier cosa. Todavía tenía el alegato de Anton en favor de los dos extremos del animal rosado. Remonté todo el hilo de su argumentación hasta el punto en que ella había tenido que conseguir que alguien accediese a escucharla.
 
-Era una mujer debajo de un árbol. En la imagen antigua se extendía justo por encima de la mesa una gran copa frondosa. Para cuando llegué yo solo quedaba allá arriba un penacho verde en la punta de un palo desnudo y la mujer había tenido que hacer poner un toldo que salía de la casa.
+Era una mujer debajo de un árbol. En la imagen antigua se extendía justo por encima de la mesa una gran copa frondosa. Para cuando llegué yo, solo quedaba allá arriba un penacho verde en la punta de un palo desnudo y la mujer había tenido que hacer poner un toldo que salía de la casa.
 
 Le gustaría echarme un vistazo.
 
@@ -142,7 +142,7 @@ Pasé los días siguientes convencido de que para ir a cualquier sitio tendría 
 
 Me sacó de mi error un chico de un sitio donde pasamos la noche. Me había encantado su manera de recoger la cometa al atardecer, paseándose por la ladera y juntando las manos en una serie de palmaditas. Esa noche tenía que ir a casa de su padre. ¿Me importaría volver a poner la cometa en el aire por la mañana? Al otro lado de la cima había un hombre que soltaba una azul y llevaban tiempo intentando cruzar los cordeles.
 
-—Para cuando tengas algo de viento llevaremos ocho kilómetros de camino —dije.
+—Para cuando tengas algo de viento, llevaremos ocho kilómetros de camino —dije.
 
 —Bueno, si quiere le dejo que me use a mí.
 
@@ -166,7 +166,7 @@ En la carretera tenía entre los dientes el rabito de la manzana. Me la había c
 
 —¿Dónde estoy? —pregunté.
 
-Se corrió para dejarme subir a su lado.
+Se hizo a un lado para que pudiera subir junto a él.
 
 —¿Cuánto de usted?
 
@@ -178,7 +178,7 @@ Lo estaba esperando. Tenía preparada la respuesta.
 
 Estaba en Italia.
 
-Me enseñó dónde se me ocurría todo lo que hacía falta pensar para estar sentado en la cancela. Una pequeña parte de la actividad tenía lugar en la casa de la que habíamos salido, otra bastante mayor en un edificio largo y bajo de la vertiente francesa de las montañas y una cantidad sorprendente entre mis orejas. Se podía seguir mi avance por la carretera gracias a un ligerísimo aumento de temperatura en una sucesión de casetas muy metidas entre los árboles. Para cuando me acostara aquella noche habría hecho uso de casi todo el espacio disponible en un valle que habíamos recorrido de punta a punta sin ver un alma.
+Me enseñó dónde se me ocurría todo lo que hacía falta pensar para estar sentado en la cancela. Una pequeña parte de la actividad tenía lugar en la casa de la que habíamos salido, otra bastante mayor en un edificio largo y bajo de la vertiente francesa de las montañas y una cantidad sorprendente entre mis orejas. Se podía seguir mi avance por la carretera gracias a un ligerísimo aumento de temperatura en una sucesión de casetas muy metidas entre los árboles. Para cuando me acostara aquella noche, habría hecho uso de casi todo el espacio disponible en un valle que habíamos recorrido de punta a punta sin ver un alma.
 
 En cuanto al dolor, en el poco tiempo que tardé en acomodarme en la cancela lo había sacado entero de debajo de la mesa de la cocina del chico y me lo había llevado al otro lado de las montañas. Thomas miró bien la dirección y se echó a reír.
 
@@ -1010,7 +1010,7 @@ Luego arranqué el motor y subí derecho por la carretera a buscarlo.
 
 * * *
 
-Para cuando saqué el coche del pueblo la lluvia se había cerrado del todo. Los limpiaparabrisas, cada uno de los cuales tenía un acuerdo independiente y muy personal con la parte inferior del cristal, se encontraban de vez en cuando en el centro y hacían todo el recorrido juntos con acompañamiento de un ruido insufrible.
+Para cuando saqué el coche del pueblo, la lluvia se había cerrado del todo. Los limpiaparabrisas, cada uno de los cuales tenía un acuerdo independiente y muy personal con la parte inferior del cristal, se encontraban de vez en cuando en el centro y hacían todo el recorrido juntos con acompañamiento de un ruido insufrible.
 
 A dos kilómetros y medio del pueblo caminaba yo muy deprisa, con la cabeza baja y el agua entrando por detrás de las orejas. Thomas llevaba el sombrero en la mano.
 
@@ -1072,7 +1072,7 @@ Estaba a cuatro patas al otro lado del asiento con la cara muy cerca de la mía.
 
 Me aparté.
 
-Una vez que saqué el asiento y metí el gato debajo de la parte delantera acabamos enseguida. Metí un par de piedras detrás de la rueda y a pasitos sobre el gato llevé el coche los pocos centímetros que necesitaba para subir el neumático a la carretera.
+Una vez que saqué el asiento y metí el gato debajo de la parte delantera, acabamos enseguida. Metí un par de piedras detrás de la rueda y a pasitos sobre el gato llevé el coche los pocos centímetros que necesitaba para subir el neumático a la carretera.
 
 Volví a poner el asiento. Rodeé el coche hasta la puerta del acompañante y me dejé entrar.
 

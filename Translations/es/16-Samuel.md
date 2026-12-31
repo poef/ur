@@ -190,7 +190,7 @@ El jueves lo había atado con mi propia bufanda. Dije hola dos veces más, una c
 
 * * *
 
-Me dio una relación estupenda del viaje de subida. Había habido cierta dificultad con el peso en el otro extremo del lago. Habían tenido que esperar a que bajara una carga de tierra mojada. Al pasar junto al anillo de abajo había pedido prestados unos ojos de la parte de fuera de la carga siguiente. Desde allí veía acercarse los dos grandes extremos de la línea.
+Me dio una relación estupenda del viaje de subida. Había habido cierta dificultad con el peso en el otro extremo del lago. Habían tenido que esperar a que bajara una carga de tierra mojada. Al pasar junto al anillo de abajo, había pedido prestados unos ojos de la parte de fuera de la carga siguiente. Desde allí veía acercarse los dos grandes extremos de la línea.
 
 —¿Tiene que ir usted con ella? —pregunté.
 
@@ -230,7 +230,7 @@ Estaba buscándola cuando se me ocurrió una idea mucho mejor.
 
 * * *
 
-Para cuando volví a la parte delantera de la casa habíamos reservado pasaje para las campanas el lunes en la bajada al valle, sitio para la escalinata en la próxima subida y para nosotros una cita para cenar el segundo domingo después de Pascua en el expreso al otro lado del mundo.
+Para cuando volví a la parte delantera de la casa, habíamos reservado pasaje para las campanas el lunes en la bajada al valle, sitio para la escalinata en la próxima subida y para nosotros una cita para cenar el segundo domingo después de Pascua en el expreso al otro lado del mundo.
 
 La mujer de la cortina estaba en la ventana con la cabeza muy asomada. Había una marquita oscura muy lejos en la vía que al poco se resolvió en una habitación de techo alto con una hilera de ventanales a un lado, todos iluminados. Se veía a la gente levantarse de la mesa. La habitación se nos acercó de lado a la velocidad a la que se le llevaría un plato de sopa a la cama a un señor muy mayor.
 
@@ -272,7 +272,7 @@ Unos cuantos millones ahí abajo. Billones aquí arriba. Le quité seis ceros an
 
 * * *
 
-Para cuando conseguí bajarnos al camión había un buen fuego encendido. Alguien había puesto mis botas encima de la estufa con las puntas justo por fuera del borde. Olía a cuero caliente y a algo bastante más interesante que había en una olla tapada al lado de las botas.
+Para cuando conseguí bajarnos al camión, había un buen fuego encendido. Alguien había puesto mis botas encima de la estufa con las puntas justo por fuera del borde. Olía a cuero caliente y a algo bastante más interesante que había en una olla tapada al lado de las botas.
 
 Bajé las botas y levanté la tapa.
 
@@ -420,7 +420,7 @@ Allí estaba yo en la cama con él, con la manta por encima de la cabeza, desean
 
 Lo había colado en *mi amigo*.
 
-Me senté en la nieve y le devolví las mañanas. Me costó lo mío. Había sitios donde ella había entrado y salido una docena de veces a lo largo del invierno. Cuando terminé me acordaba de haber pasado una semana en la cama con él y tenía una opinión perfectamente formada de cómo sería tenerlo de compañero de cama. Por nada del mundo habría podido decirles cómo me la había formado.
+Me senté en la nieve y le devolví las mañanas. Me costó lo mío. Había sitios donde ella había entrado y salido una docena de veces a lo largo del invierno. Cuando terminé, me acordaba de haber pasado una semana en la cama con él y tenía una opinión perfectamente formada de cómo sería tenerlo de compañero de cama. Por nada del mundo habría podido decirles cómo me la había formado.
 
 *Gracias*, dijo.
 
@@ -498,7 +498,7 @@ Retiró la mano del vaso.
 
 * * *
 
-Cuando volví al muro Thomas estaba lejos en la nieve, de espaldas a mí, inclinado sobre algo. Tenía mi bota en una mano.
+Cuando volví al muro, Thomas estaba lejos en la nieve, de espaldas a mí, inclinado sobre algo. Tenía mi bota en una mano.
 
 Encontré la carta de Bianca. Adjuntaba una copia del relato que yo acababa de recibir de él. En algunos puntos del margen se veía que había tenido muchísimo que decir y había vuelto a quitarlo todo. Al pie me había dejado una pregunta.
 
@@ -616,7 +616,7 @@ Escupió el pelo.
 
 Esperamos. Veía un cuadradito blanco muy pequeño que avanzaba a gran profundidad en el lago. Subió derecho hacia nosotros desde aquel precioso rojo oscuro que tomaba el agua allá abajo. Parecía un hombre en camisa blanca con los brazos extendidos a los lados y encima de cada mano un pez enorme que mantenía la posición con algún que otro golpe perezoso de cola.
 
-Cuando aún le faltaban dos metros buenos para llegar arriba creí saber quién era.
+Cuando aún le faltaban dos metros buenos para llegar arriba, creí saber quién era.
 
 —¿Es Ben?
 
@@ -646,7 +646,7 @@ Ruth tenía una hilera entera en la plancha debajo del alero. Levantó uno con l
 
 Salí a ver cuánto podría llevarme. Podría aprovecharla en toda su longitud a un lado de la casa del bosque. Ya había quitado dos veces la escalera.
 
-Cuando volví tenía la mesa puesta. Me puso un plato y me senté en la silla en que había estado la mañana que le tiré la tostada a Thomas.
+Cuando volví, tenía la mesa puesta. Me puso un plato y me senté en la silla en que había estado la mañana que le tiré la tostada a Thomas.
 
 —¿Le contó qué hacíamos aquí dentro? —pregunté.
 

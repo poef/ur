@@ -294,7 +294,7 @@ Salió a cierta velocidad hacia la izquierda, llevándose el resto de mi persona
 
 Nos quedamos allí tumbados riéndonos. Llevaba una bolsa de red llena de peras verdes y duras, la mayoría de las cuales iban ya calle abajo. Levanté una rodilla justo a tiempo de impedir que una se colara por un desagüe.
 
-Para cuando recogimos la última habíamos recorrido un buen trecho.
+Para cuando recogimos la última, habíamos recorrido un buen trecho.
 
 —¿Sabe usted por casualidad —le pregunté— dónde podría encontrar a una mujer llamada Dora?
 
@@ -388,7 +388,7 @@ En la pared, justo al entrar, tenía un dibujo. Uno agarraba una esquina del pap
 
 —Ahí está el nuestro —dijo.
 
-Pasó una uña a lo largo de uno de los dientes. Era un río. En cuanto parasen las casas iba a entrar por detrás, cruzar de parte a parte la habitación en que estábamos y salir por la puerta de la calle al encuentro del de enfrente.
+Pasó una uña a lo largo de uno de los dientes. Era un río. En cuanto parasen las casas, iba a entrar por la parte de atrás, cruzar de parte a parte la habitación en que estábamos y salir por la puerta de la calle al encuentro del de enfrente.
 
 Veía el otro río bastante más arriba en la calle. Tenía un mirador precioso con un canario dentro.
 
@@ -482,7 +482,7 @@ Nos divertimos bastante haciendo pasar la barca por la casa.
 
 Yo iba a proa. Nos habíamos asegurado de que los cuatro portantes se plegasen hasta quedar pegados a los costados de la barca y habíamos conseguido que el hombre de la calva se sentase en la barra y nos diese la voz de tumbarnos.
 
-Mientras trabajábamos en la barca había habido fuera cientos de personas. Embarcaciones de toda clase que venían de popa a ver el sitio donde tendrían que girar, un hombre subido a una tabla con el pantalón por encima de las rodillas que a golpe de pértiga llevaba una vaca en una bañera, dos muchachas que nadaban de un lado a otro con los extremos de una cinta métrica entre los dientes. Para cuando nos hicimos al agua teníamos todo el largo trecho de río para nosotros solos.
+Mientras trabajábamos en la barca, había habido fuera cientos de personas. Embarcaciones de toda clase que venían de popa a ver el sitio donde tendrían que girar, un hombre subido a una tabla con el pantalón por encima de las rodillas que a golpe de pértiga llevaba una vaca en una bañera, dos muchachas que nadaban de un lado a otro con los extremos de una cinta métrica entre los dientes. Para cuando nos hicimos al agua, teníamos todo el largo trecho de río para nosotros solos.
 
 Miré atrás por encima del hombro. A través de toda la casa veía pasar un poco de toldo azul, una franja de pared blanca, los primeros centímetros del mirador.
 
@@ -492,7 +492,7 @@ El canario tardó una eternidad en quedarse quieto en mitad de la puerta.
 
 Cogimos muy buena carrerilla en el último tramo de agua lisa de la parte de atrás.
 
-Dora nos esperaba en la oscuridad de la casa con las faldas atadas a la cintura y el pelo largo y negro muy extendido en el agua a su alrededor. Al pasar la popa junto a ella puso ambas manos en la punta y nos obsequió con el más magnífico de los empujones.
+Dora nos esperaba en la oscuridad de la casa con las faldas atadas a la cintura y el pelo largo y negro muy extendido en el agua a su alrededor. Al pasar la popa junto a ella, puso ambas manos en la punta y nos obsequió con el más magnífico de los empujones.
 
 Tenía su nuca a poco más de un metro de la nariz. Volvió un poco la cabeza para verla alejarse.
 
@@ -530,7 +530,7 @@ Mucho más allá, en sitios donde todavía era de mañana, habían acabado con l
 
 Tuve que subir mucho más para ver juntarse los extremos.
 
-En el último hueco un hombre de camisa blanca iba soltando un cabo por la popa de una barca. Una vez que lo hubiese pasado al otro lado y hubiese amarrado su extremo se sentaría y una mujer en la orilla de donde había salido tiraría de él para traerlo de vuelta.
+En el último hueco un hombre de camisa blanca iba soltando un cabo por la popa de una barca. Una vez que lo hubiese pasado al otro lado y hubiese amarrado su extremo, se sentaría y una mujer en la orilla de donde había salido tiraría de él para traerlo de vuelta.
 
 Me prestaron la mano de un niño pequeño que, allá arriba en una ventana, llevaba toda la tarde agarrado a un trozo del cabo y al que tres veces habían estado a punto de convencer de que le dejase el turno a otro.
 
@@ -546,7 +546,7 @@ Llevaba un mes en la casa. Había llegado una mañana recomendado por alguien de
 
 —¿Ha conseguido que funcione? —pregunté.
 
-—Es usted como la quinta persona que me lo pregunta hoy. Si llego a tener la menor idea de lo popular que era el dichoso cacharro lo dejo en paz.
+—Es usted como la quinta persona que me lo pregunta hoy. Si llego a tener la menor idea de lo popular que era el dichoso cacharro, lo dejo en paz.
 
 En la barca me había dicho su nombre, tendiéndome muy formalmente una mano por detrás de la cabeza.
 
@@ -950,7 +950,7 @@ Tenía un pie apoyado en la pared a su espalda. Trataba de despegarse de los ri�
 
 Me habría gustado volver a la mañana en que salimos y hacer otra vez toda la puñetera caminata. Llegué a tomar aire para decírselo.
 
-—Hay una parte que me salté en lo del comedor —dije—. Entre la última comida y la reunión uno se quitaba de en medio. En cuanto cruzaba la verja habría allí un hombre con algo que decir de uno y convenía que los demás tuvieran la oportunidad de oírlo.
+—Hay una parte que me salté en lo del comedor —dije—. Entre la última comida y la reunión uno se quitaba de en medio. En cuanto cruzaba la verja, habría allí un hombre con algo que decir de uno y convenía que los demás tuvieran la oportunidad de oírlo.
 
 —¿Entró usted el viernes, Daniel?
 
@@ -1160,7 +1160,7 @@ Había un hombre en una playa con las botas puestas y un paquete de algo envuelt
 
 *Bueno, pues hay alguien a quien echo de menos que no está sentado aquí.*
 
-Se lo había dicho a Anton. Cuando se trataba de un perro había estado segurísimo de pisar terreno firme.
+Se lo había dicho a Anton. Cuando se trataba de un perro, había estado segurísimo de pisar terreno firme.
 
 —¿Le importa —dije— devolverme la carta?
 
@@ -1278,7 +1278,7 @@ Nos quedamos sentados en el puente y se me quedaron los pies helados.
 
 —¿Y los anuncios?
 
-—Los que puse yo se pueden quitar. Si quiere que se quite el de Dora puede subir a hablar con ella usted mismo. Que me aspen si voy a dejar que me elija usted los amigos.
+—Los que puse yo se pueden quitar. Si quiere que se quite el de Dora, puede subir a hablar con ella usted mismo. Que me aspen si voy a dejar que me elija usted los amigos.
 
 —Me parece justo.
 
@@ -1468,7 +1468,7 @@ Saqué otra escamita de pintura de la cuerda.
 
 —Hace tiempo que quiero preguntárselo.
 
-También él tuvo sus más y sus menos con el extremo de la amarra. Para cuando acabó con él había entre los dos un montoncito verde bastante respetable.
+También él tuvo sus más y sus menos con el extremo de la amarra. Para cuando acabó con él, había entre los dos un montoncito verde bastante respetable.
 
 —¿Va a querer tenerme cerca —preguntó— cuando acabemos con todo esto?
 

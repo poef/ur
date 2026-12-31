@@ -26,7 +26,7 @@ Le digo lo que habría hecho yo de haber tenido tiempo. Me habría encargado de 
 
 Luego vuelvo a entrar en el cobertizo para echar otro vistazo.
 
-Cuando alguien le manda a uno un poquito de su vida es una tentación terrible ponerse a husmear por los rincones. Alice suele dejarme bastante margen. Huelo el barro que hay bajo el suelo y veo el reflejo de la parte de abajo de las cosas en el agua negra entre las tablas. Alguien ha cambiado las puertas. En la franja luminosa de tarde que aún se ve entre las dos hojas un niño camina de espaldas por el embarcadero soltando manguera verde.
+Cuando alguien le manda a uno un poquito de su vida, es una tentación terrible ponerse a husmear por los rincones. Alice suele dejarme bastante margen. Huelo el barro que hay bajo el suelo y veo el reflejo de la parte de abajo de las cosas en el agua negra entre las tablas. Alguien ha cambiado las puertas. En la franja luminosa de tarde que aún se ve entre las dos hojas un niño camina de espaldas por el embarcadero soltando manguera verde.
 
 Me gustaría saber si se cae al agua.
 
@@ -96,7 +96,7 @@ La leo entera dos veces. Luego repaso la correspondencia para averiguar qué fue
 
 Encuentro la última vez que lo mencioné. Estábamos recogiendo las sillas después de una fiesta. Había llovido un poco y en las más viejas se habían descosido los asientos por donde iban sujetos al armazón. Nos quedamos hasta muy tarde discutiendo si mandarlas arreglar.
 
-Cuando se enfada conmigo se muerde el labio inferior. Lo veo haciéndolo ahí en el jardín con la silla mojada en las manos. Debería haberme puesto detrás de él y haberlo rodeado con los brazos.
+Cuando se enfada conmigo, se muerde el labio inferior. Lo veo haciéndolo ahí en el jardín con la silla mojada en las manos. Debería haberme puesto detrás de él y haberlo rodeado con los brazos.
 
 A lo mejor lo hice.
 
@@ -130,7 +130,7 @@ Muy por detrás de una agrupación dispersa de estrellas oscuras que se habían 
 
 La mujer me dio las observaciones originales. Un poco más adelante por el sendero había un sitio cómodo para sentarse donde podía apoyar la espalda en una pared caliente.
 
-Para cuando me fui ya sabía adónde quería ir.
+Para cuando me fui, ya sabía adónde quería ir.
 
 Tenía que haber un sitio, en algún punto entre las estrellas oscuras, desde el que pudiera ver salir un sol a todo mi alrededor.
 
@@ -164,7 +164,7 @@ Al principio la cosa va despacio. Vaya adonde vaya tengo que esperar a que me ll
 
 Cuánto me gustaría poder enseñarles cómo se mueve la luz.
 
-Si alguna vez se han sentado al sol junto a un arroyo poco profundo habrán visto esas cintas estrechas de luz que corren por las piedras del fondo. Es muy fácil seguir una durante un trecho. De vez en cuando se juntan dos y por un instante hay un nudito de un brillo insoportable que sale disparado por el costado de una piedra y desaparece.
+Si alguna vez se han sentado al sol junto a un arroyo poco profundo, habrán visto esas cintas estrechas de luz que corren por las piedras del fondo. Es muy fácil seguir una durante un trecho. De vez en cuando se juntan dos y por un instante hay un nudito de un brillo insoportable que sale disparado por el costado de una piedra y desaparece.
 
 Paso mucho tiempo en compañía de nudos así.
 
@@ -198,7 +198,7 @@ Empiezo una pequeña colección de cosas para las que me habría gustado tener c
 
 Está la fuente. Está el día en que se me mezcla tan íntimamente la luz de dos estrellas que tardo seis semanas en separarlas, al cabo de las cuales descubro que tengo tres. Hay una serie larga y muy divertida de equivocaciones mías acerca de la cosa rosada de debajo del hielo.
 
-Mando algunas a casa. Omito las explicaciones siempre que me atrevo, para que otro pueda darse el gusto de averiguarlo. Cuando de veras no me resigno a desprenderme de un descubrimiento mando un poco de lo que me llevó a él y me guardo el final.
+Mando algunas a casa. Omito las explicaciones siempre que me atrevo, para que otro pueda darse el gusto de averiguarlo. Cuando de veras no me resigno a desprenderme de un descubrimiento, mando un poco de lo que me llevó a él y me guardo el final.
 
 Una tarde en que no se me ocurre ninguna otra cosa que tenga especial interés en hacer, salgo al lago con Alice.
 
@@ -270,7 +270,7 @@ Hay un segundo sitio exactamente igual a este.
 
 Lo encuentro al mirar adónde va la luz que pasa de largo sin darme. Está muy lejos. Tengo que mandar allí una parte de mí y durante un tiempo estamos los dos muy ocupados y tenemos muy poco que decirnos.
 
-Cuando recibo noticias de él estoy a mitad de una carta a Alice.
+Cuando recibo noticias de él, estoy a mitad de una carta a Alice.
 
 La dejo abierta.
 
@@ -306,7 +306,7 @@ Me duelen las rodillas. Abajo, junto a la boca del pozo, llevo bastante tiempo d
 
 Vuelvo a la mesa y me siento. Apoyo en ella la palma de la mano. Durante un rato me dedico a entrar en calor.
 
-Cuando empieza a girar la ruedecilla retiro la mano.
+Cuando empieza a girar la ruedecilla, retiro la mano.
 
 * * *
 
@@ -314,7 +314,7 @@ Pasan ciento dieciséis años antes de que encuentre un trozo que pueda recoger.
 
 Para entonces he pasado por algo más de cuatro mil de esos sitios. La mayoría están vacíos. En otros queda mucho, allá abajo en el frío, que todavía no me he atrevido a tocar.
 
-El trozo es transparente. Lo tengo aquí a mi lado en la mesa. Si lo levanto a contraluz y lo giro despacio entre el pulgar y el índice hay un ángulo en el que pierdo las puntas de los dedos. En su lugar, a muchísima distancia, veo unas cuantas estrellas.
+El trozo es transparente. Lo tengo aquí a mi lado en la mesa. Si lo levanto a contraluz y lo giro despacio entre el pulgar y el índice, hay un ángulo en el que pierdo las puntas de los dedos. En su lugar, a muchísima distancia, veo unas cuantas estrellas.
 
 Durante varios días me entretiene lo suficiente el descubrimiento para que se me pase averiguar qué estrellas son.
 

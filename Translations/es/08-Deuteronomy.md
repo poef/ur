@@ -90,7 +90,7 @@ Salí con mi té adonde estaba May.
 
 —¿Alguna vez ha echado una carta al buzón y se ha quedado allí con la mano en la ranura sujetándola por una esquina?
 
-—Una vez. Por aquel entonces llevaba un anillo con un ópalo grande. Tuve que entrar en la tienda a pedir que me abrieran por detrás.
+—Una vez. Por aquel entonces llevaba un anillo con un ópalo grande. Tuve que entrar en la tienda a pedir que me abrieran el buzón por la parte de atrás.
 
 —Tengo bastantes ganas de que él sepa que he escrito la carta. No tengo especial interés en que ella la reciba.
 
@@ -228,7 +228,7 @@ Tuve que volver la cabeza bastante a la derecha.
 
 La veía. La tenía muy por encima de la cabeza.
 
-—Cuando la baje podrá ver el último tramo del vuelo. Tendrá más o menos el mismo tiempo que nos dio ella en su extremo. Que no se le cuele por detrás.
+—Cuando la baje, podrá ver el último tramo del vuelo. Tendrá más o menos el mismo tiempo que nos dio ella en su extremo. Que no se le cuele por detrás.
 
 Iba a preguntarle qué había sido de la ciudad. Bajó la mano.
 
@@ -320,7 +320,7 @@ Se echó a reír.
 
 * * *
 
-Cuando Thomas subió a ver qué había sido de mí ya teníamos a la mujer en la hierba a tamaño natural y habíamos tenido que volver dos veces a por un poco más de codo izquierdo. Se había estirado a coger algo muy adentro de la habitación y por detrás del marco de la ventana apenas teníamos de dónde sacar nada.
+Cuando Thomas subió a ver qué había sido de mí, ya teníamos a la mujer en la hierba a tamaño natural y habíamos tenido que volver dos veces a por un poco más de codo izquierdo. Se había estirado a coger algo muy adentro de la habitación y por detrás del marco de la ventana apenas teníamos de dónde sacar nada.
 
 —Tenemos a los otros dos —le dijo Nell—. Uno en el tejado del mercado y otro en la escalera que baja al mar. Llevamos años buscando al tercero.
 
@@ -362,7 +362,7 @@ Volví a bajar.
 
 —Desde antes de que yo viniera. Llevo aquí ochenta años.
 
-Me senté en el último escalón. Thomas se corrió para hacerme sitio.
+Me senté en el último escalón. Thomas se hizo a un lado para dejarme sitio.
 
 —Creo que me vendría bien un poco de ayuda —dije.
 
@@ -534,7 +534,7 @@ Estaba a medio ponerse el sombrero. Volvió a quitárselo.
 
 Le quité la flor. Se abrió que daba gusto en el hueco de mi mano y de ella salió un escarabajito negro que se metió entre mis dedos.
 
-—Mientras usted buscaba sus cartas yo llevaba ya media página escrita en la cabeza para ella —dije—. Había llegado a preguntarme si contarle lo de Sarah. Que me aspen si sé si se lo habría contado o no.
+—Mientras usted buscaba sus cartas, yo llevaba ya media página escrita en la cabeza para ella —dije—. Había llegado a preguntarme si contarle lo de Sarah. Que me aspen si sé si se lo habría contado o no.
 
 —¿Quiere que vuelva a escribirle?
 

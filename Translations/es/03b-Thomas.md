@@ -36,7 +36,7 @@ Tenía la voz grave, un poco aterciopelada. Me tumbé en el camino de sirga para
 
 El piano era suyo. Hacía ochenta años que lo tenía y era la primera vez que estaba en casa cuando se lo llevaban de un sitio a otro.
 
-Encontramos las ruedas. Para cuando llegamos a la escalinata le había comprado un pequeño velero y había conseguido que me invitara a cenar.
+Encontramos las ruedas. Para cuando llegamos a la escalinata, le había comprado un pequeño velero y había conseguido que me invitara a cenar.
 
 Por entonces vivía en los anillos, en la cara interior de uno de los más antiguos, de cara a la Tierra. En lo que tardamos en quitar la tapa para poder dar la vuelta en el recodo de la escalera me habría dado tiempo de sobra a subirnos a todos a mi casa, piano incluido. El canal pertenecía a una sociedad de la que la madre de mi amigo era socia fundadora. En el agua se podían hacer muchas cosas. Una vez en la orilla se dependía en gran medida de la amabilidad de los vecinos.
 
@@ -154,7 +154,7 @@ Entra por el oeste, muy por encima de los tejados, con el sol detrás del reloj 
 
 La primera vez que ocurrió saqué la cabeza por la ventanilla para verlo y allí estaba yo, grande como una casa, mirándome desde arriba.
 
-Mientras andaba colocando el sol en su sitio para Rosa vino a verme una delegación del paseo marítimo. Bajé a echar un vistazo. Era rigurosamente cierto. La sombra de la noria atravesaba de parte a parte el campo de prácticas de golf.
+Mientras andaba colocando el sol en su sitio para Rosa, vino a verme una delegación del paseo marítimo. Bajé a echar un vistazo. Era rigurosamente cierto. La sombra de la noria atravesaba de parte a parte el campo de prácticas de golf.
 
 Cambiamos de sitio el campo de prácticas.
 
@@ -170,7 +170,7 @@ Volvimos atrás y lo repetimos.
 
 Le encantó. Me hizo bajar en la otra punta del andén y plantarme en el gran portalón lleno de luz donde podría distinguirme desde el tren. Cambiamos de sitio. Probamos a asomarnos ella por una ventanilla y yo por la de al lado y conseguimos que las dos cabezas enormes de allá arriba se dieran un beso, con bastantes ánimos desde abajo.
 
-Para cuando le pasé el ferrocarril me sentía bastante seguro de mí mismo.
+Para cuando le pasé el ferrocarril, me sentía bastante seguro de mí mismo.
 
 Me cogió del brazo.
 
@@ -364,7 +364,7 @@ Entonces la perdí del todo.
 
 Pasé una hora muy agradable. Entré en una tienda y compré una esponja. Ayudé a un hombre a sacar un pulpo vivo de un tramo de tubería de barro. De vez en cuando, por lo general al salir de un sitio oscuro a otro iluminado, sentía una breve y aguda contracción de estómago que llegué a esperar con verdadera ilusión.
 
-Para cuando encendieron las lámparas ya empezaba a preguntarme si se habría ido a casa.
+Para cuando encendieron las lámparas, ya empezaba a preguntarme si se habría ido a casa.
 
 Abajo, junto a la muralla, había una casa de comidas donde me dieron un plato de judías y un pedazo de pan para acompañarlas. Me los llevé a la calle y me senté en el escalón con el plato en las rodillas. Tenía hambre. Me había hecho ilusión enseñarle aquel puente. Pensé en bajar después al paseo marítimo a ver qué tal les había quedado el campo de prácticas.
 

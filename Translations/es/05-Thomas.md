@@ -101,7 +101,7 @@ Mando la chaqueta a casa en un par de piernas que tengo en el pueblo para los re
 
 —Sí.
 
-—Si vas a estar gracioso toda la noche me voy con la chaqueta.
+—Si vas a estar gracioso toda la noche, me voy con la chaqueta.
 
 Cruzamos el pueblo de bajada en silencio, yo con el brazo alrededor de su cintura, él con la mano bien metida en el bolsillo de atrás de mi pantalón. Medio valle sube en dirección contraria a enterarse del resultado. Tres veces tengo que meterlo en un portal para dejar pasar un carro y a la tercera nos quedamos allí hasta que se apagan las luces de la tienda de enfrente.
 
@@ -115,7 +115,7 @@ Es una librería. En la oscuridad repentina me llega el olor de la lona caliente
 
 Tiene la llave.
 
-Eso es lo primero. Lo segundo es que sabe a oscuras dónde pisar en el escalón roto. Para cuando llegamos arriba ya he empezado a preguntarme si a la vieja le gustará mirar.
+Eso es lo primero. Lo segundo es que sabe a oscuras dónde pisar en el escalón roto. Para cuando llegamos arriba, ya he empezado a preguntarme si a la vieja le gustará mirar.
 
 Entonces abre de par en par las contraventanas y veo la habitación.
 
@@ -303,7 +303,7 @@ De vuelta a casa dice que de ninguna manera podría hacerle eso.
 
 Le habría retorcido el pescuezo.
 
-Es esa noche, al volver a subir por los soportales por delante de las tiendas cerradas, con la cabeza caliente de todas las buenas razones que le he dado para tomarle la palabra al hombre, cuando se me ocurre lo de los cincuenta años. Para cuando salimos a la plaza tengo la ley pasada a limpio en el interior de una bolsa de papel y Neri tiene la lengua en mi oreja.
+Es esa noche, al volver a subir por los soportales por delante de las tiendas cerradas, con la cabeza caliente de todas las buenas razones que le he dado para tomarle la palabra al hombre, cuando se me ocurre lo de los cincuenta años. Para cuando salimos a la plaza, tengo la ley pasada a limpio en el interior de una bolsa de papel y Neri tiene la lengua en mi oreja.
 
 Siempre he supuesto que había relación entre ambos hechos.
 
@@ -466,7 +466,7 @@ Iba a tener que volver a casa, a su lado, por mi propio pie.
 
 * * *
 
-Para cuando vuelvo a subir al dormitorio ha pasado lo peor de la travesía y Neri está sentado al borde de la cama con las dos sandalias destrozadas en el regazo. Alza los ojos y me ve en la puerta.
+Para cuando vuelvo a subir al dormitorio, ha pasado lo peor de la travesía y Neri está sentado al borde de la cama con las dos sandalias destrozadas en el regazo. Alza los ojos y me ve en la puerta.
 
 —¿Lo sabías?
 

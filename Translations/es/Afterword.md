@@ -78,7 +78,7 @@ Entramos en bastantes detalles sobre dónde estaría sentado.
 
 Ahí iba a terminar el libro. A mí me tocaba el penúltimo capítulo y Morgen iba a cerrar el conjunto con *Ruth*. Cada una tendría el placer de leer el capítulo de la otra cuando hubiésemos terminado.
 
-En el mío, hacia el final de su vida, Ur consigue que un río doble una esquina y pase de un mundo a otro. En el de Morgen se juntan dos tramos habitados de un anillo y un río entra por detrás en casa de alguien y sale por la puerta principal al encuentro del de enfrente.
+En el mío, hacia el final de su vida, Ur consigue que un río doble una esquina y pase de un mundo a otro. En el de Morgen se juntan dos tramos habitados de un anillo y un río entra en casa de alguien por la parte de atrás y sale por la puerta principal al encuentro del de enfrente.
 
 Puedo decirles lo que escribí cuando Auke me trajo *Ruth*.
 
