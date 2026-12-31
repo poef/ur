@@ -20,9 +20,8 @@ def check(browser, lang, book, width):
     expect(page.locator("#words [data-l]")).to_have_count(8)
     expect(page.locator("#words [data-l].on").first).to_be_visible(timeout=10000)
     expect(page.locator(".transcript")).to_have_count(6)
-    if lang != "en":
-        expect(page.locator("#ur")).to_have_count(1 if lang == "nl" else 0)
-    count = 40 if page.locator("#ur").count() else 22
+    expect(page.locator("#ur")).to_have_count(1)
+    count = 40
     expect(page.locator(".plate img")).to_have_count(count)
     assert page.eval_on_selector_all(".plate img", """async imgs => {
       await Promise.all(imgs.map(img => {img.loading='eager'; return img.decode()}));

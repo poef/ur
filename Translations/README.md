@@ -2,15 +2,15 @@
 
 ## Première lecture en français
 
-La [version de lecture](Ur-fr.html?raw=true) réunit les treize premiers chapitres, de *Genèse* à *Juges*. Où avez-vous reconnu un changement de voix ? À quel endroit avez-vous eu envie de relire une phrase ?
+La [version de lecture](Ur-fr.html?raw=true) réunit les dix-huit chapitres du roman, de *Genèse* à *Thomas VIII*. Où avez-vous reconnu un changement de voix ? À quel endroit avez-vous eu envie de relire une phrase ?
 
-Les quatre chapitres qui suivent *Ur* sont prêts pour une première relecture sur la branche principale. Vous pouvez lire [Ruth](fr/14-Ruth.md), [Thomas VII](fr/15-Thomas.md), [Samuel](fr/16-Samuel.md) et [Thomas VIII](fr/17-Thomas.md) séparément.
+Cette première traduction comprend les quarante illustrations, le deuxième oculaire et le moteur de l’atelier. Les trois postfaces sont disponibles en anglais.
 
 In *Thomas II*, keep « La nuit où nous abolissons la perpétuité » beside « la Veuve ». French hears a life sentence and the guillotine before it hears land. Preserve both readings for review.
 
 Daniel generally uses *j’ai dit* and Thomas *je dis*. Where the speaker is clear, read the line aloud without the tag before deciding.
 
-Run `python3 Translations/build-reading.py fr` to build the French sample at `www/fr/`. All three editions share the illustrated reader, including the workshop wheel and Sussex. [Reader labels](reader-labels.tsv) supply the translated interface. The chapter list for each language lives in the builder. Keep the sample links in [the language selection page](../www/index.html) in sync with that list.
+Run `python3 Translations/build-reading.py fr` to build the illustrated French draft at `www/fr/`. All three editions share the illustrated reader, including the workshop wheel and Sussex. [Reader labels](reader-labels.tsv) supply the translated interface. The chapter list for each language lives in the builder. Keep the chapter links in [the language selection page](../www/index.html) in sync with that list.
 
 ## The Dutch edition
 
@@ -58,7 +58,7 @@ Use [the definitive order](../Ur/README.md) at English tag `v1.0.0`. There are 1
 
 ## Building the illustrated translations
 
-Use [the shared builder](../reader/README.md#building-the-book) for English and the translated editions. The same chapter text supplies the picture transcripts, the workshop wheel and the ten pages of Sussex. A partial edition includes the scenes in its available chapters. When extending the French edition beyond *Juges*, fill in the French *Ur* entries in [anchors.tsv](../reader/anchors.tsv) and update the chapter count in the builder and language chooser.
+Use [the shared builder](../reader/README.md#building-the-book) for English and the translated editions. The same chapter text supplies the picture transcripts, the workshop wheel and the ten pages of Sussex. A partial edition includes the scenes in its available chapters.
 
 ## Reaching more readers
 

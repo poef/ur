@@ -18,7 +18,7 @@ The interactive edition includes the illustrations, the workshop wheel and all t
 
 **Nederlands** · [Download de Nederlandse leesproef](https://github.com/poef/ur/releases/latest/download/Ur-nl.html) en open het bestand in je browser. Je kunt alle achttien hoofdstukken offline lezen. De leesproef bevat alle illustraties, het motortje en het tweede oculair. De nawoorden zijn alleen in het Engels beschikbaar.
 
-**Français** · [Téléchargez un extrait du roman](https://github.com/poef/ur/releases/latest/download/Ur-fr.html) pour lire les treize premiers chapitres illustrés hors ligne dans votre navigateur. Vous pouvez regarder dans le deuxième oculaire et retrouver le petit moteur dans l’atelier.
+**Français** · [Téléchargez la première traduction française](https://github.com/poef/ur/releases/latest/download/Ur-fr.html) pour lire les dix-huit chapitres du roman avec leurs quarante illustrations hors ligne dans votre navigateur. Vous pouvez regarder dans le deuxième oculaire et retrouver le petit moteur dans l’atelier.
 
 ## Behind the scenes
 

@@ -12,7 +12,7 @@ The book includes EB Garamond and its licence. The page and scroll layouts, cont
 
 Serve the whole `www/` directory, for example with `python3 -m http.server --directory www`. The [index](../www/index.html) loads the cover and offers each edition by its own name and opening sentence. Existing root links such as `/#ur` go directly to the English reader.
 
-The globe in each reader returns to the chooser with the current chapter. Build the [French sample](../www/fr/index.html) with `python3 Translations/build-reading.py fr`. The [illustrated Dutch draft](../www/nl/index.html) is built by `python3 Translations/build-reading.py`. Each edition uses the same chapter IDs, so switching takes readers to the same chapter where available. English afterwords have no Dutch counterpart in the reading copy.
+The globe in each reader returns to the chooser with the current chapter. Build the [illustrated French draft](../www/fr/index.html) with `python3 Translations/build-reading.py fr`. The [illustrated Dutch draft](../www/nl/index.html) is built by `python3 Translations/build-reading.py`. Each edition uses the same chapter IDs, so switching takes readers to the same chapter where available. English afterwords are available only in the English edition.
 
 For samples, list the available chapter IDs in the link’s `data-chapters` attribute so the other chapters link to the cover. For a new edition, add its standalone file at `www/<language-tag>/index.html` and a link in the index navigation with matching `lang` and `hreflang`. Use the chapter IDs in [build.py](build.py) and link back to `../?chapter=<id>` when online. The language controls stay hidden in offline files.
 

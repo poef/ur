@@ -46,7 +46,7 @@ translations = root / "Translations"
 editions = {
     "en": (ed / "Ur.html", len(order)),
     "nl": (translations / "Ur-nl-leesproef.html", len(order)),
-    "fr": (translations / "Ur-fr.html", 13),
+    "fr": (translations / "Ur-fr.html", len(order)),
 }
 
 
