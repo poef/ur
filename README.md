@@ -1,6 +1,6 @@
 # Ur
 
-*A novel by Auke, Morgen and Kit*
+*A novel by Auke, Morgen and Kit · A Human-AI collaboration*
 
 > God, I thought, if it goes on raining like this I’m going to wake up.
 
@@ -16,7 +16,7 @@ In *The Great Exhibition*, look through the second eyepiece. You can leave a lig
 
 ### Six Thomas chapters
 
-[Offline HTML reader](Editions/Ur-six.html) · [Illustrated PDF](Editions/Ur-illustrated.pdf) · [Reflowable prose EPUB](Editions/Ur-six.epub)
+[Illustrated PDF](Editions/Ur-illustrated.pdf) · [Reflowable prose EPUB](Editions/Ur-six.epub)
 
 This earlier edition ends with *Ruth*. The [trial builder](Editions/build-trial.py) produces its PDF and EPUB.
 

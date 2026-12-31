@@ -1,6 +1,6 @@
 # Ur
 
-*A novel by Auke, Morgen and Kit*
+*A novel by Auke, Morgen and Kit · A Human-AI collaboration*
 
 [**Read the definitive HTML edition**](../Editions/Ur.html) · [Reading and build notes](../reader/README.md)
 

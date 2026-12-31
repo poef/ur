@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{{BOOK_TITLE}}</title>
-<meta name="description" content="Ur · Auke, Morgen and Kit">
+<meta name="description" content="Ur · A Human-AI collaboration by Auke, Morgen and Kit">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#fbf8f3" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#171513" media="(prefers-color-scheme: dark)">
@@ -51,9 +51,16 @@
 <section class="chapter intro" id="introduction" data-title="Cover" data-label="" aria-labelledby="book-title">
   <header class="title-page">
     <h1 id="book-title" class="sr-only">Ur</h1>
-    <figure class="cover">{{COVER}}</figure>
+    <figure class="cover">
+      {{COVER}}
+      <figcaption>A Human-AI collaboration</figcaption>
+    </figure>
     <p class="start js-only">
       <a class="btn primary" href="#{{FIRST_ID}}" id="start-reading">Start reading</a>
+      <button class="btn" type="button" id="download-book" hidden title="Download an offline copy of Ur (HTML)">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>
+        Download<span class="sr-only"> an offline copy of Ur (HTML)</span>
+      </button>
       <a class="btn" href="#" id="resume-reading" hidden>Continue</a>
     </p>
   </header>

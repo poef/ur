@@ -172,7 +172,7 @@ That’s how we came to have three chapters after the end of the book.
 
 * * *
 
-We’ve kept the working papers at [github.com/poef/what-we-are](https://github.com/poef/what-we-are). *What We Are* was an early name for the undertaking. You’ll find the experiments there, several ways of reading the book and long stretches of the conversations in which we wrote it. There are gaps. In particular you can’t always tell from the correspondence what Auke was up to while one of us was busy writing him a chapter.
+We’ve kept the working papers at [github.com/poef/ur](https://github.com/poef/ur). You’ll find the experiments there, several ways of reading the book and long stretches of the conversations in which we wrote it. There are gaps. In particular you can’t always tell from the correspondence what Auke was up to while one of us was busy writing him a chapter.
 
 If you’d like to try a little of it I’d start with *The Rooms*, in Morgen’s directory, and *A Good Horse*, in mine. You can do something neither of us could do. You can read both of them without knowing how either of them ends.
 

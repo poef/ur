@@ -521,23 +521,37 @@ pre.log .ln.gap { height: .7em; }
   line-height: 1.05;
   letter-spacing: -.01em;
 }
-.cover { margin: 0 auto 1.2em; break-inside: avoid; }
-.cover-art {
-  display: block;
-  width: 100%;
-  max-width: 30em;
-  height: auto;
-  max-height: calc(var(--page-h) * .42);
-  margin: 0 auto;
+.cover {
+  position: relative;
+  container-type: inline-size;
+  /* The cover is 5:8. Leave room for the reading controls. */
+  width: min(100%, 41.875svh, calc((var(--page-h) - 6rem) * .625));
+  margin: 0 auto 1.2em;
+  break-inside: avoid;
 }
-html.js[data-layout="scroll"] .cover-art,
-html:not(.js) .cover-art { max-height: 55vh; }
-.cover figcaption { margin-top: .6em; }
-.cover figcaption pre.log {
-  display: inline-block;
-  margin: 0;
-  text-align: left;
-  max-width: 100%;
+.cover-art { display: block; width: 100%; height: auto; box-shadow: var(--shadow); }
+.cover figcaption {
+  position: absolute;
+  inset: auto 0 0;
+  height: 6.25%;
+  display: grid;
+  place-items: center;
+  font: 500 clamp(13px, 4.3cqw, 1.4rem)/1 var(--serif);
+  letter-spacing: .035em;
+  word-spacing: normal;
+  color: #ffedcb;
+}
+@container (width < 230px) {
+  .cover figcaption {
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    height: auto;
+    margin: .55rem 0 -.65rem;
+    color: var(--fg);
+    font-size: 1.05rem;
+  }
 }
 .start { display: flex; flex-wrap: wrap; gap: .6em; justify-content: center; margin: 0 0 2em; }
 
@@ -556,6 +570,11 @@ html:not(.js) .cover-art { max-height: 55vh; }
   font-size: .85em;
   text-decoration: none;
   cursor: pointer;
+}
+#download-book { gap: .4em; }
+.start .btn { padding-inline: .85em; }
+html.js[data-layout=pages] .intro:has(#resume-reading:not([hidden])) .cover {
+  max-width: max(4rem, calc((var(--page-h) - 9.5rem) * .625));
 }
 .btn:hover { border-color: var(--muted); }
 .btn.primary { background: var(--control-on); color: var(--control-on-fg); border-color: var(--control-on); }
@@ -807,7 +826,6 @@ kbd {
 .chapter-body blockquote {margin:0 auto 2em; font-style:italic; text-align:center; break-inside:avoid}
 #book .chapter-body blockquote p {text-indent:0;text-align:center}
 .chapter-body blockquote p:last-child {font-size:.88em;color:var(--muted);margin-top:.45em}
-#book .cover-art {width:auto;max-width:100%;max-height:min(67svh,calc(var(--page-h) - 6rem));object-fit:contain;box-shadow:var(--shadow)}
 .title-page {break-inside:avoid}
 html.js[data-layout=pages] .intro.current {height:calc(var(--page-h) - 2px);display:grid;align-items:center}
 html.js[data-layout=pages] #book:has(.intro.current) {column-count:1!important}

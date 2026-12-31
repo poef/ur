@@ -177,34 +177,32 @@ def encode(picture):
     return uri(data.getvalue(), "webp")
 
 
-def source_sections(full):
+def source_sections():
     with TemporaryDirectory() as tmp:
-        path = ed / "Ur-six.epub"
-        if full:
-            builder = run_path(str(ed / "build-trial.py"))
-            # The definitive edition has its own order, independent of the six-Thomas trial.
-            keys = "01 02 03 03a 06 04 08 07 03b 09 10 11 12 13 14 15 16 17".split()
-            assert set(keys) | {"05"} == {
-                path.name.split("-")[0] for path in (root / "Ur").glob("[0-9]*.md")
-            }
-            text = dict(zip(keys, builder["trial"](keys), strict=True))
-            for author, filename in [
-                ("Kit", "Afterword.md"),
-                ("Morgen", "Afterword-Morgen.md"),
-            ]:
-                text[author] = (
-                    (root / "Ur" / filename)
-                    .read_text()
-                    .replace("# Afterword", "# Afterword — " + author, 1)
-                )
-            path = Path(tmp) / "complete.epub"
-            builder["make_epub"](path, text)
+        builder = run_path(str(ed / "build-trial.py"))
+        # The definitive edition has its own order, independent of the six-Thomas trial.
+        keys = "01 02 03 03a 06 04 08 07 03b 09 10 11 12 13 14 15 16 17".split()
+        assert set(keys) | {"05"} == {
+            path.name.split("-")[0] for path in (root / "Ur").glob("[0-9]*.md")
+        }
+        text = dict(zip(keys, builder["trial"](keys), strict=True))
+        for author, filename in [
+            ("Kit", "Afterword.md"),
+            ("Morgen", "Afterword-Morgen.md"),
+        ]:
+            text[author] = (
+                (root / "Ur" / filename)
+                .read_text()
+                .replace("# Afterword", "# Afterword — " + author, 1)
+            )
+        path = Path(tmp) / "complete.epub"
+        builder["make_epub"](path, text)
         with ZipFile(path) as book:
             return [
                 html.fromstring(
                     book.read(f"EPUB/text/ch{n:03}.xhtml").decode().split("\n", 1)[1]
                 ).find(".//section")
-                for n in range(1, (len(text) if full else 15) + 1)
+                for n in range(1, len(text) + 1)
             ]
 
 
@@ -245,8 +243,8 @@ def eyepiece(section):
     )
 
 
-def build(full=True):
-    sections = source_sections(full)
+def build():
+    sections = source_sections()
     toc = []
     chapters = []
     for n, c in enumerate(sections, 1):
@@ -259,7 +257,7 @@ def build(full=True):
             f'<li><a href="#{key}" data-target="{key}"><span class="num">{n:02}</span><span class="t">{title}</span></a></li>'
         )
         c.remove(c[0])
-        if full and title == "The Great Exhibition":
+        if title == "The Great Exhibition":
             scene = eyepiece(c)
         if title in ("Thomas III", "Ur"):
             pictures(c, 14 if title == "Ur" else 7)
@@ -288,28 +286,24 @@ def build(full=True):
         CHAPTERS="\n".join(chapters),
     )
     template = read("template.html")
-    if full:
-        values["CSS"] += read("sussex.css")
-        values["JS"] = (
-            values["JS"]
-            .replace("ur:position", "ur:sussex2:position")
-            .replace("ur:read", "ur:sussex2:read")
-        )
-        values["JS"] = read("sussex.js") + "\n" + values["JS"]
-        values["SCENE"] = json.dumps(scene, ensure_ascii=False).replace("<", r"\u003c")
-        template = template.replace(
-            "<script>{{JS}}</script>",
-            read("sussex-dialog.html") + "<script>{{JS}}</script>",
-        )
-        template = template.replace(
-            "{{TOC}}",
-            '{{TOC}}<button id="find-sussex" class="btn">The second eyepiece · Sussex</button>',
-        )
+    values["CSS"] += read("sussex.css")
+    values["JS"] = (
+        values["JS"]
+        .replace("ur:position", "ur:sussex2:position")
+        .replace("ur:read", "ur:sussex2:read")
+    )
+    values["JS"] = read("sussex.js") + "\n" + values["JS"]
+    values["SCENE"] = json.dumps(scene, ensure_ascii=False).replace("<", r"\u003c")
+    template = template.replace(
+        "<script>{{JS}}</script>",
+        read("sussex-dialog.html") + "<script>{{JS}}</script>",
+    )
+    template = template.replace(
+        "{{TOC}}",
+        '{{TOC}}<button id="find-sussex" class="btn">The second eyepiece · Sussex</button>',
+    )
     out = re.sub(r"{{(\w+)}}", lambda m: values[m[1]], template)
     assert out.count('id="stage"') == 1
-    if not full:
-        (ed / "Ur-six.html").write_text(out)
-        return
     # Keep images embedded on the web too. A gifted copy must work offline.
     (ed / "Ur.html").write_text(out)
     (root / "www").mkdir(exist_ok=True)
@@ -318,16 +312,12 @@ def build(full=True):
 
 if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
-    mode = parser.add_mutually_exclusive_group()
-    mode.add_argument(
-        "--six", action="store_true", help="Build only the earlier six-Thomas edition"
-    )
-    mode.add_argument(
+    parser.add_argument(
         "--sussex",
         action="store_true",
         help="Also write the former Ur-Sussex.html filename",
     )
     args = parser.parse_args()
-    build(full=not args.six)
+    build()
     if args.sussex:
         (ed / "Ur-Sussex.html").write_bytes((ed / "Ur.html").read_bytes())
