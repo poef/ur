@@ -1,12 +1,13 @@
 # Thomas
 
-> Et tous deux, main dans la main, à pas lents et incertains,> Par l’Éden prirent leur chemin solitaire.
+> Et tous deux, main dans la main, à pas lents et incertains,\
+> Par l’Éden prirent leur chemin solitaire.
 >
 > — John Milton, *Le Paradis perdu*, livre XII
 
 Je m’offre un après-midi avec Wim au prix d’un petit mensonge qui s’avère d’ailleurs tout à fait inutile.
 
-Il est au fond de mon jardin avec un rouleau de plans sous le bras. Je suis arrivé jusqu’à la fenêtre en maillot de corps et il y a beaucoup de linge sur le fil entre nous. De temps en temps j’ai une très bonne vue sur deux pieds nus d’une longueur remarquable dans des sandales brunes.
+Il est au fond de mon jardin avec un rouleau de plans sous le bras. Je suis arrivé jusqu’à la fenêtre en maillot de corps et il y a beaucoup de linge sur le fil entre nous. De temps en temps, j’ai une très bonne vue sur deux pieds nus d’une longueur remarquable dans des sandales brunes.
 
 — Tu as toujours le grand établi, Daniel ?
 
@@ -26,7 +27,7 @@ Il s’en va.
 
 J’enfile à moitié un pantalon, j’en ressors et je descends le jardin en courant. Il est allé jusqu’au petit pont de fer et il revient.
 
-— Je pourrais me libérer, dis-je.
+— Je pourrais me libérer, je dis.
 
 — Ça ne t’ennuierait pas ?
 
@@ -34,15 +35,15 @@ J’enfile à moitié un pantalon, j’en ressors et je descends le jardin en co
 
 Nous sommes mardi. J’ai deux jours pour récupérer l’établi.
 
-Il est pour l’instant en possession d’une société de dames qui s’emploient à réaliser une maquette exacte et en état de marche de la ville telle qu’elle était le matin du grand vent. À un bout elles ont bien avancé l’ancienne criée et elles ont énormément de mal à établir la hauteur au-dessus du niveau de la mer de la marche à la porte latérale de l’église.
+Il est pour l’instant en possession d’une société de dames qui s’emploient à réaliser une maquette exacte et en état de marche de la ville telle qu’elle était le matin du grand vent. À un bout, elles ont bien avancé l’ancienne criée et elles ont énormément de mal à établir la hauteur au-dessus du niveau de la mer de la marche à la porte latérale de l’église.
 
 Je la connais à une bonne couche de peinture près. J’avais posé un niveau dessus la veille au soir. Il était question d’amener de l’eau douce des collines et nous avions parcouru à genoux tout ce côté de la place à la recherche d’un endroit où la faire passer.
 
 Je m’amuse énormément à les regarder essayer de la déduire de la longueur des jambes d’un cheval sur une photographie.
 
-En échange de l’usage de l’établi je leur donne la soirée. Elles sont furieuses contre moi. Elles l’ont tout entière, y compris vingt minutes d’un très grand prix dans la salle du café de la Grue dont elles n’ont jamais eu une vue satisfaisante de l’intérieur.
+En échange de l’usage de l’établi, je leur donne la soirée. Elles sont furieuses contre moi. Elles l’ont tout entière, y compris vingt minutes d’un très grand prix dans la salle du café de la Grue dont elles n’ont jamais eu une vue satisfaisante de l’intérieur.
 
-Le lendemain matin deux d’entre elles se présentent avec l’établi sur une charrette. Nous restons un bon moment plantés au milieu de la route à discuter pour savoir qui va payer les dégâts.
+Le lendemain matin, deux d’entre elles se présentent avec l’établi sur une charrette. Nous restons un bon moment plantés au milieu de la route à discuter pour savoir qui va payer les dégâts.
 
 — Qu’est-ce que vous pensiez qu’il allait lui arriver, dit l’une d’elles, quand vous nous l’avez prêté ?
 
@@ -58,7 +59,7 @@ Nous remettons l’établi dans la cuisine contre la cloison près de la porte. 
 
 Dans les années qui ont passé depuis mon dernier après-midi avec Wim j’ai eu quantité d’occasions de savoir comment il va.
 
-Nous avons des amis communs. Il y a là-haut dans les collines une fille qui l’aime autant que moi et avec qui j’ai depuis longtemps un arrangement pour la fourniture de certains fromages. Je l’ai vu deux fois pour l’affaire de l’écluse. Nous sommes allés à un mariage. Au mariage je l’ai entendu demander à un homme à deux places de moi s’il voulait bien allonger le bras et lui passer un peu de pain bis.
+Nous avons des amis communs. Il y a là-haut dans les collines une fille qui l’aime autant que moi et avec qui j’ai depuis longtemps un arrangement pour la fourniture de certains fromages. Je l’ai vu deux fois pour l’affaire de l’écluse. Nous sommes allés à un mariage. Au mariage, je l’ai entendu demander à un homme à deux places de moi s’il voulait bien allonger le bras et lui passer un peu de pain bis.
 
 Je l’ai fait à sa place.
 
@@ -70,7 +71,7 @@ J’ai acheté de ce pain pour jeudi.
 
 * * *
 
-Il est en avance. J’ai laissé la porte d’entrée ouverte depuis le petit déjeuner et il entre par derrière, pose ses plans sur la table de la cuisine et va à l’établi.
+Il est en avance. J’ai laissé la porte d’entrée ouverte depuis le petit déjeuner et il entre par l’arrière, pose ses plans sur la table de la cuisine et va à l’établi.
 
 — Tu as eu les dames.
 
@@ -82,9 +83,9 @@ Il est en avance. J’ai laissé la porte d’entrée ouverte depuis le petit d�
 
 — C’est moi qui ai fait le cheval.
 
-Je le fais bien rire avec l’histoire de la marche. Il me faut un moment pour m’habituer à avoir toute la longueur de la cuisine entre nous. Depuis quelque temps je fais quelque chose d’un peu particulier quand j’ai l’occasion de me rappeler à quoi ressemble Wim. Je le fais apparaître jusqu’aux yeux et je laisse le reste se débrouiller tout seul.
+Je le fais bien rire avec l’histoire de la marche. Il me faut un moment pour m’habituer à avoir toute la longueur de la cuisine entre nous. Depuis quelque temps, je fais quelque chose d’un peu particulier quand j’ai l’occasion de me rappeler à quoi ressemble Wim. Je le fais apparaître jusqu’aux yeux et je laisse le reste se débrouiller tout seul.
 
-Il porte une chemise avec un très grand nombre de petits boutons décalés d’une boutonnière à partir du quatrième. Il y a sur son menton un endroit qu’il a manqué en se rasant et en défaisant la ficelle des plans il s’y attaque avec l’ongle du pouce. Le poil vient. Il le dépose avec beaucoup de soin sur le papier blanc et pose un pouce à chaque bout.
+Il porte une chemise avec un très grand nombre de petits boutons décalés d’une boutonnière à partir du quatrième. Il y a sur son menton un endroit qu’il a manqué en se rasant et, en défaisant la ficelle des plans, il s’y attaque avec l’ongle du pouce. Le poil vient. Il le dépose avec beaucoup de soin sur le papier blanc et pose un pouce à chaque bout.
 
 — On devrait pouvoir s’en tirer avec à peu près ça, dit-il.
 
@@ -94,7 +95,7 @@ Je me penche pour voir.
 
 Ce qu’il m’a apporté, c’est un dessin, à environ cinquante fois la grandeur nature, d’un coude de retour à l’arrière d’un réfrigérateur.
 
-Je peux vous en montrer l’original dans la cuisine de ma mère. Si on enfonçait le balai plus loin qu’il ne pouvait être d’aucune utilité et qu’on tirait un bon coup, on pouvait faire en sorte que tout le machin noir de derrière se décroche des petits supports de caoutchouc du haut et bascule contre le mur. C’était à moi de me glisser derrière pour le remettre.
+Je peux vous en montrer l’original dans la cuisine de ma mère. Si on enfonçait le balai plus loin qu’il ne pouvait être d’aucune utilité et qu’on tirait bien fort, on pouvait faire en sorte que tout le machin noir de derrière se décroche des petits supports de caoutchouc du haut et bascule contre le mur. C’était à moi de me glisser derrière pour le remettre.
 
 Le coude de la table de cuisine tiendrait dans une poche de gilet. Il y en a plusieurs millions en cours de fabrication et Wim aimerait savoir pourquoi, quand il en a un bon nombre qui marchent gentiment ensemble, il faut qu’il envoie quelqu’un donner un coup de pied dans la tuyauterie.
 
@@ -108,7 +109,7 @@ Je le regarde.
 
 — C’était donc ça ? Ça fait des années que je me demande ce que je foutais là-dessous la tête dans un sac à provisions.
 
-Il y a une période d’environ onze minutes la nuit où nous perdons la vieille ville pendant laquelle Wim et moi avons libre accès chacun à l’enfance de l’autre. Ça nous a coûté très cher de démêler le plus gros. Il y a pas mal de choses auxquelles on nous a conseillé de ne pas toucher.
+Il y a une période d’environ onze minutes, la nuit où nous perdons la vieille ville, pendant laquelle Wim et moi avons libre accès chacun à l’enfance de l’autre. Ça nous a coûté très cher de démêler le plus gros. Il y a pas mal de choses auxquelles on nous a conseillé de ne pas toucher.
 
 — C’était un filet ?
 
@@ -124,11 +125,11 @@ J’ai le pouce dessus.
 
 L’après-midi passe à une vitesse tout à fait indécente.
 
-Nous montons une longueur de sa tuyauterie sur l’établi, nous y suspendons d’un côté une rangée de petites ailettes noires et de l’autre nous apportons la chaleur au moyen d’une bande de quelque chose qu’il a enroulée autour de lui sous sa chemise. Il en a les marques tout autour de la taille. Pour les deux derniers tours je dois le suivre dans la cuisine avec le tuyau.
+Nous montons une longueur de sa tuyauterie sur l’établi, nous y suspendons d’un côté une rangée de petites ailettes noires et de l’autre nous apportons la chaleur au moyen d’une bande de quelque chose qu’il a enroulée autour de lui sous sa chemise. Il en a les marques tout autour de la taille. Pour les deux derniers tours, je dois le suivre dans la cuisine avec le tuyau.
 
 Notre premier différend porte sur l’opportunité de déjeuner avant de mettre en route. Il gagne. Nous mangeons le pain debout à l’établi avec des harengs marinés et un bol de ces petits oignons roses qu’on trouve en amont à cette époque de l’année.
 
-Il y a une soupape dans chaque coude. À une certaine température elle se soulève un rien de son siège pour laisser passer un peu plus de liquide froid, se refroidit, se rassied. On peut en entendre fonctionner une en appuyant le bout dur d’un crayon contre le tuyau et l’autre contre le petit rabat qu’on a devant l’oreille.
+Il y a une soupape dans chaque coude. À une certaine température, elle se soulève un rien de son siège pour laisser passer un peu plus de liquide froid, se refroidit, se rassied. On peut en entendre fonctionner une en appuyant le bout dur d’un crayon contre le tuyau et l’autre contre le petit rabat qu’on a devant l’oreille.
 
 J’écoute bien.
 
@@ -140,17 +141,17 @@ J’écoute bien.
 
 Il me remet dans l’oreille le nez froid et humide du crayon.
 
-Il y a un faible crépitement irrégulier plutôt agréable comme les premières gouttes de pluie sur une tente. Une des soupapes fait beaucoup plus de bruit que les autres et je la cherche à tâtons avec le crayon quand j’en trouve un peu plus loin une deuxième qui fait tout autant de bruit. Un moment elles vont de concert. Je commence à comprendre.
+Il y a un faible crépitement irrégulier, plutôt agréable, comme les premières gouttes de pluie sur une tente. Une des soupapes fait beaucoup plus de bruit que les autres et je la cherche à tâtons avec le crayon quand j’en trouve un peu plus loin une deuxième qui fait tout autant de bruit. Un moment, elles vont de concert. Je commence à comprendre.
 
 Je pose le crayon.
 
-De l’autre bout de l’établi nous arrive une claque très satisfaisante.
+De l’autre bout de l’établi, nous arrive une claque très satisfaisante.
 
 Puis une autre.
 
 — Ça y est, dit Wim.
 
-À mi-chemin du jardin la chatte s’arrête une patte arrière en l’air.
+À mi-chemin du jardin, la chatte s’arrête, une patte arrière en l’air.
 
 La troisième fois que le tuyau retombe, tout le mur derrière l’établi rue et une longue fente blanche monte dans le plâtre jusqu’à la petite fenêtre au-dessus de la porte.
 
@@ -162,15 +163,15 @@ Je coupe la chaleur. Wim a la main posée sur le mur au-dessus de sa tête.
 
 Il retire sa main. Un bon carré de plâtre de trente centimètres de côté vient avec et à travers les lattes nous avons vue sur la pièce où j’ai mis les choses que je ne voulais pas lui laisser voir.
 
-Il y a sur le buffet cinq pains bis différents. À chacun il manque une tranche à un bout. J’ai eu beaucoup de mal à décider de quel boulanger c’était.
+Il y a sur le buffet cinq pains bis différents. À chacun, il manque une tranche à un bout. J’ai eu beaucoup de mal à décider de quel boulanger c’était.
 
 * * *
 
-À trois heures nous avons bien centré le plus gros du problème au-dessus du port.
+À trois heures, nous avons bien centré le plus gros du problème au-dessus du port.
 
 De là-dedans, à condition d’avoir la lumière derrière, on a une vue superbe en remontant à l’intérieur d’un coude. Je suis couché par terre sur le dos avec les boutons de la chemise de Wim qui me descendent le long de la joue et la chaleur qui vient petit à petit à mesure qu’il la laisse filtrer entre ses doigts. Il a eu à sa disposition une paire d’yeux assez petits pour passer par la soupape et je lui en ai emprunté un.
 
-— Là, dis-je. Reste là.
+— Là, je dis. Reste là.
 
 Voilà la petite lèvre polie qui se soulève du siège. Le passage s’ouvre. Il est encore en train de s’ouvrir quand une légère dépression fait le tour de la face inférieure de la lèvre et qu’une goutte d’eau que j’y ai mise exprès s’aplatit et rebondit.
 
@@ -186,7 +187,7 @@ J’en attrape un.
 
 Wim pousse un hurlement et se redresse sous l’établi.
 
-— Pardon, dis-je. C’était toi ?
+— Pardon, je dis. C’était toi ?
 
 — Oui.
 
@@ -196,9 +197,9 @@ Wim pousse un hurlement et se redresse sous l’établi.
 
 Je ris tellement qu’il faut que je sorte de dessous. Je passe la tête au-dessus du bord juste à temps pour voir le dernier mètre vingt de tuyau descendre de l’établi par ses propres moyens en emportant la moutarde.
 
-À quatre heures et demie nous pouvons le faire faire à n’importe quelles deux soupapes de notre choix, à une assez grande distance l’une de l’autre. Nous en sommes à la troisième théière et la pièce à côté s’est révélée très commode.
+À quatre heures et demie, nous pouvons le faire faire à n’importe quelles deux soupapes de notre choix, à une assez grande distance l’une de l’autre. Nous en sommes à la troisième théière et la pièce à côté s’est révélée très commode.
 
-— Ça va sur quoi ? dis-je.
+— Ça va sur quoi ? je dis.
 
 — Un vaisseau.
 
@@ -218,13 +219,13 @@ Je connais cette fenêtre.
 
 * * *
 
-Pendant près de deux ans durant la guerre j’ai à cette fenêtre un homme avec une bonne paire de jumelles. Il y a sur la face interne de la plus éloignée des deux lunes de Mars un chantier où on a fait à une époque d’excellents petits bâtiments rapides à l’usage des gens pressés de quitter la Terre. Nous en avons eu un certain nombre sur le fleuve pendant la guerre et un qui l’a parcouru dans toute sa longueur à une hauteur au-dessus de l’eau que j’estimerais à deux mètres.
+Pendant près de deux ans durant la guerre, j’ai à cette fenêtre un homme avec une bonne paire de jumelles. Il y a sur la face interne de la plus éloignée des deux lunes de Mars un chantier où on a fait à une époque d’excellents petits bâtiments rapides à l’usage des gens pressés de quitter la Terre. Nous en avons eu un certain nombre sur le fleuve pendant la guerre et un qui l’a parcouru dans toute sa longueur à une hauteur au-dessus de l’eau que j’estimerais à deux mètres.
 
 L’homme aux jumelles a l’habitude de me donner à la fin de sa journée un petit compte rendu de ce qu’ils ont fabriqué. Il y en a un que je garde sous la main pour le plaisir des dernières secondes. Quelqu’un fait entrer tout doucement par le bout ouvert du chantier un appareil très gros et très coûteux. Mon homme a mis les pieds sur l’appui de la fenêtre pour regarder. Par-dessus ses chaussures je vois une ligne brillante courir tout le long du sol, toute l’immense mâchoire du chantier se relever et emporter d’une bouchée un morceau de l’appareil et, à travers l’énorme nuage de débris qui fonce sur moi, un homme en blouse blanche en train d’ouvrir un parapluie.
 
 Ça fait près d’un an que nous attendons qu’ils essaient de fermer la porte.
 
-Dans la vue que m’a apportée Wim ce sont les mêmes chaussures qui sont posées sur l’appui de la fenêtre.
+Dans la vue que m’a apportée Wim, ce sont les mêmes chaussures qui sont posées sur l’appui de la fenêtre.
 
 — Il y est encore ?
 
@@ -280,11 +281,11 @@ Il y a dans cet après-midi une heure environ que je n’ai aucun plaisir à me 
 
 Je la passe en grande partie à dire à Wim ce qu’il peut s’attendre à subir de la part de ceux qui l’ont persuadé de partir. J’en connais certains. J’ai fait sortir des gens de chez eux. Je sais de quels moyens ils disposent pour faire faire à un homme ce qu’ils veulent et ce qu’ils font de lui quand ils en ont fini avec lui.
 
-Wim m’écoute. Une fois il se lève et sort pour aller aux cabinets. Quand il revient il a la chatte avec lui.
+Wim m’écoute. Une fois, il se lève et sort pour aller aux cabinets. Quand il revient, il a la chatte avec lui.
 
-J’en suis déjà bien loin dans mon récit du dernier hiver dans les collines quand je remarque la position de la chatte.
+J’en suis déjà bien loin dans mon récit du dernier hiver dans les collines quand je remarque la façon dont la chatte est installée.
 
-Elle est sur le dos tout le long de son avant-bras, la tête dans sa main et les pattes de devant qui pendent mollement en l’air, exactement comme je m’efforce depuis bientôt un an de l’amener à se coucher sur moi.
+Elle est sur le dos tout le long de son avant-bras, la tête dans sa main et les pattes de devant qui pendent mollement en l’air, exactement comme je m’efforce depuis bientôt un an de la convaincre de s’installer avec moi.
 
 — Je vais te manquer ? me demande-t-il.
 
@@ -306,7 +307,7 @@ Il y a un très long silence dans la cuisine.
 
 J’accepte.
 
-Le vendredi je demande l’autorisation de monter au chantier et le lundi une femme descend me voir au sujet d’une omission assez grave dans le compte rendu que j’ai fait de mes activités dans le voisinage de Mars.
+Le vendredi, je demande l’autorisation de monter au chantier et le lundi une femme descend me voir au sujet d’une omission assez grave dans le compte rendu que j’ai fait de mes activités dans le voisinage de Mars.
 
 Je me doute bien de ce qui m’attend. Je sors l’homme au parapluie et je lui passe la scène jusqu’au bout.
 
@@ -328,39 +329,39 @@ On m’a demandé comment on pouvait passer aussi près que moi de la fin d’un
 
 Eh bien, prenez cette semaine-là.
 
-Le lundi, pendant que je suis assis dans le jardin avec la femme du chantier, je fais partie d’un groupe d’une quarantaine de personnes qui essaient de faire parcourir à un train-hôpital les dix derniers kilomètres qui le séparent de la mer sur une voie dont nous avons réussi à retrouver un peu moins du tiers. Derrière nous dans les terres il y a toute une région où aucun des deux camps ne laisse entrer l’autre pour réparer quoi que ce soit et comme l’hôpital a été construit par des gens des deux rives on a de bonnes chances de pouvoir l’en sortir si on arrive à le maintenir sur ses roues.
+Le lundi, pendant que je suis assis dans le jardin avec la femme du chantier, je fais partie d’un groupe d’une quarantaine de personnes qui essaient de faire parcourir à un train-hôpital les dix derniers kilomètres qui le séparent de la mer sur une voie dont nous avons réussi à retrouver un peu moins du tiers. Derrière nous, dans les terres, il y a toute une région où aucun des deux camps ne laisse entrer l’autre pour réparer quoi que ce soit et comme l’hôpital a été construit par des gens des deux rives on a de bonnes chances de pouvoir l’en sortir si on arrive à le maintenir sur ses roues.
 
-Le mardi j’ai des ennuis avec les gens de l’hôpital pour avoir laissé un homme remonter la voie chercher ses oies.
+Le mardi, j’ai des ennuis avec les gens de l’hôpital pour avoir laissé un homme remonter la voie chercher ses oies.
 
-Le mercredi je vais voir où ils en sont du pont. Il y a au milieu du fleuve une grande jeune femme dans l’eau brune jusqu’aux seins qui veut savoir si c’est moi qui fais toutes ces histoires pour le pont. C’est moi. Elle me prête un de ses après-midi où elle va voir sa mère dans un endroit que je connais très bien de l’autre côté. Il y avait là autrefois une longue rue de maisons blanchies à la chaux jusqu’en haut, mitres de cheminée comprises, et à des kilomètres de là on pouvait les voir se refléter dans le fleuve.
+Le mercredi, je vais voir où ils en sont du pont. Il y a au milieu du fleuve une grande jeune femme dans l’eau brune jusqu’aux seins qui veut savoir si c’est moi qui fais toutes ces histoires pour le pont. C’est moi. Elle me prête un de ses après-midi où elle va voir sa mère dans un endroit que je connais très bien de l’autre côté. Il y avait là autrefois une longue rue de maisons blanchies à la chaux jusqu’en haut, mitres de cheminée comprises, et à des kilomètres de là on pouvait les voir se refléter dans le fleuve.
 
 Il faut qu’elle demande à un homme avec une brouette où était la rue.
 
 J’accepte de venir lui donner un coup de main pour le pont.
 
-Le mercredi soir j’en ai plein le ventre de toute cette saloperie et je suis couché dans mon lit les yeux grands ouverts à écouter l’horloge de l’église faire le tour du cadran en souhaitant qu’il soit jeudi.
+Le mercredi soir, j’en ai plein le ventre de toute cette saloperie et je suis couché dans mon lit les yeux grands ouverts à écouter l’horloge de l’église faire le tour du cadran en souhaitant qu’il soit jeudi.
 
 J’apprends beaucoup plus tard que le dernier des accords censés avoir mis fin à la guerre a été signé le lundi. Mon exemplaire arrive dans une pièce du vieux chantier où depuis neuf mois un couple d’hirondelles élève sa petite famille à l’ombre de mon chapeau.
 
 * * *
 
-Le jeudi Wim me laisse entrer dans le bois.
+Le jeudi, Wim me laisse entrer dans le bois.
 
-Il s’est fait précéder d’un morceau de jeudi qu’on lui a envoyé de Mars. En ce moment la lumière met près d’un quart d’heure à nous parvenir. Nous entrons ensemble jusqu’où il a préparé les choses pour moi, le reste de la matinée en route derrière. Il y a dans la montée un long passage assez dénudé avec des racines mouillées en travers du sentier, une bonne épaisseur de feuilles de hêtre pourpre par-dessus et çà et là un petit tas extrêmement glissant de poires d’un jaune vif. Je dis quelque chose à propos des poires.
+Il s’est fait précéder d’un morceau de jeudi qu’on lui a envoyé de Mars. En ce moment, la lumière met près d’un quart d’heure à nous parvenir. Nous entrons ensemble jusqu’à l’endroit où il a préparé les choses pour moi, le reste de la matinée en route derrière. Il y a dans la montée un long passage assez dénudé avec des racines mouillées en travers du sentier, une bonne épaisseur de feuilles de hêtre pourpre par-dessus et çà et là un petit tas extrêmement glissant de poires d’un jaune vif. Je dis quelque chose à propos des poires.
 
 — Je me disais bien qu’elles te plairaient, dit-il. Prends-en une.
 
-J’en prends une. Elle est un peu passée et sent la bière. Arrivé au milieu je m’apprête à mettre la langue dans le creux d’où un pépin s’est détaché et je découvre que je suis déjà assez loin sur la pente et que la poire est restée en bas près de l’arbre.
+J’en prends une. Elle est un peu passée et sent la bière. Arrivé au milieu, je m’apprête à mettre la langue dans le creux d’où un pépin s’est détaché et je découvre que je suis déjà assez loin sur la pente et que la poire est restée en bas près de l’arbre.
 
 Je la rejoins avec la très agréable sensation de descendre à toute vitesse à vélo sans avoir à s’occuper de la route.
 
-— Où es-tu ? dis-je.
+— Où es-tu ? je dis.
 
 — Fais-moi goûter.
 
 Je suis occupé à lui trouver un bout de poire sans traces de brun quand je sens les petits bords tranchants de ses dents de devant se refermer sur l’intérieur de ma lèvre inférieure.
 
-— C’est pas mal du tout, dis-je.
+— C’est pas mal du tout, je dis.
 
 — Continue à monter.
 
@@ -374,7 +375,7 @@ Je laisse la goutte descendre dans le bois.
 
 Revoilà l’animal qui va un peu moins vite maintenant, avec toute une affaire qui se prépare dans ses pattes à propos d’un saut qu’il va devoir faire. Ce saut m’excite beaucoup. Je prends moi-même un peu d’élan. Me voilà emporté hors du bois par-dessus un fossé profond avec un talus de terre rouge de l’autre côté et pendant tout le temps que je suis en l’air j’ai sous moi toute la largeur de la colline, jusqu’à la dernière de ses feuilles qui cède un peu au passage du vent.
 
-Sur le talus d’en face je pose un pied.
+Sur le talus d’en face, je pose un pied.
 
 C’est là.
 
@@ -412,9 +413,9 @@ Il se relève. Son poids se reporte sur le pied droit avec une fraction de secon
 
 Il me regarde.
 
-— Pardon, dis-je.
+— Pardon, je dis.
 
-— Pour ce qui est du mal de tête je crois que tu peux nous tenir pour unanimes.
+— Pour ce qui est du mal de tête, je crois que tu peux nous tenir pour unanimes.
 
 Je remonte la colline. C’est exprès qu’ils ont fait passer les racines en travers du sentier. Il y a à la lisière du bois une longue discussion en cours sur une proposition de laisser dorénavant le sentier se débrouiller tout seul et pendant quelques minutes on me permet d’y prendre part.
 
@@ -426,7 +427,7 @@ Je redescends jusqu’en bas.
 
 Il est dans la cuisine en train de déballer un morceau de fromage.
 
-— Comment es-tu sorti ? dis-je.
+— Comment es-tu sorti ? je dis.
 
 — Tu voulais me voir.
 
@@ -442,7 +443,7 @@ Il pose le papier.
 
 Je prends un couteau dans le tiroir et je nous coupe à chacun un morceau de fromage.
 
-— Je pense que ça devrait être possible, dis-je.
+— Je pense que ça devrait être possible, je dis.
 
 — Je sais que tu le penses.
 
@@ -478,7 +479,7 @@ Si vous avez déjà fait enlever le toit d’une maison, vous connaissez le peti
 
 Je descends.
 
-Il y a une entaille sur le bord de la grande roue à l’endroit où j’ai laissé échapper un toc d’entraînement il y a bientôt trois cents ans. Depuis le temps je propose de venir y faire quelque chose.
+Il y a une entaille sur le bord de la grande roue à l’endroit où j’ai laissé échapper un toc d’entraînement il y a bientôt trois cents ans. Depuis le temps, je propose de venir y faire quelque chose.
 
 Les tabourets sont encore chauds.
 
@@ -494,7 +495,7 @@ Il voudrait savoir quand il pourra avoir le reste des affaires du chantier.
 
 Il me donne la liste.
 
-Je commence à lui répondre assez sèchement quand j’arrive au bas de la première page. Nous avons un boulot de tous les diables à la maison. Si j’arrive à faire faire dix kilomètres à un hôpital en panne un lundi c’est en grande partie grâce à ceux qui ont eu la présence d’esprit de maintenir quelques-unes de ces choses en état de marche dans des circonstances dont je lui donnerais très volontiers un échantillon s’il voulait descendre une semaine.
+Je commence à lui répondre assez sèchement quand j’arrive au bas de la première page. Nous avons un boulot de tous les diables à la maison. Si j’arrive à faire faire dix kilomètres à un hôpital en panne un lundi, c’est en grande partie grâce à ceux qui ont eu la présence d’esprit de maintenir quelques-unes de ces choses en état de marche dans des circonstances dont je lui donnerais très volontiers un échantillon s’il voulait descendre une semaine.
 
 Il dit qu’il descend vendredi. Est-ce que j’aimerais venir jeter un coup d’œil au nouveau chantier ?
 
@@ -538,7 +539,7 @@ Elle doit ressortir au secours de son bout de ficelle.
 
 J’examine le reste de la liste.
 
-Je me suis donné un certain mal pour m’entendre avec une entreprise sur la Lune pour la fourniture des petites lèvres polies. J’en ai prévu pour deux fois la durée de vie du vaisseau. À la dernière page de la liste il y a le nom de l’homme qui m’a montré comment obtenir ce fini sur le dessous de la lèvre.
+Je me suis donné un certain mal pour m’entendre avec une entreprise sur la Lune pour la fourniture des petites lèvres polies. J’en ai prévu pour deux fois la durée de vie du vaisseau. À la dernière page de la liste, il y a le nom de l’homme qui m’a montré comment obtenir ce fini sur le dessous de la lèvre.
 
 Je le trouve au chantier voisin en train de discuter avec une jeune femme de l’opportunité de se mettre au lit avec encore de l’abrasif sur les mains.
 
@@ -546,13 +547,13 @@ Je le trouve au chantier voisin en train de discuter avec une jeune femme de l�
 
 Il me montre.
 
-C’est un petit soleil rouge avec une famille de sept planètes et une huitième en bonne voie dans le noir au bord de l’image. Je sais à peu près où le trouver dans le ciel. Du fond du jardin de Jo on pourrait mettre le bout du doigt dessus et il resterait de la place pour les deux étoiles brillantes de part et d’autre.
+C’est un petit soleil rouge avec une famille de sept planètes et une huitième en bonne voie dans le noir au bord de l’image. Je sais à peu près où le trouver dans le ciel. Du fond du jardin de Jo, on pourrait mettre le bout du doigt dessus et il resterait de la place pour les deux étoiles brillantes de part et d’autre.
 
 — Sur laquelle allez-vous habiter ?
 
 — Oh, moi je reste ici. J’ai une classe qui part au printemps. Vous voulez venir vendredi voir s’ils y arrivent ?
 
-Il a la classe depuis neuf ans. Depuis trois ans ils se passent de la Lune. À la fin de la semaine ils se proposent de se passer de lui.
+Il a la classe depuis neuf ans. Depuis trois ans, ils se passent de la Lune. À la fin de la semaine, ils se proposent de se passer de lui.
 
 J’y vais le vendredi.
 
@@ -564,9 +565,9 @@ Il me faut un moment pour trouver l’autre bout de l’affaire. Il y a au-delà
 
 Les premiers à être partis par deux ont eu le temps d’envoyer quelques nouvelles à la maison. Il y a de très jolies photos de l’intérieur d’une longue cavité dans un bloc de roche avec une grande profondeur d’eau claire au milieu et sur toute la longueur d’une paroi, à la lumière d’un soleil que je ne trouve sur aucune des cartes dont je me suis jamais servi, les ombres de gens qui dansent.
 
-En rentrant du chantier je lie conversation avec une femme dont la mère a participé au premier des départs.
+En rentrant du chantier, je lie conversation avec une femme dont la mère a participé au premier des départs.
 
-— Elle est partie ? dis-je.
+— Elle est partie ? je dis.
 
 — Grands dieux, non. Elle voulait les voir tous partis le plus vite possible. Ça faisait des années qu’elle essayait de les faire enfermer quelque part. Vous avez eu affaire à ce qui s’est passé au pôle Sud ?
 
@@ -584,15 +585,15 @@ Elle a une photographie de sa mère au travail sur la nouvelle lune. Une petite 
 
 — Elles se ressemblaient beaucoup, les deux lunes ?
 
-— Oh, on voyait la différence, dit-elle. Sur la nôtre on voyait où il y avait eu des arbres.
+— Oh, on voyait la différence, dit-elle. Sur la nôtre, on voyait où il y avait eu des arbres.
 
-Elle descend à l’arrêt suivant. J’ai passé avec elle un moment délicieux. Comme nous nous éloignons du quai je vois un groupe de gens qui se dépêchent le long du quai avec un énorme bouquet de fleurs qui les précède de loin à hauteur de taille.
+Elle descend à l’arrêt suivant. J’ai passé avec elle un moment délicieux. Comme nous nous éloignons, je vois un groupe de gens qui se dépêchent le long du quai avec un énorme bouquet de fleurs qui les précède de loin à hauteur de taille.
 
 J’aurais aimé lui demander comment ils s’y prenaient.
 
 * * *
 
-Le premier jeudi après mon retour je descends au nouveau chantier vers six heures du matin. J’ai une idée au sujet des petites soupapes dont le succès dépend de la possibilité de bâcler un peu la finition du dessous des lèvres.
+Le premier jeudi après mon retour, je descends au nouveau chantier vers six heures du matin. J’ai une idée au sujet des petites soupapes dont le succès dépend de la possibilité de bâcler un peu la finition du dessous des lèvres.
 
 Wim y est avant moi.
 
@@ -608,7 +609,7 @@ J’applaudis.
 
 — Continue.
 
-Je continue. Au bout d’un moment j’ai de la compagnie. Beaucoup de compagnie. Je dois aller de plus en plus vite pour ne pas me laisser distancer quand Wim tire un coup sur le fil et toute la salle se disloque autour de moi dans la plus agréable confusion de gens qui prennent leurs manteaux et se marchent sur les pieds et veulent savoir si quelqu’un a le programme.
+Je continue. Au bout d’un moment, j’ai de la compagnie. Beaucoup de compagnie. Je dois aller de plus en plus vite pour ne pas me laisser distancer quand Wim tire d’un coup sec sur le fil et toute la salle se disloque autour de moi dans la plus agréable confusion de gens qui prennent leurs manteaux et se marchent sur les pieds et veulent savoir si quelqu’un a le programme.
 
 Il faut que je sorte pour voir ce qu’il a fait.
 
@@ -616,11 +617,11 @@ C’est une bosse en creux.
 
 Chaque fois qu’une des petites saloperies lâche, il y a un choc qui remonte le tuyau pour encourager la suivante. Il s’est arrangé pour que le choc revienne de la bosse attraper la lèvre dans sa descente et la priver d’une bonne moitié de son rebond.
 
-— Salaud, dis-je. Espèce de parfait salaud.
+— Salaud, je dis. Espèce de parfait salaud.
 
 J’ai eu tout le trajet du retour pour trouver comment faire.
 
-Il a le pouce dans la bouche. Il l’en sort juste le temps de me montrer quoi en faire et part à la recherche d’un chiffon. J’essaie. On peut faire la bosse avec le pouce si on prend la pièce juste à la sortie de la machine, quand on sent encore dessus l’odeur de la chaleur. Si on appuie un peu trop longtemps on obtient une très jolie empreinte des spirales de la pulpe du pouce.
+Il a le pouce dans la bouche. Il l’en sort juste le temps de me montrer quoi en faire et part à la recherche d’un chiffon. J’essaie. On peut faire la bosse avec le pouce si on prend la pièce juste à la sortie de la machine, quand on sent encore dessus l’odeur de la chaleur. Si on appuie un peu trop longtemps, on obtient une très jolie empreinte des spirales de la pulpe du pouce.
 
 Pendant des années après ça, si on sait où chercher, on peut relever presque toutes les empreintes digitales de Wim sur un vaisseau de six kilomètres de long.
 
@@ -630,19 +631,19 @@ Nous avons les jeudis pendant six ans.
 
 Je peux vous faire un très bon récit du premier et un récit passable du dernier. Quant aux autres, tous ceux que je veux sont quelque part au milieu et j’ai toutes les peines du monde à les démêler. Il y a celui où nous arrivons à faire surgir la chatte à travers le port sur un signal donné de la pièce à côté. Il y a l’épouvantable jeudi où il faut que nous allions voir le cheval. Il y a celui où nous restons à bavarder jusqu’à ce que nous entendions passer la charrette du pain.
 
-Il y en a trois où nous nous disputons si fort qu’il rentre chez lui avant le déjeuner. Une de ces fois-là il doit revenir chercher le déjeuner.
+Il y en a trois où nous nous disputons si fort qu’il rentre chez lui avant le déjeuner. Une de ces fois-là, il doit revenir chercher le déjeuner.
 
 Nous abattons pas mal de travail.
 
-Il y a un point que j’aimerais vous faire apprécier au sujet de la bosse. On la veut à un endroit différent sur chaque coude et on veut un moyen d’être sûr que, quel que soit le nombre de coudes qu’on monte côte à côte, on n’en aura jamais une longue série de pareils. Nous avons des femmes qui arrivent en fin de journée avec un sac à chaque bras et qui font des affaires d’or dans le troc. Une fois je trouve dehors dans la rue un jeune homme qui a étalé tout le travail de sa matinée le long du trottoir et qui en cherche deux ou trois bien profondes tout en haut vers le sommet du coude.
+Il y a un point que j’aimerais vous faire apprécier au sujet de la bosse. On la veut à un endroit différent sur chaque coude et on veut un moyen d’être sûr que, quel que soit le nombre de coudes qu’on monte côte à côte, on n’en aura jamais une longue série de pareils. Nous avons des femmes qui arrivent en fin de journée avec un sac à chaque bras et qui font des affaires d’or dans le troc. Une fois, je trouve dehors dans la rue un jeune homme qui a étalé tout le travail de sa matinée le long du trottoir et qui en cherche deux ou trois bien profondes tout en haut vers le sommet du coude.
 
-Avec un des coudes il a fait une flûte. Il nous la donne si on lui trouve les trois autres.
+Avec un des coudes, il a fait une flûte. Il nous la donne si on lui trouve les trois autres.
 
 J’ai toujours la flûte.
 
 * * *
 
-La quatrième année une délégation de chez nous vient nous voir.
+La quatrième année, une délégation de chez nous vient nous voir.
 
 Je suis encore assez vieux jeu en la matière pour me représenter chez nous à deux ou trois kilomètres d’ici en remontant la route derrière moi. Ils viennent d’un endroit sur la face cachée de la Lune où l’on accueille les gens qui rentrent des étoiles.
 
@@ -666,7 +667,7 @@ Il fait un temps superbe cet après-midi dehors. J’entends par là que j’ai 
 
 Je descends les derniers mètres en une série de bonds lents admirablement calculés et je viens buter contre une petite barrière blanche.
 
-Le temps que je remette les pieds par terre elle a fait le tour de la petite cabane de l’autre côté et m’a ouvert le portail.
+Le temps que je remette les pieds par terre, elle a fait le tour de la petite cabane de l’autre côté et m’a ouvert le portail.
 
 — Remontez, s’il vous plaît, et descendez encore une fois.
 
@@ -682,7 +683,7 @@ Me voilà tout entier qui descends la pente à ma rencontre, jusqu’à la petit
 
 Puis je suis sur la chaise.
 
-— Je vous demande pardon, dit-elle. En général je vous fais entrer avant que vous vous cogniez à la barrière.
+— Je vous demande pardon, dit-elle. En général, je vous fais entrer avant que vous vous cogniez à la barrière.
 
 Il y a devant moi une tasse de quelque chose de chaud et dans la pièce à côté une discussion épouvantable à propos d’un coup que quelqu’un a joué sur un plateau. Je tends une main vers la tasse. C’est une bonne main. Elle a la cicatrice d’un travail que j’ai fait à dix-neuf ans. Il y a sous l’ongle de l’index un endroit où ça me lance encore un peu à cause d’une chose que j’ai faite hier après-midi.
 
@@ -702,9 +703,9 @@ Agnes me laisse prendre ma tasse de thé.
 
 Nous enjambons avec précaution les gens au plateau pour atteindre une porte au bout du couloir.
 
-De l’autre côté de la porte il manque une très grande partie de la Lune.
+De l’autre côté de la porte, il manque une très grande partie de la Lune.
 
-Je reste là accroché à la poignée, le regard qui file le long d’avenues et d’avenues de hautes et minces colonnes grises, chacune dans sa petite flaque de lumière à elle. Très loin je distingue les bases sombres d’une deuxième série qui descend à leur rencontre. Un petit train de wagonnets vides s’éloigne de nous dans l’allée centrale. Tout le temps que je reste là les wagonnets continuent à déboucher derrière le battant de la porte.
+Je reste là accroché à la poignée, le regard qui file le long d’avenues et d’avenues de hautes et minces colonnes grises, chacune dans sa petite flaque de lumière à elle. Très loin, je distingue les bases sombres d’une deuxième série qui descend à leur rencontre. Un petit train de wagonnets vides s’éloigne de nous dans l’allée centrale. Tout le temps que je reste là les wagonnets continuent à déboucher derrière le battant de la porte.
 
 Ça sent le béton neuf.
 
@@ -758,7 +759,7 @@ J’emporte le verre.
 
 * * *
 
-Depuis qu’elle m’a montré la longueur du bâtiment je me propose de faire une observation sur les besoins probables d’une population d’émigrants avec la plupart desquels nous nous parlons encore et dont on pourrait raisonnablement attendre un petit préavis de leur intention de rentrer à la maison.
+Depuis qu’elle m’a montré la longueur du bâtiment, je me propose de faire une observation sur les besoins probables d’une population d’émigrants avec la plupart desquels nous nous parlons encore et dont on pourrait raisonnablement attendre un petit préavis de leur intention de rentrer à la maison.
 
 J’ai le bon sens de la garder pour moi.
 
@@ -778,7 +779,7 @@ Nous devons attendre quelques minutes pour rentrer dans le couloir. Il y a quelq
 
 — Vous en avez beaucoup ? je lui demande.
 
-— L’année dernière on en a eu onze. L’année d’avant on a eu une lettre.
+— L’année dernière, on en a eu onze. L’année d’avant, on a eu une lettre.
 
 — Qu’est-ce qu’elle disait ?
 
@@ -788,7 +789,7 @@ Nous devons attendre quelques minutes pour rentrer dans le couloir. Il y a quelq
 
 Elle me regarde.
 
-— Son vaisseau avait fait escale à trente-huit années-lumière d’ici. Ça faisait six jours qu’il était assis dans un machin de la taille d’une baignoire en fer-blanc quand il a écrit. Il pouvait en faire sortir une lettre mais pour passer lui-même par le même bout de fil il lui aurait fallu près d’un siècle. Il voulait savoir où aller prendre le bateau.
+— Son vaisseau avait fait escale à trente-huit années-lumière d’ici. Ça faisait six jours qu’il était assis dans un machin de la taille d’une baignoire en fer-blanc quand il a écrit. Il pouvait en faire sortir une lettre mais, pour passer lui-même par le même bout de fil, il lui aurait fallu près d’un siècle. Il voulait savoir où aller prendre le bateau.
 
 — On ne le lui avait pas dit ?
 
@@ -810,7 +811,7 @@ Elle glisse un pied sous un des hommes par terre et lui fait faire un peu de pla
 
 * * *
 
-Le jeudi je parle des tuyaux à Wim.
+Le jeudi, je parle des tuyaux à Wim.
 
 Nous pouvons leur céder toute notre prochaine livraison si nous sommes disposés à passer un hiver à faire un grand détour chaque fois que nous voulons aller de l’autre côté du bois. J’ai vérifié tous les chiffres. Il retourne la première page et regarde le dessin au dos.
 
@@ -836,7 +837,7 @@ Il y a trois dessins. L’un d’eux est un peu fantaisiste. Je me suis fait aid
 
 Je les mets bien à plat sur l’établi avec la moutarde à un bout et mon coude à l’autre.
 
-Sur le vaisseau de Wim il sera très facile de se renvoyer chez soi. Il faut être prêt à faire savoir à quelqu’un à bord qu’on s’en va. J’aimerais vous donner un moyen de le faire discrètement. L’ami qui m’a aidé pour le troisième dessin est l’homme qui s’est occupé pour nous de la porte sur Mars. Il m’a fait une très jolie lampe de lecture.
+Sur le vaisseau de Wim, il sera très facile de se renvoyer chez soi. Il faut être prêt à faire savoir à quelqu’un à bord qu’on s’en va. J’aimerais vous donner un moyen de le faire discrètement. L’ami qui m’a aidé pour le troisième dessin est l’homme qui s’est occupé pour nous de la porte sur Mars. Il m’a fait une très jolie lampe de lecture.
 
 Wim examine bien les dessins. Il passe de l’autre côté de l’établi et les regarde de là.
 
@@ -854,13 +855,13 @@ Je lui montre.
 
 — Le type qui voudrait descendre.
 
-Je monte sur l’établi pour lui montrer. Il monte avec moi. Nous regardons par-dessus l’abat-jour la tête d’un petit garçon vue de dos. Quelqu’un a fait un très beau travail en lui coupant les cheveux en ligne parfaitement droite sur la nuque. S’il veut bien tourner un peu la tête à droite on pourra atteindre le bout de l’os derrière son oreille.
+Je monte sur l’établi pour lui montrer. Il monte avec moi. Nous regardons par-dessus l’abat-jour la tête d’un petit garçon vue de dos. Quelqu’un a fait un très beau travail en lui coupant les cheveux en ligne parfaitement droite sur la nuque. S’il veut bien tourner un peu la tête à droite, on pourra atteindre le bout de l’os derrière son oreille.
 
 Wim attend qu’il tourne la tête.
 
 — Où tu l’as trouvé ?
 
-— Oh, c’est un des miens, dis-je. C’est moi à neuf ans environ. Tu as déjà eu un de ces trucs qu’on entend dans les dents ?
+— Oh, c’est un des miens, je dis. C’est moi à neuf ans environ. Tu as déjà eu un de ces trucs qu’on entend dans les dents ?
 
 — Oui.
 
@@ -896,7 +897,7 @@ Wim a la décence de me laisser aller jusqu’au bout de ma phrase.
 
 * * *
 
-Nous finissons par mettre les dessins avec le reste des choses qui montent au vaisseau. À l’extérieur du rouleau Wim écrit en grosses lettres très lisibles à quoi sert l’appareil et à l’intérieur je glisse une petite notice sur la façon de l’enlever.
+Nous finissons par mettre les dessins avec le reste des choses qui montent au vaisseau. À l’extérieur du rouleau, Wim écrit en grosses lettres très lisibles à quoi sert l’appareil et, à l’intérieur, je glisse une petite notice sur la façon de l’enlever.
 
 Je reçois pas mal de lettres à ce sujet. L’une d’elles, d’un homme qui en sait assez long sur les difficultés qu’on a à échapper aux gens qui vous aiment, je la garde dans ma poche les deux années qui suivent. Je me dis toujours que je vais bien trouver quelque chose à lui dire.
 
@@ -912,17 +913,17 @@ Il ne m’était pas venu à l’esprit qu’il puisse faire ça.
 
 Il y a un soir, assez tard dans l’affaire, où nous sommes assis par terre le dos contre le devant de l’établi avec deux tuyaux en travers des genoux. Nous travaillons à en faire sortir le reste d’air, les balançant d’un côté et de l’autre entre nous, laissant la bulle courir vers le bout le plus haut, l’amenant chaque fois un peu plus loin dans le coude. Une merveilleuse lumière de beurre entre au ras de la fenêtre et je vois l’ombre de la bulle sur le mur derrière la tête de Wim.
 
-— Tu crois, dis-je, que si tu m’avais dit bien clairement cette nuit-là que tu voulais rester là-dedans avec Lise j’aurais trouvé un moyen de m’arranger ?
+— Tu crois, je dis, que si tu m’avais dit bien clairement cette nuit-là que tu voulais rester là-dedans avec Lise j’aurais trouvé un moyen de m’arranger ?
 
 — Je te l’ai dit bien clairement, Daniel.
 
 La bulle nous échappe. Je la sens descendre la longue pente du tuyau vers mon pied droit.
 
-— Oui, dis-je.
+— Oui, je dis.
 
 Je lève le pied. Wim baisse l’autre bout et nous la rattrapons juste avant l’endroit où il aurait fallu démonter l’extrémité pour y avoir de nouveau accès.
 
-— J’allais te demander autre chose, dis-je.
+— J’allais te demander autre chose, je dis.
 
 — Je sais.
 
@@ -932,13 +933,13 @@ Nous continuons à balancer le tuyau.
 
 J’ai une photographie prise dans le jardin le jour où ils partent.
 
-En haut du chantier il a fallu creuser profondément dans la lune pour pouvoir ouvrir le toit. Ils ont fait vitrer le fond du trou et si vous regardez à travers l’herbe sur la photographie vous pouvez voir une bonne partie du vaisseau entre nos pieds.
+En haut du chantier, il a fallu creuser profondément dans la lune pour pouvoir ouvrir le toit. Ils ont fait vitrer le fond du trou et si vous regardez à travers l’herbe sur la photographie vous pouvez voir une bonne partie du vaisseau entre nos pieds.
 
 Il y a une longue table avec dessus une quantité prodigieuse de fleurs. Il y en a dans des vases, d’autres dans divers appareils assez coûteux empruntés au vaisseau et beaucoup sont tout simplement posées là en gros tas humides pour que les gens se servent. Elles sont arrivées de partout. Il y a chez nous des gens qui cultivent des fleurs en prévision de ce jour depuis bien avant que je sache qu’il y en aurait un.
 
-Il y a des petits enfants qui courent en tous sens sous la table. Le petit garçon qui a le bout de la nappe sur la tête a de très bonnes chances de se faire tomber le tout dessus. Dans une minute il va falloir que j’aille y faire quelque chose.
+Il y a des petits enfants qui courent en tous sens sous la table. Le petit garçon qui a le bout de la nappe sur la tête a de très bonnes chances de se faire tomber le tout dessus. Dans une minute, il va falloir que j’aille y faire quelque chose.
 
-Là-bas tout au bout du jardin une femme dans une belle robe bleue dit quelques mots aux gens qui partent.
+Là-bas, tout au bout du jardin, une femme dans une belle robe bleue dit quelques mots aux gens qui partent.
 
 J’aimerais que vous voyiez le mal qu’elle s’est donné. Il y a une grande foule autour d’elle dont beaucoup de gens assez impatients de s’en aller et elle a quelque chose à dire aussi aux gens qui sont encore dans le vaisseau. Elle fait monter le jardin autour d’elle à une hauteur telle que quiconque passe en dessous dans le bois peut la voir très à son aise se détacher sur le ciel.
 
@@ -952,19 +953,19 @@ Quelqu’un lui crie que lui, c’est déjà fait.
 
 Elle lui fait une place sur le muret et attend qu’il ait fait tout le tour du jardin pour venir la prendre.
 
-Je le connais. Il fait partie de ceux qui depuis des mois là-haut au bout du vaisseau essaient de faire entrer encore quelques mètres de bonne terre au-delà des poiriers.
+Je le connais. Il fait partie de ceux qui, depuis des mois, là-haut au bout du vaisseau, essaient de faire entrer encore quelques mètres de bonne terre au-delà des poiriers.
 
 Elle met ses lunettes.
 
-— Nous ne pouvons pas venir vous chercher. Nous avons bien essayé de trouver comment nous pourrions faire et si vous avez quinze jours devant vous j’ai toutes les raisons pour lesquelles nous ne pouvons pas, en tout petits caractères, au dos de cette feuille.
+— Nous ne pouvons pas venir vous chercher. Nous avons bien essayé de trouver comment nous pourrions faire et, si vous avez quinze jours devant vous, j’ai toutes les raisons pour lesquelles nous ne pouvons pas, en tout petits caractères, au dos de cette feuille.
 
 Elle la retourne pour leur montrer.
 
 — Si vous arrivez jusqu’à nous, nous vous accueillerons.
 
-Un instant je crois que c’est tout. Elle baisse les yeux sur le bout de papier et il y a dessus quelque chose qui la fait sourire.
+Un instant, je crois que c’est tout. Elle baisse les yeux sur le bout de papier et il y a dessus quelque chose qui la fait sourire.
 
-— Alors à propos du mot « vous » il y a eu beaucoup de courrier.
+— Alors, à propos du mot « vous » il y a eu beaucoup de courrier.
 
 Un immense éclat de rire monte du bois en dessous. Je le sens monter par mes pieds. L’homme assis à côté d’elle sur le mur se prend la figure dans les mains.
 
@@ -984,13 +985,13 @@ Je ne saurai jamais qui le voulait par écrit.
 
 * * *
 
-Sur la photographie je suis debout un peu en retrait de la table. J’ai un bras autour de Wim et il a la tête tournée vers moi et quelle que soit la chose qui nous fait rire j’ai dû fermer les yeux.
+Sur la photographie, je suis debout un peu en retrait de la table. J’ai un bras autour de Wim et il a la tête tournée vers moi et, quelle que soit la chose qui nous fait rire, j’ai dû fermer les yeux.
 
 Je peux vous dire ce qui nous fait rire.
 
-Nous sommes allés tout au bout du bois pour une dernière visite. J’ai pris mon élan pour sauter le fossé et je l’ai franchi haut la main et pour la première fois depuis que je connais les lieux je n’ai pas eu le moindre mal en posant le pied de l’autre côté. Il va y avoir là au printemps tout un flanc de colline dont j’ai eu un petit avant-goût et quand nous remontons dans le jardin j’en suis à crever d’envie.
+Nous sommes allés tout au bout du bois pour une dernière visite. J’ai pris mon élan pour sauter le fossé et je l’ai franchi haut la main et, pour la première fois depuis que je connais les lieux, je n’ai pas eu le moindre mal en posant le pied de l’autre côté. Il va y avoir là au printemps tout un flanc de colline dont j’ai eu un petit avant-goût et, quand nous remontons dans le jardin, j’en suis à crever d’envie.
 
-— Oh, c’est un beau vaisseau, dis-je. Je partirais bien à bord.
+— Oh, c’est un beau vaisseau, je dis. Je partirais bien à bord.
 
 — Pourquoi tu ne le fais pas ?
 
@@ -1022,15 +1023,15 @@ Je la lui donne.
 
 — Ça t’ennuie si je l’envoie à quelques personnes ? je lui demande.
 
-Il me regarde bien. À la façon dont il doit déplacer sa tête pour voir ma figure je peux vous dire à deux centimètres près où en est le soleil derrière la mienne.
+Il me regarde bien. À la façon dont il doit déplacer la tête pour voir ma figure, je peux vous dire à deux centimètres près où en est le soleil derrière la mienne.
 
 — Oui, dit-il. Ça m’ennuie.
 
-Je suis si déconcerté que je manque lui demander pourquoi.
+Je suis si déconcerté que je manque de lui demander pourquoi.
 
-— Bien sûr, dis-je.
+— Bien sûr, je dis.
 
-Je la range. Pendant un petit moment je suis très occupé à le faire partir. Il y a un sac à retrouver et on lui a laissé un paquet quelque part par ici et il y a une chose qu’on m’a demandé de lui rappeler et dont ni lui ni moi ne nous souvenons. Nous arrivons en haut du long escalier qui descend dans le vaisseau.
+Je la range. Pendant un petit moment, je suis très occupé à le faire partir. Il y a un sac à retrouver et on lui a laissé un paquet quelque part par ici et il y a une chose qu’on m’a demandé de lui rappeler et dont ni lui ni moi ne nous souvenons. Nous arrivons en haut du long escalier qui descend dans le vaisseau.
 
 — Daniel.
 
@@ -1048,15 +1049,15 @@ Il descend quelques marches et remonte.
 
 * * *
 
-Le jeudi les dames viennent chercher l’établi.
+Le jeudi, les dames viennent chercher l’établi.
 
 Nous démontons les pieds, le passons par la fenêtre et le mettons sur la charrette. Il y a une petite difficulté au tournant pour s’engager sur le pont. Je sors leur donner un coup de main et je finis par faire avec elles tout le trajet du retour.
 
-Elles ont posé le toit de la criée. C’est à tomber par terre. Chaque petite tuile rouge a été accrochée à ses deux chevilles à elle et du côté du fleuve où il a fallu les tailler en biais elles l’ont fait avec le dos d’un couteau et une bonne partie du rang du bas est ébréchée.
+Elles ont posé le toit de la criée. C’est à tomber par terre. Chaque petite tuile rouge a été accrochée à ses deux chevilles à elle et, du côté du fleuve, où il a fallu les tailler en biais, elles l’ont fait avec le dos d’un couteau et une bonne partie du rang du bas est ébréchée.
 
 Je passe l’après-midi perché sur un haut tabouret à contempler la ville en dessous de moi.
 
-Elles ont des ennuis avec l’eau à la porte latérale de l’église. Deux fois depuis que je suis assis là elles ont fait tourner le vent au nord-ouest et ni l’une ni l’autre fois elles n’ont réussi à faire passer ne serait-ce qu’une goutte par-dessus la marche.
+Elles ont des ennuis avec l’eau à la porte latérale de l’église. Deux fois depuis que je suis assis là, elles ont fait tourner le vent au nord-ouest et ni l’une ni l’autre fois elles n’ont réussi à faire passer ne serait-ce qu’une goutte par-dessus la marche.
 
 Je sais ce qu’elles ont fait. Je le vois très bien d’ici.
 

@@ -6,6 +6,10 @@ La [version de lecture](Ur-fr.html?raw=true) réunit les treize premiers chapitr
 
 Les quatre chapitres qui suivent *Ur* sont prêts pour une première relecture sur la branche principale. Vous pouvez lire [Ruth](fr/14-Ruth.md), [Thomas VII](fr/15-Thomas.md), [Samuel](fr/16-Samuel.md) et [Thomas VIII](fr/17-Thomas.md) séparément.
 
+In *Thomas II*, keep « La nuit où nous abolissons la perpétuité » beside « la Veuve ». French hears a life sentence and the guillotine before it hears land. Preserve both readings for review.
+
+Daniel generally uses *j’ai dit* and Thomas *je dis*. Where the speaker is clear, read the line aloud without the tag before deciding.
+
 Run `python3 Translations/build-reading.py fr` to build the French sample at `www/fr/`. All three editions share the illustrated reader, including the workshop wheel and Sussex. [Reader labels](reader-labels.tsv) supply the translated interface. The chapter list for each language lives in the builder. Keep the sample links in [the language selection page](../www/index.html) in sync with that list.
 
 ## The Dutch edition

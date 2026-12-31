@@ -4,7 +4,7 @@ Il s’est mis à neiger le jour où nous devions descendre les cloches.
 
 Ça faisait alors six semaines que j’habitais là-haut et si vous me demandiez maintenant où j’ai habité cet hiver-là j’aurais assez de mal à choisir entre la maison dans le bois avec son escalier pas fini, un lit dans un placard pratiqué dans le mur de la pièce où on gardait les cordes et l’arrière du camion dont nous disposions pour descendre la pierre au nouvel emplacement. Nous avions là-dedans un poêle où on pouvait faire une belle flambée avec ce qui se détachait des poutres quand on en enlevait l’écorce et il y avait toujours quelqu’un qui montait se mettre à l’abri avec quelque chose à manger.
 
-May était montée deux fois. La première fois elle était repartie tellement en colère qu’elle en avait oublié ses chaussures. Il y avait tout un parti pour laisser la chose passer par-dessus le bord avec le reste de la montagne et elle avait participé au dessin d’un appareil qui vous permettrait de descendre tout doucement en compagnie du bâtiment pour mieux apprécier le comportement des fondations au moment où elles commenceraient à travailler.
+May était montée deux fois. La première fois, elle était repartie tellement en colère qu’elle en avait oublié ses chaussures. Il y avait tout un parti pour laisser la chose passer par-dessus le bord avec le reste de la montagne et elle avait participé au dessin d’un appareil qui vous permettrait de descendre tout doucement en compagnie du bâtiment pour mieux apprécier le comportement des fondations au moment où elles commenceraient à travailler.
 
 J’avais été tout à fait partisan d’enlever le toit. Il y avait là-dedans un morceau que je voulais à tout prix pour l’escalier.
 
@@ -30,7 +30,7 @@ J’ai passé une demi-heure des plus intéressantes avec elle. Elle m’a fait 
 
 — J’aimerais assez le voir de dos.
 
-— Moi aussi, ai-je dit. Il faudrait remonter l’échafaudage.
+— Moi aussi, j’ai dit. Il faudrait remonter l’échafaudage.
 
 — Oui, a-t-elle dit. C’est ce que je craignais.
 
@@ -44,7 +44,7 @@ J’ai réussi à joindre May en bas.
 
 Elle est montée voir. Nous avons eu l’avis du monsieur qui avait fait la sculpture, du moins ce qu’il en avait laissé dans le compte rendu d’un différend qu’il avait eu avec les gens qui avaient présenté la facture du fer.
 
-En fin de compte nous avons entièrement soulagé le mur. Nous l’avons traversé de part en part avec les poutres, nous les avons fait porter sur deux tréteaux juste à l’intérieur de l’ouverture et nous avons fait dépasser les autres bouts à l’arrière de l’église avec le camion dessus pour faire un peu de poids.
+En fin de compte, nous avons entièrement soulagé le mur. Nous l’avons traversé de part en part avec les poutres, nous les avons fait porter sur deux tréteaux juste à l’intérieur de l’ouverture et nous avons fait dépasser les autres bouts à l’arrière de l’église avec le camion dessus pour faire un peu de poids.
 
 Jeudi la cloche était en bas.
 
@@ -52,9 +52,9 @@ J’ai été chargé de faire une bonne photographie du fer pour la femme qui av
 
 * * *
 
-La neige est partie aussi vite qu’elle était venue. J’étais sur le mur depuis le petit jour. De là je voyais jusqu’au fond de la vallée et assez loin sur la route qui remontait de l’autre côté. Un homme la montait à une assez belle allure son manteau sur le bras.
+La neige est partie aussi vite qu’elle était venue. J’étais sur le mur depuis le petit jour. De là, je voyais jusqu’au fond de la vallée et assez loin sur la route qui remontait de l’autre côté. Un homme la montait à une assez belle allure son manteau sur le bras.
 
-Au tournant de la ferme j’ai bien vu les talons de ses chaussures.
+Au tournant de la ferme, j’ai bien vu les talons de ses chaussures.
 
 Je suis descendu du mur et j’ai fait un bout de chemin à sa rencontre.
 
@@ -84,7 +84,7 @@ Il avait pour moi une lettre des gens du nouvel emplacement qui me priaient de b
 
 J’ai ri. Puis j’ai regardé encore une fois l’adresse.
 
-— Oh, bon Dieu, ai-je dit. Ils ont envoyé l’escabeau en bas ?
+— Oh, bon Dieu, j’ai dit. Ils ont envoyé l’escabeau en bas ?
 
 * * *
 
@@ -94,7 +94,7 @@ Il y avait au fond de la vallée des gens qui avaient l’usage de nos cloches d
 
 Et puis il y avait les paroissiens.
 
-Ils avaient emporté toute la nef dans les anneaux quelque sept cents ans auparavant et nous avaient laissé la tour et l’usage des cloches. Le jeudi j’en avais eu pas mal à dîner à l’arrière du camion. Ils avaient pour le reste de l’église un terrain dont la pente ressemblait beaucoup à la nôtre avec une vue tout à fait extraordinaire vers le nord. Nous y étions montés le soir après le travail pour voir le temps qu’il faisait. On pouvait avoir à peu près le temps qu’on voulait dans les limites du raisonnable à condition d’accepter de le voir passer de gauche à droite à une allure d’enfer.
+Ils avaient emporté toute la nef dans les anneaux quelque sept cents ans auparavant et nous avaient laissé la tour et l’usage des cloches. Le jeudi, j’en avais eu pas mal à dîner à l’arrière du camion. Ils avaient pour le reste de l’église un terrain dont la pente ressemblait beaucoup à la nôtre avec une vue tout à fait extraordinaire vers le nord. Nous y étions montés le soir après le travail pour voir le temps qu’il faisait. On pouvait avoir à peu près le temps qu’on voulait dans les limites du raisonnable à condition d’accepter de le voir passer de gauche à droite à une allure d’enfer.
 
 Ils devaient avoir l’escabeau et la porte ouest. Nous devions avoir les cloches en bas dans la vallée. Il y avait deux bouts de papier pour les deux voyages et en rentrant du dîner je les avais mis à l’envers, celui de l’un sur l’autre.
 
@@ -182,7 +182,7 @@ Voilà dans un bon gros berceau, l’ouverture de la cloche en bas et un peu de 
 
 Je me suis mis par terre.
 
-— Bonjour, ai-je dit.
+— Bonjour, j’ai dit.
 
 — Redites ça avec l’oreille contre le bord. Puis enlevez ce machin du battant et redites-le encore une fois.
 
@@ -190,7 +190,7 @@ Je l’avais attaché le jeudi avec ma propre écharpe. J’ai encore dit deux f
 
 * * *
 
-Elle m’a fait un excellent récit de la montée. Il y avait eu une petite difficulté de poids à l’autre bout du lac. Il avait fallu attendre qu’une charge de terre mouillée descende. En passant devant l’anneau en dessous de nous elle avait emprunté une paire d’yeux à l’extérieur du chargement suivant. De là elle voyait se rejoindre les deux grands bouts de la ligne.
+Elle m’a fait un excellent récit de la montée. Il y avait eu une petite difficulté de poids à l’autre bout du lac. Il avait fallu attendre qu’une charge de terre mouillée descende. En passant devant l’anneau en dessous de nous, elle avait emprunté une paire d’yeux à l’extérieur du chargement suivant. De là, elle voyait se rejoindre les deux grands bouts de la ligne.
 
 — Vous êtes obligée de l’accompagner ? lui ai-je demandé.
 
@@ -200,7 +200,7 @@ Elle m’a fait un excellent récit de la montée. Il y avait eu une petite diff
 
 Elle m’a donné l’endroit. C’était le petit trou au dos de la sculpture. J’y avais mis le pouce.
 
-— Je suis terriblement désolé, ai-je dit. Vous l’avez senti ?
+— Je suis terriblement désolé, j’ai dit. Vous l’avez senti ?
 
 — Ah, le pouce ! Ça fait des années que j’attends que quelqu’un aille tâter derrière ce fer. Vous y êtes allé tout droit.
 
@@ -226,11 +226,11 @@ Il s’est allongé la joue contre le plancher. Sa bouche s’est entrouverte. J
 
 Je la cherchais quand j’ai eu une bien meilleure idée.
 
-— Dites donc, ai-je dit à la femme. Si je pouvais vous rendre l’usage de la tour pour un après-midi ça vous dirait de descendre avec ?
+— Dites donc, j’ai dit à la femme. Si je pouvais vous rendre l’usage de la tour pour un après-midi ça vous dirait de descendre avec ?
 
 * * *
 
-Quand je suis revenu à l’avant de la maison nous avions retenu pour les cloches le passage du lundi à destination de la vallée, pour l’escabeau une place à la prochaine montée et pour nous un dîner le deuxième dimanche après Pâques dans l’express pour l’autre bout du monde.
+Quand je suis revenu à l’avant de la maison, nous avions retenu pour les cloches le passage du lundi à destination de la vallée, pour l’escabeau une place à la prochaine montée et pour nous un dîner le deuxième dimanche après Pâques dans l’express pour l’autre bout du monde.
 
 La femme au rideau avait la tête très loin par la fenêtre. Il y avait très loin sur la voie une petite marque sombre qui a bientôt pris la forme d’une salle très haute de plafond avec sur un côté une rangée de grandes fenêtres toutes éclairées. On voyait les gens se lever de table. La salle s’est approchée de nous par le côté à peu près à la vitesse à laquelle on porterait une assiette de soupe à un très vieux monsieur au lit.
 
@@ -330,13 +330,13 @@ J’avais eu pas mal de choses de ce genre. J’avais aussi eu là-haut sur le m
 
 J’avais une excellente excuse pour remettre toute l’affaire au printemps. Il fallait que je m’occupe de l’église.
 
-Cette fois j’y ai jeté un coup d’œil.
+Cette fois, j’y ai jeté un coup d’œil.
 
 * * *
 
 Je lui ai dit qu’il avait fait de la très belle besogne. J’étais particulièrement content des gens qui venaient en sens inverse. Ils avaient envoyé en avant tout seul le passage où il était question d’arrêter la roue et il y avait une équipe qui redescendait tout le long de la file des voyageurs pour voir à qui il avait échappé. Il y en aurait encore à s’en occuper longtemps après que j’aurais reçu la réponse à ma lettre à l’homme de la falaise.
 
-— Vous leur en avez livré bien plus sur votre compte que je n’aurais aimé qu’il en circule sur le mien, ai-je dit.
+— Vous leur en avez livré bien plus sur votre compte que je n’aurais aimé qu’il en circule sur le mien, j’ai dit.
 
 — Il m’en est revenu pas mal.
 
@@ -364,7 +364,7 @@ J’avais eu tout l’hiver pour préparer un petit morceau à l’intention des
 
 J’avais été particulièrement bien avec lui en considération du courage qu’il avait dû lui falloir pour le faire.
 
-— Je peux le leur dire, ai-je dit.
+— Je peux le leur dire, j’ai dit.
 
 — Je sais.
 
@@ -420,7 +420,7 @@ Et me voilà au lit avec lui, la couverture sur la tête, à mourir d’envie qu
 
 J’avais fait passer ça sous le couvert de *mon ami*.
 
-Je me suis assis dans la neige et je lui ai rendu les matinées. Ça n’a pas été une petite affaire. Il y avait des endroits où elle était entrée et d’où elle était ressortie une douzaine de fois au cours de l’hiver. Quand j’ai eu fini je me souvenais d’avoir passé une semaine au lit avec lui et j’avais une idée tout à fait précise de ce que ça donnerait de partager son lit. Pour rien au monde je n’aurais su vous dire d’où je la tenais.
+Je me suis assis dans la neige et je lui ai rendu les matinées. Ça n’a pas été une petite affaire. Il y avait des endroits où elle était entrée et d’où elle était ressortie une douzaine de fois au cours de l’hiver. Quand j’ai eu fini, je me souvenais d’avoir passé une semaine au lit avec lui et j’avais une idée tout à fait précise de ce que ça donnerait de partager son lit. Pour rien au monde, je n’aurais su vous dire d’où je la tenais.
 
 *Merci*, m’a-t-elle dit.
 
@@ -440,7 +440,7 @@ Elle m’a servi un verre de bière et elle est restée les deux coudes sur le c
 
 — Non, mon chou. C’est moi qui le lui ai dit.
 
-C’était elle, paraît-il, qui avait ramené la barque sur les huit cents derniers mètres à cause de l’état dans lequel il s’était mis les mains. En haut des marches il s’était retourné et lui avait demandé si elle aurait couché avec lui si elle avait su à l’époque.
+C’était elle, paraît-il, qui avait ramené la barque sur les huit cents derniers mètres à cause de l’état dans lequel il s’était mis les mains. En haut des marches, il s’était retourné et lui avait demandé si elle aurait couché avec lui si elle avait su à l’époque.
 
 — Qu’est-ce que vous avez dit ?
 
@@ -460,9 +460,9 @@ J’ai eu un mal considérable à avaler la gorgée de bière suivante.
 
 — Comment l’avez-vous su ?
 
-— Pour les étoiles j’avais soixante-dix ans d’avance sur vous, Daniel.
+— Pour les étoiles, j’avais soixante-dix ans d’avance sur vous, Daniel.
 
-Elle m’a fait cadeau des toutes dernières secondes d’un des voyages de la lumière. J’avais vu le petit sursaut qu’elle avait au bord du noir. J’y avais mis un doigt moi-même. Cette fois je l’ai suivie. L’espace d’un tout petit instant j’ai eu un bras jusqu’au coude dans le bois chaud et mouillé d’un arbre et le poids de la cime sur l’épaule.
+Elle m’a fait cadeau des toutes dernières secondes d’un des voyages de la lumière. J’avais vu le petit sursaut qu’elle avait au bord du noir. J’y avais mis un doigt moi-même. Cette fois, je l’ai suivie. L’espace d’un tout petit instant j’ai eu un bras jusqu’au coude dans le bois chaud et mouillé d’un arbre et le poids de la cime sur l’épaule.
 
 — Vous en avez eu davantage ? ai-je demandé.
 
@@ -482,7 +482,7 @@ Je me suis remis debout.
 
 * * *
 
-— Écoutez, ai-je dit. Je vois très bien pourquoi il aimerait mieux que je m’en abstienne. Que le diable m’emporte si je vois ce qui lui en donne le droit.
+— Écoutez, j’ai dit. Je vois très bien pourquoi il aimerait mieux que je m’en abstienne. Que le diable m’emporte si je vois ce qui lui en donne le droit.
 
 — Moi non plus, a dit Dora.
 
@@ -500,7 +500,7 @@ Elle a retiré sa main de mon verre.
 
 Quand je suis revenu au mur Thomas était très loin dans la neige, le dos tourné, penché sur quelque chose. Il avait ma botte à la main.
 
-J’ai retrouvé la lettre de Bianca. Elle y avait joint une copie du récit que je venais d’avoir de lui. Il y avait des endroits dans la marge où on voyait qu’elle avait eu énormément de choses à dire et qu’elle avait tout enlevé. Tout en bas elle m’avait laissé une question.
+J’ai retrouvé la lettre de Bianca. Elle y avait joint une copie du récit que je venais d’avoir de lui. Il y avait des endroits dans la marge où on voyait qu’elle avait eu énormément de choses à dire et qu’elle avait tout enlevé. Tout en bas, elle m’avait laissé une question.
 
 *À qui avez-vous demandé conseil avant de vous mettre à sa disposition ?*
 
@@ -510,7 +510,7 @@ Thomas est revenu avec la botte. Il avait trouvé le clou qui remontait dedans d
 
 Je l’ai laissé le renfoncer.
 
-— Qu’est-ce que vous voulez que je fasse pour les gens qui me l’ont demandé ? ai-je dit.
+— Qu’est-ce que vous voulez que je fasse pour les gens qui me l’ont demandé ? j’ai dit.
 
 — Dites-le-leur.
 
@@ -560,7 +560,7 @@ Je me suis arrêté.
 
 * * *
 
-Nous sommes redescendus dans la vallée à l’arrière du camion vide, le poêle éteint et un fameux courant d’air qui me remontait dans les jambes du pantalon. Nous avions chacun un sac. À chaque virage il arrivait en glissant sur toute la longueur de la banquette et je devais avancer un pied pour l’arrêter.
+Nous sommes redescendus dans la vallée à l’arrière du camion vide, le poêle éteint et un fameux courant d’air qui me remontait dans les jambes du pantalon. Nous avions chacun un sac. À chaque virage, il arrivait en glissant sur toute la longueur de la banquette et je devais avancer un pied pour l’arrêter.
 
 — Vous voulez bien faire quelque chose pour moi ? ai-je demandé.
 
@@ -588,7 +588,7 @@ Le camion a pris un virage dans l’autre sens. J’ai fait toute la longueur de
 
 * * *
 
-En fin de compte j’ai écrit deux lettres.
+En fin de compte, j’ai écrit deux lettres.
 
 L’une est partie chez les gens qui m’avaient demandé de leur raconter ce que ça faisait d’être ramené. J’y ai mis la pluie et l’affaire de la voiture, le matin où j’étais parti à sa recherche en robe de chambre et tout l’affreux après-midi où je l’avais fait sortir de la pièce sans parvenir malgré tous mes efforts à trouver quelqu’un à mettre à sa place. Je leur ai dit exactement ce qu’il m’avait dit au sujet de l’escalier, y compris le passage de la chemise. J’ai signé Daniel Bennett et j’ai mis en haut un petit dessin de la maison pour qu’ils sachent où me trouver.
 
@@ -622,7 +622,7 @@ J’ai cru le reconnaître à deux bons mètres de fond.
 
 Elle m’a regardé avec stupéfaction.
 
-— C’était un petit bonhomme la dernière fois que je l’ai vu, ai-je dit.
+— C’était un petit bonhomme la dernière fois que je l’ai vu, j’ai dit.
 
 — C’est encore un petit bonhomme. C’est ma chemise.
 
@@ -646,7 +646,7 @@ Ruth en avait toute une rangée en train de cuire sur une plaque sous l’avanc�
 
 Je suis allé voir ce que je pourrais en emporter. J’aurais eu de quoi employer toute la longueur de la chose le long d’un des côtés de la maison dans le bois. J’avais déjà démonté deux fois l’escalier.
 
-Quand je suis revenu elle avait mis la table. Elle a posé une assiette et je me suis assis sur la chaise où j’étais le matin où j’avais lancé la tartine à Thomas.
+Quand je suis revenu, elle avait mis la table. Elle a posé une assiette et je me suis assis sur la chaise où j’étais le matin où j’avais lancé la tartine à Thomas.
 
 — Il vous a dit ce que nous faisions ici ? ai-je demandé.
 
@@ -672,7 +672,7 @@ J’ai levé les yeux vers la longue fenêtre.
 
 — Je pourrais voir un peu ce que ça donne dans votre sens à vous ?
 
-Elle a fait tourner le plat un tout petit peu. Un instant j’ai vu le soleil très bas parmi une quantité de montants verts, un dos sombre qui basculait en une courbe lente entre le soleil et moi. Quelque chose de doux m’a effleuré tout le long d’un côté. J’ai eu l’usage d’un sens que j’aurais donné cher pour garder et qui me permettait de savoir les yeux fermés exactement de combien de place je disposais entre les racines d’un arbre.
+Elle a fait tourner le plat un tout petit peu. Un instant, j’ai vu le soleil très bas parmi une quantité de montants verts, un dos sombre qui basculait en une courbe lente entre le soleil et moi. Quelque chose de doux m’a effleuré tout le long d’un côté. J’ai eu l’usage d’un sens que j’aurais donné cher pour garder et qui me permettait de savoir les yeux fermés exactement de combien de place je disposais entre les racines d’un arbre.
 
 J’ai retrouvé la table. J’avais tenu mon couteau et ma fourchette bien haut au-dessus de l’eau.
 
@@ -692,7 +692,7 @@ J’ai retrouvé la table. J’avais tenu mon couteau et ma fourchette bien haut
 
 — Il est sorti le matin nous donner un coup de main.
 
-Je le voyais au fond du jardin avec le long bâton. Pour la première fois j’ai eu un petit aperçu de ce qu’on voyait en regardant de là vers la maison. J’étais dehors sur la marche avec une chaussure sous le bras, dans le plus lamentable état de détresse. Il avait dû se déplacer deux fois pour éviter quelque chose qui descendait.
+Je le voyais au fond du jardin avec le long bâton. Pour la première fois, j’ai eu un petit aperçu de ce qu’on voyait en regardant de là vers la maison. J’étais dehors sur la marche avec une chaussure sous le bras, dans le plus lamentable état de détresse. Il avait dû se déplacer deux fois pour éviter quelque chose qui descendait.
 
 — Elle a eu ce qu’elle voulait ?
 
@@ -740,7 +740,7 @@ Elle est revenue avec Ben sur la hanche et s’est mise à lire par-dessus mon �
 
 Je l’ai retournée.
 
-— Pour la première partie je n’y suis pour rien, a-t-elle dit. Il faut voir les gens du bas du bois. Ils vous ont déjà pris un bon morceau du sentier.
+— Pour la première partie, je n’y suis pour rien, a-t-elle dit. Il faut voir les gens du bas du bois. Ils vous ont déjà pris un bon morceau du sentier.
 
 — Je sais. On monte mieux par là.
 
@@ -764,7 +764,7 @@ J’ai fait non de la tête.
 
 — J’ai fini mon tour. Je me réjouissais de prendre mon petit déjeuner au lit pendant un bon bout de temps. Il y avait un homme qui allait prendre ma suite et il s’est mis dans des ennuis épouvantables.
 
-— Oh, bon Dieu, ai-je dit.
+— Oh, bon Dieu, j’ai dit.
 
 Elle s’est mise à rire.
 

@@ -48,7 +48,7 @@ Thomas avait déniché un petit écriteau et écartait les herbes pour lire la d
 
 L’Italie. J’étais donc allé en Italie. J’avais passé deux heures sur la rive italienne d’un lac à attendre qu’un homme m’apporte un bidon d’essence. J’avais mangé une très bonne glace.
 
-Le chien a pris la bretelle du sac entre ses dents et a tiré un coup.
+Le chien a pris la bretelle du sac entre ses dents et a tiré dessus.
 
 J’ai mis la figure dans l’eau.
 
@@ -296,7 +296,7 @@ Thomas s’est assis sur la berge.
 
 — Il me semble que c’est lui qui a pris ce foutu rendez-vous.
 
-J’ai réussi à faire entrer mon talon en tirant un grand coup sur la languette et j’ai senti le contrefort s’écraser dessous.
+J’ai réussi à faire entrer mon talon en tirant très fort sur la languette et j’ai senti le contrefort s’écraser dessous.
 
 — Je suppose qu’il a le droit de se faire ça à lui-même.
 
@@ -584,7 +584,7 @@ J’ai dit que je n’étais pas resté pour voir.
 
 Il faisait du thé. Il a pris sur l’étagère une tasse pour moi et, après un instant de réflexion, l’a remise et en a pris une beaucoup plus grande.
 
-— Écoutez, ai-je dit. Il y a quelqu’un que je pourrais faire venir ?
+— Écoutez, j’ai dit. Il y a quelqu’un que je pourrais faire venir ?
 
 — Qu’est-ce qu’il fait ?
 
@@ -620,7 +620,7 @@ Elle m’a très patiemment écouté jusqu’au bout.
 
 Elle a attendu que je poursuive.
 
-— Je vois, ai-je dit.
+— Je vois, j’ai dit.
 
 — Vous avez eu l’occasion de voir la petite fille ? m’a-t-elle demandé.
 
@@ -806,7 +806,7 @@ Anton m’a montré. Sous l’école, bien à l’écart des autres cordes, une 
 
 Depuis quelques minutes la lumière était descendue assez bas pour atteindre le bord du seau. Un petit croissant brillant y est apparu et a commencé à s’élargir.
 
-— Oh, bon Dieu, ai-je dit. Ils voient ça de là-bas ?
+— Oh, bon Dieu, j’ai dit. Ils voient ça de là-bas ?
 
 — Oui.
 
@@ -894,7 +894,7 @@ Le temps de nous remonter dans la chambre, la pierre et moi, je savais où je l�
 
 J’ai trouvé Anton sur la petite plage en train de chercher quelque chose.
 
-— Je l’ai, ai-je dit.
+— Je l’ai.
 
 — Ah, tant mieux. Ça fait je ne sais combien de fois que j’arpente cette plage comme un con.
 
@@ -918,7 +918,7 @@ Il a mis longtemps à répondre à celle-là.
 
 Il s’est assis à côté de moi.
 
-— Eh bien, ai-je dit, il y a quelqu’un qui me manque et qui n’est pas assis ici.
+— Eh bien, j’ai dit, il y a quelqu’un qui me manque et qui n’est pas assis ici.
 
 Au large sur le lac il y avait une barque avec deux hommes dedans qui se levaient et tombaient à la renverse à tour de rôle. Au bout d’un moment j’ai vu qu’il y avait dans l’eau un troisième homme qui les attrapait par les chevilles.
 
@@ -932,7 +932,7 @@ Aux arches, j’ai raté mon coup. J’ai fait les deux premiers ricochets beauc
 
 Anton s’est levé du parapet et a commencé à se déshabiller.
 
-— Oh, laissez, ai-je dit.
+— Oh, laissez, j’ai dit.
 
 — Je n’ai pas eu mon tour.
 

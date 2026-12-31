@@ -54,7 +54,7 @@ J’ai essayé avec la maison où nous habitions quand j’avais six ans.
 
 Ah.
 
-Pendant des années, ma sœur et moi n’avions pas été d’accord sur un point. Pouvait-on aller de la porte de derrière à l’escalier sans passer par la cuisine ? Il y avait un couloir. À mi-chemin, il y avait une marche et une rangée de patères juste à la bonne hauteur pour se crever un œil. J’étais là, dans ce couloir, en manteau mouillé, à essayer d’emboîter le bas de ma fermeture Éclair, et je savais, avec un plaisir tout à fait extraordinaire, que j’avais eu tort.
+Pendant des années, ma sœur et moi avions été en désaccord sur un point : pouvait-on aller de la porte de derrière à l’escalier sans passer par la cuisine ? Il y avait un couloir. À mi-chemin, il y avait une marche et une rangée de patères juste à la bonne hauteur pour se crever un œil. J’étais là, dans ce couloir, en manteau mouillé, à essayer d’emboîter le bas de ma fermeture Éclair, et je savais, avec un plaisir tout à fait extraordinaire, que j’avais eu tort.
 
 J’aurais bien voulu y rester encore un peu. Le soleil a percé et j’ai perdu le couloir dans l’éblouissement du lac.
 
@@ -62,7 +62,7 @@ Juste au-dessus du banc de nuages, sur ma gauche, il y avait une lune pâle, ple
 
 J’ai déplacé la tête de droite à gauche. Puis je suis allé à l’autre bout de la baie et j’ai regardé de nouveau.
 
-Quoi que ce soit, c’était très haut.
+Quoi que ça ait pu être, c’était très haut.
 
 J’essayais de calculer quelle distance il devait y avoir entre les points lumineux si le machin était en orbite quand toute une longueur du lac s’est soulevée dans les airs.
 

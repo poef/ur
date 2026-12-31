@@ -1,6 +1,7 @@
 # Thomas
 
-> Car parfois la solitude est la meilleure compagnie,> Et une brève retraite nous presse de goûter la douceur du retour.
+> Car parfois la solitude est la meilleure compagnie,\
+> Et une brève retraite nous presse de goûter la douceur du retour.
 >
 > — John Milton, *Le Paradis perdu*, livre IX
 
@@ -10,7 +11,7 @@ J’ai une voix de basse sans grand mérite, avec une étendue dans le grave qui
 
 Nous attendons la marée.
 
-De l’autre côté de l’eau un chapelet de lumières s’allume le long de la digue, quelques-unes à la fois, avec des trous là où les hommes qui les allument ont dû passer derrière un bâtiment ou descendre un escalier. De notre côté, on voit très loin sur la vase humide à la lueur de tout un triage de voitures de chemin de fer qui brûlent à moins d’un kilomètre derrière nous.
+De l’autre côté de l’eau, un chapelet de lumières s’allume le long de la digue, quelques-unes à la fois, avec des trous là où les hommes qui les allument ont dû passer derrière un bâtiment ou descendre un escalier. De notre côté, on voit très loin sur la vase humide à la lueur de tout un triage de voitures de chemin de fer qui brûlent à moins d’un kilomètre derrière nous.
 
 Nous avons ouvert toutes grandes les portes du hangar. Les gens d’en face aiment nous entendre arriver.
 
@@ -28,17 +29,17 @@ Nous voilà partis.
 
 La femme pour qui, au départ, je vole le bac se donne un mal extraordinaire pour me parler en tête à tête. Ce qu’elle voudrait savoir, c’est si je sais faire du vélo.
 
-— Oui, dis-je.
+— Oui, je dis.
 
 — Vous voulez bien en faire maintenant ?
 
-Je fais du regard le tour du pont. Contre le bastingage il y a un vélo avec un panier devant et une belle pèlerine en toile cirée jaune sur la selle.
+Je fais du regard le tour du pont. Contre le bastingage, il y a un vélo avec un panier devant et une belle pèlerine en toile cirée jaune sur la selle.
 
 — Sur celui-là ?
 
 — S’il vous plaît.
 
-C’est une belle matinée de juin. Il y a une classe de petits qui passent dans l’île pour aller déterrer des choses sur la plage. Ils se sont engouffrés dans une ouverture sur le côté du bateau pour voir tourner les aubes et au bruit qui monte à travers les planches je dirais qu’ils les ont trouvées.
+C’est une belle matinée de juin. Il y a une classe de petits qui passent dans l’île pour aller déterrer des choses sur la plage. Ils se sont engouffrés dans une ouverture sur le côté du bateau pour voir tourner les aubes et, au bruit qui monte à travers les planches, je dirais qu’ils les ont trouvées.
 
 J’enlève la pèlerine et je la fourre dans le panier. La femme tient le guidon pendant que je monte.
 
@@ -54,9 +55,9 @@ Elle vient m’aider à me relever. Nous dégageons le vélo de dessous un long 
 
 — Essayez encore, dit-elle.
 
-Au troisième essai j’ai mon petit public. Quelqu’un est descendu chercher les enfants.
+Au troisième essai, j’ai mon petit public. Quelqu’un est descendu chercher les enfants.
 
-Je mets un pied sur la pédale, je me donne une bonne impulsion de l’autre et dès que j’ai les deux pieds en l’air la roue avant braque à fond à gauche. Je redresse le guidon largement à temps pour retomber sur le genou droit.
+Je mets un pied sur la pédale, je me donne une bonne impulsion de l’autre et, dès que j’ai les deux pieds en l’air, la roue avant braque à fond à gauche. Je redresse le guidon largement à temps pour retomber sur le genou droit.
 
 Une clameur d’approbation s’élève de plus bas que la lisse.
 
@@ -64,7 +65,7 @@ Je me mets à quatre pattes pour regarder sous le panier.
 
 Oh, très joli.
 
-Tout l’avant de la machine est factice. Il y a un deuxième axe à l’intérieur du premier, la fourche est montée sur l’axe intérieur et là-haut sous le fond du panier il y a un ravissant petit train d’engrenages coniques. On tourne le guidon à droite et la roue va à gauche. Je fais descendre la femme à quatre pattes avec moi pour admirer le travail. Elle s’est donné la peine de mettre tous les graisseurs à leur place sur le faux mécanisme.
+Tout l’avant de la machine est factice. Il y a un deuxième axe à l’intérieur du premier, la fourche est montée sur l’axe intérieur et, là-haut, sous le fond du panier, il y a un ravissant petit train d’engrenages coniques. On tourne le guidon à droite et la roue va à gauche. Je fais descendre la femme à quatre pattes avec moi pour admirer le travail. Elle s’est donné la peine de mettre tous les graisseurs à leur place sur le faux mécanisme.
 
 — C’est vous qui avez fait ça ?
 
@@ -72,7 +73,7 @@ Tout l’avant de la machine est factice. Il y a un deuxième axe à l’intéri
 
 — Donnez-moi jusqu’à l’autre rive.
 
-— J’aimerais mieux pas, dit-elle. Il y a un homme qui arrive derrière vous. Dans un instant je vais savoir en faire.
+— J’aimerais mieux pas, dit-elle. Il y a un homme qui arrive derrière vous. Dans un instant, je vais savoir en faire.
 
 C’est un beau garçon avec de grandes oreilles d’où sortent quantité de poils blonds. Il a une glace dans chaque main. Il m’en offre une et je la prends.
 
@@ -90,7 +91,7 @@ Je suis toujours à genoux.
 
 — Surtout à la criée. On a une belle longueur pour prendre son élan dans l’allée du milieu.
 
-La femme revient en mangeant sa glace, sa jupe qui vole derrière elle. Cette fois-ci je vois à merveille la roue avant qui va d’un côté et de l’autre, les minuscules corrections de tous les instants que j’étais incapable de faire même en sachant à quoi j’avais affaire.
+La femme revient en mangeant sa glace, sa jupe qui vole derrière elle. Cette fois-ci, je vois à merveille la roue avant qui va d’un côté et de l’autre, les minuscules corrections de tous les instants que j’étais incapable de faire même en sachant à quoi j’avais affaire.
 
 Je lève les yeux vers le jeune homme.
 
@@ -98,13 +99,13 @@ Je lève les yeux vers le jeune homme.
 
 * * *
 
-Nous nous retrouvons tous les trois le soir même dans un endroit où l’on mange des moules au-dessus de l’eau. Entre-temps je l’ai vue rouler à la perfection avec le jeune homme à une bonne douzaine de kilomètres de là et j’ai moi-même fait toute la longueur du pont avec son aide à lui. Il m’a donné les dix premières minutes à la criée et j’ai dû m’allonger.
+Nous nous retrouvons tous les trois le soir même dans un endroit où l’on mange des moules au-dessus de l’eau. Entre-temps, je l’ai vue rouler à la perfection avec le jeune homme à une bonne douzaine de kilomètres de là et j’ai moi-même fait toute la longueur du pont avec son aide à lui. Il m’a donné les dix premières minutes à la criée et j’ai dû m’allonger.
 
 Il s’appelle Wim. Elle s’appelle Fen. Une bonne partie du temps ils sont une femme du nom de Lise avec qui j’ai échangé quelques lettres au sujet du bac.
 
-Je connais plusieurs centaines d’autres personnes qui sont Lise. L’une d’elles est un vieil ami très cher qui se donne un mal fou toutes les quelques années pour me faire venir donner une conférence sur un sujet auquel je ne connais pas grand-chose. Après quoi il m’invite à dîner et m’explique comment j’aurais dû m’y prendre.
+Je connais plusieurs centaines d’autres personnes qui sont Lise. L’une d’elles est un vieil ami très cher qui se donne un mal fou toutes les quelques années pour me faire venir donner une conférence sur un sujet auquel je ne connais pas grand-chose. Après quoi, il m’invite à dîner et m’explique comment j’aurais dû m’y prendre.
 
-— Voyons si j’ai bien compris, dis-je. Tu voudrais savoir faire du vélo toute seule.
+— Voyons si j’ai bien compris, je dis. Tu voudrais savoir faire du vélo toute seule.
 
 Fen regarde Wim.
 
@@ -118,7 +119,7 @@ Je me faisais une joie de faire quelque chose d’ingénieux avec le vélo.
 
 * * *
 
-Cet été-là je travaille un peu sur le vieux bac à l’embouchure du fleuve. Nous avons déposé une des roues et les gens qui habitent le long de la digue sont descendus se plaindre de ce qu’elle tourne si bien depuis notre intervention. Autrefois il y avait à chaque tour une petite hésitation au moment où une certaine aube attaquait l’eau. Par une nuit calme on l’entendait de son lit.
+Cet été-là je travaille un peu sur le vieux bac à l’embouchure du fleuve. Nous avons déposé une des roues et les gens qui habitent le long de la digue sont descendus se plaindre de ce qu’elle tourne si bien depuis notre intervention. Autrefois, il y avait à chaque tour une petite hésitation au moment où une certaine aube attaquait l’eau. Par une nuit calme, on l’entendait de son lit.
 
 Je monte là-haut écouter. Je passe la nuit avec Jo.
 
@@ -144,39 +145,39 @@ Je la mords.
 
 Il s’en faut de peu que je dise quelque chose à propos de la maison.
 
-En bas sur le fleuve le vieux bateau passe au bout du jardin. Le lit a un petit frisson. Jo tient un des montants de la tête du lit et je sens son ventre se tendre brusquement quand elle le perçoit à son tour.
+En bas, sur le fleuve, le vieux bateau passe au bout du jardin. Le lit a un petit frisson. Jo tient un des montants de la tête du lit et je sens son ventre se tendre brusquement quand elle le perçoit à son tour.
 
-— Là, dis-je.
+— Là, je dis.
 
 — Attends un peu.
 
-Elle est partie. Je sais où elle est allée. Tout le long de la digue cette nuit-là il y a des gens couchés dans leur lit une main contre un mur ou un pied sur une lame de parquet. Quand Jo revient, j’ai libre accès à trois kilomètres de maisons. Tout au bout, dans une pièce où un homme veille très tard pour faire quelque chose à une robe, il y a sur la table une paire de ciseaux ouverts. À chaque tour de roue les pointes des ciseaux se rejoignent avec un faible et doux double déclic.
+Elle est partie. Je sais où elle est allée. Tout le long de la digue cette nuit-là, il y a des gens couchés dans leur lit une main contre un mur ou un pied sur une lame de parquet. Quand Jo revient, j’ai libre accès à trois kilomètres de maisons. Tout au bout, dans une pièce où un homme veille très tard pour faire quelque chose à une robe, il y a sur la table une paire de ciseaux ouverts. À chaque tour de roue, les pointes des ciseaux se rejoignent avec un faible et doux double déclic.
 
-— Oh, dis-je. Fais-moi réentendre ça, veux-tu.
+— Oh, je dis. Fais-moi réentendre ça, veux-tu.
 
 * * *
 
 Il faudrait peut-être que je vous dise où je suis.
 
-Pour l’instant une bonne partie de moi se trouve à une dizaine de kilomètres en amont dans un endroit où on entreposait autrefois les pommes d’hiver. C’est un bon endroit pour se débarrasser de la chaleur. J’ai un petit bout de moi sur le bac pour s’occuper de la roue, une bonne partie de moi à la maison et, comme je l’apprends le lendemain matin quand un homme furieux me demande ce qu’il doit faire d’un train de sable, une affaire en suspens de l’autre côté du monde.
+Pour l’instant, une bonne partie de moi se trouve à une dizaine de kilomètres en amont, dans un endroit où on entreposait autrefois les pommes d’hiver. C’est un bon endroit pour se débarrasser de la chaleur. J’ai un petit bout de moi sur le bac pour s’occuper de la roue, une bonne partie de moi à la maison et, comme je l’apprends le lendemain matin quand un homme furieux me demande ce qu’il doit faire d’un train de sable, une affaire en suspens de l’autre côté du monde.
 
 Je pourrais sortir du lit de Jo, descendre la digue à pied et tomber dans la mer sans rien emporter de tout ça. Tout comme, si je voulais tout emporter au lit avec moi, je pourrais m’arranger pour qu’on installe sous le lit le nécessaire. Nous l’avons fait une fois ou deux. Il vaut mieux ouvrir la fenêtre.
 
-Maintenant supposez que vous ayez envie de laisser le bout de vous qui prend plaisir à être au lit avec Jo s’en aller de son côté tout seul.
+Maintenant, supposez que vous ayez envie de laisser le bout de vous qui prend plaisir à être au lit avec Jo s’en aller de son côté tout seul.
 
 Où faites-vous la jonction ?
 
 Je vous donne ma réponse pour rien. Deux ou trois centimètres de l’autre côté de Jo.
 
-Nous passons un été heureux à chercher combien de Lise doit accompagner Fen pour qu’elle puisse se lever le matin et se faire une tasse de thé.
+Nous passons un été heureux à chercher quelle part de Lise doit accompagner Fen pour qu’elle puisse se lever le matin et se faire une tasse de thé.
 
 Il y a sous le pont avant une cabine où depuis des années on a de quoi héberger un voyageur qui arrive au bateau sans corps. La chose tient dans le volume d’une boîte à chaussures et la plus grande partie de la cabine est occupée par l’installation qui permet de vous mettre un corps autour à bref délai. Il fut un temps où le bateau faisait de très bonnes affaires avec les gens qui descendaient des anneaux passer une journée à la mer.
 
-Nous nous débarrassons de l’installation. À sa place nous mettons un très grand nombre de ces boîtes.
+Nous nous débarrassons de l’installation. À sa place, nous mettons un très grand nombre de ces boîtes.
 
 Wim descend avec un gros rouleau de papier sur lequel il a essayé de dessiner l’étendue de la difficulté. Il en épingle le bout à côté de la porte, fait le tour de la cabine à reculons en déroulant le papier et se retrouve à la porte avec encore deux bons tiers du rouleau sous le bras.
 
-— Où est Fen ? dis-je.
+— Où est Fen ? je dis.
 
 Il me montre.
 
@@ -186,25 +187,25 @@ C’est très ressemblant. Elle a une allumette qui dépasse du coin de la bouch
 
 — Moi aussi, dit Wim.
 
-Pour la première traversée nous lui faisons préparer son thé. Elle reste assise, une main autour de la tasse, à regarder par le hublot ouvert les pattes des mouettes. Elle veut me dire quelque chose à propos des mouettes. J’attends longtemps. Je finis par aller chercher Wim.
+Pour la première traversée, nous lui faisons préparer son thé. Elle reste assise, une main autour de la tasse, à regarder par le hublot ouvert les pattes des mouettes. Elle veut me dire quelque chose à propos des mouettes. J’attends longtemps. Je finis par aller chercher Wim.
 
 — Celle-là a un bout de fil de pêche vert autour de la patte, dit-elle.
 
 Nous sortons voir si nous pouvons l’attraper.
 
-Il y a des choses dont elle tient beaucoup à se passer qui ne cessent de réapparaître, souvent dans la compagnie la plus inattendue. La moitié des habitants d’une rue de la vieille ville font la traversée avec nous le jeudi à cause d’un air qu’elle aime avoir dans la tête quand elle travaille. Nous passons une semaine à séparer l’air de la circonstance où ils l’ont tous appris et à la fin de la semaine elle veut la circonstance.
+Il y a des choses dont elle tient beaucoup à se passer qui ne cessent de réapparaître, souvent dans la compagnie la plus inattendue. La moitié des habitants d’une rue de la vieille ville font la traversée avec nous le jeudi à cause d’un air qu’elle aime avoir dans la tête quand elle travaille. Nous passons une semaine à séparer l’air de la circonstance où ils l’ont tous appris et, à la fin de la semaine, elle veut la circonstance.
 
 Nous nous disputons. Wim et moi avons une dispute magnifique au sujet d’une paire de mains. Il a fait ces mains pour un travail bien précis et il aimerait assez qu’on lui demande la permission. Fen dit qu’il s’est servi de ses yeux à elle pour les faire et où en serait-il sans eux ? Je suis pour ma part d’avis, et avec beaucoup de force, qu’on peut parfaitement se passer de mains pendant les vingt minutes qu’il faut pour traverser un fleuve.
 
 Je perds.
 
-En août nous pouvons la faire passer. Tout ce qu’il lui faut pour être Fen le temps de la traversée monte avec elle à bord. À la bouée verte de l’autre côté il y a la chaude bouffée de joie de se reconnaître à laquelle on me fait quelquefois participer, toute une grande famille en désordre qui remonte ensemble l’allée du jardin en parlant à tue-tête, et elle est de nouveau Lise.
+En août, nous pouvons la faire passer. Tout ce qu’il lui faut pour être Fen le temps de la traversée monte avec elle à bord. À la bouée verte de l’autre côté, il y a la chaude bouffée de joie de se reconnaître à laquelle on me fait quelquefois participer, toute une grande famille en désordre qui remonte ensemble l’allée du jardin en parlant à tue-tête, et elle est de nouveau Lise.
 
 On a un mal de chien à la faire descendre du bateau. Elle veut savoir ce qu’elle a bien pu fabriquer.
 
-Le dernier vendredi d’août je descends tôt à l’embarcadère et je la trouve là avec le vélo.
+Le dernier vendredi d’août, je descends tôt à l’embarcadère et je la trouve là avec le vélo.
 
-Elle a une coupure en travers de l’arête du nez et un bas sur les chevilles. Comme j’arrive elle pose le pied sur la pédale, prend son élan et passe droit entre deux des gros poteaux de fer au bord du quai. Elle a disparu au coin de la halle aux marchandises quand je réalise ce que je viens de voir.
+Elle a une coupure en travers de l’arête du nez et un bas sur les chevilles. Comme j’arrive, elle pose le pied sur la pédale, prend son élan et passe droit entre deux des gros poteaux de fer au bord du quai. Elle a disparu au coin de la halle aux marchandises quand je comprends ce que je viens de voir.
 
 Elle revient en le poussant.
 
@@ -212,7 +213,7 @@ Elle revient en le poussant.
 
 — Depuis mardi.
 
-Je voudrais dire deux mots à Wim. J’en ai long à dire à Wim sur le fait de sortir le bateau en pleine nuit avec eux deux seuls à bord et sur l’état dans lequel j’ai trouvé le presse-étoupe de l’arbre d’hélice mercredi matin.
+Je voudrais dire deux mots à Wim. J’en ai long à dire à Wim sur le fait de sortir le bateau en pleine nuit sans personne d’autre qu’eux deux à bord, et sur l’état dans lequel j’ai trouvé le presse-étoupe de l’arbre d’hélice mercredi matin.
 
 — Où est-il passé ?
 
@@ -228,7 +229,7 @@ Je voudrais dire deux mots à Wim. J’en ai long à dire à Wim sur le fait de 
 
 Elle voudrait venir habiter chez moi quelque temps.
 
-Je regarde bien la femme debout en face de moi avec le sang qui sèche sur son nez. Il y a un bout de laine qui pend en haut du bas et tout en me parlant elle se l’enroule autour d’un doigt en serrant jusqu’à ce que le bout du doigt devienne blanc.
+Je regarde bien la femme debout en face de moi avec le sang qui sèche sur son nez. Il y a un bout de laine qui pend en haut du bas et, tout en me parlant, elle se l’enroule autour d’un doigt, en serrant jusqu’à ce que le bout du doigt devienne blanc.
 
 — Qu’est-ce qui va se passer si tu rentres ?
 
@@ -242,33 +243,33 @@ Je regarde bien la femme debout en face de moi avec le sang qui sèche sur son n
 
 — J’étais là quand je l’ai décidé.
 
-Par-dessus son épaule je vois les premiers passagers qui descendent la côte pour prendre le bateau. Tout devant il y a un homme avec une grosse clé à molette qui dépasse de la poche de côté de son manteau. Je connais chaque point de couture de ce manteau. J’ai longuement discuté avec cet homme du tort que nous ferions à Lise en la privant contre son gré d’un morceau d’elle-même.
+Par-dessus son épaule, je vois les premiers passagers qui descendent la côte pour prendre le bateau. Tout devant, il y a un homme avec une grosse clé à molette qui dépasse de la poche de côté de son manteau. Je connais chaque point de couture de ce manteau. J’ai longuement discuté avec cet homme du tort que nous ferions à Lise en la privant contre son gré d’un morceau d’elle-même.
 
 La plupart des meilleurs arguments de son côté, c’est moi qui les lui ai fournis.
 
 * * *
 
-Ce matin-là à huit heures et quart je vole le bac.
+Ce matin-là à huit heures et quart, je vole le bac.
 
-Je lui fais remonter le fleuve, pavillon de la compagnie au vent et dans mon sillage six hommes à bord d’une petite vedette rapide qui tous me font la même offre de remorquage. Il me faut une heure et dix minutes pour l’amener jusqu’à l’ancien entrepôt de pommes. Sur les marches un homme attend, les jambes de pantalon retroussées et une grosse corde lovée sur l’épaule, et à sa vue il faut que je m’assoie une minute sur la petite estrade à côté de la barre.
+Je lui fais remonter le fleuve, pavillon de la compagnie au vent et dans mon sillage six hommes à bord d’une petite vedette rapide qui tous me font la même offre de remorquage. Il me faut une heure et dix minutes pour l’amener jusqu’à l’ancien entrepôt de pommes. Sur les marches, un homme attend, les jambes de pantalon retroussées et une grosse corde lovée sur l’épaule, et à sa vue il faut que je m’assoie une minute sur la petite estrade à côté de la barre.
 
-Depuis le début de la remontée j’essaie de me joindre sur ces marches.
+Depuis le début de la remontée, j’essaie de me joindre sur ces marches.
 
 — Mais t’étais passé où, bon Dieu ? je crie.
 
 — Je vous cherchais un logement à tous les deux.
 
-À nous deux nous disposons d’un bâtiment long et bas avec des persiennes sur tout un côté et une vue splendide sur les vasières. Nous y installons Fen. Nous avons assez d’eau froide dans le réservoir pour qu’elle tienne jusqu’à onze heures et demie.
+À nous deux, nous disposons d’un bâtiment long et bas avec des persiennes sur tout un côté et une vue splendide sur les vasières. Nous y installons Fen. Nous avons assez d’eau froide dans le réservoir pour qu’elle tienne jusqu’à onze heures et demie.
 
 Je passe les deux heures suivantes à faire la connaissance d’un homme que je trouve depuis soixante-dix ans le moyen de ne pas rencontrer. Il a un puits de l’autre côté de la route. Il aime s’approcher tout près de vous quand il parle et il a sur la lèvre inférieure une humidité dont j’ai le plus grand mal à détacher les yeux.
 
 Il lui donnera l’eau. Il veut que je la lui présente.
 
-— Non, dis-je.
+— Non, je dis.
 
 Il a l’air stupéfait.
 
-— Enfin, vous pouvez toujours le lui demander, dis-je. Mais je veux bien être pendu si je vais rester assis là-dedans à côté d’elle pendant que vous le lui demandez.
+— Enfin, vous pouvez toujours le lui demander, je dis. Mais je veux bien être pendu si je vais rester assis là-dedans à côté d’elle pendant que vous le lui demandez.
 
 Je sors. Je fais les cent pas sous les persiennes. Je sens sur le côté de ma figure la chaleur qui en sort.
 
@@ -290,11 +291,11 @@ Je ne le savais pas. Je l’ai choisi sur une liste des hommes les plus suscepti
 
 Il existe un récit du vol du bac dans lequel la guerre commence à huit heures et quart un vendredi matin du mois d’août. Le père de Fen fait encadrer la coupure de presse et l’accroche aux cabinets.
 
-Pour moi, à ce moment-là nous sommes en guerre depuis vingt bonnes années. Il y a sur la Lune un endroit où on peut aller voir le long sillon creusé dans le sol par quelqu’un qui a essayé de se frayer un chemin hors d’une femme dans laquelle il vivait depuis l’âge de neuf ans. Il disposait d’une machine à poser les câbles. Les cinq derniers kilomètres, il les a faits en aveugle.
+Pour moi, à ce moment-là, nous sommes en guerre depuis vingt bonnes années. Il y a sur la Lune un endroit où on peut aller voir le long sillon creusé dans le sol par quelqu’un qui a essayé de se frayer un chemin hors d’une femme dans laquelle il vivait depuis l’âge de neuf ans. Il disposait d’une machine à poser les câbles. Les cinq derniers kilomètres, il les a faits en aveugle.
 
 Lui, nous sommes au courant. Nous avons fait une collecte pour lui.
 
-Il y a en amont de chez nous des gens à qui on enlève leurs enfants depuis plus longtemps que je ne suis en vie. Un enfant descend en visite sur la côte, quelqu’un le prend à part pour lui demander s’il aimerait rester une nuit de plus et le matin les gens qui l’ont amené découvrent qu’il leur faut convaincre une salle pleine d’inconnus qu’une fois rentré chez lui il pourra dire non.
+Il y a en amont de chez nous des gens à qui on enlève leurs enfants depuis plus longtemps que je ne suis en vie. Un enfant descend en visite sur la côte, quelqu’un le prend à part pour lui demander s’il aimerait rester une nuit de plus et, le matin, les gens qui l’ont amené découvrent qu’il leur faut convaincre une salle pleine d’inconnus qu’une fois rentré chez lui il pourra dire non.
 
 J’ai été dans la salle. J’ai posé la question.
 
@@ -302,31 +303,31 @@ Il se passe longtemps avant que quelqu’un vienne assez près de moi pour me fa
 
 * * *
 
-Pendant près de huit ans je m’amuse comme jamais de ma vie.
+Pendant près de huit ans, je m’amuse comme jamais de ma vie.
 
-Nous rendons la cabine au bac. Nous en installons une deuxième à côté et grâce à un très beau travail du service des poids et mesures du port nous obtenons le droit d’utiliser autant de l’entrepôt de pommes que nous arriverons à en refroidir.
+Nous rendons la cabine au bac. Nous en installons une deuxième à côté et, grâce à un très beau travail du service des poids et mesures du port, nous obtenons le droit d’utiliser autant de l’entrepôt de pommes que nous arriverons à en refroidir.
 
 Nous mettons deux portes neuves à une vieille écluse au bout de la digue de Jo et nous faisons entrer la marée sous les bâtiments par les anciens marais salants. Le père de Fen vient travailler chez nous. Il apporte sa chaise.
 
-Il y a une voie de garage derrière l’entrepôt de pommes. Pendant un certain temps nous avons un arrangement très satisfaisant avec les gens du chemin de fer. Ils nous laissent les trois dernières voitures du train du soir et nous les leur rendons à temps pour le premier train du matin.
+Il y a une voie de garage derrière l’entrepôt de pommes. Pendant un certain temps, nous avons un arrangement très satisfaisant avec les gens du chemin de fer. Ils nous laissent les trois dernières voitures du train du soir et nous les leur rendons à temps pour le premier train du matin.
 
-En novembre nous achetons le train.
+En novembre, nous achetons le train.
 
-Je suis amoureux de la moitié des gens avec qui je travaille. Je me couche le soir la tête pleine de choses à essayer le lendemain matin et à plusieurs reprises je me relève avant d’avoir eu le temps de m’endormir et je descends au chantier en caleçon pour en essayer une. Il y a toujours quelqu’un en bas. Il y a une femme de quatre-vingts ans qui vient de se dégager d’un mariage de cinquante-six ans. Les trente dernières années, c’est elle qui était chargée de dormir pour deux. Elle s’est mise à la soudure. À toute heure de la nuit on peut la voir à l’œuvre sous le bateau, la tête en bas dans un hamac, ses dents neuves merveilleusement bleues dans la lumière.
+Je suis amoureux de la moitié des gens avec qui je travaille. Je me couche le soir la tête pleine de choses à essayer le lendemain matin et à plusieurs reprises je me relève avant d’avoir eu le temps de m’endormir et je descends au chantier en caleçon pour en essayer une. Il y a toujours quelqu’un en bas. Il y a une femme de quatre-vingts ans qui vient de se dégager d’un mariage de cinquante-six ans. Les trente dernières années, c’est elle qui était chargée de dormir pour deux. Elle s’est mise à la soudure. À toute heure de la nuit, on peut la voir à l’œuvre sous le bateau, la tête en bas dans un hamac, ses dents neuves merveilleusement bleues dans la lumière.
 
 Nous donnons aux gens une journée à eux tout seuls. Ils peuvent revenir en avoir une autre. Un bon nombre reviennent régulièrement le même jour de la semaine et il y a en ville un boulanger qui fait le mercredi une brioche spéciale pour une fratrie qui fait le sentier côtier à raison d’une journée à la fois.
 
 J’ai une dame qui attend que la voiture de queue revienne du nord. Elle a fait aménager pour son mari le compartiment qui jouxte le fourgon du chef de train. Elle descend le soir avec encore une petite amélioration et je l’examine avec elle en essayant de lui trouver à lui un peu plus de place. Nous avons réussi à lui réserver toute la longueur du couloir pour le médium d’une très belle voix de baryton.
 
-Un mercredi il nous manque un frère.
+Un mercredi, il nous manque un frère.
 
-C’est celui qui s’y connaît en oiseaux. Vers dix heures du matin les trois autres me reviennent au bateau avec un différend au sujet d’un gros oiseau brun qu’ils ont vu se promener sur une plaque d’algues flottantes. Ils essaient de le joindre pour qu’il tranche.
+C’est celui qui s’y connaît en oiseaux. Vers dix heures du matin, les trois autres me reviennent au bateau avec un différend au sujet d’un gros oiseau brun qu’ils ont vu se promener sur une plaque d’algues flottantes. Ils essaient de le joindre pour qu’il tranche.
 
-— Je croyais qu’il prenait un jour de congé, dis-je.
+— Je croyais qu’il prenait un jour de congé, je dis.
 
 — Nous aussi, dit l’aîné. Regardez un peu ça.
 
-C’est un gentil petit mot. Il a pris du retard dans son travail, qu’ils continuent sans lui et s’ils vont jusqu’à la pointe est-ce qu’ils voudraient bien regarder s’il y a déjà quelque chose sur le nid.
+C’est un gentil petit mot. Il a pris du retard dans son travail, qu’ils continuent sans lui et, s’ils vont jusqu’à la pointe, est-ce qu’ils voudraient bien regarder s’il y a déjà quelque chose sur le nid.
 
 — Qu’est-ce qui ne va pas ?
 
@@ -346,7 +347,7 @@ Un silence.
 
 Il me donne un bout de la nuit. Le garçon est assis dans son lit, les yeux fermés, une pleine poignée de la chemise du vieux monsieur serrée dans son poing. Chaque fois que sa tête retombe sur sa poitrine, ses doigts se desserrent un peu et il se redresse en sursaut pour raffermir sa prise.
 
-Quand j’en ai eu dix minutes je suis vraiment très content que ce pauvre bougre dorme.
+Quand j’en ai eu dix minutes, je suis vraiment très content que ce pauvre bougre dorme.
 
 Nous nous asseyons tous les quatre sur le banc près du bastingage. L’aîné sort du sac la brioche de son frère et détache un raisin tout noir qui a brûlé dessous.
 
@@ -372,7 +373,7 @@ Je me retourne. Il a levé une main au-dessus de ses yeux pour les abriter de la
 
 * * *
 
-La dernière année il nous descend énormément de monde des anneaux. Une fois où nous avons dû leur céder la plus grande partie de l’entrepôt et où nous autres devons nous serrer un peu pour leur faire de la place, je m’aperçois que je me souviens d’une heureuse demi-heure passée dans une baignoire avec une femme que je n’ai jamais rencontrée.
+La dernière année, il nous descend énormément de monde des anneaux. Une fois où nous avons dû leur céder la plus grande partie de l’entrepôt et où nous autres devons nous serrer un peu pour leur faire de la place, je m’aperçois que je me souviens d’une heureuse demi-heure passée dans une baignoire avec une femme que je n’ai jamais rencontrée.
 
 Je la rapporte à l’homme à qui elle appartient.
 
@@ -394,11 +395,11 @@ Elle est venue en robe blanche. Elle a le cou très brun, un grain de beauté so
 
 — Oui.
 
-Il y a vers le bout de la cale un endroit où on peut descendre à l’abri du vent. Nous y descendons et elle me montre ce qu’elle a apporté. Avec tout ce qui s’est passé d’autre dans le monde ce vendredi matin-là quelqu’un a trouvé la place en bas d’une colonne pour un entrefilet sur un parterre de fleurs jaunes au large, sur le Dogger Bank.
+Il y a vers le bout de la cale un endroit où on peut descendre à l’abri du vent. Nous y descendons et elle me montre ce qu’elle a apporté. Avec tout ce qui s’est passé d’autre dans le monde ce vendredi matin-là, quelqu’un a trouvé la place en bas d’une colonne pour un entrefilet sur un parterre de fleurs jaunes au large, sur le Dogger Bank.
 
-Il y a une photographie. On croirait voir d’en haut un champ de colza par grand vent. Un gros poisson gris en surgit et un instant on voit à travers dix mètres de têtes jaunes ballottées le sable fin et ridé du fond.
+Il y a une photographie. On croirait voir d’en haut un champ de colza par grand vent. Un gros poisson gris en surgit et, un instant, on voit à travers dix mètres de têtes jaunes ballottées le sable fin et ridé du fond.
 
-— C’est de toi ? dis-je.
+— C’est de toi ? je dis.
 
 — Oui. Fen a fait éclore la première le jour de son anniversaire. Ça fait six cents ans qu’on y travaille. J’ai pensé qu’elle aimerait voir.
 
@@ -444,7 +445,7 @@ Fen peut me donner la date.
 
 La nuit où ils font sauter l’écluse, je me réveille chez Jo avec le pied du lit contre la porte. Je dois descendre par le jardin.
 
-Elle est à la cuisine en train de faire cuire des œufs. Il y a une forte odeur de pétrole et toutes les portes de placard de la pièce sont ouvertes. Une des portes tourne sur elle-même au bout d’une seule vis. Par un trou dans le plancher je vois en bas les hommes qui ont mis leur dos sous la maison pour la faire tenir debout.
+Elle est à la cuisine en train de faire cuire des œufs. Il y a une forte odeur de pétrole et toutes les portes de placard de la pièce sont ouvertes. Une des portes tourne sur elle-même au bout d’une seule vis. Par un trou dans le plancher, je vois en bas les hommes qui ont mis leur dos sous la maison pour la faire tenir debout.
 
 — Qu’est-ce qui est parti ?
 
@@ -462,13 +463,13 @@ Une longue courbe lisse de bois clair verni. Je la connais. J’ai aidé à fair
 
 — Daniel, dit Jo, sors-la de là.
 
-Je lâche la porte. C’est ça ou elle passe dessous avec la porte amont et le gros de la route. Un pan de mur part avec et sur la longue pente de l’eau qui se déverse dans les terres je vois passer un homme sur le dos les bras grands ouverts, le regard levé vers les étoiles.
+Je lâche la porte. C’est ça ou elle passe dessous avec la porte amont et le gros de la route. Un pan de mur part avec et, sur la longue pente de l’eau qui se déverse dans les terres, je vois passer un homme sur le dos, les bras grands ouverts, le regard levé vers les étoiles.
 
 J’en tire un instant du plus épouvantable plaisir.
 
 Ça fait des années que je veux savoir si, sous la pleine charge d’eau, on peut obtenir que la porte se détache proprement par le bas.
 
-Puis je suis dans le noir dans l’entrepôt de pommes avec le bruit des murs qui rentrent.
+Puis je suis dans le noir, dans l’entrepôt de pommes, avec le bruit des murs qui rentrent.
 
 * * *
 
@@ -480,7 +481,7 @@ Pendant des années après ça, au milieu de la conversation la plus banale, il 
 
 J’ai perdu très peu de chose.
 
-Le matin, quand nous avons fait baisser l’eau un peu, je trouve une jeune femme assise sur le toit du long bâtiment, les pieds nus qui se balancent dans le vide. Elle se fait pousser avec grand soin un bras droit d’homme à la mesure de ce qu’elle a trouvé dans les décombres en dessous. Elle le lève pour me montrer. Sur l’avant-bras il y a un endroit rond sans poils où pendant quatre-vingts ans il a porté une montre.
+Le matin, quand nous avons fait baisser l’eau un peu, je trouve une jeune femme assise sur le toit du long bâtiment, les pieds nus qui se balancent dans le vide. Elle se fait pousser avec grand soin un bras droit d’homme à la mesure de ce qu’elle a trouvé dans les décombres en dessous. Elle le lève pour me montrer. Sur l’avant-bras, il y a un endroit rond sans poils où pendant quatre-vingts ans il a porté une montre.
 
 — Vous savez à qui c’est ?
 
@@ -494,11 +495,11 @@ Elle fait non de la tête.
 
 Elle est si contente qu’elle se met à pleurer.
 
-À midi des gens vont et viennent sur les toits en criant ce qu’ils ont. Là-bas sur le faîte du hangar d’emballage il y a un homme qui a en lui presque toute une petite rue. Il peut vous donner le nom de tous les chats de la rue et il ne sait pas le nom de la rue. Nous trouvons quelqu’un qui le sait et pendant quelques minutes il y a là-haut une agitation prodigieuse. On les entend crier de joie depuis la digue.
+À midi, des gens vont et viennent sur les toits en criant ce qu’ils ont. Là-bas sur le faîte du hangar d’emballage, il y a un homme qui a en lui presque toute une petite rue. Il peut vous donner le nom de tous les chats de la rue et il ne sait pas le nom de la rue. Nous trouvons quelqu’un qui le sait et, pendant quelques minutes, il y a là-haut une agitation prodigieuse. On les entend crier de joie depuis la digue.
 
 Fen est dans le long bâtiment.
 
-Elle a eu à sa disposition le bout du bâtiment qui fait marcher la pompe. Je peux loger dans le creux de ma joue tout ce qu’elle a eu pour vivre dedans cette nuit. Quand nous la sortons elle veut son père. Je vais chercher la fille sur le toit.
+Elle a eu à sa disposition le bout du bâtiment qui fait marcher la pompe. Je peux loger dans le creux de ma joue tout ce qu’elle a eu pour vivre dedans cette nuit. Quand nous la sortons, elle veut son père. Je vais chercher la fille sur le toit.
 
 Ils sont encore ensemble quand je reviens le soir. Fen lui tient la main. Ils ont bien fouillé dans ce qui lui reste de sa connaissance du monde et ils ont retrouvé le maniement d’une scie, plusieurs choses indécentes à faire avec un jeu de cartes et le souvenir exact du poids d’un petit enfant endormi tout le long du bras.
 
@@ -556,13 +557,13 @@ J’entre.
 
 Huub est dans le fauteuil où on mettait les garçons pour leur couper les cheveux. Il y a une planche en travers des accoudoirs pour asseoir les plus petits et il a les coudes dessus. Il est en personne, comme on dit ici en bas. Tout ce qu’on a pu trouver qui entrait dans la composition de Huub a été apporté et mis à sa disposition. Il est coupé de Lise depuis les premières heures du matin.
 
-Une fois à l’atelier j’ai brûlé le pouce de Huub. Il me tenait un morceau de cuivre et j’avais laissé la chaleur se propager un peu trop loin.
+Une fois à l’atelier, j’ai brûlé le pouce de Huub. Il me tenait un morceau de cuivre et j’avais laissé la chaleur se propager un peu trop loin.
 
 C’est Wim, là-haut sur le toit, qui m’a dit de faire un peu attention à ce que je foutais, bon Dieu.
 
 Je me demande combien de temps à l’avance Wim aurait pu nous prévenir pour l’écluse.
 
-Pendant plusieurs mois après ça j’ai du mal à le laisser passer derrière moi.
+Pendant plusieurs mois après ça, j’ai du mal à le laisser passer derrière moi.
 
 Huub est très content de me voir.
 
@@ -570,17 +571,17 @@ Huub est très content de me voir.
 
 J’approche l’autre chaise.
 
-Il a des ennuis avec la longueur du jour. On l’a fait tourner à grande vitesse pour lui tirer les réponses. À son compte voilà quinze jours qu’il est dans le fauteuil. Il s’apprête à me montrer ce que ça fait. Je décline.
+Il a des ennuis avec la longueur du jour. On l’a fait tourner à grande vitesse pour lui tirer les réponses. À son compte, voilà quinze jours qu’il est dans le fauteuil. Il s’apprête à me montrer ce que ça fait. Je décline.
 
 — Je te crois sur parole.
 
 — Tu pourrais me l’avoir ? Juste un moment ?
 
-Je dis un mot aux gens dehors. Il paraît que je peux. Ils ont eu Lise sur le dos toute la journée pour qu’ils le lui rendent. Il y a un problème avec ce qu’il risque de rapporter avec lui et ils y travaillent. Dans l’autre sens je peux lui laisser avoir autant d’elle qu’il voudra.
+Je dis un mot aux gens dehors. Il paraît que je peux. Ils ont eu Lise sur le dos toute la journée pour qu’ils le lui rendent. Il y a un problème avec ce qu’il risque de rapporter avec lui et ils y travaillent. Dans l’autre sens, je peux lui laisser avoir autant d’elle qu’il voudra.
 
 Je rentre. Il a la tête sur les bras.
 
-— La voilà, dis-je.
+— La voilà, je dis.
 
 Je n’ai jamais vu un homme aussi heureux.
 
@@ -594,11 +595,11 @@ Puis il me regarde.
 
 — Quelque chose qui ne va pas ?
 
-— On va réessayer, dis-je.
+— On va réessayer, je dis.
 
-Cette fois-ci je vois très bien. Je me suis levé et je suis passé derrière lui d’où je vois sa figure dans la grande glace et les gens à la porte voient bien aussi.
+Cette fois-ci, je vois très bien. Je me suis levé et je suis passé derrière lui d’où je vois sa figure dans la grande glace et les gens à la porte voient bien aussi.
 
-Quand je le fais la troisième fois un d’eux rit.
+Quand je le fais la troisième fois, l’un d’eux rit.
 
 Il s’écoule environ une minute et demie entre la quatrième et la cinquième fois que je le fais, au cours de laquelle je dois sortir pour régler une petite affaire de location de grue. On nous fait payer les yeux de la tête tout ce qui peut soulever une charge en porte-à-faux au-dessus de l’eau. Je les fais descendre à un chiffre acceptable en m’engageant à faire gratter et repeindre le fond de l’engin pendant que nous l’aurons.
 
@@ -620,7 +621,7 @@ Il faut pour ça un été, deux hivers et un homme de là-haut dans la montagne 
 
 Nous avons alors une flotte.
 
-La nuit sur le fleuve on reconnaît le vieux bateau de loin au bruit que nous faisons. Nous avons fait construire le hangar par-dessus pour abriter les nouvelles cabines des intempéries et sa grande toiture haute fait pour une voix comme la mienne ce qu’une seule fois dans ma vie on a fait pour elle, dans la cuve d’un gazomètre à Rotterdam.
+La nuit sur le fleuve, on reconnaît le vieux bateau de loin au bruit que nous faisons. Nous avons fait construire le hangar par-dessus pour abriter les nouvelles cabines des intempéries et sa grande toiture haute fait pour une voix comme la mienne ce qu’une seule fois dans ma vie on a fait pour elle, dans la cuve d’un gazomètre à Rotterdam.
 
 Nous prenons des gens tout le long de la côte. Dans les petits ports où nous ne pouvons pas entrer ils viennent à notre rencontre sur tout ce qui flotte, quelquefois toute la famille qui sort pour accompagner l’un d’eux au départ, quelquefois une femme qui file à toute allure dans le noir avec la moitié de la ville qui commence à se réveiller derrière elle. Il y a des gens à qui on a fait un lit à l’entrepôt de pommes depuis six mois quand enfin nous arrivons jusqu’à eux. Il y en a d’autres dont nous ne connaissons pas le nom avant d’avoir fait le tri de ce que nous avons emporté et de leur avoir donné un nom.
 
@@ -636,9 +637,9 @@ Il y a un jeu qui se joue dans les cafés du front de mer. Je tombe dessus un so
 
 Un homme s’assied sur un haut tabouret face à l’assistance, les mains sur les genoux. Quelqu’un se tient debout derrière lui. On paie pour essayer de le lui faire faire et si l’assistance apprécie votre prestation on vous rend votre argent. Il y a aussi un prix pour l’homme sur le tabouret.
 
-Le type derrière le tabouret vient de poser les mains de chaque côté de la tête de l’autre quand il m’aperçoit. Il retire ses mains, tout le monde se retourne, on se pousse et on se bouscule et puis, par-dessus le bruit, quelqu’un lance « Allez, Daniel. Montre-nous comment on fait. »
+Le type derrière le tabouret vient de poser les mains de chaque côté de la tête de l’autre quand il m’aperçoit. Il retire ses mains, tout le monde se retourne, on se pousse et on se bouscule et puis, par-dessus le bruit, quelqu’un lance : « Allez, Daniel. Montre-nous comment on fait. »
 
-Sur le tabouret un tout jeune homme que je connais assez bien a les yeux fermés et les lèvres tendues pour un baiser.
+Sur le tabouret, un tout jeune homme que je connais assez bien a les yeux fermés et les lèvres tendues pour un baiser.
 
 On m’offre à boire dans tous les cafés où j’entre ce soir-là.
 
@@ -646,19 +647,19 @@ On m’offre à boire dans tous les cafés où j’entre ce soir-là.
 
 C’est Wim derrière moi au piano, bien sûr.
 
-Il fait des progrès magnifiques dans le grave depuis qu’il monte à la source du fleuve voir une fille. Là-haut il y a un tronçon souterrain où on circule en barque sur un lac dans le noir et où il faut tout le temps faire du bruit pour signaler sa position aux autres barques. Il raconte cette histoire de deux personnes qui se sont prises d’une grande affection l’une pour l’autre rien qu’aux bruits qu’elles font et qui depuis six ans tournent en sens inverse sur le lac pour avoir le plaisir de s’approcher l’une de l’autre.
+Il fait des progrès magnifiques dans le grave depuis qu’il monte à la source du fleuve voir une fille. Là-haut, il y a un tronçon souterrain où on circule en barque sur un lac dans le noir et où il faut tout le temps faire du bruit pour signaler sa position aux autres barques. Il raconte cette histoire de deux personnes qui se sont prises d’une grande affection l’une pour l’autre rien qu’aux bruits qu’elles font et qui depuis six ans tournent en sens inverse sur le lac pour avoir le plaisir de s’approcher l’une de l’autre.
 
 Je pense qu’il y a peut-être du vrai là-dedans.
 
-La nuit où la gare de triage s’embrase il descend des collines voir s’il peut nous faire entrer dans la vieille ville.
+La nuit où la gare de triage s’embrase, il descend des collines voir s’il peut nous faire entrer dans la vieille ville.
 
-La vieille ville est juste de l’autre côté de l’eau en face du chantier que nous avons fait de l’entrepôt de pommes. Depuis la perte des îles la quasi-totalité de Lise habite dessous. Cet après-midi les gens se sont mis à sortir sur la digue avec tout ce qu’ils ont pu trouver pour y porter une lumière.
+La vieille ville est juste de l’autre côté de l’eau en face du chantier que nous avons fait de l’entrepôt de pommes. Depuis la perte des îles, la quasi-totalité de Lise habite dessous. Cet après-midi, les gens se sont mis à sortir sur la digue avec tout ce qu’ils ont pu trouver pour y porter une lumière.
 
 Nous avons des amis là-haut. Nous y avons des gens qui ont fait la traversée avec nous dans les premiers temps et qui sont rentrés d’eux-mêmes et des gens qu’il a fallu ramener, quelquefois de toute urgence. Nous disposons sous le marché d’une série de salles où il y a presque toujours quelqu’un qui nous attend.
 
 Impossible d’obtenir une réponse des salles.
 
-Wim a fait deux fois la traversée en vedette. La deuxième fois qu’il en sort je l’attends avec Fen dans la timonerie. Il s’assied par terre entre nous deux, se cramponne à un genou de chacun et reste là jusqu’à ce qu’il soit revenu assez de lui pour nous dire ce qui s’est passé.
+Wim a fait deux fois la traversée en vedette. La deuxième fois qu’il en sort, je l’attends avec Fen dans la timonerie. Il s’assied par terre entre nous deux, se cramponne à un genou de chacun et reste là jusqu’à ce qu’il soit revenu assez de lui pour nous dire ce qui s’est passé.
 
 Les gens du marché ont démonté les salles. Ils sont en train de les remonter sous les maisons.
 
@@ -666,7 +667,7 @@ Les gens du marché ont démonté les salles. Ils sont en train de les remonter 
 
 — Ils pensent qu’on vient les chercher.
 
-— Eh bien, putain, c’est exactement ce qu’on fait, dis-je.
+— Eh bien, putain, c’est exactement ce qu’on fait, je dis.
 
 Il lève les yeux vers moi.
 
@@ -674,15 +675,15 @@ Il lève les yeux vers moi.
 
 * * *
 
-Quand le bateau se met à flot nous avons accès à la ville par l’éclairage de la digue.
+Quand le bateau se met à flot, nous avons accès à la ville par l’éclairage de la digue.
 
-Autrefois d’ici nous allions où nous voulions sur le fleuve. J’aurais pu rester assis dans l’entrepôt de pommes avec une main dans la vieille ville et l’autre dans les collines et avoir le choix entre une douzaine de chemins pour aller de l’une à l’autre. Nous avons passé les deux dernières années à les dépister et à les couper. La dernière fois que nous avons laissé une porte ouverte un peu longtemps quelqu’un a passé la main et pris une école.
+Autrefois d’ici, nous allions où nous voulions sur le fleuve. J’aurais pu rester assis dans l’entrepôt de pommes avec une main dans la vieille ville et l’autre dans les collines et avoir le choix entre une douzaine de chemins pour aller de l’une à l’autre. Nous avons passé les deux dernières années à les dépister et à les couper. La dernière fois que nous avons laissé une porte ouverte un peu longtemps, quelqu’un a passé la main et pris une école.
 
 Il nous en a échappé un.
 
-L’homme qui a installé les lumières a un fils là-haut. Au fil des années ils se sont heurtés à toutes les difficultés imaginables pour se joindre et ils ont fini par installer le long de la digue un dispositif à leur usage personnel. Il va de la maison du fils à un endroit près du débarcadère où il y a un vieux banc de fer d’où on voit très bien passer les bateaux. Le dimanche quand le vieux ne peut pas faire la traversée ils s’y asseyent tous les deux pour fumer un coup.
+L’homme qui a installé les lumières a un fils là-haut. Au fil des années, ils se sont heurtés à toutes les difficultés imaginables pour se joindre et ils ont fini par installer le long de la digue un dispositif à leur usage personnel. Il va de la maison du fils à un endroit près du débarcadère où il y a un vieux banc de fer d’où on voit très bien passer les bateaux. Le dimanche, quand le vieux ne peut pas faire la traversée, ils s’y asseyent tous les deux pour en fumer une.
 
-Du fleuve on peut atteindre le banc à condition d’aller assez loin au large pour en voir le dossier au-delà du bout de la jetée.
+Du fleuve, on peut atteindre le banc à condition d’aller assez loin au large pour en voir le dossier au-delà du bout de la jetée.
 
 Nous sommes déjà bien avancés sur le fleuve, le piano joue et les gens là-haut sous le toit tiennent à n’en plus finir une note aiguë quand le garçon laisse entrer son père.
 
@@ -692,27 +693,27 @@ Doux Jésus.
 
 Les lumières s’allument dans l’ordre où l’eau entre sous les maisons. Le fleuve a pris la ville à revers par l’ancien lit d’un canal que nous avons comblé quand j’étais un gamin de cent quarante ans. Je vois dans le lit la file bien ordonnée des cratères de plus en plus grands à mesure qu’ils approchent de la ville. Je sais qui a fait ça.
 
-Ça fait quinze jours qu’on nous dit que si les gens d’amont s’en prennent à notre gare de triage nous veillerons à ce qu’ils ne puissent plus faire entrer un seul train dans la vieille ville. La voie ferrée emprunte le lit du canal.
+Ça fait quinze jours qu’on nous dit que, si les gens d’amont s’en prennent à notre gare de triage, nous veillerons à ce qu’ils ne puissent plus faire entrer un seul train dans la vieille ville. La voie ferrée emprunte le lit du canal.
 
-Au bout du marché côté terre l’eau passe par-dessus les étals et je vois les premiers éléments d’un énorme fouillis de bois de charpente, de literie et d’appareils ménagers prendre le tournant où nous laissions autrefois les vélos.
+Au bout du marché, côté terre, l’eau passe par-dessus les étals et je vois les premiers éléments d’un énorme fouillis de bois de charpente, de literie et d’appareils ménagers prendre le tournant où nous laissions autrefois les vélos.
 
-Dans la timonerie je pose une main sur l’épaule de Wim et j’entre avec lui.
+Dans la timonerie, je pose une main sur l’épaule de Wim et j’entre avec lui.
 
-Wim me précède le long de la digue. Je le sens grandir en avançant, absorber des rues entières, s’introduire par les portes de derrière et monter les escaliers et entrer dans les maisons du haut de la place. Un instant je suis tout là-haut avec lui à regarder par-dessus la ville le ciel bas et rouge et la lueur de l’incendie du chantier qui se reflète dans toutes les fenêtres des étages. Voilà la longue ombre noire de notre hangar qui rampe sur l’eau. Je nous entends chanter.
+Wim me précède le long de la digue. Je le sens grandir en avançant, absorber des rues entières, s’introduire par les portes de derrière et monter les escaliers et entrer dans les maisons du haut de la place. Un instant, je suis tout là-haut avec lui à regarder par-dessus la ville le ciel bas et rouge et la lueur de l’incendie du chantier qui se reflète dans toutes les fenêtres des étages. Voilà la longue ombre noire de notre hangar qui rampe sur l’eau. Je nous entends chanter.
 
 Toute une bande de toiture se soulève, s’enroule dans les airs et retombe sur l’eau loin derrière nous. Le temps que le bruit arrive en ville, je vois en deux endroits le feu du chantier à travers le flanc du hangar et il y a quelque chose qui ne va pas du tout dans le son que nous faisons.
 
 — Oh, Danny, dit Lise tout contre mon oreille. Ce que tu as une belle voix.
 
-Il y a une main dans le devant de ma veste. Fen me tire un grand coup et je décolle du banc pour tomber par terre sur Wim.
+Il y a une main dans le devant de ma veste. Fen me tire de toutes ses forces et je décolle du banc pour tomber par terre sur Wim.
 
 — Sors de là, dit-elle.
 
-J’y suis encore. Pendant quelques secondes tout à fait exquises je sens, d’un bout à l’autre des deux rives du canal, les premières petites vagues fraîches de l’eau qui entre par-dessus mes dents de devant.
+J’y suis encore. Pendant quelques secondes tout à fait exquises, je sens, d’un bout à l’autre des deux rives du canal, les premières petites vagues fraîches de l’eau qui entre par-dessus mes dents de devant.
 
 Puis Fen me sort de là.
 
-Je suis par terre la bouche pleine de sang et Wim a le front ouvert jusqu’à l’os. J’essayais d’entrer dans Lise par le même passage étroit par où la moitié de la population de la ville essaie de sortir. Dans la manœuvre pour me tirer de leur chemin j’ai arraché un morceau de Wim avec mes dents.
+Je suis par terre, la bouche pleine de sang, et Wim a le front ouvert jusqu’à l’os. J’essayais d’entrer dans Lise par le même passage étroit par où la moitié de la population de la ville essaie de sortir. Dans la manœuvre pour me tirer de leur chemin, j’ai arraché un morceau de Wim avec mes dents.
 
 — Pardon, mon vieux.
 
@@ -730,11 +731,11 @@ Nous sommes échoués.
 
 * * *
 
-Vous vous rappelez du temps où il fallait amener sa voiture chez quelqu’un pour qu’il y jette un coup d’œil, comme on pouvait faire tout le tour de la ville avec le bonhomme assis à côté de soi sans jamais arriver à lui faire faire le bruit ?
+Vous vous rappelez le temps où il fallait amener sa voiture chez quelqu’un pour qu’il y jette un coup d’œil, comme on pouvait faire tout le tour de la ville avec le bonhomme assis à côté de soi sans jamais arriver à lui faire faire le bruit ?
 
-Ce bruit-là je peux l’avoir quand je veux.
+Ce bruit-là, je peux l’avoir quand je veux.
 
-C’est une porte sur deux rails d’acier qui a perdu un galet à un bout. Quand le bateau se couche sur le flanc la porte repart en arrière, le bord d’attaque s’abaisse et le coin du bas enlève au pont un long copeau brillant.
+C’est une porte sur deux rails d’acier qui a perdu un galet à un bout. Quand le bateau se couche sur le flanc, la porte repart en arrière, le bord d’attaque s’abaisse et le coin du bas enlève au pont un long copeau brillant.
 
 Il y a une femme du côté où ça penche. J’arrive en bas à temps pour prendre une partie du poids sur mon épaule. Elle a été salement écrasée. À travers l’entrebâillement, de l’autre côté, il y a une jambe avec un pied nu qui cherche à prendre appui sur le montant. Je lui hurle de se pousser de là, qu’on va lui envoyer quelqu’un dans une minute pour soulever cette foutue porte, quand je vois ce qui reste du haut de la jambe.
 
@@ -754,7 +755,7 @@ La femme a glissé un doigt dans l’encolure de ma chemise et tire.
 
 Je vais voir.
 
-Sur le pont arrière il y a de la place pour une partie de cricket. En bas dans la cabine où on donnait autrefois son thé à Fen je ne trouve pas même une boîte à chaussures de libre. Nous avons du monde dans l’espace dont je disposais moi-même ce matin.
+Sur le pont arrière, il y a de la place pour une partie de cricket. En bas, dans la cabine où on donnait autrefois son thé à Fen, je ne trouve pas même une boîte à chaussures de libre. Nous avons du monde dans l’espace dont je disposais moi-même ce matin.
 
 L’eau est descendue au-dessous des prises d’eau de l’entrepôt de pommes. Le niveau du fleuve a baissé de près de deux mètres depuis que nous avons largué les amarres. La moitié du fleuve se déverse dans la ville et la vieille est posée sur un banc du mauvais côté du chenal avec une grande étendue de sable mouillé entre nous et le débarcadère.
 
@@ -764,7 +765,7 @@ Le bout de la jetée se détache. Je vois les gros pilotis noirs qui se déchaus
 
 — Tu peux faire passer le reste directement au chantier ?
 
-Du chantier à près d’un kilomètre me revient ma propre voix qui me demande dans quoi je m’imagine, bon Dieu, qu’il va les garder.
+Du chantier, à près d’un kilomètre, me revient ma propre voix qui me demande dans quoi je m’imagine, bon Dieu, qu’il va les garder.
 
 — Danny.
 
@@ -772,7 +773,7 @@ Lise, à l’autre bout.
 
 — Tu veux voir comment je fais ?
 
-Et là j’ai toute la vieille ville d’un seul coup.
+Et là, j’ai toute la vieille ville d’un seul coup.
 
 Ça dure à peu près le temps qu’il faut à la femme pour me passer une deuxième fois le doigt sous le col.
 
@@ -802,7 +803,7 @@ Jusqu’au bout.
 
 * * *
 
-Le matin je suis sur le toit du hangar, bien au sec sur le banc de sable, avec une douleur épouvantable juste derrière l’œil gauche et une très bonne idée de la façon de faire marcher un vélo à reculons.
+Le matin, je suis sur le toit du hangar, bien au sec sur le banc de sable, avec une douleur épouvantable juste derrière l’œil gauche et une très bonne idée de la façon de faire marcher un vélo à reculons.
 
 Fen est revenue me rejoindre. Elle tient le bout d’un ruban bleu et moi je tiens l’autre. Elle fait courir l’ongle de son pouce le long du ruban. Je le sens descendre tout le long de mon dos.
 
@@ -820,7 +821,7 @@ Elle me regarde longuement.
 
 * * *
 
-Le bateau est encore à près d’un kilomètre au large sur le fleuve. Toute la nuit nous avons débarqué par petits groupes à mesure qu’on nous faisait de la place au chantier. Le vieux banc de fer est dans la vase sous la jetée. Nous avons fait monter à bord les derniers de la ville avec trois bonnes minutes d’avance.
+Le bateau est encore à près d’un kilomètre au large sur le fleuve. Toute la nuit, nous avons débarqué par petits groupes à mesure qu’on nous faisait de la place au chantier. Le vieux banc de fer est dans la vase sous la jetée. Nous avons fait monter à bord les derniers de la ville avec trois bonnes minutes d’avance.
 
 Il y a par la suite une certaine controverse sur le nombre de personnes que nous avons eues à bord. Je tiens de la meilleure source que pendant onze minutes environ, vers la fin de la nuit, nous en avons eu une.
 
@@ -828,11 +829,11 @@ Moi.
 
 Il y a de la place en trop. Je me souviens de m’y être promené, ravi de l’économie réalisée. Nous faisions traverser les mêmes souvenirs à des milliers d’exemplaires. Nous devions bien être vingt mille à pouvoir vous faire parcourir toute la grand-rue et vous montrer où boire une bonne tasse de café. Une seule rue nous suffit.
 
-Et bien sûr à mesure que nous faisons plus ample connaissance sur le chemin du retour nous découvrons que nous pouvons très bien nous contenter d’une seule paire d’yeux pour la regarder.
+Et bien sûr, à mesure que nous faisons plus ample connaissance, sur le chemin du retour, nous découvrons que nous pouvons très bien nous contenter d’une seule paire d’yeux pour la regarder.
 
 C’est une façon très agréable de voyager.
 
-Au chantier il y a un homme chargé de nous faire tous sortir un par un. Il a passé une mauvaise nuit. Pendant plus d’une heure vers le matin il dispose de toute la longueur d’un quai plein de gens qui ont pour unique préoccupation de maintenir quelques bâtiments au frais. Il fait vider les anciens marais salants dans les bassins de refroidissement et obtient une bonne circulation d’eau dans les longs hangars. Il a de la place pour les deux cents premiers quand quelqu’un pense à lui dire ce que j’ai fait.
+Au chantier, il y a un homme chargé de nous faire tous sortir un par un. Il a passé une mauvaise nuit. Pendant plus d’une heure vers le matin, il dispose de toute la longueur d’un quai plein de gens qui ont pour unique préoccupation de maintenir quelques bâtiments au frais. Il fait vider les anciens marais salants dans les bassins de refroidissement et obtient une bonne circulation d’eau dans les longs hangars. Il a de la place pour les deux cents premiers quand quelqu’un pense à lui dire ce que j’ai fait.
 
 J’examine de près le reste de ma nuit.
 
@@ -858,7 +859,7 @@ Il me reconnaît. Il est enchanté de me voir. Il a énormément de choses à me
 
 J’ai déjà essayé. Nous n’avons rien d’assez grand sur le quai. Il y a toute la longueur d’un bâtiment neuf en construction de l’autre côté de la route et d’ici mardi je peux l’avoir prêt.
 
-— Mardi, dis-je. On la logera de l’autre côté de la route.
+— Mardi, je dis. On la logera de l’autre côté de la route.
 
 — Je pourrai rentrer ?
 
@@ -870,7 +871,7 @@ Il sort.
 
 * * *
 
-Le troisième jour dans l’après-midi il descend au chantier dans un beau costume bleu avec des chaussures d’un rouge si sombre que le seul endroit où on en profite pleinement, c’est dans le pli au-dessus des orteils. Il s’est fait couper les cheveux. Je lui demande où il va.
+Le troisième jour dans l’après-midi, il descend au chantier dans un beau costume bleu avec des chaussures d’un rouge si sombre que le seul endroit où on en profite pleinement, c’est dans le pli au-dessus des orteils. Il s’est fait couper les cheveux. Je lui demande où il va.
 
 — Voir Lise.
 
@@ -906,9 +907,9 @@ Nous regardons bien le lit.
 
 C’est celui de la maison de Jo sur la digue. Il y a la marque de mon talon sur la tête du lit là où j’ai essayé de me frayer une sortie à coups de pied par-dessus la nuit où ils ont fait sauter l’écluse.
 
-— Essaie la maison d’en face, dis-je.
+— Essaie la maison d’en face, je dis.
 
-Au bout d’une douzaine de maisons nous savons nous diriger dans la pièce les yeux fermés.
+Au bout d’une douzaine de maisons, nous savons nous diriger dans la pièce les yeux fermés.
 
 Nous avons gagné énormément de place.
 
@@ -916,7 +917,7 @@ Nous avons gagné énormément de place.
 
 Je sais exactement où je l’ai mise. J’y vais tout droit.
 
-Toute la nuit nous parcourons la ville à la recherche de quelqu’un qui se souvienne d’avoir été Lise quand ni l’un ni l’autre d’entre nous n’était là.
+Toute la nuit, nous parcourons la ville à la recherche de quelqu’un qui se souvienne d’avoir été Lise quand ni l’un ni l’autre d’entre nous n’était là.
 
 * * *
 
@@ -924,19 +925,19 @@ Nous arrivons tout de même à réunir quelqu’un.
 
 Nous y travaillons tout l’hiver et une bonne partie de l’année suivante. Nous sommes encore deux cent neuf à nous souvenir d’avoir été elle. Certains viennent de très loin. Il y en a un qui est sur la Lune depuis la majeure partie du siècle et qui a gardé jusqu’à la dernière des choses qu’elle lui a jamais envoyées.
 
-En mai une femme monte de la cabine sous le pont avant, regarde le fleuve en amont et en aval et me demande ce que nous avons fait pour la longueur du jour en mars.
+En mai, une femme monte de la cabine sous le pont avant, regarde le fleuve en amont et en aval et me demande ce que nous avons fait pour la longueur du jour en mars.
 
 Je la prends dans mes bras. Je ne peux pas m’en empêcher. Je me retrouve avec la bouche pleine de cheveux.
 
-Elle passe deux jours à faire le tour du chantier, à renouer connaissance, souvent plusieurs fois avec la même personne. Le troisième jour je l’emmène voir Wim.
+Elle passe deux jours à faire le tour du chantier, à renouer connaissance, souvent plusieurs fois avec la même personne. Le troisième jour, je l’emmène voir Wim.
 
-Il est sorti acheter une troisième tasse avec sa soucoupe. Il a beaucoup de mal à ouvrir la porte quand nous arrivons et une fois à l’intérieur je vois qu’il a fait poser une moquette dont le poil dépasse d’un bon centimètre le bas de la porte.
+Il est sorti acheter une troisième tasse avec sa soucoupe. Il a beaucoup de mal à ouvrir la porte quand nous arrivons et, une fois à l’intérieur, je vois qu’il a fait poser une moquette dont le poil dépasse d’un bon centimètre le bas de la porte.
 
 Nous prenons le thé tous les trois.
 
-À la fin la femme me demande très poliment si je veux bien les laisser seuls tous les deux un petit moment. Je sors jeter un coup d’œil à l’escalier. Nous avons fait là du beau travail.
+À la fin, la femme me demande très poliment si je veux bien les laisser seuls tous les deux un petit moment. Je sors jeter un coup d’œil à l’escalier. Nous avons fait là du beau travail.
 
-En descendant elle s’arrête un instant près de moi.
+En descendant, elle s’arrête un instant près de moi.
 
 — Il aimerait que vous entriez, dit-elle.
 

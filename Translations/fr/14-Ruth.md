@@ -18,9 +18,9 @@ J’avais sous les pieds toute la profondeur de la nuit. Tout en bas dans cette 
 
 J’avais une peur bleue qu’il le fasse.
 
-Il a passé un doigt dans la boucle à l’arrière de la chaussure et s’est redressé. Pendant quelques secondes j’aurais juré sentir le poids me venir au bout du doigt.
+Il a passé un doigt dans la boucle à l’arrière de la chaussure et s’est redressé. Pendant quelques secondes, j’aurais juré sentir le poids me venir au bout du doigt.
 
-— Merci beaucoup, ai-je dit.
+— Merci beaucoup, j’ai dit.
 
 — Je vous en prie.
 
@@ -58,7 +58,7 @@ J’ai regardé ma montre. Ses yeux ont suivi les miens. Nous sommes restés ass
 
 Ça faisait mal. J’avais un point de côté très haut sous les fausses côtes à droite et chaque fois que je l’avais calmé il disait très aimablement « Vous êtes tout à fait sûr ? » et je repartais.
 
-— Je cherchais, ai-je dit, quelque chose que je pourrais vous demander.
+— Je cherchais, j’ai dit, quelque chose que je pourrais vous demander.
 
 — Oui, c’est un peu ce que j’avais cru comprendre.
 
@@ -108,7 +108,7 @@ Tout juste décoller la main du front, la paume en dehors, les doigts bien écar
 
 J’ai encore eu un peu de l’après-midi jusqu’au moment où ils se sont assis ensemble.
 
-— Continuez, ai-je dit.
+— Continuez, j’ai dit.
 
 — Je ne peux pas vous en donner plus.
 
@@ -132,11 +132,11 @@ J’ai sorti le crayon que j’avais trouvé en France dans le tiroir à côté 
 
 * * *
 
-Ce que je lui ai écrit en fait m’a pris le plus clair de l’hiver. J’avais pris des dispositions très confortables pour moi avec cet homme sur la falaise. Au premier signe de difficulté j’allais me mettre en rapport avec lui pour savoir si on m’avait dit la vérité.
+Ce que je lui ai écrit en fait m’a pris le plus clair de l’hiver. J’avais pris des dispositions très confortables pour moi avec cet homme sur la falaise. Au premier signe de difficulté, j’allais me mettre en rapport avec lui pour savoir si on m’avait dit la vérité.
 
 Je m’en étais fait un peu un ami.
 
-— Eh bien, ai-je dit, est-ce qu’il y a quelqu’un d’un peu plus près ?
+— Eh bien, j’ai dit, est-ce qu’il y a quelqu’un d’un peu plus près ?
 
 — Qu’est-ce que vous voulez savoir ?
 
@@ -144,7 +144,7 @@ Je m’en étais fait un peu un ami.
 
 Il m’a regardé d’un drôle d’air.
 
-— Je sais, ai-je dit. C’est pour ça que vous avez besoin de moi. J’aimerais assez en avoir un moi aussi. Quelqu’un que vous avez rencontré depuis votre retour. De préférence quelqu’un qui ne vous avait jamais rencontré avant.
+— Je sais, j’ai dit. C’est pour ça que vous avez besoin de moi. J’aimerais assez en avoir un moi aussi. Quelqu’un que vous avez rencontré depuis votre retour. De préférence quelqu’un qui ne vous avait jamais rencontré avant.
 
 — Vous voulez choisir ?
 
@@ -160,7 +160,7 @@ J’ai pensé à lui.
 
 Thomas avait allumé pour moi une lumière partout où il y avait quelqu’un à qui je pouvais poser ma question.
 
-— Donnez-moi seulement ceux à qui vous avez effectivement parlé, ai-je dit.
+— Donnez-moi seulement ceux à qui vous avez effectivement parlé, j’ai dit.
 
 — C’est ce que j’ai fait.
 
@@ -170,7 +170,7 @@ Un bon morceau du ciel s’est éteint.
 
 Il restait une large bande de lumière à peu près de la largeur de la paume de ma main à bout de bras qui montait au-dessus de la maison où il y avait le chat blanc et redescendait derrière nous à travers le flanc de la montagne. Je me suis retourné et j’en ai suivi la courbe vers le bas à travers la roche. Elle remontait sous mes pieds.
 
-J’avais appris à assez bien connaître les anneaux le soir. Par endroits on pouvait les voir en plein jour si on savait où regarder. J’avais marqué sur ma carte un endroit assez haut dans la montagne où j’aurais aimé retourner l’hiver pour voir un bout bien particulier de celui du bas par un trou dans celui du haut. J’y avais passé une heure la tête sur le ventre de Thomas avec le plus grand mal à faire tenir ce foutu machin tranquille assez longtemps pour pouvoir prendre un alignement.
+J’avais appris à assez bien connaître les anneaux le soir. Par endroits, on pouvait les voir en plein jour si on savait où regarder. J’avais marqué sur ma carte un endroit assez haut dans la montagne où j’aurais aimé retourner l’hiver pour voir un bout bien particulier de celui du bas par un trou dans celui du haut. J’y avais passé une heure la tête sur le ventre de Thomas avec le plus grand mal à faire tenir ce foutu machin tranquille assez longtemps pour pouvoir prendre un alignement.
 
 J’ai essayé le trou.
 
@@ -184,7 +184,7 @@ Il y avait tout autour du trou une foule de gens qui connaissaient Thomas.
 
 Il a commencé à dire quelque chose.
 
-— Si vous allez me demander ce que j’entends par *vous*, ai-je dit, je crois que j’aimerais autant que vous descendiez l’escalier et que vous me le demandiez d’en bas.
+— Si vous allez me demander ce que j’entends par *vous*, j’ai dit, je crois que j’aimerais autant que vous descendiez l’escalier et que vous me le demandiez d’en bas.
 
 Il m’a donné un chiffre.
 
@@ -234,7 +234,7 @@ Celui qui m’avait mis là.
 
 J’ai réussi à ramener ça à trois semaines.
 
-J’avais manqué bien des choses. Depuis trois semaines une femme essayait d’obtenir une réponse franche à une question remarquablement simple sur la place que prenait cet homme. En temps ordinaire on aurait eu la réponse à douze décimales près dans le temps de poser la question.
+J’avais manqué bien des choses. Depuis trois semaines une femme essayait d’obtenir une réponse franche à une question remarquablement simple sur la place que prenait cet homme. En temps ordinaire, on aurait eu la réponse à douze décimales près dans le temps de poser la question.
 
 J’ai essayé moi-même. Je savais où trouver du côté français de la montagne les petites cabanes où j’avais fait une bonne partie de mes réflexions à l’aller. J’en ai eu une à ma disposition pour voir combien de lui il y avait dedans. C’était très drôle. Plus je trouvais de Thomas, plus il y avait de place pour moi.
 
@@ -270,7 +270,7 @@ J’avais déjà fait pas mal de chemin le long du doigt quand j’ai compris qu
 
 Il a baissé la main.
 
-— Pardon, ai-je dit.
+— Pardon, j’ai dit.
 
 — Non, ça va. Vous allez avoir du mal.
 
@@ -298,7 +298,7 @@ Nous avions déjà fait pas mal de chemin quand nous avons récupéré la derni�
 
 — Est-ce que par hasard, lui ai-je demandé, vous sauriez où je pourrais trouver une femme qui s’appelle Dora ?
 
-Elle s’est penchée sur moi, a empoigné une boucle de corde au mur derrière ma tête et a tiré un coup sec.
+Elle s’est penchée sur moi, a empoigné une boucle de corde au mur derrière ma tête et l’a tirée d’un coup sec.
 
 Il y a eu un formidable coup de gong. Tout le long de la rue les gens ont rentré les pieds.
 
@@ -308,13 +308,13 @@ Il y a eu un formidable coup de gong. Tout le long de la rue les gens ont rentr�
 
 Elle est passée sur une chaise.
 
-Une de ces chaises en bois courbé qu’on trouve dans les cafés, avec un cœur à l’envers dans le dossier. Elle la tenait en équilibre sur les pieds de derrière, ses propres jambes tendues bien droit devant elle, les deux talons roulant sur la bordure du trottoir d’en face. Elle avait une petite roue de laiton au talon de chaque chaussure. Dans une main elle tenait une tasse de café et dans l’autre une large soucoupe blanche. Un garçon très penché à la fenêtre d’un étage lui a pris la tasse et une vingtaine de mètres plus loin elle a reçu un petit pain chaud sur la soucoupe.
+Une de ces chaises en bois courbé qu’on trouve dans les cafés, avec un cœur à l’envers dans le dossier. Elle la tenait en équilibre sur les pieds de derrière, ses propres jambes tendues bien droit devant elle, les deux talons roulant sur la bordure du trottoir d’en face. Elle avait une petite roue de laiton au talon de chaque chaussure. Dans une main, elle tenait une tasse de café et dans l’autre une large soucoupe blanche. Un garçon très penché à la fenêtre d’un étage lui a pris la tasse et une vingtaine de mètres plus loin elle a reçu un petit pain chaud sur la soucoupe.
 
 On a beaucoup applaudi.
 
 — Elle fait souvent ça ? ai-je demandé.
 
-— Depuis six heures elle essaie de prendre son petit déjeuner.
+— Depuis six heures, elle essaie de prendre son petit déjeuner.
 
 Je me suis levé avec quelques précautions et j’ai regardé dans l’axe de la rue.
 
@@ -322,7 +322,7 @@ De mon côté on installait un store. Il était rayé de deux tons de bleu et av
 
 Si vous avez déjà voyagé en train dos à la marche et qu’un autre train soit venu tout doucement se ranger à côté du vôtre et qu’en levant les yeux de votre livre vous vous soyez trouvé dans le bon sens, vous savez quelle matinée j’ai passée. Ça dépendait dans une certaine mesure de la personne à qui on parlait. J’ai engagé la conversation avec un homme d’en face à propos d’une fuite dans le store et j’ai fait un bon bout de chemin avec lui tandis que tout mon côté de la rue se dépêchait de passer dans mon dos.
 
-Une fois il y a eu un intervalle entre les maisons d’en face et j’ai vu la Terre.
+Une fois, il y a eu un intervalle entre les maisons d’en face et j’ai vu la Terre.
 
 * * *
 
@@ -344,7 +344,7 @@ Quand je l’ai rejointe son côté de la rue faisait dans les cinq kilomètres 
 
 Elle était plus jeune que je ne l’avais cru. Elle avait fait de ses cheveux deux longues tresses qu’elle avait ramenées sous le menton et nouées là. Elle mangeait l’œuf dans sa coquille avec le petit doigt.
 
-— Je viens pour Thomas, ai-je dit.
+— Je viens pour Thomas, j’ai dit.
 
 — Vous avez mon loyer ?
 
@@ -352,7 +352,7 @@ Elle était plus jeune que je ne l’avais cru. Elle avait fait de ses cheveux d
 
 — Alors vous pouvez foutre le camp.
 
-Elle a continué à manger son œuf. Au bout d’un moment elle a rentré les pieds, reposé la chaise sur ses quatre pieds et il a fallu que je me mette à marcher à reculons.
+Elle a continué à manger son œuf. Au bout d’un moment, elle a rentré les pieds, reposé la chaise sur ses quatre pieds et il a fallu que je me mette à marcher à reculons.
 
 — Lequel ? a-t-elle demandé.
 
@@ -370,13 +370,13 @@ Elle s’est essuyé le doigt à l’intérieur de la coquille.
 
 Nous étions à la jointure de deux anneaux.
 
-Depuis plus de neuf cents ans ils faisaient le tour du monde de compagnie, l’un gagnant très légèrement sur l’autre. On pouvait se tenir devant sa porte et voir arriver de l’autre côté de la rue une maison qui allait à peu près à la vitesse d’un homme à bicyclette et se trouver là pour la voir repasser l’année suivante.
+Depuis plus de neuf cents ans, ils faisaient le tour du monde de compagnie, l’un gagnant très légèrement sur l’autre. On pouvait se tenir devant sa porte et voir arriver de l’autre côté de la rue une maison qui allait à peu près à la vitesse d’un homme à bicyclette et se trouver là pour la voir repasser l’année suivante.
 
 J’ai eu un très joli morceau des tout premiers temps où deux hommes avaient fait les frais d’un bout de voie ferrée au fond de leurs jardins. Ils avaient chacun la table mise dans un wagon et pendant près de dix minutes par an ils avaient au petit déjeuner le plaisir d’être ensemble. L’un des deux avait planté une longue plate-bande de jonquilles qui fleurissaient pour la circonstance.
 
 Maintenant il fallait faire passer quelque chose de très grand d’un anneau à l’autre. Quelqu’un s’était donné beaucoup de peine pour le faire pousser d’un seul tenant. Cet après-midi pour la première fois depuis qu’on avait mis de l’air entre les deux les maisons allaient s’arrêter l’une en face de l’autre.
 
-Pendant un peu moins de six heures on pourrait traverser la rue à pied.
+Pendant un peu moins de six heures, on pourrait traverser la rue à pied.
 
 Dora savait depuis onze ans à la largeur d’une assiette près où allait se trouver sa porte d’entrée.
 
@@ -388,7 +388,7 @@ Elle avait un dessin au mur juste en entrant. On prenait le papier par un coin e
 
 — Voilà la nôtre, a-t-elle dit.
 
-Elle a suivi de l’ongle toute la longueur d’une dent. C’était une rivière. Dès que les maisons s’arrêteraient elle devait entrer par derrière, traverser tout droit la salle où nous étions et sortir par la porte d’entrée à la rencontre de celle d’en face.
+Elle a suivi de l’ongle toute la longueur d’une dent. C’était une rivière. Dès que les maisons s’arrêteraient, elle devait entrer par l’arrière, traverser tout droit la salle où nous étions et sortir par la porte d’entrée à la rencontre de celle d’en face.
 
 Je voyais l’autre rivière assez loin dans la rue. Elle avait une très jolie fenêtre en saillie toute ronde avec un canari dedans.
 
@@ -438,7 +438,7 @@ Nous sommes sortis derrière voir le bateau.
 
 C’était un skiff.
 
-— Oh, ai-je dit. Je peux venir ?
+— Oh, j’ai dit. Je peux venir ?
 
 Ils se sont regardés.
 
@@ -458,23 +458,23 @@ J’ai accepté.
 
 C’était surtout ce qu’il faisait avant le petit déjeuner. J’ai eu toute une semaine au lit avec lui à essayer de garder la couverture sur la tête pendant qu’il m’expliquait à l’oreille de quoi souffrait à son avis un héron.
 
-J’aurais pu en avoir beaucoup plus. Quand j’en suis sorti il était à plat ventre sur les planches, une main tendue derrière lui pour que l’un de nous deux vienne lui mettre un peu de poids sur les jambes.
+J’aurais pu en avoir beaucoup plus. Quand j’en suis sorti, il était à plat ventre sur les planches, une main tendue derrière lui pour que l’un de nous deux vienne lui mettre un peu de poids sur les jambes.
 
 Je me suis assis sur lui.
 
 — Vous ne me reconnaissez pas ? ai-je demandé.
 
-— Il va falloir que je le laisse rentrer un peu pour le prendre au retour. Ça vous ennuierait de remonter un peu vers les reins ?
+— Il va falloir que je le laisse filer un peu là-dessous et que je le rattrape au retour. Ça vous ennuierait de remonter un peu vers les reins ?
 
 Je l’ai fait. J’ai senti la traction d’un poids considérable, un mouvement de recul sous moi et la courbe luisante d’une deuxième paire de portants a surgi toute dégouttante par-dessus le bord.
 
 — Pardon, a-t-il dit. Je devrais ?
 
-Très loin au fond du ciel j’avais un bras passé à travers une rampe. Il y avait sur ce bras un endroit qui faisait mal.
+Très loin au fond du ciel, j’avais un bras passé à travers une rampe. Il y avait sur ce bras un endroit qui faisait mal.
 
 Je me suis levé.
 
-— Non, ai-je dit. Je suppose que non.
+— Non, j’ai dit. Je suppose que non.
 
 * * *
 
@@ -482,9 +482,9 @@ On s’est bien amusés à faire passer le bateau à travers la maison.
 
 J’étais à l’avant. Nous nous étions assurés que les quatre portants se rabattraient bien à plat le long de la coque et nous avions obtenu de l’homme au crâne chauve qu’il s’assoie sur le comptoir pour nous donner le signal de nous coucher.
 
-Il y avait eu là dehors des centaines de personnes pendant que nous travaillions au bateau. De petites embarcations de toutes sortes qui arrivaient la poupe en avant pour voir où il faudrait prendre le tournant, un homme sur une planche le pantalon relevé au-dessus des genoux qui poussait à la perche une vache dans une baignoire, deux filles qui nageaient de-ci de-là avec les bouts d’un mètre à ruban entre les dents. Une fois à flot nous avons eu toute la longue étendue de rivière pour nous.
+Il y avait eu là dehors des centaines de personnes pendant que nous travaillions au bateau. De petites embarcations de toutes sortes qui arrivaient la poupe en avant pour voir où il faudrait prendre le tournant, un homme sur une planche le pantalon relevé au-dessus des genoux qui poussait à la perche une vache dans une baignoire, deux filles qui nageaient de-ci de-là avec les bouts d’un mètre à ruban entre les dents. Une fois à flot, nous avons eu toute la longue étendue de rivière pour nous.
 
-J’ai regardé par-dessus mon épaule. À travers toute la longueur de la maison je voyais passer un bout du store bleu, une bande de mur blanc, les premiers centimètres de la fenêtre en saillie.
+J’ai regardé par-dessus mon épaule. À travers toute la longueur de la maison, je voyais passer un bout du store bleu, une bande de mur blanc, les premiers centimètres de la fenêtre en saillie.
 
 Le canari a mis très longtemps à s’immobiliser au milieu de la porte.
 
@@ -492,7 +492,7 @@ Le canari a mis très longtemps à s’immobiliser au milieu de la porte.
 
 Nous avons pris un élan remarquablement bon sur le dernier bout d’eau lisse à l’arrière.
 
-Dora nous attendait dans le noir de la maison avec le bas de sa robe noué autour de la taille et ses longs cheveux noirs largement étalés autour d’elle sur l’eau. Au passage de la poupe elle a mis les deux mains au bout et nous a fait bénéficier d’une poussée magnifique.
+Dora nous attendait dans le noir de la maison avec le bas de sa robe noué autour de la taille et ses longs cheveux noirs largement étalés autour d’elle sur l’eau. Au passage de la poupe, elle a mis les deux mains au bout et nous a fait bénéficier d’une poussée magnifique.
 
 J’avais sa nuque à un mètre vingt de mon nez. Il a tourné un peu la tête pour la regarder s’éloigner.
 
@@ -524,9 +524,9 @@ J’avais été si absorbé par la difficulté de faire se toucher les pointes d
 
 J’ai posé une main sur la pierre mouillée de l’appui de fenêtre et je suis monté.
 
-Pendant un petit moment j’ai pu suivre les hommes sur la rive, un en particulier en chemise rouge qui marchait à grands pas le dos courbé au bord de l’eau et repêchait les derniers panneaux avec une perche. Puis une courbe de rivière a surgi au-dessus de sa tête et toute la longueur d’un bois au dessous argenté et luisant a lentement basculé au soleil et je voyais à la verticale le fond des bateaux.
+Pendant un petit moment, j’ai pu suivre les hommes sur la rive, un en particulier en chemise rouge qui marchait à grands pas le dos courbé au bord de l’eau et repêchait les derniers panneaux avec une perche. Puis une courbe de rivière a surgi au-dessus de sa tête et toute la longueur d’un bois au dessous argenté et luisant a lentement basculé au soleil et je voyais à la verticale le fond des bateaux.
 
-Beaucoup plus loin, là où c’était encore le matin, on en avait fini avec les trottoirs et on montait les ponts. Au-delà il y avait un endroit où quelqu’un avait étendu une pièce de toile blanche à sécher, des champs et des champs de toile jusqu’au commencement du noir et là la rivière passait à la lumière de cent mille lampes posées au bord de l’eau d’un côté et au bord de l’eau de l’autre.
+Beaucoup plus loin, là où c’était encore le matin, on en avait fini avec les trottoirs et on montait les ponts. Au-delà, il y avait un endroit où quelqu’un avait étendu une pièce de toile blanche à sécher, des champs et des champs de toile jusqu’au commencement du noir et là la rivière passait à la lumière de cent mille lampes posées au bord de l’eau d’un côté et au bord de l’eau de l’autre.
 
 Il a fallu que je monte encore beaucoup plus haut pour voir les deux bouts se rejoindre.
 
@@ -546,7 +546,7 @@ Il était dans la maison depuis un mois. Il était arrivé un matin de la part d
 
 — Vous l’avez fait marcher ? lui ai-je demandé.
 
-— Vous êtes bien la cinquième personne qui me demande ça aujourd’hui. Si je m’étais douté que ce foutu truc avait tant de succès je n’y aurais pas touché.
+— Vous êtes bien la cinquième personne qui me demande ça aujourd’hui. Si je m’étais douté que ce foutu truc avait tant de succès, je n’y aurais pas touché.
 
 Il m’avait dit son nom dans le bateau en me tendant très correctement la main par-dessus sa tête en arrière.
 
@@ -592,7 +592,7 @@ Puis il s’est laissé glisser du comptoir dans l’eau et s’est retourné po
 
 — Oh, a-t-il dit.
 
-J’avais un bout d’arête dans le palais. Tout d’un coup il y avait quelque chose qui n’allait pas avec mes yeux et j’avais le plus grand mal à sortir cette arête sans me rendre ridicule.
+J’avais un bout d’arête dans le palais. Tout d’un coup, il y avait quelque chose qui n’allait pas avec mes yeux et j’avais le plus grand mal à sortir cette arête sans me rendre ridicule.
 
 — Je suis désolé, a-t-il dit. Je ne savais pas qu’il vous avait retrouvé.
 
@@ -608,13 +608,13 @@ Elle venait de rentrer avec les dernières chemises mouillées sur le bras. Il a
 
 J’ai sorti l’arête.
 
-— J’ai connu sa sœur, ai-je dit.
+— J’ai connu sa sœur, j’ai dit.
 
 Elle s’est approchée pour mieux voir. Elle avait une main de chaque côté de mon menton et me tournait un peu la tête vers la lumière.
 
 — Il se passe quelque chose dans votre famille que vous préféreriez que je ne sache pas ?
 
-— Oui, ai-je dit.
+— Oui, j’ai dit.
 
 — Bon.
 
@@ -632,7 +632,7 @@ Il y avait une affiche sur la façade de la maison. J’ai dû m’accrocher d�
 
 *Ici habite un Thomas.*
 
-Dessous, de plusieurs écritures, la liste des heures auxquelles il se tiendrait à la disposition des personnes désireuses de le voir. Deux jours par semaine il était à peu près à qui le voulait de six heures du matin jusque bien après la tombée de la nuit.
+Dessous, de plusieurs écritures, la liste des heures auxquelles il se tiendrait à la disposition des personnes désireuses de le voir. Deux jours par semaine, il était à peu près à qui le voulait de six heures du matin jusque bien après la tombée de la nuit.
 
 Il y avait déjà là pas mal des noms que j’avais tirés de la vue de l’escalier. Il y avait encore de la place pour beaucoup d’autres.
 
@@ -648,7 +648,7 @@ Elle m’a fait sortir par le fond de la rivière.
 
 J’avais passé tout l’après-midi à quelques centimètres du dehors.
 
-C’est une sensation curieuse d’avoir la moitié du ciel pleine d’étoiles et de sortir encore de deux ou trois centimètres et d’avoir l’autre moitié. Il faisait très froid et très clair et je voyais le dernier soleil faire le tour du bord de la Terre. À ma droite il y avait un endroit d’une richesse extraordinaire où j’avais très nettement l’impression d’être sorti derrière les étoiles et de voir les épingles qui les faisaient tenir.
+C’est une sensation curieuse d’avoir la moitié du ciel pleine d’étoiles et de sortir encore de deux ou trois centimètres et d’avoir l’autre moitié. Il faisait très froid et très clair et je voyais le dernier soleil faire le tour du bord de la Terre. À ma droite, il y avait un endroit d’une richesse extraordinaire où j’avais très nettement l’impression d’être sorti derrière les étoiles et de voir les épingles qui les faisaient tenir.
 
 Elle a mis un doigt au milieu.
 
@@ -678,19 +678,19 @@ Je regardais en tournant le dos à la Terre. Je me suis retourné.
 
 J’avais fait à l’école un dessin à l’encre blanche sur papier noir d’un pissenlit monté en graine. Je l’avais entièrement terminé, une longue journée de travail avec une plume très fine, quand le maître m’en avait fait enlever un bout pour mettre la tige que dans mon souci de faire tenir toutes les graines j’avais oubliée.
 
-Je voyais très bien la Terre là-dedans. Par endroits je voyais tout à fait au travers, surtout aux pôles. J’ai retrouvé le soleil sur les fils ténus qui couraient entre les graines et j’ai essayé de suivre un seul de ces fils jusqu’au bout. Il a fallu m’y reprendre une demi-douzaine de fois. On avait vite fait de se retrouver à mi-chemin d’un autre.
+Je voyais très bien la Terre là-dedans. Par endroits, je voyais tout à fait au travers, surtout aux pôles. J’ai retrouvé le soleil sur les fils ténus qui couraient entre les graines et j’ai essayé de suivre un seul de ces fils jusqu’au bout. Il a fallu m’y reprendre une demi-douzaine de fois. On avait vite fait de se retrouver à mi-chemin d’un autre.
 
 Dora m’a retrouvé le bout de lui dont j’avais eu l’usage.
 
 Je pouvais suivre toute l’opération qui consistait à poser un pied sur un morceau de bois mouillé. Voilà la nouvelle qui descendait tranquillement en Italie, déjà en bonne voie quand le reste de ma personne a touché le matelas.
 
-— Il a fait tout ce foutu chemin, ai-je dit, et il m’a apporté un endroit pour me casser la figure ?
+— Il a fait tout ce foutu chemin, j’ai dit, et il m’a apporté un endroit pour me casser la figure ?
 
 — Eh bien, a-t-elle dit, moi je vous aurais très volontiers prêté la chambre de derrière. Il avait envie de voir comment il se débrouillait avec les visites.
 
 * * *
 
-Au retour j’ai essayé ma question dans l’autre sens. Quelqu’un avait déjà eu l’idée de demander à Thomas de lever la main partout où il était. J’ai demandé le dernier pointage.
+Au retour, j’ai essayé ma question dans l’autre sens. Quelqu’un avait déjà eu l’idée de demander à Thomas de lever la main partout où il était. J’ai demandé le dernier pointage.
 
 J’ai eu le boulanger au bas de la route en France où j’étais allé voir pour l’église. J’ai eu la femme qui ressemelait les chaussures d’un homme pendant qu’il dormait à la terrasse d’un café. J’ai eu tout un groupe de gens qui s’étaient occupés de quelque chose de très grand dans le noir de la mer et qui mangeaient ensemble en remontant. J’ai eu le long des anneaux des étendues vides où on avait fait quelques difficultés pour le laisser entrer et d’autres où on l’avait accueilli en si grand nombre que je voyais à peine entre les mains.
 
@@ -760,7 +760,7 @@ Je la détestais.
 
 Il va falloir que je vous demande un peu d’indulgence pour ce qui suit.
 
-J’avais eu une fois Sarah pour moi pendant une bonne année et demie. Il y avait un garçon qui venait la voir et qui avait été admis dans une université du nord de l’Écosse et en attendant le suivant nous étions pas mal sortis ensemble, surtout au cinéma. Après on allait dans un endroit où on pouvait prendre un petit déjeuner très tard. J’avais pris l’habitude de laisser le bout de ma tartine grillée jusqu’à ce qu’elle ait fini son œuf.
+J’avais eu une fois Sarah pour moi pendant une bonne année et demie. Il y avait un garçon qui venait la voir et qui avait été admis dans une université du nord de l’Écosse et en attendant le suivant nous étions pas mal sortis ensemble, surtout au cinéma. Après, on allait dans un endroit où on pouvait prendre un petit déjeuner très tard. J’avais pris l’habitude de laisser le bout de ma tartine grillée jusqu’à ce qu’elle ait fini son œuf.
 
 La première fois que le nouveau est venu avec nous j’ai eu le plaisir considérable de le voir se brûler le palais avec une tomate. Puis je l’ai regardé détacher le bout de sa tartine, le poser sur le bord de l’assiette de Sarah et continuer de parler d’une moto d’occasion qu’il envisageait d’acheter.
 
@@ -818,9 +818,9 @@ Il me l’a montré.
 
 Il me semblait que j’aurais aimé un peu plus de détails sur l’impossibilité de la retirer une fois qu’elle y était. Il en a pris note et j’en ai été si déconcerté que j’ai oublié ce que je voulais lui demander ensuite.
 
-En revanche tout autour de la Terre on pouvait avoir le tout demain au petit déjeuner en compagnie de qui on voulait. On pouvait s’arrêter et y revenir. Et si on avait une question à poser il y aurait quelqu’un sous la main.
+En revanche, tout autour de la Terre, on pouvait avoir le tout demain au petit déjeuner en compagnie de qui on voulait. On pouvait s’arrêter et y revenir. Et si on avait une question à poser il y aurait quelqu’un sous la main.
 
-Dans bien des cas on le connaîtrait.
+Dans bien des cas, on le connaîtrait.
 
 J’ai regardé l’heure.
 
@@ -840,7 +840,7 @@ J’ai regardé l’heure.
 
 — Je voulais faire la promenade avec vous.
 
-J’ai rattrapé l’assiette. À chaque mouvement de l’un ou de l’autre elle avait fait un petit bout de chemin le long de la rampe.
+J’ai rattrapé l’assiette. À chaque mouvement de l’un ou de l’autre, elle avait fait un petit bout de chemin le long de la rampe.
 
 — Et maintenant qu’est-ce que vous attendez de moi ?
 
@@ -848,7 +848,7 @@ J’ai rattrapé l’assiette. À chaque mouvement de l’un ou de l’autre ell
 
 * * *
 
-— Oui, ai-je dit.
+— Oui, j’ai dit.
 
 J’ai été assez surpris de la facilité avec laquelle la réponse m’était venue. J’ai eu l’impression que lui aussi s’était attendu à avoir un peu plus de mal avec moi.
 
@@ -884,7 +884,7 @@ Il m’a laissé entrer un quart de seconde à peu près.
 
 Je n’avais aucune idée qu’on pût être à ce point fâché contre soi-même.
 
-Il y avait une cuisine avec à table toute une rangée de gens qui essayaient à la fois de dire à une femme assise au bout combien ils avaient apprécié son dîner et d’entretenir un désaccord absolument meurtrier sur ce que je venais de dire. Il y avait un vieux monsieur au lit dans le noir qui avait un doigt sur la lèvre inférieure de sa femme pour la sentir ronfler et qui avait beaucoup à dire sur les avantages qu’il y a à fermer sa gueule. Au milieu de tout ça j’ai eu l’immense soulagement de m’entendre dire avec la plus grande satisfaction *Eh bien voilà* à un homme de l’autre côté d’une longue étendue d’eau noire.
+Il y avait une cuisine avec à table toute une rangée de gens qui essayaient à la fois de dire à une femme assise au bout combien ils avaient apprécié son dîner et d’entretenir un désaccord absolument meurtrier sur ce que je venais de dire. Il y avait un vieux monsieur au lit dans le noir qui avait un doigt sur la lèvre inférieure de sa femme pour la sentir ronfler et qui avait beaucoup à dire sur les avantages qu’il y a à fermer sa gueule. Au milieu de tout ça, j’ai eu l’immense soulagement de m’entendre dire avec la plus grande satisfaction *Eh bien voilà* à un homme de l’autre côté d’une longue étendue d’eau noire.
 
 — Qui c’était ?
 
@@ -902,7 +902,7 @@ Il y avait une cuisine avec à table toute une rangée de gens qui essayaient à
 
 J’aurais fait exactement ce qu’il avait fait, bien sûr.
 
-Je lui ai raconté l’année où il avait fallu augmenter le prix de la sortie de l’usine. Il avait fallu faire passer ça devant une salle pleine d’hommes qui se rappelaient le temps où pour trois shillings six on avait le train, le déjeuner, une bonne place au match et assez de bière pour tenir jusqu’au retour à Londres. Toute la semaine d’avant j’avais déjeuné chaque jour à une table différente. Le vendredi j’avais dû sortir faire un tour dans la cour pour arriver à m’indigner comme il convenait à l’idée qu’on aurait tout aussi bien pu tenir la réunion à la cantine.
+Je lui ai raconté l’année où il avait fallu augmenter le prix de la sortie de l’usine. Il avait fallu faire passer ça devant une salle pleine d’hommes qui se rappelaient le temps où pour trois shillings six on avait le train, le déjeuner, une bonne place au match et assez de bière pour tenir jusqu’au retour à Londres. Toute la semaine d’avant, j’avais déjeuné chaque jour à une table différente. Le vendredi, j’avais dû sortir faire un tour dans la cour pour arriver à m’indigner comme il convenait à l’idée qu’on aurait tout aussi bien pu tenir la réunion à la cantine.
 
 — Comment avez-vous choisi les endroits ? lui ai-je demandé.
 
@@ -938,7 +938,7 @@ J’ai attendu. J’avais une excellente vue sur le sommet de son crâne, les ch
 
 Nous nous sommes levés pour laisser passer un homme qui avait sur le dos une grande hotte de jonc d’où sortaient les pieds d’une chaise et dessous quelque chose de chaud. Je serais bien rentré. Je pensais pouvoir encore faire assez largement honneur au bœuf et aux haricots.
 
-— Quand vous avez dit tout le monde, ai-je dit, j’ai cru que vous vouliez dire que ça vous aurait fait plaisir.
+— Quand vous avez dit « tout le monde », j’ai cru que vous vouliez dire que ça vous aurait fait plaisir.
 
 — C’est vrai.
 
@@ -950,7 +950,7 @@ Il avait relevé un pied contre le mur derrière lui. Il essayait de décoller s
 
 J’aurais aimé revenir au matin de notre départ et refaire toute cette foutue marche. J’en étais à prendre ma respiration pour le lui dire.
 
-— Il y a un bout que je vous ai passé au sujet de la cantine, ai-je dit. Entre le dernier déjeuner et la réunion on s’arrangeait pour ne pas être dans les jambes des gens. À peine vous aviez passé la grille qu’il y en avait un là-dedans qui avait quelque chose à dire sur votre compte et vous teniez à en faire profiter les autres.
+— Il y a un bout que je vous ai passé au sujet de la cantine, j’ai dit. Entre le dernier déjeuner et la réunion, on s’arrangeait pour ne pas être dans les jambes des gens. À peine vous aviez passé la grille qu’il y en avait un là-dedans qui avait quelque chose à dire sur votre compte et vous teniez à en faire profiter les autres.
 
 — Vous êtes entré le vendredi, Daniel ?
 
@@ -1022,7 +1022,7 @@ Il a dégagé sa manche.
 
 — C’est une sacrément bonne question, a-t-il dit.
 
-Il est descendu jusqu’en bas de l’escalier. Un instant j’ai cru qu’il allait monter dans la voiture. Puis il est allé au milieu de la route, s’est retourné et a bien regardé la maison de bas en haut.
+Il est descendu jusqu’en bas de l’escalier. Un instant, j’ai cru qu’il allait monter dans la voiture. Puis il est allé au milieu de la route, s’est retourné et a bien regardé la maison de bas en haut.
 
 — Qu’est-ce que vous lui avez dit ? m’a-t-il crié.
 
@@ -1086,7 +1086,7 @@ Elle était à la table de la cuisine avec le garçon du palier et tout un bout 
 
 Je lui ai donné la mienne. Il y a eu une formidable divergence de vues de l’autre côté de la table et j’ai dû les laisser se débrouiller.
 
-J’avais eu tout le récit de sa matinée à elle plié dans ma main. Dans l’escalier je l’ai ressorti et j’ai rayé la pomme.
+J’avais eu tout le récit de sa matinée à elle plié dans ma main. Dans l’escalier, je l’ai ressorti et j’ai rayé la pomme.
 
 * * *
 
@@ -1136,9 +1136,9 @@ Je le savais avant de lui poser la question.
 
 — Comment ça se passe pour le moment ?
 
-— Pour le moment je paie la chambre.
+— Pour le moment, je paie la chambre.
 
-J’ai senti une petite traction sur les cheveux sous mon menton. Je sentais ses dents travailler au nœud. Dans un instant de complicité j’avais reçu de cette femme tout le bonheur de cet après-midi et je n’avais pas songé à m’informer du point où elle en était.
+J’ai senti une petite traction sur les cheveux sous mon menton. Je sentais ses dents travailler au nœud. Dans un instant de complicité, j’avais reçu de cette femme tout le bonheur de cet après-midi et je n’avais pas songé à m’informer du point où elle en était.
 
 — Il le lui a dit ?
 
@@ -1160,15 +1160,15 @@ Il y avait sur une plage un homme qui avait ses chaussures aux pieds et un paque
 
 *Eh bien, il y a quelqu’un qui me manque et qui n’est pas assis ici.*
 
-J’avais dit ça à Anton. Quand il s’agissait d’un chien j’étais rudement sûr de mon fait.
+J’avais dit ça à Anton. Quand il s’agissait d’un chien, j’étais rudement sûr de mon fait.
 
-— Ça vous ennuie, ai-je dit, si je reprends la lettre ?
+— Ça vous ennuie, j’ai dit, si je reprends la lettre ?
 
 * * *
 
 J’en ai fait deux copies.
 
-— Tenez, ai-je dit à l’homme sur le pont. Pour les autres.
+— Tenez, j’ai dit à l’homme sur le pont. Pour les autres.
 
 J’ai fait monter la deuxième jusqu’à Dora. Il m’a fallu disposer des genoux d’une femme à l’avant d’un bateau pour pouvoir seulement l’approcher. Il y avait une activité considérable là-haut pour remettre l’eau à sa place avant que les maisons se remettent à bouger.
 
@@ -1180,7 +1180,7 @@ J’ai fait monter la deuxième jusqu’à Dora. Il m’a fallu disposer des gen
 
 — Vous avez su ce que vous vouliez savoir ?
 
-— Je le savais en arrivant, ai-je dit. J’ai une lettre ici. Je viens de l’écrire à Thomas. J’aimerais que vous l’ayez aussi. Il y a beaucoup plus de choses qui ne vont pas dans ma famille que vous n’avez pu le deviner d’après ce que je vous ai dit cet après-midi.
+— Je le savais en arrivant, j’ai dit. J’ai une lettre ici. Je viens de l’écrire à Thomas. J’aimerais que vous l’ayez aussi. Il y a beaucoup plus de choses qui ne vont pas dans ma famille que vous n’avez pu le deviner d’après ce que je vous ai dit cet après-midi.
 
 Elle a passé le bout d’une corde à un homme sur la rive.
 
@@ -1192,9 +1192,9 @@ Elle a passé le bout d’une corde à un homme sur la rive.
 
 * * *
 
-À mon retour il était assis sur le parapet les pieds pendants de l’autre côté à cogner des talons contre la pierre.
+À mon retour, il était assis sur le parapet les pieds pendants de l’autre côté à cogner des talons contre la pierre.
 
-— Je vous ai volé votre tour de parler le premier à Dora, ai-je dit.
+— Je vous ai volé votre tour de parler le premier à Dora, j’ai dit.
 
 — J’aurais préféré que vous ne le fassiez pas.
 
@@ -1238,7 +1238,7 @@ J’ai obtenu de lui qu’il me laisse rester un peu. L’homme à l’extérieu
 
 Il m’a montré ce qu’il comptait envoyer au monde entier.
 
-Pour le ramener à des proportions raisonnables il en avait enlevé des pans entiers de sa vie. Il y avait un très bon morceau sur quelque chose qu’il avait découvert au sujet d’une étoile en rentrant, qui faisait intervenir une immense durée et l’usage d’une cuillère, que j’aurais aimé remettre. Il avait gardé sa rencontre avec l’homme sur la falaise, ses premiers jours à la maison, un compte rendu complet des dispositions qu’il avait prises à l’égard des voyageurs et toute ma lettre jusqu’à l’endroit où j’avais essayé le crayon sur le talon de ma main pour voir s’il en restait.
+Pour le ramener à des proportions raisonnables, il en avait enlevé des pans entiers de sa vie. Il y avait un très bon morceau sur quelque chose qu’il avait découvert au sujet d’une étoile en rentrant, qui faisait intervenir une immense durée et l’usage d’une cuillère, que j’aurais aimé remettre. Il avait gardé sa rencontre avec l’homme sur la falaise, ses premiers jours à la maison, un compte rendu complet des dispositions qu’il avait prises à l’égard des voyageurs et toute ma lettre jusqu’à l’endroit où j’avais essayé le crayon sur le talon de ma main pour voir s’il en restait.
 
 — Thomas, je vous ai donné ça pour les autres.
 
@@ -1254,11 +1254,11 @@ Il m’a regardé.
 
 Ça m’a fait peur de voir à quoi ça avait tenu.
 
-Pour commencer j’aurais fait autorité en la matière plus que quiconque dans ce foutu monde.
+Pour commencer, j’aurais fait autorité en la matière plus que quiconque dans ce foutu monde.
 
 J’aurais été beaucoup plus facile à joindre que l’homme sur la falaise.
 
-Et ça m’avait plu. Le temps d’arriver à l’endroit où le crayon avait rendu l’âme j’avais déjà apporté une ou deux améliorations au texte en vue de la postérité.
+Et ça m’avait plu. Le temps d’arriver à l’endroit où le crayon avait rendu l’âme, j’avais déjà apporté une ou deux améliorations au texte en vue de la postérité.
 
 Il l’a retirée. Il lui a fallu un certain temps pour s’assurer qu’il n’en restait plus rien. Il y avait de l’autre côté de l’eau noire une dispute particulièrement désagréable. Quelqu’un avait pris la peine de se lever en pleine nuit et de faire tout ce chemin pour lui dire en face ce qu’il pensait de lui.
 
@@ -1278,7 +1278,7 @@ Nous étions assis sur le pont et j’ai commencé à avoir très froid aux pied
 
 — Et les affiches ?
 
-— Celles que j’ai mises on peut les enlever. Si vous voulez enlever celle de Dora vous pouvez monter lui en dire un mot vous-même. Je veux bien être pendu si je vous laisse choisir mes amis à ma place.
+— Celles que j’ai mises on peut les enlever. Si vous voulez enlever celle de Dora, vous pouvez monter lui en dire un mot vous-même. Je veux bien être pendu si je vous laisse choisir mes amis à ma place.
 
 — C’est de bonne guerre.
 
@@ -1308,11 +1308,11 @@ Je l’ai pris par la manche et je l’ai fait pivoter vers moi. Il a dû poser 
 
 * * *
 
-— Si je vous dis quelque chose maintenant, ai-je dit, à combien de personnes est-ce que je le dis ?
+— Si je vous dis quelque chose maintenant, j’ai dit, à combien de personnes est-ce que je le dis ?
 
 — Une.
 
-— Oui, ai-je dit. J’ai eu quelques difficultés avec cette réponse ces derniers temps.
+— Oui, j’ai dit. J’ai eu quelques difficultés avec cette réponse ces derniers temps.
 
 Il a passé les jambes de mon côté du parapet. Nous étions face à face, ses genoux de part et d’autre de moi, à peu près dans la position où je m’étais trouvé tout petit avec mon père sur un muret au bord de la mer à attendre qu’on me dise que je pouvais retourner dans l’eau.
 
@@ -1346,7 +1346,7 @@ Il a avancé le pied pour nous empêcher de toucher la rive.
 
 — Ce que j’ai découvert c’est qu’on réalise une économie en n’ayant qu’une seule chambre. C’est une économie considérable quand on a beaucoup de chambres. Et si on y va avec l’idée de sortir tout le monde vivant et qu’il faille faire assez vite, c’est assez difficile après de savoir qui on a laissé au lit avec qui.
 
-Depuis que j’étais allé parmi les étoiles avec Dora je cherchais la façon de lui poser une question.
+Depuis que j’étais allé parmi les étoiles avec Dora, je cherchais la façon de lui poser une question.
 
 — Vous allez tous rentrer les uns dans les autres ?
 
@@ -1378,7 +1378,7 @@ J’en suis sorti avec une envie aiguë de descendre moi-même dans l’eau.
 
 J’ai eu de nouveau le plaisir de la grande main chaude sur mon épaule qui me retournait pour me faire voir l’endroit là-haut sur la montagne où ils avaient mis l’église. Il avait de la farine tout le long de l’intérieur du bras jusqu’au coude.
 
-— Oh, ai-je dit. Vous allez manquer ça.
+— Oh, j’ai dit. Vous allez manquer ça.
 
 — Il faudrait juste que je fasse un peu attention.
 
@@ -1402,13 +1402,13 @@ Il lui fallait une adresse.
 
 Une des choses qu’il pouvait faire c’était de s’arranger pour qu’on le ressorte quand j’aurais besoin de lui. Je pouvais l’avoir demain après-midi par exemple en France au bord de l’eau avec un très bon souvenir de ce qui s’était passé dans la barque y compris un endroit où nous en étions arrivés à quelque chose qu’il s’était engagé à oublier.
 
-— Non, ai-je dit.
+— Non, j’ai dit.
 
 — Non, je m’en doutais. J’en ai fait moi-même une mauvaise expérience.
 
 Nous sommes restés un moment étendus dans la barque retenue dans le courant.
 
-— Vous connaissez l’endroit où les poissons attrapent les oiseaux ? ai-je dit.
+— Vous connaissez l’endroit où les poissons attrapent les oiseaux ? j’ai dit.
 
 — Oui.
 
@@ -1468,7 +1468,7 @@ J’ai sorti une autre écaille de peinture de la corde.
 
 — Ça fait un moment que je voulais vous le demander.
 
-Il a eu lui aussi des difficultés avec le bout de l’amarre. Quand il en a eu fini il y avait un joli petit tas de vert entre nous.
+Il a eu lui aussi des difficultés avec le bout de l’amarre. Quand il en a eu fini, il y avait un joli petit tas de vert entre nous.
 
 — Est-ce que vous aurez encore envie de m’avoir dans les parages, m’a-t-il demandé, quand on en aura fini avec tout ça ?
 
@@ -1512,7 +1512,7 @@ Elle s’est levée, s’est bien étirée, a pris sur le haut du buffet un livr
 
 Il a monté les dernières marches et est entré dans la lumière.
 
-— Bianca, ai-je dit, je voudrais vous présenter Ur.
+— Bianca, j’ai dit, je voudrais vous présenter Ur.
 
 * * *
 
@@ -1532,11 +1532,11 @@ Il a fallu un moment pour qu’elle retire la main du goulot.
 
 * * *
 
-Nous avons eu la plus grande partie de la matinée à notre disposition. Je suis allé chercher mes chaussures dans l’escalier et je me suis assis près de la porte ouverte avec un bout de chiffon enroulé au bout du doigt pour enlever la boue des coutures. De temps en temps il arrivait à un endroit où je savais qu’il avait sauté quelque chose. Une fois c’était une chose qui m’avait fait particulièrement plaisir. J’ai attendu qu’il la remette au retour et comme il ne le faisait pas je lui ai demandé si ça l’ennuierait de lui donner le petit bout où il essayait de passer derrière la lune.
+Nous avons eu la plus grande partie de la matinée à notre disposition. Je suis allé chercher mes chaussures dans l’escalier et je me suis assis près de la porte ouverte avec un bout de chiffon enroulé au bout du doigt pour enlever la boue des coutures. De temps en temps, il arrivait à un endroit où je savais qu’il avait sauté quelque chose. Une fois c’était une chose qui m’avait fait particulièrement plaisir. J’ai attendu qu’il la remette au retour et comme il ne le faisait pas je lui ai demandé si ça l’ennuierait de lui donner le petit bout où il essayait de passer derrière la lune.
 
 J’ai eu le grand plaisir de la voir le recevoir.
 
-À mi-chemin j’ai dû sortir un moment sur les marches. Dora était arrivée au bout de ma lettre.
+À mi-chemin, j’ai dû sortir un moment sur les marches. Dora était arrivée au bout de ma lettre.
 
 — Vous le saviez quand je vous ai demandé ce qui se passait dans votre famille ?
 
@@ -1554,7 +1554,7 @@ Elle s’était fait couper tous ces beaux cheveux noirs si longs. Les pointes e
 
 — Vous croyez que je vous aurais laissé me voir au lit avec lui ?
 
-Après ça il n’y a pas eu moyen de revenir jusqu’à elle. J’ai essayé deux fois. La deuxième fois je suis allé jusqu’au comptoir. Je voyais le sommet de la tête de l’homme du bateau. Il était assis par terre de l’autre côté dans la lumière qui entrait au ras du sol par un endroit où on avait enlevé plusieurs planches.
+Après ça, il n’y a pas eu moyen de revenir jusqu’à elle. J’ai essayé deux fois. La deuxième fois, je suis allé jusqu’au comptoir. Je voyais le sommet de la tête de l’homme du bateau. Il était assis par terre de l’autre côté dans la lumière qui entrait au ras du sol par un endroit où on avait enlevé plusieurs planches.
 
 Je suis sorti de là très très vite.
 
@@ -1576,11 +1576,11 @@ J’ai relevé la tête. Il avait complètement laissé de côté la voiture. Il
 
 — Qu’il l’a fait. Qu’il a descendu la route et qu’il était tout content de se voir à l’autre bout. Moi je voudrais le savoir, pas vous ?
 
-— Si, ai-je dit.
+— Si, j’ai dit.
 
 — C’est à lui que je demandais.
 
-Elle était debout à la fenêtre et tournait et retournait le bouchon entre ses doigts. Pendant qu’il parlait elle avait dû s’asseoir une fois tout d’un coup et elle avait passé debout une bonne partie du reste de la matinée.
+Elle était debout à la fenêtre et tournait et retournait le bouchon entre ses doigts. Pendant qu’il parlait, elle avait dû s’asseoir une fois tout d’un coup et elle avait passé debout une bonne partie du reste de la matinée.
 
 Elle s’est retournée pour me regarder à l’autre bout de la pièce.
 
@@ -1596,9 +1596,9 @@ Ils sont restés longtemps là-dedans.
 
 J’ai trouvé le garçon en bas de l’escalier avec un cartable presque aussi grand que lui sur le dos. Il se l’était fait faire dans la nuit d’après ce que je lui avais donné à voir de celui que j’emportais à l’école. Il y avait mon nom à l’encre noire sous le rabat et par transparence de l’autre côté la moitié d’un avion que j’avais dessiné pendant un cours de français.
 
-À nous deux nous avons fait passer le reste du fleuve entre les barreaux du balcon. Il y avait de la place au milieu du village pour les huit cents premiers mètres de mon chemin d’école à condition de ne pas voir d’inconvénient à traverser un mur un peu plus loin. Nous sommes allés jusqu’au bas de ma rue.
+À nous deux, nous avons fait passer le reste du fleuve entre les barreaux du balcon. Il y avait de la place au milieu du village pour les huit cents premiers mètres de mon chemin d’école à condition de ne pas voir d’inconvénient à traverser un mur un peu plus loin. Nous sommes allés jusqu’au bas de ma rue.
 
-— Vous voyez pourquoi ça me plaît de passer par ici, ai-je dit.
+— Vous voyez pourquoi ça me plaît de passer par ici, j’ai dit.
 
 Il y avait à une fenêtre en haut une petite fille la tête dans le creux du bras penchée très loin au-dehors pour nous regarder passer.
 
@@ -1616,11 +1616,11 @@ J’ai regardé.
 
 J’avais vu cette fenêtre bien des fois en essayant de mettre la rue au point et j’avais eu les plus grandes difficultés avec le nombre de carreaux. Il aurait dû y avoir un carreau entier dans l’angle en haut à gauche et à la place j’avais là la petite fille passée à travers jusqu’à la taille qui me suivait des yeux le long de la rue.
 
-— Attendez, ai-je dit.
+— Attendez, j’ai dit.
 
 Je suis remonté jusqu’à la maison.
 
-Pendant des années nous avions eu pour les matins de pluie un arrangement en vertu duquel je faisais le tour jusqu’à la petite porte sur le côté, je passais la tête et je lui criais de là pour savoir si elle venait. Elle avait le temps de descendre l’escalier et de mettre son manteau pendant que je revenais par devant et je lui prenais son cartable derrière la porte. C’était un arrangement extrêmement satisfaisant qui lui valait de faire tout le chemin jusqu’à l’autobus sous mon parapluie et à moi de disposer de la plus grande partie de son argent de cantine.
+Pendant des années, nous avions eu pour les matins de pluie un arrangement en vertu duquel je faisais le tour jusqu’à la petite porte sur le côté, je passais la tête et je lui criais de là pour savoir si elle venait. Elle avait le temps de descendre l’escalier et de mettre son manteau pendant que je revenais par devant et je lui prenais son cartable derrière la porte. C’était un arrangement extrêmement satisfaisant qui lui valait de faire tout le chemin jusqu’à l’autobus sous mon parapluie et à moi de disposer de la plus grande partie de son argent de cantine.
 
 J’ai passé la tête par la petite porte.
 
@@ -1662,6 +1662,6 @@ J’ai passé la tête par la fenêtre.
 
 Thomas a passé la tête par la fenêtre de devant, à l’étage. J’avais levé la main pour le saluer.
 
-— Regardez, lui ai-je dit.
+— Regardez, lui j’ai dit.
 
 Elle est venue se mettre à côté de moi.

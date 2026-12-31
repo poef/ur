@@ -1,24 +1,24 @@
 # Thomas
 
-En mai on me laisse rester.
+En mai, on me laisse rester.
 
-Il y a des endroits qu’il va falloir que je contourne pour rentrer de la poste et un endroit qu’il va falloir que je contourne pour y aller. On a dû ressortir les cartes deux fois. Au fond de la salle un homme qui me regarde depuis un moment chercher par où descendre au lac lève la main juste comme on va ranger la dernière.
+Il y a des endroits qu’il va falloir que je contourne pour rentrer de la poste et un endroit qu’il va falloir que je contourne pour y aller. On a dû ressortir les cartes deux fois. Au fond de la salle, un homme qui me regarde depuis un moment chercher par où descendre au lac lève la main juste comme on va ranger la dernière.
 
 — Est-ce que ça vous dirait de passer par mon jardin ?
 
 * * *
 
-En juillet j’ai la place.
+En juillet, j’ai la place.
 
-Pour un an d’abord. J’aurai quelqu’un avec moi le premier mois et si j’ai des difficultés cet hiver il y a de l’autre côté du lac une femme qui a déjà eu la maison deux fois, la seconde pendant toute une petite période glaciaire, et qui serait très contente d’avoir du travail.
+Pour un an d’abord. J’aurai quelqu’un avec moi le premier mois et, si j’ai des difficultés cet hiver, il y a de l’autre côté du lac une femme qui a déjà eu la maison deux fois, la seconde pendant toute une petite période glaciaire, et qui serait très contente d’avoir du travail.
 
 J’ai la maison à ma disposition tous les mardis du mois d’août pour me faire la main.
 
-Le premier mardi il me faut jusqu’à quatre heures dix de l’après-midi pour savoir d’où viennent les draps propres.
+Le premier mardi, il me faut jusqu’à quatre heures dix de l’après-midi pour savoir d’où viennent les draps propres.
 
-Le deuxième j’ai un mariage.
+Le deuxième, j’ai un mariage.
 
-Le troisième je reçois une très jolie lettre d’un petit garçon qui me demande si je verrais un inconvénient à ce qu’il revienne voir l’endroit où sa mère a grandi. Il va falloir faire remonter la rivière pour ça. Je descends vers la mer pour voir ce qu’en diront les gens de ce côté-là quand je trouve Daniel dans la cuisine.
+Le troisième, je reçois une très jolie lettre d’un petit garçon qui me demande si je verrais un inconvénient à ce qu’il revienne voir l’endroit où sa mère a grandi. Il va falloir faire remonter la rivière pour ça. Je descends vers la mer pour voir ce qu’en diront les gens de ce côté-là quand je trouve Daniel dans la cuisine.
 
 Il est à table. Il a démonté le haut du moulin à poivre et devant lui, sur une feuille de papier blanc, il y a un petit tas de grains gris.
 
@@ -46,7 +46,7 @@ Il manque une dent, tout en haut à l’intérieur du moulin. Le temps de sortir
 
 Je sors par le verger.
 
-À mi-chemin il faut que je remonte.
+À mi-chemin, il faut que je remonte.
 
 — C’est vous qui leur avez dit qu’on pouvait me confier la maison ?
 
@@ -54,7 +54,7 @@ Je sors par le verger.
 
 * * *
 
-Le soir il me donne la lettre.
+Le soir, il me donne la lettre.
 
 C’est une bonne lettre. J’en sors avec les doutes les plus sérieux sur l’opportunité de me laisser approcher de la maison. Il y a un passage qui me déplaît tout particulièrement où il décrit le plaisir qu’on a à descendre prendre son petit déjeuner et à me trouver tout intéressé par ce que j’ai bien pu lui dénicher à faire aujourd’hui. Il y a toute une journée que j’avais oubliée où nous avions pris un petit bateau sur le lac et où il m’a laissé le mener trois fois de suite dans les roseaux avant qu’il lui vienne à l’idée que je voulais lui montrer le nid.
 
@@ -66,7 +66,7 @@ Je préfère le sien.
 
 Il y a un excellent passage sur le mal qu’on peut faire à un homme en se tenant prêt à l’accueillir à son arrivée. Il s’étend assez longuement sur la question de la chambre à coucher. Il y a une très bonne suggestion sur l’intérêt d’avoir à la maison quelqu’un qui ait autre chose à faire.
 
-Tout en bas je découvre qu’il a posé sa candidature.
+Tout en bas, je découvre qu’il a posé sa candidature.
 
 * * *
 
@@ -124,7 +124,7 @@ Je m’approche à quatre pattes pour voir ce qu’il fait.
 
 — Allez encore un peu plus loin.
 
-Il le fait. Avec ma tête je lui cache le soleil. Il pose une main sur le côté de ma tête et la pousse doucement de quelques centimètres.
+Il le fait. Avec ma tête, je lui cache le soleil. Il pose une main sur le côté de ma tête et la pousse doucement de quelques centimètres.
 
 — Qu’est-ce que vous vouliez me montrer ?
 
@@ -132,7 +132,7 @@ Il le fait. Avec ma tête je lui cache le soleil. Il pose une main sur le côté
 
 On repasse le moment.
 
-Un instant je suis couché là dans la chaleur, les yeux levés à travers les herbes, avec tout l’après-midi devant moi.
+Un instant, je suis couché là dans la chaleur, les yeux levés à travers les herbes, avec tout l’après-midi devant moi.
 
 Et puis je l’aperçois.
 
@@ -150,7 +150,7 @@ J’essaie de retarder le moment de me lever de cette chaise.
 
 * * *
 
-Sur le mur de la cuisine la lumière a pris un très beau jaune profond. Il y a une odeur de poivre. Il a toujours le carnet ouvert aux deux petites notes du mardi et je vois très bien la place qu’a occupée le crayon dans le pli.
+Sur le mur de la cuisine, la lumière a pris un très beau jaune profond. Il y a une odeur de poivre. Il a toujours le carnet ouvert aux deux petites notes du mardi et je vois très bien la place qu’a occupée le crayon dans le pli.
 
 J’ai passé une bonne partie de ma vie en compagnie d’un homme qui aurait pu vous dire avec la dernière précision quelle distance il y a d’un endroit à un autre. Il vous aurait fait le calcul au dos d’une enveloppe. Vous pouviez lui donner les deux bouts du trajet filant à toute allure dans des directions différentes et vous aviez la réponse avant d’avoir décollé ce foutu timbre.
 
@@ -164,7 +164,7 @@ Je l’ai fait.
 
 Il y a une pièce à l’observatoire où je l’ai fait jusqu’à ne plus pouvoir supporter d’y entrer.
 
-Tout le temps qu’il m’a fallu pour le sortir de son fauteuil à Londres, j’ai eu dans l’idée que si j’arrivais une fois à m’approcher assez de lui pour lui dire ce que j’avais fait il pourrait me donner un coup de main pour le reste du chemin.
+Tout le temps qu’il m’a fallu pour le sortir de son fauteuil à Londres, j’ai eu dans l’idée que si j’arrivais une fois à m’approcher assez de lui pour lui dire ce que j’avais fait, il pourrait me donner un coup de main pour le reste du chemin.
 
 Il m’a fait un excellent récit du premier mètre.
 
@@ -176,7 +176,7 @@ Il m’a fait un excellent récit du premier mètre.
 
 — Oui, j’aimerais bien.
 
-— Si vous m’aviez dit que d’après vous je ne devais pas la prendre il aurait fallu que je décide si j’allais suivre votre conseil.
+— Si vous m’aviez dit que, d’après vous, je ne devais pas la prendre, il aurait fallu que je décide si j’allais suivre votre conseil.
 
 Il pose le carnet.
 

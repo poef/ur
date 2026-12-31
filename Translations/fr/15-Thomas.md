@@ -30,7 +30,7 @@ Heureusement que Daniel est sorti.
 
 — Vous pourriez le faire maintenant ?
 
-J’ai une chambre à l’arrière de la maison. Il n’y a pas encore grand-chose dedans. J’ai fait venir un lit de l’autre bout de la maison et ce matin de très bonne heure j’y étais avec un homme du jardin pour voir ce qu’on pourrait faire pour la lumière en hiver. Il pense qu’on pourra disposer de l’autre versant de la colline.
+J’ai une chambre à l’arrière de la maison. Il n’y a pas encore grand-chose dedans. J’ai fait venir un lit de l’autre bout de la maison et, ce matin, de très bonne heure, j’y étais avec un homme du jardin pour voir ce qu’on pourrait faire pour la lumière en hiver. Il pense qu’on pourra disposer de l’autre versant de la colline.
 
 — Je sors le lit ?
 
@@ -58,11 +58,11 @@ Elle baisse les yeux dessus.
 
 — Je me demandais pourquoi j’avais froid à l’autre.
 
-J’étais assis par terre le dos contre sa chaise. Je me lève et nous voilà avec une matinée de travail devant nous que nous expédions en une petite fraction du temps qu’il faut en bas à un garçon pour obtenir qu’on lui raccourcisse la bretelle d’un cartable à sa convenance.
+J’étais assis par terre, le dos contre sa chaise. Je me lève, et nous voilà avec une matinée de travail devant nous, que nous expédions en une petite fraction du temps qu’il faut en bas à un garçon pour obtenir qu’on lui raccourcisse la bretelle d’un cartable à sa convenance.
 
 Il y a un endroit dont je ne peux pas me retirer tout à fait sans réveiller le cousin. Nous le réveillons.
 
-Quand je reviens à la cuisine elle est assise au soleil devant la fenêtre ouverte et tient dans son poing la pointe d’un de ses bas qu’elle étire bien quinze centimètres au-delà du bout de son pied. Elle la lâche.
+Quand je reviens à la cuisine, elle est assise au soleil devant la fenêtre ouverte et tient dans son poing la pointe d’un de ses bas qu’elle étire bien quinze centimètres au-delà du bout de son pied. Elle la lâche.
 
 — Voyons un peu à quoi vous ressemblez.
 
@@ -90,23 +90,23 @@ Je l’aurais embrassée.
 
 Il s’est écoulé une heure et quart dans le sud de l’Inde depuis que j’ai dit que j’arrivais dans une minute.
 
-Il faut un petit moment pour faire aller ensemble la fin de la matinée en Italie et l’après-midi ici. J’ai une longue habitude de tenir compte du trajet entre ici et l’Italie. De temps en temps je mets une réponse au mauvais bout d’une question.
+Il faut un petit moment pour faire aller ensemble la fin de la matinée en Italie et l’après-midi ici. J’ai une longue habitude de tenir compte du trajet entre ici et l’Italie. De temps en temps, je mets une réponse au mauvais bout d’une question.
 
 Nous avons une salle au-dessus d’un endroit où il se fait un grand commerce de fleurs. Il a fallu faire passer quelques-unes des longues guirlandes jaunes à travers le plancher et par-dessus nos têtes pour en atteindre les bouts. J’ai à côté de moi sur un tabouret une femme qui noue les bouts deux à deux plus vite que je ne peux les ramasser pour les lui tendre. Sa mère est déjà montée deux fois voir si j’ai commencé.
 
 C’est la quatrième fois que je dérange ces gens.
 
-La première fois je les ai emmenés très haut dans les collines pour voir arriver la chose. Nous avons dîné là-haut avec une vue magnifique sur ce dont je m’étais servi pour faire rentrer ce qui restait de moi dehors. Un des hommes a passé la nuit là pour le voir passer devant la lune.
+La première fois, je les ai emmenés très haut dans les collines pour voir arriver la chose. Nous avons dîné là-haut avec une vue magnifique sur ce dont je m’étais servi pour faire rentrer ce qui restait de moi dehors. Un des hommes a passé la nuit là pour le voir passer devant la lune.
 
-La deuxième fois je leur ai raconté où j’étais allé.
+La deuxième fois, je leur ai raconté où j’étais allé.
 
-La troisième fois un homme qui avait fait un bon six cents kilomètres pour m’entendre m’a demandé si je pensais en venir un jour à leur dire ce que j’avais rapporté. Je l’ai raccompagné chez lui. Il est là dans la salle. C’est lui qui a la bonne chaise.
+La troisième fois, un homme qui avait bien fait six cents kilomètres pour m’entendre m’a demandé si je pensais en venir un jour à leur dire ce que j’avais rapporté. Je l’ai raccompagné chez lui. Il est là dans la salle. C’est lui qui a la bonne chaise.
 
 Il faut que je me lève devant eux et que je dise à la première personne quelque chose que je n’ai jamais dit qu’à un homme à la fois.
 
-Ce matin j’ai essayé de le dire à une femme.
+Ce matin, j’ai essayé de le dire à une femme.
 
-Et quand elle m’a demandé de partir j’étais déjà à moitié sorti de la maison avec le lit avant de songer à lui demander ce qu’elle voulait dire.
+Et quand elle m’a demandé de partir, j’étais déjà à moitié sorti de la maison avec le lit avant de songer à lui demander ce qu’elle voulait dire.
 
 — Vous avez une minute ? je lui demande.
 
@@ -128,7 +128,7 @@ Je me suis trompé de bout.
 
 Un temps.
 
-— Hier soir je vous en aurais mis dehors sans hésiter une seconde.
+— Hier soir, je vous en aurais mis dehors sans hésiter une seconde.
 
 — Et maintenant ?
 
@@ -204,7 +204,7 @@ J’ai envie d’emmener cet homme chez moi.
 
 Je vois une quantité d’endroits où je pourrais lui faire passer les meilleurs moments de sa vie. Je lui ai trouvé un atelier. J’ai eu une idée des plus ingénieuses pour le toit.
 
-Quand nous avons fini de descendre la tôle je sais ce que je vais faire.
+Quand nous avons fini de descendre la tôle, je sais ce que je vais faire.
 
 Je lui demande s’il voudrait bien me donner un bout de chiffon.
 
@@ -226,7 +226,7 @@ Je le reprends avec lui jusqu’à ce qu’il puisse faire les yeux fermés tout
 
 Je leur donne une vue de la salle d’où j’ai retiré toute la part que je prends à ce qui s’y passe.
 
-Sur l’image il y a un épouvantable courant d’air. Le plancher s’affaisse de huit centimètres à un bout. Nous regardons les guirlandes jaunes nous tomber dessus. Un petit vieux tout en haut au fond, là où je croyais qu’ils avaient une excellente pendule, demande le nom de la personne qui m’a chargé de m’occuper du plancher.
+Sur l’image, il y a un épouvantable courant d’air. Le plancher s’affaisse de huit centimètres à un bout. Nous regardons les guirlandes jaunes nous tomber dessus. Un petit vieux tout en haut au fond, là où je croyais qu’ils avaient une excellente pendule, demande le nom de la personne qui m’a chargé de m’occuper du plancher.
 
 Nous la retrouvons. C’est un homme qui est dans la salle.
 
@@ -246,7 +246,7 @@ Il y a un mouvement général de gens qui se lèvent, s’étirent, cherchent de
 
 Je me couche dans la chambre du fond de la maison en Italie juste à temps pour rester éveillé à écouter les premières charrettes monter aux vignes.
 
-On m’a demandé de me tenir à l’écart d’une partie considérable du monde. À un endroit on m’a demandé de sortir de dessous l’hôpital dès qu’on aura trouvé où mettre les enfants. J’ai par écrit l’autorisation de passer l’hiver là où je suis. J’aurai beaucoup de questions auxquelles répondre au printemps.
+On m’a demandé de me tenir à l’écart d’une partie considérable du monde. À un endroit, on m’a demandé de sortir de dessous l’hôpital dès qu’on aura trouvé où mettre les enfants. J’ai par écrit l’autorisation de passer l’hiver là où je suis. J’aurai beaucoup de questions auxquelles répondre au printemps.
 
 J’ai fait suivre les avertissements. Il a fallu leur dire ce qui se passera si j’arrive trop tard. Vous entrerez seul, vous ressortirez avec un souvenir très précis d’avoir été la femme qui a fait l’endroit et vous aurez parfaitement raison quant à la façon dont elle s’y est prise. Nous avons mis le petit moteur à leur disposition. Il y a un moment où vous pouvez retirer votre main pendant que vous en avez encore l’usage exclusif. Je serais très heureux qu’ils trouvent où c’est avant d’entrer.
 
@@ -258,29 +258,29 @@ Je les tiens prêts pour la fin de l’histoire de la rivière depuis que j’ai
 
 Je vais être Thomas.
 
-Je leur ai laissé croire que tout ce qu’un homme peut rapporter d’un de ces endroits c’est une grande quantité de ses souvenirs à elle et quelques facultés extrêmement dangereuses. Je viens de me servir de toute une salle pleine de gens pour voir si je peux m’en tirer comme ça.
+Je leur ai laissé croire que tout ce qu’un homme peut rapporter d’un de ces endroits, c’est une grande quantité de ses souvenirs à elle et quelques facultés extrêmement dangereuses. Je viens de me servir de toute une salle pleine de gens pour voir si je peux m’en tirer comme ça.
 
 Je peux.
 
-Je veux pouvoir retourner demain dans cet atelier. J’aimerais que cet homme m’apprenne à glisser la tôle sous la lame sans avoir à m’y reprendre à deux fois. Si j’ai abîmé sa cisaille j’aimerais qu’il ait tout l’après-midi pour me dire ce qu’il pense de moi.
+Je veux pouvoir retourner demain dans cet atelier. J’aimerais que cet homme m’apprenne à glisser la tôle sous la lame sans avoir à m’y reprendre à deux fois. Si j’ai abîmé sa cisaille, j’aimerais qu’il ait tout l’après-midi pour me dire ce qu’il pense de moi.
 
 Je me rappelle Neri descendant dans la cour devant moi, à reculons.
 
 *Pense un peu à quel point il va falloir que je sois bon.*
 
-Je sais très bien ce qui se passera si je me lève demain matin et que je leur dis que j’ai fait le soleil. Pour commencer il va se présenter quelqu’un avec quantité de preuves que ce foutu machin s’est très bien assemblé tout seul. J’ai eu le plaisir de le voir faire.
+Je sais très bien ce qui se passera si je me lève demain matin et que je leur dis que j’ai fait le soleil. Pour commencer, il va se présenter quelqu’un avec quantité de preuves que ce foutu machin s’est très bien assemblé tout seul. J’ai eu le plaisir de le voir faire.
 
 J’irais le trouver. Je le ramènerais un peu en arrière pour qu’il voie mieux ce qu’on a fait pour la poussière.
 
-Je sais comment se passerait l’après-midi. Le temps de lui faire voir où je voulais en venir je me serais pris pour lui d’une très grande affection.
+Je sais comment se passerait l’après-midi. Le temps de lui faire voir où je voulais en venir, je me serais pris pour lui d’une très grande affection.
 
 Où est-ce que je vais en trouver un autre comme lui demain matin ?
 
-Il y a un homme qui dort dans l’autre lit. Il a eu une longue journée à la plage. Je l’entends se retourner et au bout d’un moment, tout bas, le bruit de quelqu’un qui pleure un bon coup.
+Il y a un homme qui dort dans l’autre lit. Il a eu une longue journée à la plage. Je l’entends se retourner et, au bout d’un moment, tout bas, le bruit de quelqu’un qui pleure un bon coup.
 
 Je me glisse dans son lit à côté de lui.
 
-Un petit moment j’ai l’idée absurde que je peux garder ça pour moi.
+Un petit moment, j’ai l’idée absurde que je peux garder ça pour moi.
 
 Et puis les lettres commencent à arriver.
 
@@ -300,7 +300,7 @@ J’ai une bonne réponse à ça. Je me suis donné beaucoup de peine pour qu’
 
 J’écris à un endroit très haut au-dessus du plan de la galaxie. J’envoie une copie par chacune des routes que j’ai empruntées en partant de l’observatoire. Il en arrive une avec le courrier du matin à la maison sur la falaise.
 
-Au bas de la lettre je mets la seule chose dont je sois tout à fait sûr.
+Au bas de la lettre, je mets la seule chose dont je sois tout à fait sûr.
 
 *S’ils trouvent quelque chose d’elle, écarte-toi.*
 
@@ -318,9 +318,9 @@ C’est la première chose qui me parvienne de la Terre depuis que nos chemins s
 
 Il y a très longtemps que je n’ai pas eu de nouvelles de mes pieds.
 
-Au bas de la dernière feuille il y a un peu de la marche à travers les pins, la sensation de ce qui entre dans les chaussures par le haut. Je descends deux fois la colline avant de revenir au début pour savoir qui est l’autre homme.
+Au bas de la dernière feuille, il y a un peu de la marche à travers les pins, la sensation de ce qui entre dans les chaussures par le haut. Je descends deux fois la colline avant de revenir au début pour savoir qui est l’autre homme.
 
-La lettre me parvient par l’intermédiaire d’une grande batterie de petits yeux froids dont je me suis servi autrefois pour chercher une certaine nuance de bleu dans la lumière d’une étoile. Il a fallu qu’ils me réchauffent le milieu pour la lire. J’ai d’ici une très belle vue sur les premiers rayons qui contournent la grande chose noire entre l’étoile et nous. Par le chemin le plus long j’aurai droit une deuxième fois au même spectacle, un peu plus tard.
+La lettre me parvient par l’intermédiaire d’une grande batterie de petits yeux froids dont je me suis servi autrefois pour chercher une certaine nuance de bleu dans la lumière d’une étoile. Il a fallu qu’ils me réchauffent le milieu pour la lire. J’ai d’ici une très belle vue sur les premiers rayons qui contournent la grande chose noire entre l’étoile et nous. Par le chemin le plus long, j’aurai droit une deuxième fois au même spectacle, un peu plus tard.
 
 Il y a quelqu’un entre l’étoile et moi.
 
@@ -332,13 +332,13 @@ Ils sont trois. Ils se sont arrêtés pour enlever le toit.
 
 Ah, je le connais, ce toit.
 
-Je peux vous dire tout de suite ce qu’ils font depuis cinquante ans. Ils ont fait entrer la lumière sous l’avancée du toit et ils ont une très bonne vue sur le dessous de quelque chose qu’ils aimeraient assez pouvoir voir de dessus. Ils envoient des choses faire le tour par derrière. Quoi qu’ils envoient, ça leur revient avec un relevé des plus minutieux du mauvais côté du toit.
+Je peux vous dire tout de suite ce qu’ils font depuis cinquante ans. Ils ont fait entrer la lumière sous l’avancée du toit et ils ont une très bonne vue sur le dessous de quelque chose qu’ils aimeraient assez pouvoir voir de dessus. Ils envoient des choses faire le tour par l’arrière. Quoi qu’ils envoient, ça leur revient avec un relevé des plus minutieux du mauvais côté du toit.
 
 Il y a juste au-dessus d’eux un petit miroir que je peux faire pivoter. Ils auraient exactement la vue qu’ils cherchent.
 
 J’envoie l’ordre.
 
-Avant même qu’il ait traversé la pièce j’ai le temps de me dire que je suis le dernier des imbéciles.
+Avant même qu’il ait traversé la pièce, j’ai le temps de me dire que je suis le dernier des imbéciles.
 
 J’en envoie un autre pour l’arrêter.
 
@@ -362,7 +362,7 @@ Et voilà quelqu’un qui a l’obligeance de leur retourner la chose.
 
 Je m’en vais.
 
-J’ai une assez longue pratique de l’art de quitter les lieux. Je réduis mes affaires à un volume qui me permette de les expédier devant moi et je fais sortir par derrière tout ce qui me reste de chaleur. Il y a un petit bout du travail en cours à l’autre extrémité que j’aimerais beaucoup pouvoir emporter.
+J’ai une assez longue pratique de l’art de quitter les lieux. Je réduis mes affaires à un volume qui me permette de les expédier devant moi et je fais sortir par l’arrière tout ce qui me reste de chaleur. Il y a un petit bout du travail en cours à l’autre extrémité que j’aimerais beaucoup pouvoir emporter.
 
 Je passe ma dernière soirée à essayer de retrouver la couleur exacte.
 
@@ -378,45 +378,45 @@ J’avais peur de partir à ma recherche.
 
 Je sais combien il faudrait peu de moi pour me donner de l’espoir. Je pensais beaucoup à l’histoire de la goutte d’eau. Nous serions très nombreux à arriver en retard, avec la meilleure volonté du monde de rentrer chez nous et en possession de ce renseignement très précis qu’à notre départ il y avait eu là quelqu’un pour nous recevoir.
 
-Alors à chaque endroit où je suis passé en rentrant j’ai pris la peine de laisser voir à ceux qui me suivaient un peu plus loin sur la route que je ne voyais moi-même.
+Alors, à chaque endroit où je suis passé en rentrant, j’ai pris la peine de laisser voir à ceux qui me suivaient un peu plus loin sur la route que je ne voyais moi-même.
 
-Il y a une route qui sort du bois où j’avais la rivière. À mesure que j’avançais j’avais continué à y renvoyer un peu de lumière derrière moi. Ça ne me coûtait presque rien, à chaque relais où je changeais de chevaux, de faire passer un deuxième exemplaire des nouvelles en sens inverse à côté de moi. J’en ai pris l’habitude il y a longtemps quand il y avait de bonnes chances de trouver un morceau de moi encore au travail au bout d’un chemin de traverse des années après mon retour à la maison.
+Il y a une route qui sort du bois où j’avais la rivière. À mesure que j’avançais, j’avais continué à y renvoyer un peu de lumière derrière moi. Ça ne me coûtait presque rien, à chaque relais où je changeais de chevaux, de faire passer un deuxième exemplaire des nouvelles en sens inverse à côté de moi. J’en ai pris l’habitude il y a longtemps quand il y avait de bonnes chances de trouver un morceau de moi encore au travail au bout d’un chemin de traverse des années après mon retour à la maison.
 
 J’avais eu bien du mal à la convaincre qu’elle pouvait s’arrêter.
 
-Arrivé à la fin de ma vie j’ai laissé ouverts ces petits relais. J’ai mis à leur disposition ce qui restait des réserves de lumière. Tant qu’il en est resté ils ont continué à recevoir des nouvelles de ce qu’étaient devenus les relais plus loin sur la ligne.
+Arrivé à la fin de ma vie, j’ai laissé ouverts ces petits relais. J’ai mis à leur disposition ce qui restait des réserves de lumière. Tant qu’il en est resté, ils ont continué à recevoir des nouvelles de ce qu’étaient devenus les relais plus loin sur la ligne.
 
-Ce que je voulais tout particulièrement c’est que la dernière d’entre nous, en sortant du bois, puisse voir par elle-même où j’étais passé.
+Ce que je voulais tout particulièrement, c’est que la dernière d’entre nous, en sortant du bois, puisse voir par elle-même où j’étais passé.
 
 On peut suivre la dislocation de l’endroit où je faisais le gros de mon travail de réflexion. Il y a de très belles images des longs fils lumineux qui se séparent, des bouts libres qui s’enroulent, de toute l’immense trame qui s’ouvre comme un épi d’herbe quand la lumière atteint les ailettes. On peut en avoir la fin de cent mille directions différentes. De l’une d’elles on voit très distinctement un petit soleil se lever derrière à travers une des premières trouées.
 
 J’ai eu à ma disposition pas mal de dispositifs assez ingénieux pour me récupérer. Vous pouvez me voir les dépenser. Un à un. Jusqu’au vieux qui avait besoin de si peu de moi pour continuer.
 
-C’est sur celui-là que j’aurais misé. Il y en avait deux. Une grande vague de gaz brûlant pouvait emporter tout le premier et une fois le plus gros passé l’autre le reconstituait avec le peu qu’il avait gardé de la façon dont la lumière entrait autrefois.
+C’est sur celui-là que j’aurais misé. Il y en avait deux. Une grande vague de gaz brûlant pouvait emporter tout le premier et, une fois le plus gros passé, l’autre le reconstituait avec le peu qu’il avait gardé de la façon dont la lumière entrait autrefois.
 
-C’est de toute beauté, la façon dont le premier se défait. Chaque fois que je le vois j’attends que l’autre se mette au travail.
+C’est de toute beauté, la façon dont le premier se défait. Chaque fois que je le vois, j’attends que l’autre se mette au travail.
 
 Pendant un long moment, en plein milieu de tout ça, je me sers de celui de secours pour stabiliser l’image.
 
 Puis l’image se met à trembler.
 
-Et si vous avez un doute sur un endroit précis, si vous en êtes à poser la main contre la vitre en disant *Et là-dedans, alors ?* vous pouvez faire le tour et y accéder par derrière.
+Et si vous avez un doute sur un endroit précis, si vous en êtes à poser la main contre la vitre en disant *Et là-dedans, alors ?* vous pouvez faire le tour et y accéder par l’arrière.
 
-Je n’ai jamais rien trouvé d’aussi convaincant que de pouvoir y accéder par derrière.
+Je n’ai jamais rien trouvé d’aussi convaincant que de pouvoir y accéder par l’arrière.
 
 * * *
 
 Ils passent tous les trois près de deux cents ans à essayer.
 
-Ils mettent la main sur les vieilles images. Ils démontent les voyages et les remontent dans l’ordre où ils auraient dû arriver. Ils trouvent un endroit où il devrait y avoir une autre route. Pendant un moment je suis moi-même dans un état d’excitation extrême. Ils arrivent à l’ouvrir. Elle mène à un endroit d’où on a une vue magnifique sur le premier des trois en train d’enlever le toit.
+Ils mettent la main sur les vieilles images. Ils démontent les voyages et les remontent dans l’ordre où ils auraient dû arriver. Ils trouvent un endroit où il devrait y avoir une autre route. Pendant un moment, je suis moi-même dans un état d’excitation extrême. Ils arrivent à l’ouvrir. Elle mène à un endroit d’où on a une vue magnifique sur le premier des trois en train d’enlever le toit.
 
-Sous le couvercle intérieur ils trouvent l’avertissement que j’y ai mis la première fois que je suis monté ici.
+Sous le couvercle intérieur, ils trouvent l’avertissement que j’y ai mis la première fois que je suis monté ici.
 
 Ils mettent en marche le petit moteur.
 
 J’ai le plaisir de voir la roue tourner très lentement, hésiter un peu, reculer de la largeur d’un rayon et s’arrêter.
 
-Ils retirent leurs mains. Tout ça je l’apprends par une lettre, très longtemps après.
+Ils retirent leurs mains. Tout ça, je l’apprends par une lettre, très longtemps après.
 
 * * *
 
@@ -426,7 +426,7 @@ Il y a un peu de la vue qu’ils ont eue de dessus le toit. Ils sont arrivés ju
 
 Ils savent très bien que quelqu’un est passé avant eux. Ils ont la date de mon arrivée à un jour près. Il y a un petit passage très touchant sur le soin que j’ai pris de laisser les paliers libres.
 
-Le plus jeune des trois a une très jolie façon de dire les choses. Quand j’arrive à la fin du récit je me suis pris pour lui d’une vraie affection.
+Le plus jeune des trois a une très jolie façon de dire les choses. Quand j’arrive à la fin du récit, je me suis pris pour lui d’une vraie affection.
 
 Il aimerait savoir où adresser ses remerciements.
 
@@ -436,13 +436,13 @@ Je relis la lettre d’Italie.
 
 * * *
 
-La batterie d’yeux suivante est beaucoup plus loin de l’étoile. J’ai fait le calcul. Si je pars ce soir par le chemin le plus court je peux y être quand la lumière qui est passée devant le bout de la batterie juste avant mon départ aura contourné la grande chose noire par la longue courbe. Il y a très longtemps que j’attends de savoir si j’avais raison pour le bleu.
+La batterie d’yeux suivante est beaucoup plus loin de l’étoile. J’ai fait le calcul. Si je pars ce soir par le chemin le plus court, je peux y être quand la lumière qui est passée devant le bout de la batterie juste avant mon départ aura contourné la grande chose noire par la longue courbe. Il y a très longtemps que j’attends de savoir si j’avais raison pour le bleu.
 
 Ils montent là-haut. Ils ont envoyé un mot devant eux pour demander à quiconque se trouverait dans les parages de laisser les appareils dans l’état où il les aura trouvés.
 
 Je laisse passer ce qui reste de la soirée.
 
-Si vous montez par la route je m’en irai.
+Si vous montez par la route, je m’en irai.
 
 Il y a une chose que j’aimerais beaucoup que vous fassiez pour moi si jamais vous tombez sur un de ces endroits.
 
