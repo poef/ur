@@ -94,7 +94,7 @@ Ik wachtte.
 
 ‘En?’
 
-‘Hij was naar boven gegaan om te zien hoe ik eraan kwam.’
+‘Hij was naar boven gegaan om te zien hoe ik eruitzag als ik eraan kwam.’
 
 Hij gaf me het andere eind.
 

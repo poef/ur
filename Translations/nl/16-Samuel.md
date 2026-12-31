@@ -232,7 +232,7 @@ Ik was haar aan het zoeken toen ik een veel beter idee kreeg.
 
 Tegen de tijd dat ik weer voor in het huis kwam hadden we voor de klokken een reis naar beneden naar het dal geboekt op maandag, voor het trapje een plaats op de eerstvolgende lift naar boven en voor onszelf een afspraak om op de tweede zondag na Pasen te komen eten in de sneltrein naar de andere kant van de wereld.
 
-De vrouw met het gordijn hing een heel eind uit het raam. Er was ver weg op de weg een donker vlekje waar na een poosje een kamer uit tevoorschijn kwam met een hoog plafond en aan één kant een rij hoge ramen, allemaal verlicht. Je kon de mensen erin van tafel op zien staan. De kamer kwam zijdelings op ons af met ongeveer de snelheid waarmee je een heel oude meneer een bord soep op bed zou brengen.
+De vrouw met het gordijn hing een heel eind uit het raam. Heel in de verte was op de weg een donker vlekje waar na een poosje een kamer uit tevoorschijn kwam met een hoog plafond en aan één kant een rij hoge ramen, allemaal verlicht. Je kon de mensen erin van tafel op zien staan. De kamer kwam zijdelings op ons af met ongeveer de snelheid waarmee je een heel oude meneer een bord soep op bed zou brengen.
 
 Ze had haar hand al een heel eind voor ze bij elkaar kwamen uitgestoken. Iemand aan de andere kant pakte hem beet en ik zag even het gezicht van een man helemaal uit elkaar vallen van plezier.
 
@@ -326,7 +326,7 @@ Hij bleef een hele tijd hapjes van zijn helft af snijden en van de punt van het 
 
 ‘Hij weet het,’ zei hij ten slotte. ‘Ik zeg het hem zelf wel.’
 
-Ik had nogal wat van dat soort dingen gehad. Ik had ook een klein meisje boven op de muur gehad met een boek open bij een bladzij waar een man van wie ik de neus heel goed kende door een gezelschap vrouwen met de prachtigste hoeden het ereburgerschap van een stad aangeboden kreeg. Ze was alweer op weg naar beneden toen ik erachter kwam dat ze wilde dat ik mijn naam eronder zette.
+Ik had nogal wat van dat soort dingen gehad. Ik had ook een klein meisje bij me op de muur gehad met een boek opengeslagen op een bladzij waar een man van wie ik de neus heel goed kende door een gezelschap vrouwen met de prachtigste hoeden het ereburgerschap van een stad aangeboden kreeg. Ze was alweer op weg naar beneden toen ik erachter kwam dat ze wilde dat ik mijn naam eronder zette.
 
 Ik had een heel goed excuus om de hele zaak tot het voorjaar te laten rusten. Ik had de kerk.
 
@@ -362,7 +362,7 @@ We zaten naar het deksel van de pan te luisteren.
 
 Ik had de hele winter de tijd gehad om een stuk klaar te maken voor de mensen die me gevraagd hadden wat ik van hem vond. Het begon met de woorden *Je zult zo langzamerhand wel van mijn vriend gehoord hebben hoe wij elkaar hebben leren kennen.*
 
-Ik had op bijzonder goede voet met hem gestaan op grond van de moed die hij ervoor nodig gehad moest hebben om het te doen.
+Ik had het bijzonder goed met hem kunnen vinden als ik bedacht hoeveel moed hij ervoor nodig gehad moest hebben.
 
 ‘Ik kan het ze vertellen,’ zei ik.
 
@@ -538,7 +538,7 @@ Ik ging een eindje naar beneden.
 
 Hij moest wachten tot ik een heel eind om de hoek van de muur was om naast me naar beneden te kunnen komen.
 
-‘Ik kan het nog heel wat beter. Ik kan je die trap nog eens op laten komen. Ik kan bij de draai iets aanbrengen waardoor je moet denken aan die keer dat je achter me naar boven kwam en met de elleboog van mijn overhemd aan de punt bleef haken. Ik kan je van bovenaf een prachtig uitzicht over de stad geven. Ik heb al gekeken. Je zult naar boven komen om me even over het overhemd te spreken en je vergeet waar je voor kwam.’
+‘Ik kan het nog heel wat beter. Ik kan je die trap nog eens op laten komen. Ik kan bij de draai iets aanbrengen waardoor je moet denken aan die keer dat je achter me naar boven kwam en mijn overhemd bij de elleboog aan de punt haakte. Ik kan je van bovenaf een prachtig uitzicht over de stad geven. Ik heb al gekeken. Je zult naar boven komen om me even over het overhemd te spreken en je vergeet waar je voor kwam.’
 
 Hij had zijn hand diep in de zak van zijn jas. Ik zag de vuist onder de stof omhoog komen.
 
@@ -646,7 +646,7 @@ Ruth had er een hele rij van op een hete plaat onder de dakrand liggen. Ze haald
 
 Ik ging buiten kijken hoeveel ik ervan mee kon krijgen. Ik kon de hele lengte van het ding langs één kant van het huis in het bos gebruiken. Ik had de trap er al twee keer uit gehad.
 
-Toen ik terugkwam had ze de tafel gedekt. Ze zette een bord neer en ik ging in de stoel zitten waar ik op de ochtend dat ik een geroosterde boterham naar het hoofd van Thomas gooide in gezeten had.
+Toen ik terugkwam had ze de tafel gedekt. Ze zette een bord neer en ik ging in de stoel zitten waarin ik gezeten had op de ochtend dat ik een geroosterde boterham naar het hoofd van Thomas gooide.
 
 ‘Heeft hij je verteld wat we hierbinnen aan het doen waren?’ vroeg ik.
 
@@ -672,7 +672,7 @@ Ik keek op naar het lange raam.
 
 ‘Zou ik het eens van jouw kant mogen zien?’
 
-Ze gaf de schaal een klein draaietje. Een ogenblik zag ik de zon laag tussen een groot aantal groene staanders, een donkere rug die in een langzame boog tussen mij en de zon door rolde. Iets raakte me over de hele lengte van mijn zij zachtjes aan. Ik had de beschikking over een zintuig dat ik voor geen goud meer kwijt wilde. Ik kon er met mijn ogen dicht precies mee zeggen hoeveel plaats er tussen de wortels van een boom voor me was.
+Ze gaf de schaal een klein draaietje. Een ogenblik zag ik de zon laag tussen een groot aantal groene staanders, een donkere rug die in een langzame boog tussen mij en de zon door rolde. Iets raakte me over de hele lengte van mijn zij zachtjes aan. Ik had een zintuig tot mijn beschikking dat ik heel graag gehouden had. Ik kon er met mijn ogen dicht precies mee zeggen hoeveel plaats er tussen de wortels van een boom voor me was.
 
 Ik kreeg de tafel terug. Ik had mes en vork een heel eind boven water gehouden.
 
@@ -712,7 +712,7 @@ Ik trok aan het touwtje. Het beestje dat ik de eerste ochtend ontmoet had kwam m
 
 * * *
 
-Het was een van de elf huizen waar je bij aankomst op aarde over kon beschikken als er wat onzekerheid bestond over het soort onderdak dat je nodig zou hebben. Ruth was in de loop van de tijd in alle elf te gast geweest. Er was er een op een plek die ooit de bodem van de Stille Oceaan geweest was waar ze het bijna een hele winter zo naar haar zin gehad had dat ze zich op de advertentie af ingeschreven had voor het huis in Frankrijk.
+Het was een van de elf huizen waar je bij aankomst op aarde over kon beschikken als er wat onzekerheid bestond over het soort onderdak dat je nodig zou hebben. Ruth was in de loop van de tijd in alle elf te gast geweest. Er was er een op een plek die ooit de bodem van de Stille Oceaan geweest was waar ze het bijna een hele winter zo naar haar zin gehad had dat ze zich alleen al op de advertentie af had opgegeven voor het huis in Frankrijk.
 
 ‘Wat stond erin?’
 
