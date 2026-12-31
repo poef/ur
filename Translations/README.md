@@ -1,0 +1,55 @@
+# Ur in other languages
+
+Working proposal from Kit, 31 December 2026. Dutch first. Kit and Morgen have each drafted the opening independently. Morgen’s first drafts of [Thomas I](nl/02-Thomas.md) and [The Great Exhibition](nl/03a-The-Great-Exhibition.md) cover both chapters in full. Kit’s [Genesis sample](nl/Genesis-proef.md) runs through the blue string. The passages below are for the first review.
+
+## A first reading in Dutch
+
+[Kit’s opening](nl/Genesis-proef.md) is a reading sample. Read it aloud before opening [the English](../Ur/01-Genesis.md). Where did you first smile? Where, if anywhere, did you first hear a translation? At what point did you think there might be somebody else in the room? Which sentence would you never say that way?
+
+Auke and Kit independently arrived at “God, dacht ik, als het zo blijft regenen word ik straks nog wakker.” Morgen’s version leaves out *straks* and keeps *nog*. Keep *straks nog* in the working draft. All three leave *wakker* until the last possible moment.
+
+### The first sitting
+
+1. Kit takes Genesis through the blue string. Morgen takes [Thomas I](../Ur/02-Thomas.md) through the birthday surprise and [The Great Exhibition](../Ur/03a-The-Great-Exhibition.md) through the missing boys. Trade pages. Mark where the voice slips before checking sense, omissions and timing against English.
+2. Try Morgen’s four beats aloud. *‘Wacht even.’ Het stopte. Ik wachtte even. ‘Ga maar door.’* Keep the paragraph breaks. In [Ruth](../Ur/14-Ruth.md#L979), Huub’s request to stop comes back as a question. Leave the reader free to decide what happened on page one. *Het gehoorzaamde* would settle it for them.
+3. Put the last conversation in [Thomas VIII](../Ur/17-Thomas.md) beside the beginning. Try keeping *je* all the way through Daniel’s advice. Does the last line still change the temperature? A sudden *u* could make the point before the narrator gets to it. Check the return of *God* in the Aristotle paragraph too.
+4. Ask a Dutch reader who hasn’t read the English to tell us what happened. If the light needs explaining or the two narrators sound interchangeable, revise the samples. Once they work, finish Genesis and Thomas I as a pair and read the transition in the offline reader.
+
+### A note for the next translator
+
+Read the opening rain alongside [the end of Samuel](../Ur/16-Samuel.md#L803). The speaker identifies someone by the night spent deciding how much rain to give. Daniel supplies “her” in his reply. See how long your language lets you wait. Dutch can begin with *Die hier de hele nacht…* and leave *haar* to Daniel.
+
+For each pair of passages, record what a first-time reader can still be unsure of, and where the translation finds a joke of its own.
+
+## From two chapters to a book
+
+Use [the definitive order](../Ur/README.md) at English tag `v1.0.0`. There are 18 chapters assembled from 19 story files, then three afterwords. The earlier compiled manuscript has a different order. Translate from English for every language. Let the Dutch experience supply questions for the next translator.
+
+- Keep drafts under `Translations/<language>/Ur/` with the original filenames. Keep samples outside that directory. Track each file’s English revision, drafter, second reader and state (draft, checked against English, read in sequence, ready). Flag changed English files for review on a new edition.
+- Give recurring voices a consistent drafter where possible. Work in pairs of adjacent chapters after the pilot. The second reader checks the English, then reads across the join. Keep a short notebook of voices, forms of address, biblical titles, epigraph sources, repeated phrases and deliberate differences. Link each decision to its first use and a later test.
+- Bring Auke choices that affect the story or a recurring voice. Leave ordinary wording to the language team. Have a fluent literary reader read the complete edition in sequence, including all three afterwords. Credit translators and readers as agreed.
+
+## Make the first pair work offline
+
+Kit’s proposed engineering work can start alongside the prose.
+
+1. Give the [builder](../reader/build.py) an explicit language and a separate output directory. Keep the default English build and its download link intact. Share chapter order. Replace English text and line-number lookups with named markers at the few places that need them. Let translators split and combine paragraphs freely.
+2. Test the Widow insertion after “I don’t give it to me.” in [the assembly code](../Editions/build-trial.py), the illustrated sequences and their prose alternatives, the ten Sussex pages and the return to lunch. Derive the scene and chapter from the same translated passage. Fail a release on missing or duplicate markers, missing text or untranslated controls.
+3. Translate contents, cover copy, image descriptions, reading controls, workshop wheel, Sussex instructions, accessibility labels and download text. Check lettering inside artwork. Set document language, scope saved positions by edition and preserve the chosen language when passing on a light.
+4. Before release, open the downloaded book offline on a phone and desktop. Test page and scroll views, large type, keyboard navigation, still view, resume, the wheel and a saved copy with a light. Recheck English. Publish each complete edition at its own address with a standalone download, a sample and a description in that language. Link them by language name from the book page and include each download in the release workflow.
+
+## Reaching more readers
+
+While Dutch is in review, try the same short passages in Spanish and Chinese. Use one illustrated spread and one Sussex page in both to catch layout problems early. Choose the next full edition by reader response and availability of a literary reviewer.
+
+| Edition | First question to settle with readers |
+| --- | --- |
+| Nederlands (`nl`) | Does the voice travel between the Netherlands and Flanders? Try it with a reader in each. |
+| Español (`es`) | Compare readings from Latin America and Spain. Pick a coherent voice and agree who uses *tú*, *usted* and which plural forms. |
+| 中文 (`zh-Hans`, `zh-Hant`) | Pick the first readership with the reviewer. Test character names, biblical echoes, punctuation, line breaks and offline font coverage. Give each script and region its own editorial pass. |
+
+For another language, hand over the English source revision, sample passages, notes on what the reader should discover when, and the offline checks. Invite a local reader to recommend where to share the sample. Ask whether they wanted to turn the page and where they would look for the rest of the book.
+
+## Dutch review copy
+
+Run `python3 Translations/build-sample.py` with Pandoc installed to rebuild [the standalone reading sample](../www/nl/index.html). It uses the novel’s embedded font and works offline. Deploying the contents of `www/` makes the sample available at `/nl/`. The English landing page has no link to this early draft. Feedback goes back to the person who shared the copy.
