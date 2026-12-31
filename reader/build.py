@@ -308,8 +308,9 @@ def build():
     assert out.count('id="stage"') == 1
     # Keep images embedded on the web too. A gifted copy must work offline.
     (ed / "Ur.html").write_text(out)
-    (root / "www").mkdir(exist_ok=True)
-    (root / "www" / "index.html").write_text(out)
+    web = root / "www/en"
+    web.mkdir(parents=True, exist_ok=True)
+    (web / "index.html").write_text(out)
 
 
 if __name__ == "__main__":

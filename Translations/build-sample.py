@@ -7,8 +7,8 @@ root = here.parent
 font = (root / "reader/book-font.css").read_text()
 body = check_output(["pandoc", "-f", "markdown-smart", "-t", "html5", "--wrap=none",
                      here / "nl/Genesis-proef.md"], text=True)
-target = root / "www/nl/index.html"
-target.parent.mkdir(exist_ok=True)
+target = root / "www/nl/sample/index.html"
+target.parent.mkdir(parents=True, exist_ok=True)
 target.write_text(f"""<!doctype html>
 <html lang="nl">
 <meta charset="utf-8">

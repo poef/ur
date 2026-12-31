@@ -8,9 +8,17 @@ Hold Space or press the shutter. A second window can operate a mirror from Susse
 
 The book includes EB Garamond and its licence. The page and scroll layouts, controls and saved positions were adapted from *The Spare Goblin*. Thomas III ends with Claude’s interactive wheel. Reading settings can show the original prose alongside the drawn sequences. On wide screens you can also turn on two-page spreads.
 
+## Language selection
+
+Serve the whole `www/` directory, for example with `python3 -m http.server --directory www`. The [index](../www/index.html) loads the cover and offers each edition by its own name and opening sentence. Existing root links such as `/#ur` go directly to the English reader.
+
+The globe in English and **Taal** in Dutch return to the chooser with the current chapter. The [Dutch prose draft](../www/nl/index.html) is built by `python3 Translations/build-reading.py`. Each edition uses the same chapter IDs, so switching takes readers to the same chapter where available. English afterwords have no Dutch counterpart in the reading copy.
+
+For a new edition, add its standalone file at `www/<language-tag>/index.html` and a link in the index navigation with matching `lang` and `hreflang`. Use the chapter IDs in [build-reading.py](../Translations/build-reading.py) and link back to `../?chapter=<id>` when online. The language controls stay hidden in offline files.
+
 ## Building the book
 
-Run `python3 reader/build.py` from the repository root with Pandoc, WeasyPrint, PyMuPDF, lxml, Pillow with WebP and fonttools[woff]. It writes [Editions/Ur.html](../Editions/Ur.html) and an identical [www/index.html](../www/index.html). Serve the latter as a static page. Illustrations are embedded so a copy saved from the website also works offline.
+Run `python3 reader/build.py` from the repository root with Pandoc, WeasyPrint, PyMuPDF, lxml, Pillow with WebP and fonttools[woff]. It writes [Editions/Ur.html](../Editions/Ur.html) and an identical [www/en/index.html](../www/en/index.html). Illustrations are embedded so a copy saved from the website also works offline.
 
 The builder follows the [chapter index](../Ur/README.md). The Widow comes within *Thomas II*, and *Deuteronomy* separates *Thomas II* from *Thomas III*. Rosa comes immediately before *Joshua*. The church bells open *Samuel*. It checks the ten pages of [the second eyepiece](../Experiments/Windows/Sussex.html) against *The Great Exhibition*. The two picture-book PDFs supply the illustrations. Check the placement anchors and the masks in `plates.svg` after changing those pages. Use `#sussex` and `#workshop` for direct testing.
 

@@ -104,7 +104,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 @media(prefers-color-scheme:dark) {
   :root {background:#171513; color:#f0e8da; --ink:#ddb596}
 }
-body {margin:auto; padding:2rem 6vw 5rem; max-width:30em;
+body {margin:auto; background:inherit; padding:0 6vw 5rem; max-width:30em;
       font:clamp(1.25rem,1rem + .6vw,1.5rem)/1.48 "EB Garamond",Georgia,serif}
 header, h2 {text-align:center}
 h1, h2 {font-weight:normal; line-height:1.15}
@@ -112,6 +112,10 @@ h1 {font-size:4em; margin:.2em 0 0}
 nav {max-width:18em; margin:2em auto}
 a {color:var(--ink); text-underline-offset:.18em}
 li {padding:.15em 0}
+.tools {position:sticky; top:0; background:inherit; display:flex; justify-content:space-between;
+        font: .9rem/1.5 system-ui,sans-serif; padding:.75rem 0}
+.tools[hidden] {display:none}
+section, h2, nav {scroll-margin-top:3rem}
 section {padding-top:2em; break-before:page}
 p {margin:0; widows:2; orphans:2}
 p+p {text-indent:1.25em}
@@ -119,12 +123,17 @@ blockquote {margin:1em 4% 2em; font-size:.94em}
 hr {border:none; text-align:center; height:1.5em; margin:1.2em auto}
 hr::after {content:"*  *  *"; white-space:pre}
 .back {display:block; text-align:center; margin:3em 0; font-size:.85em}
-@media print {body {font-size:12pt;padding:0} .back {display:none}}
+@media print {body {font-size:12pt;padding:0} .back, .tools {display:none}}
 </style>
+<div class="tools" hidden>
+<a id="languages" href="../" aria-label="Andere taal kiezen">← Taal</a>
+<a href="#inhoud">Inhoud</a>
+<a href="./index.html" download="Ur-nl.html">Download</a>
+</div>
 <header><h1>Ur</h1>Auke, Morgen en Kit<br>
 <small>Nederlandse werkversie · Genesis tot en met Thomas VIII</small></header>
-<nav id="inhoud" aria-label="Inhoud"><ol><li><a href="#c01">Boek één — Genesis</a></li><li><a href="#c02">Thomas I</a></li><li><a href="#c03">Boek twee — Exodus</a></li><li><a href="#c03a">De Grote Tentoonstelling</a></li><li><a href="#c06">Boek vier — Numeri</a></li><li><a href="#c04">Thomas II</a></li><li><a href="#c08">Boek vijf — Deuteronomium</a></li><li><a href="#c07">Thomas III</a></li><li><a href="#c03b">Thomas IV</a></li><li><a href="#c09">Boek zes — Jozua</a></li><li><a href="#c10">Thomas V</a></li><li><a href="#c11">Thomas VI</a></li><li><a href="#c12">Boek zeven — Rechters</a></li><li><a href="#c13">Ur</a></li><li><a href="#c14">Boek acht — Ruth</a></li><li><a href="#c15">Thomas VII</a></li><li><a href="#c16">Boek negen — Samuel</a></li><li><a href="#c17">Thomas VIII</a></li></ol></nav>
-<main><section id="c01"><h2>Boek één — Genesis</h2>
+<nav id="inhoud" aria-label="Inhoud"><ol><li><a href="#book-one-genesis">Boek één — Genesis</a></li><li><a href="#thomas-i">Thomas I</a></li><li><a href="#book-two-exodus">Boek twee — Exodus</a></li><li><a href="#the-great-exhibition">De Grote Tentoonstelling</a></li><li><a href="#book-four-numbers">Boek vier — Numeri</a></li><li><a href="#thomas-ii">Thomas II</a></li><li><a href="#book-five-deuteronomy">Boek vijf — Deuteronomium</a></li><li><a href="#thomas-iii">Thomas III</a></li><li><a href="#thomas-iv">Thomas IV</a></li><li><a href="#book-six-joshua">Boek zes — Jozua</a></li><li><a href="#thomas-v">Thomas V</a></li><li><a href="#thomas-vi">Thomas VI</a></li><li><a href="#book-seven-judges">Boek zeven — Rechters</a></li><li><a href="#ur">Ur</a></li><li><a href="#book-eight-ruth">Boek acht — Ruth</a></li><li><a href="#thomas-vii">Thomas VII</a></li><li><a href="#book-nine-samuel">Boek negen — Samuel</a></li><li><a href="#thomas-viii">Thomas VIII</a></li></ol></nav>
+<main><section id="book-one-genesis"><h2 id="c01">Boek één — Genesis</h2>
 <p>God, dacht ik, als het zo blijft regenen word ik straks nog wakker.</p>
 <p>Een poosje bleef ik doodstil in het donker liggen genieten van het merkwaardige voordeel dat ik daarvan had.</p>
 <p>Vlak bij mijn hoofd kwam een heleboel water naar beneden. Verderop, waar ik de tuin vermoedde, nam de wind de regen af en toe mee en bracht hem dan met een heerlijk lang geruis weer terug. Ik had het warm. Ik had het hele bed voor me alleen. Als ik nu maar een beetje licht had, net genoeg om te zien hoe laat het was, kon ik beslissen of ik me nog eens zou omdraaien en verder slapen.</p>
@@ -291,7 +300,7 @@ hr::after {content:"*  *  *"; white-space:pre}
 <p>Hij deed zijn ogen open.</p>
 <p>‘Welke zondag?’</p>
 <p>‘De zondag daarop,’ zei hij.</p>
-<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="c02"><h2>Thomas I</h2>
+<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="thomas-i"><h2 id="c02">Thomas I</h2>
 <blockquote>
 <p>Waaruit gij kunt opmaken dat de rivier de Lethe evenzeer boven de grond vloeit als eronder.</p>
 <p>— Francis Bacon, Over de wisselvalligheid der dingen</p>
@@ -489,7 +498,7 @@ hr::after {content:"*  *  *"; white-space:pre}
 <p>Nog een stukje terug.</p>
 <p>Daar.</p>
 <p>Iemand zou dat graag nog eens zien.</p>
-<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="c03"><h2>Boek twee — Exodus</h2>
+<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="book-two-exodus"><h2 id="c03">Boek twee — Exodus</h2>
 <p>Het was een enorme opluchting voor me te horen dat ik goed thuisgekomen was.</p>
 <p>Vlak bij de kliniek had je een akelig punt om over te steken. Je kwam tussen twee geparkeerde auto’s uit in wat zo te zien een rustige woonstraat was en dan kwam er een bus de hoek om.</p>
 <p>Ik was de afgelopen paar minuten verscheidene keren tot aan de stoeprand en weer terug geweest om mezelf ervan te overtuigen dat ik hem had zien aankomen. Nu bleek ik al bijna zeventienduizend jaar veilig aan de overkant te staan.</p>
@@ -818,7 +827,7 @@ hr::after {content:"*  *  *"; white-space:pre}
 <p>‘Natuurlijk niet.’</p>
 <p>Hij ging weer liggen.</p>
 <p>Ik zocht de plek op waar ik één been over de vensterbank had en wachtte daar op hem.</p>
-<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="c03a"><h2>De Grote Tentoonstelling</h2>
+<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="the-great-exhibition"><h2 id="c03a">De Grote Tentoonstelling</h2>
 <p><em>Zo’n zestienduizend jaar eerder</em></p>
 <p>We raakten een van mijn schoenen kwijt op de ochtend dat de Grote Tentoonstelling openging, om elf minuten over tien.</p>
 <p>Ik zag hem gaan. Ik had hem heel gemakkelijk kunnen pakken als ik bereid was geweest mijn jongste dochter los te laten, die net had overgegeven, of het zakje waarin ze had overgegeven, dat openstond.</p>
@@ -981,7 +990,7 @@ hr::after {content:"*  *  *"; white-space:pre}
 <p>Michael vouwde de kaart over zijn knieën uit.</p>
 <p>Na een poosje kwam er een hand over mijn schouder die een vinger legde op een klein, nog vrij stukje tussen de gasfabriek en het eind van het meer.</p>
 <p>‘Daar heb ik al naar zitten kijken,’ zei Anna.</p>
-<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="c06"><h2>Boek vier — Numeri</h2>
+<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="book-four-numbers"><h2 id="c06">Boek vier — Numeri</h2>
 <p>We zaten met z’n achten in de wachtkamer van de kliniek, de man die de meter kwam opnemen meegerekend.</p>
 <p>Ik vermeld hem omdat ik een groot deel van de nacht mijn hoop vooral op hem gevestigd had.</p>
 <p>Hij was om te beginnen jong. Hij had op handen en voeten naar de kast lopen zoeken en toen de vrouw achter de balie hem wees waar die was stond hij op zonder met één hand de grond te raken. Probeer het maar eens. En er was al vrij veel aan hem gedaan. Toen hij boven de deur naar de sleutel reikte zag ik langs de binnenkant van zijn arm een keurig rijtje messing aansluitbusjes lopen.</p>
@@ -1379,7 +1388,7 @@ hr::after {content:"*  *  *"; white-space:pre}
 <p>Het mannetje kwam achterstevoren boven en ging op haar vinger zitten.</p>
 <p>‘Waarvoor?’</p>
 <p>‘Er lag veel gebroken glas.’</p>
-<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="c04"><h2>Thomas II</h2>
+<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="thomas-ii"><h2 id="c04">Thomas II</h2>
 <blockquote>
 <p>Ik deinsde terug, Het deinsde terug, maar blij kwam ik weer nader, Blij kwam het nader en beantwoordde mijn blik Vol tederheid en liefde.</p>
 <p>— John Milton, Het paradijs verloren, Boek IV</p>
@@ -1916,7 +1925,7 @@ de beide benen van een passer twee zijn.</p>
 <p>Ergens heel ver hier vandaan leg ik een boek neer waarin ik heb zitten lezen.</p>
 <p>‘Ga maar door,’ zeg ik.</p>
 <p>De nevel gaat achterstevoren omhoog.</p>
-<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="c08"><h2>Boek vijf — Deuteronomium</h2>
+<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="book-five-deuteronomy"><h2 id="c08">Boek vijf — Deuteronomium</h2>
 <p>De eerste brief die ik in mijn nieuwe hoedanigheid schreef luidde als volgt.</p>
 <p><em>Geachte mevrouw Bell,</em></p>
 <p><em>U zult van hier een brief hebben ontvangen met de vraag hoe het was. Zou u zo vriendelijk willen zijn die brief als niet geschreven te beschouwen.</em></p>
@@ -2228,7 +2237,7 @@ de beide benen van een passer twee zijn.</p>
 <p>Ik stond op. Ik had een nogal belachelijk gevoel van uitgelatenheid. Ik wilde hem bij de schouders pakken en omdraaien om hem te laten zien hoe ver ik al gekomen was.</p>
 <hr />
 <p>Zondag schreef ik haar weer.</p>
-<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="c07"><h2>Thomas III</h2>
+<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="thomas-iii"><h2 id="c07">Thomas III</h2>
 <blockquote>
 <p>Heeft de regen een vader? Of wie heeft de druppels van de dauw verwekt?</p>
 <p>— Job 38:28</p>
@@ -2755,7 +2764,7 @@ de beide benen van een passer twee zijn.</p>
 <p>Ik trek de vinger terug.</p>
 <p>Het wieltje klimt het platte stukje op, blijft daar een verschrikkelijke tijd hangen en gaat eroverheen.</p>
 <p>O, prachtig ding dat je bent.</p>
-<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="c03b"><h2>Thomas IV</h2>
+<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="thomas-iv"><h2 id="c03b">Thomas IV</h2>
 <p>De eerste keer dat ik met Rosa mee naar huis ging kreeg ik zes spreeuwen tot mijn beschikking en een heel goede raad over wat ik met mijn voeten moest doen.</p>
 <p>‘Laat ze maar vanzelf dichtgaan,’ zei ze. ‘Je zult zien dat je dan zowat overal aan kunt blijven hangen.’</p>
 <p>We zaten in de regen op een draad.</p>
@@ -2949,7 +2958,7 @@ de beide benen van een passer twee zijn.</p>
 <p>Ik heb het van beide kanten.</p>
 <p>Ik sta op van de stoep met het bord bonen in mijn hand en daar, een meter of tien verderop, midden in de pas die haar aan me voorbij zal voeren, zie ik haar gaan hollen.</p>
 <p>Van haar kant hol ik al.</p>
-<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="c09"><h2>Boek zes — Jozua</h2>
+<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="book-six-joshua"><h2 id="c09">Boek zes — Jozua</h2>
 <p>De eerste paar kilometer na het ontbijt had ik een hond.</p>
 <p>Over de eigendomsverhoudingen verkeerde ik enigszins in het ongewisse. Bij een huis waar we even aanliepen voor een paar reine-claudes liep hij regelrecht door naar de keuken en kwam smakkend weer buiten. Een kleine kilometer verderop riep een man die op een bus het dak stond te repareren iets naar beneden waarop hij er met zo’n vaart vandoor ging dat ik hem al had afgeschreven. Hij lag in de volgende bocht op me te wachten, een heel eind in het lange gras aan de binnenkant, met een poot over het puntje van zijn neus.</p>
 <p>Ik liep fluitend voorbij, mijn blik over het dal gewend, en hij had me prachtig in de holte van mijn rug.</p>
@@ -3434,7 +3443,7 @@ de beide benen van een passer twee zijn.</p>
 <p>‘Ik zou het liever niet zijn.’</p>
 <p>Hij keek me lang aan. Toen glimlachte hij.</p>
 <p>‘Nou, dan moet je dat ook niet zijn.’</p>
-<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="c10"><h2>Thomas V</h2>
+<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="thomas-v"><h2 id="c10">Thomas V</h2>
 <blockquote>
 <p>Want soms is eenzaamheid het beste gezelschap<br />
 En kort alleen zijn doet ons graag weerkeren.</p>
@@ -3916,7 +3925,7 @@ En kort alleen zijn doet ons graag weerkeren.</p>
 <p>‘Ja,’ zegt hij.</p>
 <p>Ik hoor de vrouw onder aan de trap naar boven roepen of iemand haar even een handje komt helpen.</p>
 <p>‘Waar is Lise?’ zegt hij.</p>
-<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="c11"><h2>Thomas VI</h2>
+<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="thomas-vi"><h2 id="c11">Thomas VI</h2>
 <blockquote>
 <p>Hand in hand, met trage, dwalende schreden,<br />
 Gingen zij samen door Eden hun eenzame weg.</p>
@@ -4454,7 +4463,7 @@ Gingen zij samen door Eden hun eenzame weg.</p>
 <p>‘Kun je daar een handje bij gebruiken?’ vraag ik.</p>
 <p>Ze kijkt op naar de stad.</p>
 <p>‘O, nou en of,’ zegt ze. ‘Wanneer kun je komen?’</p>
-<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="c12"><h2>Boek zeven — Rechters</h2>
+<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="book-seven-judges"><h2 id="c12">Boek zeven — Rechters</h2>
 <p>Tegen het eind van september kwam ik in een dunne koude regen aan de Italiaanse kant de bergen af en werd een eindje buiten het dorp door mezelf met de auto afgehaald.</p>
 <p>Ik zal even terug moeten.</p>
 <hr />
@@ -5096,7 +5105,7 @@ Gingen zij samen door Eden hun eenzame weg.</p>
 <p>Ik ging tot halverwege de trap naar de overloop, naar een plek waar je met z’n tweeën kon zitten met je rug tegen het warme pleisterwerk en je voeten tussen de spijlen door. Ik trok mijn bergschoenen uit. Aan het natte leer van een ervan zat een stukje kastanjeschil geplakt.</p>
 <p>Thomas stond nog beneden naar me op te kijken.</p>
 <p>‘Nou,’ zei ik. ‘Dan kun je het maar beter eerst aan mij vertellen.’</p>
-<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="c13"><h2>Ur</h2>
+<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="ur"><h2 id="c13">Ur</h2>
 <p>Nog even na mijn dood blijf ik aankomen.</p>
 <p>Ik heb een bijzonder goeie reis naar huis van een plek ver weg, waar een van de armen al aardig dun wordt en ik geprobeerd heb een kleine hoeveelheid water een hoek om te krijgen.</p>
 <p>Ik neem de hoek mee.</p>
@@ -5818,7 +5827,7 @@ Gingen zij samen door Eden hun eenzame weg.</p>
 <p>Ik wacht.</p>
 <p>Het is een heel lang moment. Ik heb tijd om me af te vragen wat ik daarbinnen aan het doen zou zijn als ik hem was.</p>
 <p>Ik zou mijn zus zoeken.</p>
-<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="c14"><h2>Boek acht — Ruth</h2>
+<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="book-eight-ruth"><h2 id="c14">Boek acht — Ruth</h2>
 <blockquote>
 <p>…maar als een van beiden heel ver weg komt te staan, zoals God, houdt de mogelijkheid van vriendschap op.</p>
 <p>— Aristoteles, <em>Ethica Nicomachea</em>, VIII.7, naar de Engelse vertaling van W. D. Ross</p>
@@ -6654,7 +6663,7 @@ Gingen zij samen door Eden hun eenzame weg.</p>
 <p>Boven in de bus stak Thomas voorin zijn hoofd naar buiten. Ik had mijn hand naar hem opgestoken.</p>
 <p>‘Kijk,’ zei ik tegen haar.</p>
 <p>Ze kwam naast me staan.</p>
-<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="c15"><h2>Thomas VII</h2>
+<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="thomas-vii"><h2 id="c15">Thomas VII</h2>
 <p>Er is een kleine moeilijkheid met de kurk.</p>
 <p>Bianca is er al die tijd dat ik aan het woord ben met de punt van het mes aan bezig geweest. Het lijkt sprekend op een varken, de kop laag, het gewicht flink naar voren op de voorpootjes, en nu heeft ze het puntje van zijn neus eraf gesneden.</p>
 <p>Ik geef haar het varken even te zien zoals ze het daarnet nog zag. Ik zit nog tot mijn ellebogen in het werk aan het licht in dit huis. Ik zet de neus er weer aan.</p>
@@ -6879,7 +6888,7 @@ Gingen zij samen door Eden hun eenzame weg.</p>
 <p>Als jij de weg op komt, ga ik weg.</p>
 <p>Ik zou heel graag willen dat je iets voor me deed als je toevallig eens op zo’n plek komt.</p>
 <p>Laat me vooral weten hoe het met dat blauw zit.</p>
-<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="c16"><h2>Boek negen — Samuel</h2>
+<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="book-nine-samuel"><h2 id="c16">Boek negen — Samuel</h2>
 <p>Op de dag dat we de klokken naar beneden zouden halen begon het te sneeuwen.</p>
 <p>Ik woonde toen al zes weken daar boven en als je me nu zou vragen waar ik die winter gewoond heb zou ik de grootste moeite hebben te kiezen tussen het huis in het bos waar de trap nog niet af was, een bed in een kast in de muur van het vertrek waar ze de touwen bewaarden en de laadbak van de vrachtwagen die we tot onze beschikking hadden om de steen naar beneden naar de nieuwe plek te brengen. We hadden daar een kachel in waar je een best vuur in kon stoken met het spul dat van de balken kwam als je er de schors af haalde en er kwam altijd wel iemand met iets te eten naar boven klimmen om uit het weer te zijn.</p>
 <p>May was twee keer boven geweest. De eerste keer was ze zo kwaad weer weggegaan dat ze haar laarzen had laten staan. Er was een vrij grote partij voor om de zaak met de rest van de berg over de rand te laten gaan en ze had meegetekend aan een toestel waarmee je heel zachtjes in gezelschap van het gebouw naar beneden kon om des te beter te kunnen waarnemen hoe de fundering zich hield als er spanning op kwam.</p>
@@ -7291,7 +7300,7 @@ Gingen zij samen door Eden hun eenzame weg.</p>
 <p>‘Hoe wist je het?’ vroeg ik.</p>
 <p>Ruth keek me over het hoofd van Ben heen aan.</p>
 <p>‘Och Daniel. Ik heb haar hier drie weken alleen gehad.’</p>
-<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="c17"><h2>Thomas VIII</h2>
+<a class="back" href="#inhoud">Terug naar de inhoud</a></section><section id="thomas-viii"><h2 id="c17">Thomas VIII</h2>
 <p>In mei mag ik blijven.</p>
 <p>Op weg van het postkantoor naar huis zal ik om een paar plaatsen heen moeten en op weg ernaartoe om één. Ze hebben er twee keer de kaarten bij moeten halen. Een man achterin heeft me zitten bekijken terwijl ik een weg naar beneden naar het meer probeerde te vinden. Net als ze de laatste kaart willen opbergen steekt hij een hand op.</p>
 <p>‘Wil je anders door mijn tuin?’</p>
@@ -7395,4 +7404,18 @@ Gingen zij samen door Eden hun eenzame weg.</p>
 <hr />
 <p>De eerste twintig minuten of daaromtrent ben ik buitengewoon beleefd tegen Daniel.</p>
 <a class="back" href="#inhoud">Terug naar de inhoud</a></section></main>
+<script>
+if (/^https?:$/.test(location.protocol)) {
+  const link = document.getElementById("languages");
+  document.querySelector(".tools").hidden = false;
+  const chapters = [...document.querySelectorAll("main section")];
+  function updateLanguageLink() {
+    const chapter = chapters.findLast(item => item.getBoundingClientRect().top <= innerHeight / 3);
+    link.href = chapter ? "../?chapter=" + chapter.id : "../";
+  }
+  addEventListener("scroll", updateLanguageLink, {passive:true});
+  addEventListener("pageshow", updateLanguageLink);
+  updateLanguageLink();
+}
+</script>
 </html>

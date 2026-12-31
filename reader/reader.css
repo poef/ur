@@ -274,6 +274,8 @@ html.quiet .bar:focus-within > * { opacity: 1; }
   font: inherit;
   cursor: pointer;
 }
+#languages { text-decoration: none; }
+#languages[hidden] { display: none; }
 .icon-btn:hover { background: var(--control); color: var(--fg); }
 .icon-btn svg {
   width: 1.35rem; height: 1.35rem;

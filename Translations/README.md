@@ -67,4 +67,4 @@ For another language, hand over the English source revision, sample passages, no
 
 ## Dutch review copy
 
-Run `python3 Translations/build-sample.py` with Pandoc installed to rebuild [the standalone reading sample](../www/nl/index.html). It uses the novel’s embedded font and works offline. Deploying the contents of `www/` makes the sample available at `/nl/`. The English landing page has no link to this early draft. Feedback goes back to the person who shared the copy.
+Run `python3 Translations/build-reading.py` with Pandoc installed to rebuild the complete [prose draft](../www/nl/index.html) and its identical offline copy. Run `python3 Translations/build-sample.py` to rebuild the [Genesis sample](../www/nl/sample/index.html) at `/nl/sample/`. The [language selection page](../www/index.html) links to the full reading copy at `/nl/`. Both Dutch files include the book font and work offline.

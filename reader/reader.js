@@ -50,6 +50,8 @@
   const settingsDialog = $("#settings");
   const progressText = $("#progress-text");
   const progressFill = $("#progress-fill");
+  const languages = $("#languages");
+  languages.hidden = !/^https?:$/.test(location.protocol);
   const currentLabel = $("#current-chapter");
   const announcer = $("#announcer");
   const prevBtn = $("#prev");
@@ -303,6 +305,7 @@
       section.classList.add("entering");
       const title = section.dataset.title;
       const label = section.dataset.label;
+      languages.href = section.id === "introduction" ? "../" : "../?chapter=" + section.id;
       currentLabel.textContent = label ? `${label} · ${title}` : title;
       document.title = section.id === "introduction" ? "Ur" : `${title} · Ur`;
       const url = `#${section.id}`;

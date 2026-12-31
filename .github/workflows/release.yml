@@ -21,7 +21,7 @@ jobs:
         run: |
           tag=$(git describe --abbrev=0 --match 'v*')
           git show "$tag:Editions/Ur.html" | cmp - Editions/Ur.html
-          cmp Editions/Ur.html www/index.html
+          cmp Editions/Ur.html www/en/index.html
           gh release create "$tag" Editions/Ur.html --verify-tag \
             --title "$(git tag -l --format='%(contents:subject)' "$tag")" \
             --notes-file Editions/release.md
