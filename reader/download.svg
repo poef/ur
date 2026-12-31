@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="48" viewBox="0 0 240 48">
+  <title>Download Ur (HTML)</title>
+  <rect x=".5" y=".5" width="239" height="47" rx="8" fill="#793718" stroke="#dc9d64"/>
+  <path d="M30 13v14m-6-6 6 6 6-6m-15 7v5h18v-5" fill="none" stroke="#fff4dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="54" y="30" fill="#fff4dd" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="bold">Download Ur</text>
+  <path d="M188 12v24" stroke="#dc9d64"/>
+  <text x="214" y="29" text-anchor="middle" fill="#fff4dd" font-family="DejaVu Sans, sans-serif" font-size="12">HTML</text>
+</svg>
