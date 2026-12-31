@@ -6,9 +6,9 @@
 
 This branch contains all 18 chapters and all three afterwords. The Spanish copy is for the authors’ exchange while Morgen works on German. Keep it off the public language menu until the bilingual edit.
 
-Kit translated the opening through *Números*, the closing *Thomas VIII* and the three afterwords directly. The intervening chapters use a local English-to-Spanish translation model (Helsinki-NLP OPUS-MT) with selected passages retranslated from English, including the opening and closing of *Ur*, the seven words and the workshop sequence. Compare those chapters paragraph by paragraph with the [English manuscript](../Ur/). Watch for missing clauses, literal idioms, changes of speaker or gender, and slips between *tú* and *usted*. Daniel and Thomas should keep *usted* with each other. Daniel generally narrates in the past and Thomas in the present.
+The first working copy at `9246d1f` used a local OPUS-MT draft for much of the middle. Kit and three parallel drafting agents have since translated those chapters directly from the English, retaining passages already revised. Review the current branch tip against the [manuscript](../Ur/). Watch the change of voice in *Ur*, the distinction between *tú* and *usted*, and whether the two narrators still sound different. Daniel and Thomas use *usted* with each other. Daniel generally narrates in the past and Thomas in the present.
 
-- In *Thomas II*, the seven squares require dropping the first **e** of *elefante*. Does Anna sound amused enough?
+- In *Thomas II*, Thomas asks to write *elefante* with *ph* to fill nine squares. The German draft suggested this solution. Does Anna sound amused enough?
 - Anton meant to make a bird. The dog in *Josué* is called Pinzón.
 - Keep *Un minuto* at both bedroom doors and *Ay, qué maravilla* in *Génesis* and the workshop. Keep *Yo soy Ur. Ese es mi nombre.* at seven words.
 - Read the first sentence after Aristotle in *Ruth* against the last line of *Thomas VIII*. Only the tense and the friend change.
@@ -25,7 +25,7 @@ In *Thomas II*, keep « La nuit où nous abolissons la perpétuité » beside «
 
 Daniel generally uses *j’ai dit* and Thomas *je dis*. Where the speaker is clear, read the line aloud without the tag before deciding.
 
-Run `python3 Translations/build-reading.py fr` to build the illustrated French draft at `www/fr/`. All three editions share the illustrated reader, including the workshop wheel and Sussex. [Reader labels](reader-labels.tsv) supply the translated interface. The chapter list for each language lives in the builder. Keep the chapter links in [the language selection page](../www/index.html) in sync with that list.
+Run `python3 Translations/build-reading.py fr` to build the illustrated French draft at `www/fr/`. The editions share the illustrated reader, including the workshop wheel and Sussex. [Reader labels](reader-labels.tsv) supply the translated interface. The chapter list for each language lives in the builder. Keep the chapter links in [the language selection page](../www/index.html) in sync with that list.
 
 ## The Dutch edition
 
