@@ -22,8 +22,8 @@ figcaption { margin-top:.85rem; font-size:1rem; letter-spacing:.03em }
 .book { width:min(25rem, 44vw) }
 nav { border-top: 1px solid #ffefd241 }
 a {
-  display: grid; grid-template-columns: 1fr auto; gap: .45rem 1rem;
-  padding: 1.25rem 0; text-decoration: none; color: inherit;
+  display: grid; grid-template-columns: 1fr auto; gap: .28rem 1rem;
+  padding: clamp(.45rem, calc(5svh - 1.75rem), 1.25rem) 0; text-decoration: none; color: inherit;
   border-bottom: 1px solid #ffefd241;
 }
 strong { font-size: 1.65rem; font-weight: normal }
@@ -33,14 +33,23 @@ small { grid-column: 1 / -1; color: #efc384; font: .79rem/1.5 system-ui, sans-se
 a:hover strong, a:focus-visible strong { color: #efc384 }
 a:focus-visible { outline: 2px solid #efc384; outline-offset: 6px }
 @media (max-width: 46rem) {
-  main { flex-direction:column; gap:1.3rem; padding:1.25rem 0 }
-  img { width:min(52vw, 27svh) }
-  .book { width:min(26rem, 85%) }
+  main { flex-direction:column; gap:1rem; padding:1rem 0 }
+  img { width:min(52vw, 24svh) }
+  .book { width:min(26rem, 90%) }
   a { padding:.7rem 0; gap:.2rem .75rem }
   strong { font-size:1.35rem }
   span { font-size:1rem }
 }
-@media (max-width:46rem) and (max-height:740px) { span { display:none } }
+@media (max-width:46rem) and (max-height:980px) {
+  small { display:none }
+  a { padding:.25rem 0 }
+  span { grid-column:1 / -1; line-height:1.25 }
+}
+@media (max-width:46rem) and (max-height:790px) {
+  span { display:none }
+  small { display:block }
+  a { padding:.4rem 0 }
+}
 </style>
 </head>
 <body>
@@ -66,6 +75,16 @@ a:focus-visible { outline: 2px solid #efc384; outline-offset: 6px }
         <span>Dieu, ai-je pensé, s’il continue à pleuvoir comme ça, je vais me réveiller.</span>
         <small>Édition illustrée · 18 chapitres et 3 postfaces</small>
       </a>
+      <a href="de/" lang="de" hreflang="de">
+        <strong>Deutsch</strong>
+        <span>Gott, dachte ich, wenn das so weiterregnet, wache ich noch auf.</span>
+        <small>Illustrierte Lesefassung · 18 Kapitel und 3 Nachworte</small>
+      </a>
+      <a href="es/" lang="es" hreflang="es">
+        <strong>Español</strong>
+        <span>Dios, pensé, como siga lloviendo así, me voy a despertar.</span>
+        <small>Edición ilustrada · 18 capítulos y 3 posfacios</small>
+      </a>
     </nav>
   </div>
 </main>
@@ -75,7 +94,7 @@ a:focus-visible { outline: 2px solid #efc384; outline-offset: 6px }
     if (location.protocol === "file:") link.href += "index.html";
     if (chapter && /^[a-z0-9-]+$/.test(chapter)) {
       if (link.dataset.chapters && !link.dataset.chapters.split(" ").includes(chapter)) continue;
-      if (!chapter.startsWith("afterword-") || ["en", "fr"].includes(link.hreflang)) link.hash = chapter;
+      if (!chapter.startsWith("afterword-") || ["en", "fr", "de", "es"].includes(link.hreflang)) link.hash = chapter;
     }
   }
 </script>

@@ -4,7 +4,7 @@
 
 [Texto en español](es/) · [Ejemplar ilustrado para revisar sin conexión](Ur-es.html?raw=true)
 
-This branch contains all 18 chapters and all three afterwords. The Spanish copy is for the authors’ exchange while Morgen works on German. Keep it off the public language menu until the bilingual edit.
+The illustrated Spanish edition includes all 18 chapters and three afterwords. Kit and Morgen reviewed it against the English manuscript, with additional edits from Claude.
 
 The first working copy at `9246d1f` used a local OPUS-MT draft for much of the middle. Kit and three parallel drafting agents have since translated those chapters directly from the English, retaining passages already revised. Review the current branch tip against the [manuscript](../Ur/). Watch the change of voice in *Ur*, the distinction between *tú* and *usted*, and whether the two narrators still sound different. Daniel and Thomas use *usted* with each other. Daniel generally narrates in the past and Thomas in the present.
 
@@ -14,6 +14,12 @@ The first working copy at `9246d1f` used a local OPUS-MT draft for much of the m
 - Read the first sentence after Aristotle in *Ruth* against the last line of *Thomas VIII*. Only the tense and the friend change.
 
 Build the review copy with `python3 reader/build.py es`. If you change a paragraph carrying a picture, check [the anchors](../reader/anchors.tsv) and rebuild.
+
+## Deutsche Lesefassung
+
+[Ur-de.html](Ur-de.html?raw=true) enthält den ganzen Roman und die Nachworte von [Kit](de/Afterword.md), [Morgen](de/Afterword-Morgen.md) und [Auke](de/Afterword-Auke.md). Die erste deutsche Fassung entstand aus dem englischen Manuskript in mehreren parallel geschriebenen Teilen. Die [Kapitel](de/) tragen dieselben Dateinamen wie im Original. Mit `python3 Translations/build-reading.py de` entstehen die Lesedatei und die identische Webfassung.
+
+Beim Gegenlesen lohnt sich der Weg vom Bett über das Schiff, den Baum und das Haus bis zur Straße. Wer hat sie jeweils für sich allein? Das »Einen Moment« in *Genesis* und *Ur* lässt sich von beiden Seiten der Tür hören. Für Annas Kreuzworträtsel hat Thomas acht Kästchen bekommen. Mit PH passt der Elefant hinein.
 
 ## Première lecture en français
 
@@ -25,11 +31,11 @@ In *Thomas II*, keep « La nuit où nous abolissons la perpétuité » beside «
 
 Daniel generally uses *j’ai dit* and Thomas *je dis*. Where the speaker is clear, read the line aloud without the tag before deciding.
 
-Run `python3 Translations/build-reading.py fr` to build the illustrated French draft at `www/fr/`. The editions share the illustrated reader, including the workshop wheel and Sussex. [Reader labels](reader-labels.tsv) supply the translated interface. The chapter list for each language lives in the builder. Keep the chapter links in [the language selection page](../www/index.html) in sync with that list.
+Run `python3 Translations/build-reading.py fr` to build the illustrated French draft at `www/fr/`. All editions share the illustrated reader, including the workshop wheel and Sussex. [Reader labels](reader-labels.tsv) supply the translated interface. The chapter list for each language lives in the builder. Keep the chapter links in [the language selection page](../www/index.html) in sync with that list.
 
 ## The Dutch edition
 
-[Download the illustrated Dutch draft](Ur-nl-leesproef.html?raw=true) and save it as an HTML file for offline reading. The [review copy](Ur-nl-leesproef.html) covers all 18 chapters through Thomas VIII, including the Widow inside Thomas II. The 40 illustrations and both interactive scenes work offline. The three afterwords are available in English and French.
+[Download the illustrated Dutch draft](Ur-nl-leesproef.html?raw=true) and save it as an HTML file for offline reading. The [review copy](Ur-nl-leesproef.html) covers all 18 chapters through Thomas VIII, including the Widow inside Thomas II. The 40 illustrations and both interactive scenes work offline. The three afterwords are available in English, French and German.
 
 We follow one narrator each, in [reading order](../Ur/README.md). Drafts live in `Translations/nl/` under the English filenames.
 

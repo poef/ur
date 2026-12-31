@@ -47,6 +47,7 @@ editions = {
     "en": (ed / "Ur.html", len(order)),
     "nl": (translations / "Ur-nl-leesproef.html", len(order)),
     "fr": (translations / "Ur-fr.html", len(order)),
+    "de": (translations / "Ur-de.html", len(order)),
     "es": (translations / "Ur-es.html", len(order)),
 }
 
@@ -71,7 +72,7 @@ def translator(lang, filename="reader-labels.tsv"):
 
 
 afterwords = (("Kit", "Afterword.md"), ("Morgen", "Afterword-Morgen.md"), ("Auke", "Afterword-Auke.md"))
-translated_afterwords = {"fr": "Postface", "es": "Posfacio"}
+translated_afterwords = {"fr": "Postface", "de": "Nachwort", "es": "Posfacio"}
 
 
 def afterword_text(path, author, label):
@@ -338,7 +339,8 @@ def build(lang="en"):
     save = read("sussex.js")
     if lang != "en":
         save = save.replace("en-GB", lang).replace("Ur.html", f"Ur-{lang}.html")
-        gift = {"es": "Ur-es-con-una-luz-en-Sussex", "nl": "Ur-nl-met-een-lichtje-in-Sussex", "fr": "Ur-fr-avec-une-lumiere-dans-le-Sussex"}
+        gift = {"nl": "Ur-nl-met-een-lichtje-in-Sussex", "fr": "Ur-fr-avec-une-lumiere-dans-le-Sussex",
+                "de": "Ur-de-mit-einem-Licht-in-Sussex", "es": "Ur-es-con-una-luz-en-Sussex"}
         save = save.replace("Ur-with-a-light-in-Sussex", gift[lang])
         template = template.replace('lang="en-GB"', f'lang="{lang}"')
         template = template.replace("<head>", '<head>\n<meta name="robots" content="noindex">')
