@@ -6,367 +6,367 @@ Tendré que retroceder un poco.
 
 * * *
 
-Me tomó hasta casi la hora del almuerzo el lunes para deshacerme de Thomas.
+El lunes me costó casi hasta la hora de comer deshacerme de Thomas.
 
-Habíamos subido la colina bajo el sol, muy satisfechos el uno con el otro, discutiendo lo que iba a hacer con mi independencia. Me iba a poner un bigote. Había tenido uno por un tiempo y cuando lo miré subí por el banco a cuatro patas, riendo, y tuve que echarle una mano de nuevo.
+Habíamos seguido cuesta arriba al sol, muy contentos el uno con el otro, discutiendo qué iba a hacer yo con mi independencia. Iba a dejarme bigote. Él lo había llevado una temporada y cuando me dejó verlo subí el terraplén a cuatro patas de la risa y me tuvo que dar la mano para volver a bajar.
 
-En la parte superior, donde el camino se fue a la derecha, nos encontramos con el autobús. Tenían un techo. Había una fila de pequeños pies rosados en el estante por encima del conductor y un tremendo olor a goma caliente. Entré para echar un vistazo a los medios por los cuales la cosa dio la vuelta a las esquinas. Lo había visto tomar la curva desde el otro lado del lago.
+Arriba, donde la carretera se desviaba a la derecha, dimos con el autobús. Le habían puesto techo. Había una hilera de piececitos rosados en la rejilla de encima del conductor y un olor tremendo a goma caliente. Subí a ver de qué medios se valía el trasto para doblar las esquinas. Lo había visto tomar la curva desde el otro lado del lago.
 
-Mientras estaba allí, hice mi solicitud para ser una persona por derecho propio.
+Mientras estaba dentro presenté mi solicitud para ser persona por derecho propio.
 
-Me vendría bien encontrar a alguien a quien preguntar. Podrías pasar por prácticamente cualquier cosa. Todavía tenía el caso que Anton había hecho para los dos extremos del animal rosa. Volví a subir la duración de su discusión al lugar donde había tenido que conseguir que alguien aceptara escucharlo.
+Se me daba ya bastante bien encontrar a quién preguntar. Se podía entrar por casi cualquier cosa. Todavía tenía el alegato de Anton en favor de los dos extremos del animal rosado. Remonté todo el hilo de su argumentación hasta el punto en que ella había tenido que conseguir que alguien accediese a escucharla.
 
-Era una mujer bajo un árbol. En la vieja foto había una gran cabeza extendida de hojas sobre la mesa. En el momento en que llegué a ella había un mechón de verde en lo alto de un poste desnudo y ella había tenido que tener un toldo fuera de la casa.
+Era una mujer debajo de un árbol. En la imagen antigua se extendía justo por encima de la mesa una gran copa frondosa. Para cuando llegué yo solo quedaba allá arriba un penacho verde en la punta de un palo desnudo y la mujer había tenido que hacer poner un toldo que salía de la casa.
 
-A ella le gustaría echarme un vistazo.
+Le gustaría echarme un vistazo.
 
-Le di lo que tenía de mí mismo desde que estaba en el autobús. Incluía una excelente vista de la parte posterior de mis orejas que había tenido del conductor en el espejo mientras estaba entre sus rodillas.
+Le di lo que tenía de mí desde que había subido al autobús. Incluía una vista excelente de mis orejas por detrás que me había pasado el conductor a través del espejo mientras yo andaba entre sus rodillas.
 
-—¿Eso servirá?
+—¿Le sirve?
 
-—Sí. Afuera, por favor. Quiero la parte inferior de ese paso.
+—Sí. Ahora fuera, por favor. Quiero ver ese peldaño por debajo.
 
-Ella me llevó directamente a la parte de atrás y me hizo agacharme.
+Me llevó hasta la parte de atrás y me hizo agacharme.
 
-—¡Los ha hecho! ¡Ambos! —dijo—. ¿Qué era lo que querías?
+—¡Las ha puesto! ¡Las dos! —dijo—. Y bien, ¿qué era lo que quería?
 
-Ella había estado esperando tres semanas para que su esposo recibiera un par de luces debajo del escalón. Se había bajado al lago en agosto.
+Llevaba tres semanas esperando que su marido le pusiera un par de luces debajo del peldaño. En agosto se había apeado en el lago.
 
 * * *
 
-Me consiguió a alguien más para hacer el trabajo. Un joven con una opinión muy alta del caballero del que yo estaba proponiendo separarme. Quería hablarme de un hospital. Tuve un poco de problemas con él.
+Me buscó a otro para que se ocupase del asunto. Un joven que tenía en muy alta estima al caballero de quien yo me proponía separarme. Quería hablarme de un hospital. Me dio un poco de guerra.
 
-—Mira —dije que al final—, si me dices cuánto de esto tengo que escuchar, me sentaré aquí y lo escucharé. De lo contrario, me gustaría seguir adelante.
+—Mire —le dije al fin—, si me dice cuánto de esto tengo que escuchar obligatoriamente, me quedo aquí sentado y lo escucho. Si no, me gustaría bastante seguir mi camino.
 
-—Nada de eso. Te estoy hablando del hospital en mi propio tiempo.
+—Nada. Lo del hospital se lo cuento en mi tiempo libre.
 
-—Bueno, ¿lo harás, por favor?
+—Bueno, pues ¿quiere hacerlo, por favor?
 
-—Estás separado.
+—Ya está usted separado.
 
-—¿Cuándo?
+—¿Desde cuándo?
 
-—Cuando me preguntaste.
+—Desde que me lo pidió.
 
-—¿Así de simple?
+—¿Así de fácil?
 
-—Pediste ser tú mismo. Son las aplicaciones para ser alguien más que toma tiempo.
+—Ha pedido usted ser usted mismo. Las que llevan tiempo son las solicitudes para ser otra persona.
 
-Había estado sentado en un asiento plegable justo dentro de la puerta con un pie en el paso de rueda. Me levanté y bajé los escalones del camino. Thomas estaba en el bebedero del otro lado, recogiendo el agua hasta la boca en la palma de su mano. Tenía los pies bien separados para mantener el agua fuera de sus botas.
+Había estado sentado en un asiento plegable junto a la puerta con un pie en el paso de rueda. Me levanté y bajé los peldaños hasta la carretera. Thomas estaba en el abrevadero de enfrente llevándose el agua a la boca en el cuenco de la mano. Tenía los pies muy separados para no mojarse las botas.
 
-Me detuve.
+Me paré.
 
-—Disculpa —dije, y volví a subir los escalones—. ¿Qué tienes que hacer si dice que no?
+—Perdone —dije, y volví a subir los peldaños—. ¿Qué tiene que hacer usted si él dice que no?
 
-—¿Quieres que le pregunte?
+—¿Quiere que se lo pregunte?
 
-—No. ¿Habría hecho alguna diferencia?
+—No. ¿Habría cambiado algo?
 
-—¿A cuál de ustedes?
+—¿Para cuál de los dos?
 
-Todavía estaba en el escalón inferior trabajando en eso cuando él dijo, muy suavemente, “habría ido a verlo”.
+Seguía en el último peldaño dándole vueltas a aquello cuando dijo con mucha dulzura «Habría ido a verlo».
 
 —¿Y yo?
 
-—Eras libre de ir.
+—Usted era libre de irse.
 
-Bajé del autobús y fui a tomar una copa.
+Bajé del autobús y crucé la carretera para beber.
 
 * * *
 
-En el almuerzo tenía dos cartas. El primero fue del joven. Me había encontrado la cuenta que le había cortado en medio y la había enviado en caso de que tuviera media hora de sobra. Estaba muy conmovido. Hice algo que descubrí que podías hacer con una carta. Lo puse en la parte inferior de mi mochila, debajo de los calcetines sucios, donde podría encontrarlo inesperadamente en alguna fecha futura.
+A la hora de comer recibí dos cartas. La primera era del joven. Me había buscado el relato que le había interrumpido a la mitad y me lo mandaba por si alguna vez tenía media hora libre. Me conmovió bastante. Hice una cosa que había descubierto que se podía hacer con una carta. La metí en el fondo de la mochila, debajo de los calcetines sucios, donde podría encontrármela por sorpresa en alguna fecha futura.
 
-El segundo era una postal de Italia.
+La segunda era una postal de Italia.
 
-Había una casa en la parte delantera, con un largo tramo de escalones que bajaban hacia los lados y en la parte superior, apoyándose bien sobre el riel de hierro, una mujer con una cuchara de madera en la mano.
+En el anverso había una casa con una larga escalera que bajaba de lado por la fachada y en lo alto, muy asomada por encima de la barandilla de hierro, una mujer con una cuchara de palo en la mano.
 
-*¿Puedo entrar?*
+*¿Puedo pasar?*
 
-Estaba sentado a la sombra de una roca con una caída de agua entre mis botas. Miré alrededor de la roca.
+Estaba sentado a la sombra de una roca con un salto de agua entre las botas. Me asomé por el otro lado de la roca.
 
 *Sí.*
 
-—¿Me harías la gran bondad —dijo una mujer en mi oído izquierdo—, ¿De volverme al revés?
+—¿Tendría la inmensa amabilidad —dijo una mujer en mi oído izquierdo— de darme la vuelta?
 
-Volví la tarjeta. Ella vino alrededor del borde de la misma, me miró bien y regresó por donde había venido.
+Le di la vuelta a la postal. Asomó por el borde, me miró a sus anchas y se volvió por donde había venido.
 
-—Hullo —dije.
+—Hola —dije.
 
-La tengo en la ventana de la cocina. Tenía una cacerola junto al mango con un paño enrollado alrededor y estaba haciendo todo lo posible para quitarse la tapa con el extremo de la cuchara. Pude ver varias cosas bastante desagradables a punto de sucederle.
+Di con ella en la ventana de la cocina. Tenía un cazo cogido por el mango con un trapo enrollado y hacía lo posible por quitarle la tapa con el extremo de la cuchara. Veía varias cosas bastante desagradables a punto de ocurrirle.
 
-—Dámelo a mí —dije.
+—Déjeme a mí —dije.
 
-Tenía la perilla redonda caliente en los dedos. Levanté la tapa y toda la tarjeta se volvió blanca.
+Tenía entre los dedos el pomo redondo y caliente. Levanté la tapa y la postal entera se puso blanca.
 
-—Oh, gracias. He tenido una carta aquí para ti desde hace algún tiempo y no podría llegar a ti sin pasar por él. Acaban de darme el otro camino.
+—Ah, gracias. Hace tiempo que tengo aquí una carta para usted y no había manera de llegar a usted sin pasar por él. Acaban de darme el otro camino.
 
 —¿De quién es?
 
-—Yo.
+—Mía.
 
-—¿No puedo tenerlo ahora?
+—¿No me la puede dar ahora?
 
-—Sí. Es un poco personal. Te dejaré leerlo.
+—Sí. Es un poco personal. Lo dejo que la lea.
 
-—Espera. ¿Qué debo hacer con esto?
+—Espere. ¿Qué hago con esto?
 
-Un pulgar mojado cayó sobre toda Italia. Tenía el sabor de albaricoques calientes, con mucha canela en ellos, en mi boca.
+Un pulgar mojado bajó sobre Italia entera. Se me llenó la boca de sabor a albaricoques calientes con mucha canela.
 
-En una mano cuidadosa y bastante recta en la parte posterior que había escrito,
+Al dorso, con letra cuidada, bastante derecha, había escrito
 
-*¿Serías tan amable de venir a verme antes de llegar aquí?*
+*¿Sería tan amable de venir a verme antes de llegar aquí?*
 
 * * *
 
-Tenía un trabajo que me lo guardaba para mí.
+Me costó lo mío guardármelo para mí.
 
-Subimos al terreno elevado esa tarde. Había estado molestando a Thomas durante días para dejarme hacer lo que hizo cuando llegamos a un tramo de camino particularmente poco atractivo. Estaríamos caminando de manera bastante acompañante, con una palabra ocasional sobre el calor, y miraría a mi alrededor para ver qué pensaba de una casa o un árbol y encontraría que había tenido todo un largo y bastante interesante tren de pensamiento sobre algo en la mañana sin su remo.
+Aquella tarde subimos a las tierras altas. Llevaba días dándole la lata a Thomas para que me dejase probar a hacer lo que hacía él cuando llegábamos a un tramo de carretera especialmente poco atractivo. Íbamos caminando en muy buena compañía, con algún que otro comentario sobre el calor, y al volverme para ver qué le parecía una casa o un árbol descubría que había seguido hasta el final un razonamiento largo y bastante interesante acerca de algo de aquella mañana sin que él metiese baza ni una vez.
 
-Estaría a millas de distancia en algún lugar, teniendo un tiempo glorioso.
+Estaba a kilómetros de allí, en alguna parte, pasándoselo en grande.
 
-En una ocasión lo atrapé en el fondo del mar.
+Una vez lo había sorprendido en el fondo del mar.
 
-Le hablé de la cacerola. Dijo que había hecho un muy buen comienzo con la tapa. ¿Recordé haber tenido que pasar por un lugar donde se quedó atascado?
+Le conté lo del cazo. Me dijo que con la tapa había empezado muy bien. ¿Me acordaba de haber tenido que salvar un punto en que se atascaba?
 
 —Sí.
 
-—Bueno, ese eras tú en Italia.
+—Bueno, pues eso era usted en Italia.
 
-Me olía la mano. Todavía un poco de canela. Intenté el otro. Lo mismo.
+Me olí la mano. Todavía un poco de canela. Probé con la otra. Exactamente igual.
 
 —¿De quién era la mano?
 
-—Una de las suyas, creo.
+—Una de las de ella, supongo.
 
-Fui por los próximos días con la impresión de que si quería ir a cualquier lugar tendría que tener la suerte de encontrar a alguien que ya estuviera haciendo más o menos lo que tenía en mente hacer. Tuve varias tardes agradables para echar un vistazo a la colina siguiente y unos desagradables diez minutos con un hombre que quería ver hasta dónde podía llegar en el interior de una chimenea.
+Pasé los días siguientes convencido de que para ir a cualquier sitio tendría que tener la suerte de encontrar a alguien que ya estuviera haciendo más o menos lo que yo tenía pensado hacer. Pasé varias tardes agradables viendo lo que había detrás de la colina siguiente y diez minutos muy malos con un hombre que quería ver hasta dónde podía subir por dentro de una chimenea.
 
-Era un niño en un lugar donde estuvimos la noche que me puso bien. Me había sentido muy atraído por la forma en que bajaba su cometa por la noche, caminando por la ladera uniendo sus manos en una sucesión de pequeñas bofetadas. Tuvo que ir a casa de su padre esa noche. ¿Me importaría volver a levantar la cometa por la mañana? Había un hombre en la cima de la colina que puso una azul y habían estado tratando durante algún tiempo de cruzar las cuerdas.
+Me sacó de mi error un chico de un sitio donde pasamos la noche. Me había encantado su manera de recoger la cometa al atardecer, paseándose por la ladera y juntando las manos en una serie de palmaditas. Esa noche tenía que ir a casa de su padre. ¿Me importaría volver a poner la cometa en el aire por la mañana? Al otro lado de la cima había un hombre que soltaba una azul y llevaban tiempo intentando cruzar los cordeles.
 
-—Estaremos a cinco millas por el camino para cuando llegue el viento —dije.
+—Para cuando tengas algo de viento llevaremos ocho kilómetros de camino —dije.
 
-—Bueno, puedes tenerme si quieres.
+—Bueno, si quiere le dejo que me use a mí.
 
-—¿Lo has hecho?
+—¿A ti?
 
-—Sí. Tendrás que hacer algo con el diente.
+—Sí. Tendrá que hacer algo con el diente.
 
-Volvió la cabeza y abrió la boca. Podía ver venir al nuevo, muy lejos del miserable muñón que había estado preocupándose con su lengua durante toda la cena.
+Echó la cabeza atrás y abrió la boca. Vi que ya salía el nuevo, bastante apartado del mísero muñón que no había parado de menear con la lengua durante toda la cena.
 
-—¿No querrás al resto de ti?
+—¿Y el resto de ti no te va a hacer falta?
 
-—Tengo uno mejor en casa de mi padre.
+—En casa de mi padre tengo uno mejor.
 
-Estaba fuera de la vista de la casa a la mañana siguiente, en un poco sombreado de la carretera con una manzana en la mano, cuando sentí la curva fresca del suelo de la cocina debajo de la bola de un pie descalzo. Había un sabor dulce, bastante horrible en mi boca.
+Hacía rato que había perdido de vista la casa a la mañana siguiente y andaba por un tramo de carretera en sombra con una manzana en la mano cuando sentí la curva fresca del suelo de la cocina bajo la almohadilla de un pie descalzo. Tenía un sabor dulzón, bastante asqueroso, en la boca.
 
-Estaba a mitad de camino abriendo la puerta de atrás antes de pensar en quién estaba comiendo la manzana.
+Ya tenía medio abierta la puerta de atrás cuando se me ocurrió preguntarme quién se estaba comiendo la manzana.
 
-Tuve una mañana encantadora con la cometa. Apenas había un soplo de viento junto a la casa. Tuve que correr como el infierno para sacar la holgura y luego me llevó a la colina en grandes límites de luz, la hierba fría que se acercaba para encontrarse con las plantas de mis pies y el calado más tremendo en las piernas de mis pantalones cortos. Trabajé el diente suelto en el camino hacia abajo y lo dejé para él en una taza de huevos en la mesa de la cocina.
+Pasé una mañana deliciosa con la cometa. Abajo, junto a la casa, apenas se movía una brizna de aire. Tuve que correr como un demonio para tensar el cordel y luego me llevó ladera arriba a grandes saltos ligeros, con la hierba fría que subía al encuentro de las plantas de los pies y una corriente de aire tremenda que me entraba por las perneras del pantalón corto. Acabé de aflojarle el diente a la bajada y se lo dejé en una huevera en la mesa de la cocina.
 
-En el camino tenía el tallo de la manzana entre los dientes. Me había comido el lote. Thomas se había sentado en una puerta para esperarme.
+En la carretera tenía entre los dientes el rabito de la manzana. Me la había comido entera. Thomas se había sentado en una cancela a esperarme.
 
 —¿Dónde estoy? —pregunté.
 
-Se levantó para dejarme seguir a su lado.
+Se corrió para dejarme subir a su lado.
 
-—¿Cuántos de ustedes?
+—¿Cuánto de usted?
 
-Había estado esperando eso. Tenía mi respuesta lista.
+Lo estaba esperando. Tenía preparada la respuesta.
 
-—La parte que tiene el dolor de muelas. Está muy bien devolverle la cabeza al chico. Todavía tengo el dolor de muelas.
+—La parte a la que le duele el diente. Está muy bien devolverle la cabeza al chico. El dichoso dolor de muelas lo sigo teniendo yo.
 
 * * *
 
-Fue en Italia.
+Estaba en Italia.
 
-Me mostró dónde estaba pensando lo necesario para sentarme en la puerta. Había un poco de eso en la casa desde la que habíamos comenzado, mucho más en un largo edificio bajo en el lado francés de las montañas y una cantidad bastante sorprendente entre mis oídos. Podrías seguirme a lo largo de la carretera por un ligero aumento de la temperatura en una sucesión de pequeños cobertizos bien atrás en los árboles. En el momento en que me fui a la cama esa noche yo había tenido el uso de la mayoría de los alojamientos disponibles en un valle que había caminado toda la longitud de sin ver un alma.
+Me enseñó dónde se me ocurría todo lo que hacía falta pensar para estar sentado en la cancela. Una pequeña parte de la actividad tenía lugar en la casa de la que habíamos salido, otra bastante mayor en un edificio largo y bajo de la vertiente francesa de las montañas y una cantidad sorprendente entre mis orejas. Se podía seguir mi avance por la carretera gracias a un ligerísimo aumento de temperatura en una sucesión de casetas muy metidas entre los árboles. Para cuando me acostara aquella noche habría hecho uso de casi todo el espacio disponible en un valle que habíamos recorrido de punta a punta sin ver un alma.
 
-En cuanto al dolor, en el poco tiempo que me tomó establecerme en la puerta, lo había sacado todo de debajo de la mesa de la cocina del niño y lejos sobre las montañas. Thomas echó un buen vistazo a la dirección y comenzó a reírse.
+En cuanto al dolor, en el poco tiempo que tardé en acomodarme en la cancela lo había sacado entero de debajo de la mesa de la cocina del chico y me lo había llevado al otro lado de las montañas. Thomas miró bien la dirección y se echó a reír.
 
-Estaba al otro lado de la pared de la cacerola.
+Estaba al otro lado de la pared del cazo.
 
-Tenía la tarjeta fuera.
+Saqué la postal.
 
-—No te lo dije —dije—. Había una carta en la parte trasera de la casa.
+—No se lo he contado —dije—. Detrás de la casa había una carta.
 
-—Prefiero pensar que podría haber.
+—Ya me parecía a mí que podía haberla.
 
-—¿Quieres saber lo que ella dice?
+—¿Quiere saber qué dice?
 
 —Sí.
 
-Volví a poner la tarjeta.
+Guardé la postal.
 
-Una oveja se acercó a la puerta detrás de nosotros y se puso a soplar en el asiento de sus pantalones. Se acercó a ella y la rascó entre las orejas.
+Una oveja se acercó a la cancela por detrás de nosotros y se quedó soplándole en el trasero del pantalón. Él alargó el brazo por detrás y le rascó entre las orejas.
 
-—Bueno —dijo—, eso era una cosa podrida de hacer.
+—Bueno —dijo—, eso ha sido una canallada.
 
-Me senté allí sintiendo las últimas punzadas del placer que había tenido.
+Me quedé allí sentado sintiendo las últimas punzadas del gusto que me había dado hacerlo.
 
 —Sí. Lo siento.
 
-Le entregué la tarjeta y se la entregué.
+Le di la vuelta a la postal y se la tendí.
 
-Lo leyó, volvió al principio y lo volvió a leer. Tuve una muy buena vista de la casa, de la manera correcta de nuevo, con una línea de lavado a lo largo del carril.
+La leyó entera, volvió al principio y la leyó otra vez. Veía estupendamente la casa, de nuevo del derecho, con una hilera de ropa tendida a lo largo de la barandilla.
 
-—Preferiría que lo hicieras si —dijo.
+—Me gustaría bastante que lo hiciera —dijo.
 
 * * *
 
-Fue un paseo encantador.
+Fue una caminata preciosa.
 
-Hay un tramo de unas tres semanas del que no estoy dispuesto a separarme. Al final, podría haberte dicho, en cualquier momento del día, cuán lejos estaba Thomas de mí por la longitud del intervalo entre una pequeña serie particular de notas que silbaba y la actuación de respuesta que obtuvo de una sucesión de idiotas en los árboles. En un bosque encontramos a un anciano por una escalera con un silbato. Almorzamos con él y subimos a lo largo de la cresta en una suave niebla blanca. Toda la tarde, a intervalos de una milla más o menos, nos topábamos con otra escalera.
+Hay un trecho de unas tres semanas del que me resisto mucho a desprenderme. Al final habría podido decirles a cualquier hora del día a qué distancia venía Thomas detrás de mí por el tiempo que transcurría entre una breve sucesión de notas que silbaba y la correspondiente actuación que obtenía en respuesta de una serie de idiotas en los árboles. En un bosque encontramos a un viejo subido a una escalera de mano con un silbato. Comimos con él y seguimos subiendo por la cresta entre una bruma blanca y suave. Durante toda la tarde, cada kilómetro y medio más o menos, nos encontrábamos otra escalera.
 
 Nos pasamos una mañana intentando convencer a una mujer en un vado de que apostara a cuál de los dos era cuál. Le parecía que podría distinguirnos si nos oía decir *chelín* a los dos. Tuvimos que cruzar de uno en uno y decirlo al abrigo de un muro. A la hora de pagar quedó perfectamente claro que no tenía ni puñetera idea de con cuál de los dos había hablado en un principio.
 
-Me acostumbré a despertar una hora antes que Thomas. Bajaba a donde venía el pan y me ponía un poco mientras hacía calor y veía lo que estaba pasando. Tenía una invitación para volver en el invierno y ayudar a bajar una iglesia de un terreno alto donde se estaban quedando sin montaña. Le escribí a May para ver si venía. Pensé que le gustaría hablar con la gente que iba a dejarlo ir.
+Cogí la costumbre de despertarme cosa de una hora antes que Thomas. Bajaba adondequiera que fuera que daban el pan a coger un poco mientras estaba caliente y a ver qué se cocía. Me invitaron a volver en invierno para ayudar a bajar una iglesia de un alto donde se les estaba acabando la montaña. Le escribí a May a ver si venía. Pensé que le apetecería hablar con los que iban a dejarla caer.
 
-Una mañana nos despertamos en un campo lleno de ovejas en un estado húmedo muy peculiar. Había un pedazo de hierba perfectamente seca debajo de mi mochila y acostado sobre ella, retorciendo mojado, el pedazo de vellón que había estado usando para mantener la hebilla fuera de mi espalda. Pasamos la noche siguiente en el mismo lugar para ver si lo volvería a hacer.
+Una mañana nos despertamos en un prado lleno de ovejas en un estado de humedad de lo más peculiar. Debajo de mi mochila había un rectángulo de hierba perfectamente seca y encima, chorreando, el pedazo de vellón que usaba para que no se me clavara la hebilla en la espalda. Pasamos la noche siguiente en el mismo sitio a ver si se repetía.
 
 Llovió.
 
-Esa tarde, mientras esperábamos que se aclarara, fuimos a ver una ventana.
+Aquella tarde, mientras esperábamos a que escampase, fuimos a ver una ventana.
 
-Estaba en uno de los seis viejos tanques de combustible que giraban alrededor de la Tierra un poco lejos de los anillos. Tuve algunas dificultades para entrar. Dos veces, al alcanzar la manija de la puerta principal, conseguí un puñado de hierba mojada.
+Estaba en uno de seis viejos depósitos de combustible que giraban alrededor de la Tierra a poca distancia de los anillos. Me costó un poco entrar. Dos veces, al alargar la mano hacia el picaporte de la puerta de la calle, me quedé con un puñado de hierba mojada.
 
-Tuvimos que pasar por el piso de alguien. La gente estaba fuera, pero había dejado la palabra de que si los caballeros querían volver a través de la cocina había uno anterior en la pequeña habitación donde guardaban el vino.
+Tuvimos que atravesar el piso de alguien. Los dueños estaban fuera, pero habían dejado dicho que si los señores tenían a bien volver por la cocina había otra más antigua en el cuartito donde guardaban el vino.
 
-Thomas era muy particular acerca de la ventana que quería. Podía ver media docena desde donde estaba, todos muy parecidos, circulares, de aproximadamente un metro de ancho, con asideros permitidos en las revelaciones profundas. El vidrio, si era vidrio, había adquirido una tenue mancha violeta alrededor de los bordes.
+Thomas tenía muy claro qué ventana quería. Desde donde yo estaba se veían media docena, todas muy parecidas, redondas, de un metro de diámetro más o menos, con asideros empotrados en el profundo hueco. El cristal, si es que era cristal, había tomado un leve tinte violeta por los bordes.
 
 Fuera, entre dos edificios enormes de color cobre, veía una estrecha franja del océano Índico.
 
-Thomas agarró uno de los puños y levantó las piernas hasta que estuvo colgado boca abajo en relación conmigo.
+Thomas se agarró a uno de los asideros y se impulsó con las piernas hacia arriba hasta quedar colgado cabeza abajo con respecto a mí.
 
 —Ah —dijo.
 
-Puso su pulgar en un pequeño hueco en el metal.
+Metió el pulgar en una pequeña hendidura en el metal.
 
-Podía ver que el clavo se ponía blanco. Tres veces bastante rápido y una vez por más tiempo.
+Vi cómo se le ponía blanca la uña. Tres veces bastante deprisa y una vez bastante más larga.
 
-Volví a la cocina para echar un vistazo a la otra ventana.
+Volví por la cocina a echar un vistazo a la otra ventana.
 
-Le di media hora buena.
+Le dediqué media hora larga.
 
 Llegué a la cima de una montaña.
 
-No voy a decirte cuál. Hay una forma más fácil de subir la espalda que puedes hacer en una tarde con las manos en los bolsillos. Nos levantamos en un lado donde había una gran cantidad de exposición y en el camino descubrí que tenía miedo de las alturas.
+No voy a decirles cuál. Por detrás hay una subida más fácil que se puede hacer en una tarde con las manos en los bolsillos. Nosotros subimos por una cara muy expuesta y por el camino descubrí que tenía miedo a las alturas.
 
-Siempre pensé que tenía una cabeza bastante buena. He estado en el exterior de un edificio en un vendaval aullando con un hombre en el techo sosteniendo el extremo de una cuerda y un hombre en el pavimento tomando un gran interés en la forma en que estaba haciendo. Incluso podría decirte lo que estaba molestando al hombre en la acera. Habíamos tomado la mejor parte del día para sacarlo del camino de las cosas a medida que bajaba y se preguntaba a qué hora podía sacar sus mesas.
+Siempre había creído que a mí el vértigo no me afectaba gran cosa. He estado colgado por fuera de un edificio en pleno vendaval con un hombre en el tejado sujetando el extremo de una cuerda y otro en la acera siguiendo con gran interés mi manera de proceder. Hasta podría decirles qué le preocupaba al hombre de la acera. Nos había llevado casi todo el día conseguir que se apartara de donde caían los escombros y se preguntaba a qué hora podría sacar las mesas.
 
-En la montaña había un lugar donde el camino daba la vuelta a una esquina y tenía que transferir todo mi peso a un pie que no podía ver.
+En la montaña había un sitio donde el sendero doblaba una esquina y yo tenía que pasar todo el peso del cuerpo a un pie que no podía ver.
 
-Lo apagué. Había mucho que hacer. Lo recuperé.
+Adelanté el pie. Había sitio de sobra para apoyarlo. Lo retiré.
 
-Thomas pasó junto a mí por el exterior y regresó un minuto más tarde.
+Thomas me adelantó por fuera y volvió al cabo de un minuto.
 
-—Tienes alrededor de un metro.
+—Tiene usted casi un metro.
 
-—Lo sé.
+—Ya lo sé.
 
-—¿Te gustaría que siguiera?
+—¿Quiere que siga?
 
 —Sí.
 
-Continuó.
+Siguió.
 
 No pude hacerlo.
 
-Miré hacia abajo más allá de mis pies. Fue un largo camino hasta el fondo. Había un pequeño camino blanco saliendo de un túnel en este lado y entrando en otro en el otro lado, con una sucesión de bucles increíblemente finos a través del green en el medio. Podría haber estado en ese camino dando un agradable paseo en el tiempo que me tomó para sacar mi pie de nuevo.
+Miré hacia abajo por delante de mis pies. Había mucha distancia hasta el fondo. Una carreterita blanca salía de un túnel por este lado y entraba en otro por el de enfrente, con una sucesión de curvas de una finura imposible por el verde de en medio. En lo que tardé en volver a adelantar el pie habría podido estar abajo en aquella carretera dando un agradable paseo.
 
-Descubrí dónde me tendrían si me caía. Había un lugar en la boca del túnel más cercano donde habían estado bajando a la gente de la montaña durante años.
+Averigüé dónde iría a parar si me caía. Había un sitio junto a la boca del túnel más cercano donde llevaban años bajando gente de la montaña.
 
-Lo intenté. Estaba de pie en una gran habitación llena de cuerdas con el fuerte olor de una manzana recién cortada, mirando a través de una puerta abierta en la carretera. Podía sentir la humedad soplando en la parte posterior de mis manos.
+Lo probé. Estaba de pie en una sala grande llena de cuerdas con el olor penetrante de una manzana recién cortada, mirando la carretera por una puerta abierta. Sentía la humedad que me traía el viento al dorso de las manos.
 
-Ahí.
+Ya está.
 
-Estaba de vuelta en la montaña.
+Volvía a estar en la montaña.
 
-Tuve una media hora muy larga en esa esquina. Al final me senté y fui por el culo.
+Pasé una media hora muy larga en aquella esquina. Al final me senté y di la vuelta a rastras sobre el culo.
 
-Estaba Thomas un poco arriba, dormido al sol, con el sombrero en la parte delantera de su cara, levantando cada respiración.
+Allí estaba Thomas un poco más arriba, dormido al sol con el sombrero sobre la cara, que subía a cada respiración.
 
-Estaba absolutamente furioso con él.
+Me lo habría comido vivo de pura rabia.
 
 * * *
 
-—¿Qué habrías hecho —dije esa noche—, ¿Si me hubiera caído?
+—¿Qué habría hecho usted —dije aquella noche— si me llego a caer?
 
 —¿En la esquina?
 
 —Sí.
 
-—Te habría tenido por el cuello.
+—Lo habría agarrado del pescuezo.
 
-—Tú habías continuado.
+—Usted había seguido adelante.
 
-—Tenía mi mano en la parte de atrás de tu camisa.
+—Tenía la mano en la espalda de su camisa.
 
-Me senté. Estábamos acostados en una gran losa plana de roca, viendo lo último de la luz salir en un campo de nieve. Había una hermosa luna que debía levantarse en un minuto.
+Me incorporé. Estábamos tumbados en una gran losa de roca plana viendo apagarse la última luz en un nevero. Estaba a punto de salir una luna preciosa.
 
 —¿Todo el tiempo?
 
-—La mayor parte. Me quité el peso cuando te sentaste.
+—Casi todo. Le quité el peso cuando se sentó.
 
 —¿Cómo?
 
-Me dejó echar un vistazo.
+Me dejó verlo.
 
-Era la camisa. Tenía un muy buen agarre en las cosas duras de la montaña con toda la manga que había tenido contra la roca. Puse el piso de mi mano entre mis omóplatos tan abajo como pude y tuve la curiosa experiencia de sentir, muy débilmente, alrededor de la parte exterior del talón, el calor de una mano mucho más grande.
+Era la camisa. Se había agarrado muy bien a la aspereza de la montaña con toda la manga que yo había tenido contra la roca. Me puse la palma de la mano entre los omóplatos lo más abajo que alcancé y tuve la curiosa experiencia de sentir, muy débilmente, por fuera del borde de la base de la palma, el calor de una mano mucho más grande.
 
-—¿Cuándo te fuiste a dormir?
+—¿Cuando se quedó dormido?
 
 —Sí.
 
-—¿Por qué diablos me dejaste estar allí durante media hora?
+—¿Para qué demonios me dejó ahí arriba plantado media hora?
 
-Se levantó sobre un codo.
+Se apoyó en un codo.
 
-—Daniel, me ofrecí a ayudarte dos veces.
+—Daniel, le ofrecí ayuda dos veces.
 
-—Me preguntaste si me gustaría que siguieras.
+—Me preguntó si quería que siguiera.
 
 —Después de eso.
 
-Volví a subir a la montaña. Estaba mi pie, un poco blanco en los extremos de los dedos de los pies, donde estaba empujando con fuerza contra el cuero a través de dos pares de calcetines, y había una cantidad de agua que bajaba por la parte posterior de mi cuello y una voz muy pequeña, en algún lugar en la vecindad inmediata del tercer botón, preguntándome si me gustaría una mano.
+Volví a subir a la montaña. Allí estaba mi pie, un poco blanco en las puntas de los dedos de tanto apretar contra el cuero a través de dos pares de calcetines, y me bajaba por la nuca una cantidad considerable de agua y una vocecita, en las inmediaciones del tercer botón, me preguntaba si quería que me echase una mano.
 
-—Dios mío —dije—. ¿Sabes lo que pensé que era?
+—Dios mío —dije—. ¿Sabe quién creí que era?
 
-—Que?
+—¿Quién?
 
 —Yo.
 
-Nos reímos mucho al respecto. Desabroché el botón y le eché un vistazo.
+Nos reímos un buen rato. Me desabroché el botón y lo examiné.
 
-—Me gustaría que me quitaras la camisa.
+—Le agradecería bastante que saliera de mi camisa.
 
-Lo hizo. La noche entró por la parte de atrás.
+Salió. Me entró la noche por la espalda.
 
 * * *
 
-Le escribí a la mujer en la tarjeta esa noche. Hicimos una cita para la última tarde de la caminata, cuando calculé que estaríamos a unas cinco millas de su casa.
+Aquella noche escribí a la mujer de la postal. Quedamos para la última tarde de la caminata, cuando según mis cálculos nos faltarían unos ocho kilómetros para llegar a su casa.
 
-Para entonces, habíamos llegado a la cima y salido del país desnudo, a un lugar de largos prados con pequeños edificios cuadrados de piedra colocados sobre ellos como pesas para mantener la hierba baja. Había un buen olor a humo y manzanas y algo que reconocí con una punzada de la nostalgia más aguda como el olor de un automóvil al que le quedaba el freno de mano.
+Para entonces ya habíamos cruzado la cima y salido de la desnudez de las alturas a una región de largos prados con casitas cuadradas de piedra repartidas por encima como pesas para sujetar la hierba. Olía muy bien a humo y a manzanas y a algo que reconocí con una punzada de agudísima nostalgia como el olor de un coche al que se le ha dejado puesto el freno de mano.
 
-En una larga recta del camino, muy por delante de nosotros, pude ver a un hombre con una camisa blanca inclinado, empujando algo, y alternativamente desapareciendo y saliendo de nuevo desde detrás de una sucesión de árboles altos y muy delgados.
+Muy por delante de nosotros, en una larga recta de la carretera, se veía a un hombre de camisa blanca inclinado sobre algo que empujaba, desapareciendo y reapareciendo detrás de una sucesión de árboles altos y muy delgados.
 
-—¿Te importaría si me fuera ahora? —pregunté.
+—¿Le importa que me vaya ya? —pregunté.
 
-Thomas se quedó quieto.
+Thomas se paró en seco.
 
-—Está bien —dije—. Yo también iré.
+—No se preocupe —dije—. También voy con usted.
 
-Había estado practicando. Le prestas un poco de atención al lugar en el que te gustaría estar, por mucho que saques una mano en la oscuridad por la consoladora solidez de la pared en el camino de regreso a la cama. La pared sube bajo tus dedos. Los dejas ahí y sigues con lo que sea que estabas haciendo. Si usted tiene el buen sentido en este momento para estar haciendo algo, usted puede salirse con la suya muy bien.
+Había estado practicando. Se le presta un poco de atención al sitio donde le gustaría a uno estar, casi como cuando se alarga una mano a oscuras en busca de la reconfortante solidez de la pared al volver a la cama. La pared viene a ponerse debajo de los dedos. Uno los deja allí y sigue con lo que estuviera haciendo. Si a esas alturas tiene el buen sentido de estar haciendo algo, puede salirle la mar de bien.
 
-Fui a darle un empujón al hombre.
+Me acerqué a ayudar al hombre a empujar.
 
-A cinco millas por el camino alcancé la perilla blanca que me habían mostrado. Había un fino chorrito de agua fría bajando por el dorso de mi mano.
+Ocho kilómetros más adelante alargué la mano hacia el pomo blanco que me habían enseñado. Me corría por el dorso de la mano un hilillo de agua fría.
 
-Lo giré y el agua se detuvo. Estaba en un lavabo, mirándome a mí mismo en la puerta de un pequeño armario con espejos. En el cristal pude ver que me había puesto un gran chaleco blanco y muy poco más. Me di la vuelta.
+Lo giré y el agua se cortó. Estaba ante un lavabo mirándome en la puerta de espejo de un armarito. Por el espejo veía que llevaba puesta una gran camiseta blanca y poca cosa más. Me volví.
 
-En la parte de atrás de la puerta había un aviso pidiendo a las damas que fueran lo suficientemente buenas como para sacar el pelo del enchufe cuando lo hubieran lavado.
+En la cara interior de la puerta había un letrero que rogaba a las señoras tuvieran la bondad de quitar los pelos del desagüe después de lavarse la cabeza.
 
-En la siguiente cuenca, muy por encima de ella, la mujer de la tarjeta estaba haciendo algo a una pestaña con el extremo húmedo de un fósforo, con la lengua sobre su barbilla.
+Muy inclinada sobre el lavabo de al lado, la mujer de la postal se hacía algo en una pestaña con la punta mojada de una cerilla y la lengua fuera hasta bien entrada la barbilla.
 
-—Disculpa —dije.
+—Perdone —dije.
 
 Metió la lengua.
 
@@ -374,175 +374,175 @@ Metió la lengua.
 
 —Sí.
 
-—Oh, bien. Pasa. Tengo tus pantalones en el rellano.
+—Ah, bien. Pase. Tengo sus pantalones en el rellano.
 
 * * *
 
-Tengo un muy mal ajuste.
+Me quedaban francamente mal.
 
-Tenía un cuerpo listo para mí desde principios de agosto. En ausencia de una idea muy clara de cuándo podía esperarme, lo había estado prestando. Había pasado quince días en una máquina para sacar las ramas altas de los árboles a lo largo del borde de la carretera.
+Tenía un cuerpo preparado para mí desde principios de agosto. A falta de una idea muy clara de cuándo podía esperarme, lo había estado prestando. Había pasado quince días subido a una máquina de podar las ramas altas de los árboles de la carretera.
 
-—Intenta agacharte —dijo.
+—Pruebe a agacharse —dijo.
 
-Lo hice. Los músculos subieron por encima de mis rodillas en dos grandes nudos y toda la costura trasera se alejó.
+Me agaché. Se me hicieron dos grandes nudos de músculo encima de las rodillas y saltó toda la costura de atrás.
 
-—Oh, querida. Te traeré el suyo.
+—Ay, Dios. Voy a traerle los de él.
 
 —¿De quién?
 
-—El hombre que te ha tenido por los árboles.
+—Del hombre que ha estado usándolo para lo de los árboles.
 
-Conseguí un par de pantalones blancos con dos bolsillos profundos en el exterior de las piernas, uno de los cuales tenía una hermosa sierra plegable. Había un espejo largo y estrecho entre las ventanas del rellano. Pude ver que tenía una marca en el interior de un brazo donde me había metido entre las espinas.
+Me tocaron unos pantalones blancos con dos bolsillos hondos por fuera de las perneras, en uno de los cuales había un serrucho plegable precioso. Entre las ventanas del rellano había un espejo largo y estrecho. Vi que tenía una marca a todo lo largo de la cara interna de un brazo de haberme metido entre los espinos.
 
-—¿Tenía esta cara? —le pregunté.
+—¿Llevaba puesta esta cara? —le pregunté.
 
-—No. ¿Te gustaría el que tenía? Tiene una boca muy bonita.
+—No. ¿Quiere la que llevaba él? Tiene una boca muy bonita.
 
 —Creo que será mejor que me quede con esta.
 
-—Bueno, ven y pon algo en ello. Sólo voy a almorzar.
+—Bueno, pues venga a meterse algo en ella. Justo me disponía a comer.
 
 —Son las cuatro y media.
 
-—Lo sé. Ha sido el día más horrible. Perdimos el coche.
+—Ya lo sé. Ha sido un día espantoso. Hemos perdido el coche.
 
-Ella me mostró el coche. Yo estaba hasta los codos en ella.
+Me enseñó el coche. Estaba metido hasta los codos en él.
 
 * * *
 
-Tuve unos minutos en el camino ayudando a liberar las ruedas traseras. Era un biplaza rojo bajo con una palanca muy larga y muy recta que salía del suelo entre los asientos. Usted podría conseguir todo el camino a través de adelante hacia atrás y en un pequeño corte en el extremo lejano sin tener el menor efecto en el freno.
+Pasé unos minutos en la carretera ayudando a desbloquear las ruedas traseras. Era un biplaza rojo, bajo, con una palanca muy larga y muy recta que salía del suelo entre los asientos. Se podía llevar de delante atrás por todo su recorrido y encajarla en una muesca en el extremo sin que esto tuviese el menor efecto en el freno.
 
-El hombre de la camisa blanca había hecho la cosa a partir de una fotografía de su madre sentada en el capó con un traje de baño. Me dejó echar un vistazo. Ella tenía un tacón bien adentro debajo de la lámpara y se podía ver en el vaso de ella a un pequeño hombre redondo tomando la foto.
+El hombre de la camisa blanca había hecho el coche a partir de una fotografía de su madre sentada en el capó en traje de baño. Me dejó verla. Tenía un talón bien metido debajo del faro y en el cristal se veía a un hombrecito redondo haciendo la foto.
 
-—¿De dónde sacaste el freno? —pregunté.
+—¿De dónde sacó el freno? —pregunté.
 
-—Tuve un ir en él yo mismo —dijo.
+—Probé a hacerlo yo —dijo.
 
-Tenía mi mano derecha debajo, bien adentro, más allá del extremo de la palanca, cuando Bianca puso un plato en ella.
+Tenía la mano derecha metida por debajo, mucho más allá del extremo de la palanca, cuando Bianca me puso un plato en ella.
 
-Casi tenía la camiseta abajo.
+Por poco se me va todo por la pechera de la camisa.
 
-—¿Cómo demonios los mantienes separados? —le pregunté.
+—¿Cómo demonios hace para distinguirlos? —le pregunté.
 
-—Llevo un reloj en la muñeca izquierda de uno y en la derecha del otro. Ven aquí.
+—En uno llevo el reloj en la muñeca izquierda y en el otro en la derecha. Venga por aquí.
 
-Ella me llevó a través de una habitación en la parte delantera de la casa, un lugar encantador y fresco con un suelo de baldosas rojas y las largas persianas de madera tiradas contra el último del sol. Tuvimos nuestro almuerzo allí, carne fría, bastante espesa, y un plato caliente de frijoles blancos con salvia en ella. Tenía un plato lleno en su regazo y su cuchillo y tenedor bien en el camino hacia abajo cuando recordó algo.
+Me llevó a una habitación que daba a la calle, un sitio deliciosamente fresco de suelo de baldosas rojas y largas contraventanas de madera entornadas para que no entrase lo último del sol. Comimos allí carne de vaca fría, cortada bastante gruesa, y un plato caliente de judías blancas pequeñas con salvia. Tenía el plato lleno en el regazo y el cuchillo y el tenedor ya bien encaminados hacia él cuando se acordó de algo.
 
-—¿Llegamos alguna vez a los nombres?
+—¿Llegamos a decirnos los nombres?
 
 —No.
 
 —Soy Bianca.
 
-Bajamos las planchas y nos dimos la mano.
+Dejamos los platos y nos dimos la mano.
 
 * * *
 
-Pasó algún tiempo antes de que me diera cuenta de lo tranquilo que estaba.
+Tardé un rato en darme cuenta del silencio que había.
 
-Me había metido bien entre los frijoles y había comenzado a interesarme por los medios por los cuales las rebanadas largas y delgadas de grasa en un borde de la carne se habían vuelto crujientes por un lado y se habían dejado bastante frescas por el otro. Ella fue a la cocina para que los hierros me mostraran. Miré a lo largo del suelo entre mis pies. Había pequeños ventiladores de luz allí donde el sol había encontrado su camino más allá de las bisagras de las persianas. Una mosca pasó por uno, aterrizó sobre la piel desnuda por encima de mi tobillo y comenzó a caminar dentro de la pierna del pantalón.
+Llevaba ya bastante adelantadas las judías y había empezado a interesarme por el procedimiento que había permitido dejar crujientes por un lado y bien frescas por el otro las largas y finas lonchas de grasa que bordeaban la carne. Salió a la cocina a buscar las planchas para enseñármelo. Miré el suelo entre mis pies. Había unos abaniquitos de luz donde el sol había conseguido entrar por las bisagras de las contraventanas. Una mosca atravesó uno de ellos, aterrizó en la piel desnuda por encima de mi tobillo y empezó a subir andando por dentro de la pernera.
 
-Estaba esperando escuchar lo que él pensaba de ella.
+Estaba esperando a oír qué le parecía ella a él.
 
 No lo había tenido en la cabeza en el sentido habitual. En algunas ocasiones le había dejado entrar con bastante libertad y en muchas más había estado yo en la suya. Pero desde la puertecita blanca al costado de la casa de Francia había tenido, durante todo el camino, la posibilidad de volver apenas la cabeza para ver qué le parecían las cosas. Me había acostumbrado tanto a hacerlo que incluso cuando se había ido a alguna parte tenía un Thomas a mano al que decirle, cuando volviera, *Tendría que haber visto eso.*
 
-Me había divertido con él de esa manera, construyendo un relato completamente falso de mis actividades en su ausencia. Todavía creía que había estado sobre una cascada en un baño.
+Me había divertido bastante a su costa con aquello, elaborando una versión enteramente falsa de mis actividades en su ausencia. Todavía creía que había bajado una catarata en una bañera.
 
-Me senté allí en esa habitación, observando ociosamente el paso de un pequeño bulto en la parte delantera de mis pantalones, y consideré la apariencia muy prometedora de la tarde.
+Me quedé allí sentado en aquella habitación, siguiendo distraído el avance de un pequeño bulto por la parte de delante del pantalón, y consideré lo prometedora que se presentaba la tarde.
 
-Podía decirle a esta mujer cualquier cosa que me gustara de Thomas.
+Podía contarle a aquella mujer lo que me diera la gana de Thomas.
 
 * * *
 
-—¿Por qué le dejaste tenerme?
+—¿Por qué dejó que me tuviera?
 
-Acababa de colocar los dos trozos de hierro caliente a ambos lados de la grasa. Hubo un pequeño escupitajo feroz.
+Acababa de colocar con toda precisión los dos hierros calientes a uno y otro lado de la grasa. Hubo un pequeño y violento chisporroteo.
 
-—Creo que, en general, será mejor que me lo preguntes un poco más tarde.
+—Pensándolo bien, creo que será mejor que vuelva a preguntármelo un poco más tarde.
 
 —¿Por qué?
 
-—Podré darte una respuesta mucho más agradable. ¿Te importaría tomar el más bajo?
+—Podré darle una respuesta mucho más bonita. ¿Le importaría coger el de abajo?
 
-Lo hice. A la carne se le ocurrió. Ella dobló el extremo caliente, cortó un pequeño cuadrado para mí y se sentó en su silla para verme comerlo.
+Lo cogí. La carne vino con él. Ella dobló el extremo caliente, me cortó un cuadradito y se recostó en su silla para verme comerlo.
 
 —¿Qué tenía de malo la primera respuesta? —pregunté.
 
-—Aún no se lo he dicho a nadie.
+—Todavía no se la he dado a nadie.
 
-—¿Te gustaría probarlo conmigo?
+—¿Quiere probar conmigo?
 
-—Sí —dijo—. Por eso te quería aquí.
+—Sí —dijo—. Por eso quería que viniera.
 
-Ella consiguió la mosca para mí. Se había metido en un estado terrible en la rodilla.
+Me sacó la mosca. A la altura de la rodilla la pobre había llegado a un estado lamentable.
 
-—¿Sabes cuánto tiempo te he tenido en esta casa?
+—¿Sabe cuánto tiempo hace que lo tengo en esta casa?
 
 —No.
 
-—Yo tampoco. Nuestros registros se remontan a ocho mil años. Antes de eso, pregúntame lo que quieras y lo inventaré para ti. Ahora escucha. Desde el invierno pasado, cuatro mañanas a la semana, tengo un chico arriba con tu Londres extendido en el suelo. Puse mi dedo en el East End por él. Él toma mi dedo y lo pone de nuevo en mi regazo. Él quiere que un hombre que vivía allí le diga dónde se detiene.
+—Yo tampoco. Nuestros registros se remontan a ocho mil años atrás. De antes de eso pregúnteme lo que quiera y me lo invento. Ahora escuche. Desde el invierno pasado, cuatro mañanas a la semana, tengo arriba a un chico con el Londres de usted extendido en el suelo. Le pongo el dedo en el East End. Me coge el dedo y me lo vuelve a poner en el regazo. Quiere que un hombre que haya vivido allí le diga dónde acaba.
 
-—Podría decírselo.
+—Eso podría decírselo yo.
 
-—Sí —dijo—. ¿Ves?
+—Sí —dijo—. ¿Ve?
 
-Sacó la última parte de la carne del hierro con su cuchillo.
+Desprendió con el cuchillo del hierro lo último de la carne.
 
-—Dime, Daniel. ¿Alguna vez has estado harta del olor de tu oficio por la mañana y has tenido a alguien con un trabajo que le pagarías por dejarte hacer?
+—Dígame, Daniel. ¿Le ha pasado alguna vez estar por la mañana harto hasta del olor de su oficio y que entre alguien con un trabajo por el que usted le pagaría por que se lo dejase hacer?
 
-Yo sí.
+Me había pasado.
 
-—¿Conseguiste el trabajo?
+—¿Le dieron el trabajo?
 
 —Sí.
 
-—Yo también.
+—A mí también.
 
-Ella tenía sus ojos puestos en mí. El pequeño extremo rojo del hierro se oscureció en su mano.
+Tenía los ojos puestos en mí. En su mano se apagó la punta roja del hierro.
 
-—Luego, por la mañana, eché un vistazo al hombre por el que lo había hecho.
+—Y a la mañana siguiente eché un vistazo al hombre para quien lo había hecho.
 
 * * *
 
-Ella me mostró al hombre.
+Me enseñó al hombre.
 
-Estaba en la parte inferior de los escalones con un pan bajo el brazo, leyendo las inscripciones en una fila de pequeñas placas de bronce que se dejaban entrar en el yeso alrededor de la puerta principal. Parecían ser para el uso de personas que desean llamar a alguien en la casa. Pude verlo trabajando en cómo tocar la campana sin tener que despertar a todos ellos. Habría ido por el que está arriba a la izquierda. Lo hizo.
+Estaba al pie de la escalera con un pan bajo el brazo leyendo las inscripciones de una hilera de plaquitas de latón empotradas en el yeso alrededor de la puerta de la calle. Parecían destinadas a quienes quisieran visitar a alguien en la casa. Lo veía calcular cómo llamar al timbre sin tener que despertar a toda la maldita casa. Yo habría probado con el primero de arriba a la izquierda. Eso hizo él.
 
-—Adelante —dijo.
+—Siga —dijo.
 
-Fui un poco más cerca. Tenía un poco de harina blanca en la manga de su abrigo. Miré bien la mano con el dedo todavía en la campana.
+Me acerqué un poco más. Tenía un poco de harina blanca en la manga del abrigo. Miré bien la mano con el dedo todavía en el timbre.
 
-—¿Qué se supone que debo mirar?
+—¿En qué se supone que debo fijarme?
 
-—Su cara.
+—En la cara.
 
-Conocía muy bien la cara. Estaba contento por algo. Tuve la sensación más agradable de estar a punto de escuchar todo al respecto cuando subió las escaleras.
+Conocía muy bien aquella cara. Estaba contento por algo. Tuve la deliciosa sensación de estar a punto de enterarme de todo en cuanto subiera.
 
-—¿Quieres decir que lo buscaste?
+—¿Quiere decir que buscó información sobre él?
 
 —Sí.
 
-Tuve una sensación de cierta molestia con ella. Me había hecho buscar algo mal con una cara perfectamente buena.
+Me sentí algo molesto con ella. Me había tenido buscando qué tenía de malo una cara perfectamente buena.
 
 —¿Y?
 
-—¿Lo has hecho?
+—¿Lo ha hecho usted?
 
-Le dije que me había ofrecido todo en el autobús. Ahora podía ver que había tenido algunos problemas desde muy temprano en mi relación con Thomas para mantenerme alejado de los relatos más fácilmente disponibles de una vida de la que había vivido un poco más de cincuenta años.
+Le conté que en el autobús me lo habían ofrecido todo. Ahora veía que desde muy al principio de mi trato con Thomas me había tomado bastantes molestias para mantenerme alejado de los relatos más accesibles de una vida de la que yo había vivido algo más de cincuenta años.
 
-—¿Quieres que lo haga? —pregunté.
+—¿Quiere que lo haga? —pregunté.
 
-—No. Me gustaría que me dejaras decirte lo que hice.
+—No. Quiero que me deje contarle lo que hice yo.
 
 * * *
 
-Había sido una mañana ocupada en la casa. Había tenido a la gente en el agua. En un largo período de sequía en el verano, muchas de las casas más antiguas de este lado de la colina se acercaron lentamente en una esquina y el verano pasado tuvieron que salir por completo. Tenía un primo en el sótano viendo una grieta hasta el día de hoy.
+Había sido una mañana de mucho ajetreo en la casa. Habían venido los del agua. En las largas sequías de verano muchas de las casas más viejas de ese lado de la colina se iban venciendo despacio por una esquina y el verano anterior habían tenido que quitar la escalera entera. Aún hoy tenía a un primo en el sótano vigilando una grieta.
 
-—Lo tenía aquí —dijo—. Se sentó donde tú estás sentado. Quería que me dejara ver lo que le había hecho a un hombre durante la guerra.
+—Lo recibí aquí —dijo—. Se sentó donde está sentado usted. Quería que me dejase ver lo que le había hecho a un hombre durante la guerra.
 
-Miré mis manos sobre los brazos de la silla.
+Bajé la vista a mis manos en los brazos de la silla.
 
-—¿Lo hizo?
+—¿Se lo enseñó?
 
 —Sí.
 
@@ -550,413 +550,413 @@ Miré mis manos sobre los brazos de la silla.
 
 —Sí.
 
-El último pedacito de sol había salido en el suelo. Podía oír la mosca de nuevo, subiendo por el cristal detrás de la persiana con gran trabajo y cayendo directamente desde la parte superior de la misma.
+Se había apagado el último poquito de sol en el suelo. Volvía a oír la mosca, que trepaba trabajosamente por el cristal detrás de la contraventana y al llegar arriba caía en línea recta hasta abajo.
 
-—Y tú habías arreglado para que yo estuviera sola en una casa con él.
+—Y había dispuesto usted que me quedara en una casa a solas con él.
 
 —Sí.
 
-Me levanté, abrí el obturador y conseguí una mano alrededor de la mosca en el camino hacia abajo. Había una mujer en el balcón de la casa opuesta en el acto de tomar una sábana blanca muy grande de una línea. Tuve que esperar a que pasara un borde antes de poder dejar salir la mosca.
+Me levanté, abrí la contraventana y atrapé la mosca en la mano al bajar. En el balcón de la casa de enfrente una mujer estaba descolgando una enorme sábana blanca. Tuve que esperar a que pasase un borde para poder soltar a la mosca.
 
-—¿Cuánto tiempo pasó antes de que despertara?
+—¿Cuánto faltaba para que yo me despertase?
 
 —Once días.
 
-—Bueno, tuviste mucho tiempo para hacer algo al respecto.
+—Bueno, tuvo tiempo de sobra para hacer algo al respecto.
 
-—Sí —dijo—. He venido.
+—Sí —dijo—. Fui.
 
 * * *
 
-Había un pequeño lugar justo a lo largo del pasaje de mi habitación en Francia donde se podía levantar muy alto en un asiento de la ventana y ver a través del agua. Había comido una manzana allí una mañana antes del desayuno. La ventana tenía una falla a mitad de camino, una racha en el vidrio que daba a todo lo que pasaba a cierta altura una cola larga y encantadora.
+En el pasillo, un poco más allá de mi habitación de Francia, había un rinconcito donde se podía subir a un asiento muy alto en el hueco de una ventana y mirar por encima del agua. Una mañana me había comido allí una manzana antes de desayunar. A media altura, más o menos, la ventana tenía un defecto, una raya en el cristal que le ponía una cola larga y preciosa a todo lo que pasaba a determinada altura.
 
-Había pasado un cuarto de hora feliz en ese asiento, balanceándome arriba y abajo haciéndolo a los barcos.
+Había pasado en aquel asiento un feliz cuarto de hora subiendo y bajando la cabeza para hacérselo a las barcas.
 
-—¿Recuerdas la pequeña fila de libros a lo largo de la parte superior?
+—¿Se acuerda de la hilera de libros de arriba?
 
 —Sí.
 
-—¿Intentaste sacar uno?
+—¿Probó a sacar alguno?
 
 —No.
 
 —Gracias a Dios.
 
-Me dejó ver lo que le había hecho al final. Puedes bajar un tramo de escaleras dentro de la columna vertebral y salir a través de la parte inferior hasta el alféizar. Había una cocina allí, una cama muy estrecha, mucho espacio si no te importaba subir y bajar escaleras, y un lugar en la parte superior, justo debajo de las letras doradas, desde el cual podía ver un largo camino hasta el lago.
+Me dejó ver lo que había hecho hacer en el del extremo. Se podía bajar por una escalera por dentro del lomo y salir por abajo al alféizar. Había allí dentro una cocina, una cama muy estrecha, bastante sitio si a uno no le importaba subir y bajar escaleras y un lugar arriba del todo, justo debajo de las letras doradas, desde donde veía un buen trecho del lago.
 
-—Vine el día después de que él hubiera estado aquí —dijo.
+—Fui al día siguiente de estar él aquí —dijo.
 
-—¿Cuánto tiempo te has quedado?
+—¿Cuánto tiempo se quedó?
 
-—Hasta la mañana en que te fuiste. Acabo de poner una silla en el alféizar cuando llegaste a la esquina con la manzana. ¿Quieres echar un vistazo?
+—Hasta la mañana en que se marchó usted. Acababa de sacar una silla al alféizar cuando dobló la esquina con la manzana. ¿Quiere verlo?
 
-Eché un vistazo.
+Miré.
 
-Allí estaba yo con un pijama prestado, con los dos pies en el asiento, tratando de llevar la manzana a un lugar donde quedara un poco. Pude ver el delgado parche en la parte superior de mi cabeza que había estado decididamente contento de encontrar que no había tenido cuando miré en el vidrio esa mañana.
+Allí estaba yo, en un pijama prestado, con los dos pies en el asiento, dándole vueltas a la manzana a ver por dónde le quedaba algo. Veía en la coronilla la calva incipiente que con tanto gusto había comprobado no tener al mirarme aquella mañana en el espejo.
 
-Era una cosa muy desagradable de ver.
+Fue una visión de lo más desagradable.
 
-—¿Lo sabía?
+—¿Él lo sabía?
 
-—Oh, sí.
+—Ah, sí.
 
-—¿Viniste a verme en la cama?
+—¿Entró usted a verme en la cama?
 
 —Sí.
 
-—¿Con qué frecuencia?
+—¿Cuántas veces?
 
-—Yo estaba allí cuando te despertaste. Volví cuando te metiste en problemas con la lluvia. Y una vez en la noche cuando tuviste un mal sueño. Tuvimos un poco de discusión sobre eso.
+—Estaba allí cuando se despertó. Volví cuando tuvo el problema con la lluvia. Y una vez de noche cuando tuvo un mal sueño. Tuvimos una pequeña discusión a propósito de eso.
 
-—¿Qué proponías hacer?
+—¿Qué se proponía hacer usted?
 
-—Despiértate.
+—Despertarlo.
 
-—¿Y qué quería?
+—¿Y él qué quería?
 
-—Para saber por qué te reías.
+—Saber de qué se reía.
 
-—¿Y si me despertaba por la noche y quería estar sola?
+—¿Y si me hubiera despertado por la noche y hubiera querido estar solo?
 
-—Nos hubieras enviado lejos.
+—Nos habría mandado marchar.
 
-Ella sonrió.
+Sonrió.
 
-—Mi padre llegó a casa en medio de la noche. Éramos nueve para sentarnos con él y nos despidió a todos antes de que tuviéramos las sillas. Mi hermana estaba tan enojada. Había bajado de los lagos para su turno.
+—Mi padre volvió a casa en plena noche. Éramos nueve para velar con él y nos echó a todos antes de que hubiésemos metido las sillas. Mi hermana se enfadó muchísimo. Había bajado desde los lagos para hacer su turno.
 
-—¿Y si nunca hubiera dicho nada?
+—¿Y si yo no hubiese dicho nunca nada?
 
-—Tendría que haber ido a casa en septiembre.
+—En septiembre habría tenido que volver a casa.
 
-Me sentí aliviado al oírlo.
+Me alivió oírlo.
 
-—Mi hermana venía entonces.
+—Entonces venía mi hermana.
 
-Eché un vistazo a la pequeña cama dentro del libro.
+Miré la camita de dentro del libro.
 
-—Bianca, ¿cómo demonios fui yo para despedirte? No sabía que estabas allí.
+—Bianca, ¿cómo demonios iba a echarla? No sabía que estaba allí.
 
 —Lo sé.
 
-Volví a quitarle la cosa. Quería ver dónde había estado.
+Volví a pedirle aquello. Quería ver dónde había estado él.
 
 Allí estaba el pasillo, el extremo abierto y luminoso por donde subía la larga curva de la escalera, unas hojas pequeñas que el viento había arrancado del árbol y metido en casa. Allí estaba yo sentado, con una expresión de intensísimo regocijo privado. Había creído que tenía toda la casa para mí.
 
-Me había gustado mucho ese cuarto de hora.
+Le tenía bastante cariño a aquel cuarto de hora.
 
 * * *
 
-—Me gustaría tenerlo de vuelta —dije.
+—Me gustaría recuperarlo —dije.
 
 Dejó el hierro.
 
-—¿Tu mañana?
+—¿Su mañana?
 
 —Sí.
 
-—Podría olvidarlo.
+—Podría olvidarla.
 
-Iba a pedírselo. Me había imaginado alguna dificultad para conseguir que ella aceptara. Ahora tenía la cosa para la pregunta que encontré estaba en la posición de tener que decidir si dejar que la mujer se quede con un pedazo de su vida.
+Iba a pedírselo. Había imaginado ciertas dificultades para conseguir que accediera. Ahora que bastaba con pedirlo me encontraba en la situación de tener que decidir si le dejaba a aquella mujer quedarse con un pedazo de su vida.
 
-—¿Se lo has mostrado a alguien?
+—¿Se lo ha enseñado a alguien?
 
-—Sólo tú.
+—Solo a usted.
 
-—¿Quieres que siga así, por favor?
+—¿Quiere dejarlo así, por favor?
 
 —Sí.
 
-Había un poco más que quería decirle. Para entonces yo estaba en la carretera con el coche, con la manga de mi camisa encima de mi codo y mis dedos ocupados consiguiendo un pequeño perno partido a través de un agujero. Thomas estaba debajo de mí y tenía su aliento caliente en mi mejilla. Yo se lo dije.
+Todavía tenía bastantes cosas que decirle. Para entonces estaba en la carretera con el coche, con la camisa remangada por encima del codo y los dedos ocupados en hacer pasar una chaveta por un agujero. Thomas estaba debajo conmigo y sentía su aliento caliente en la mejilla. Se lo dije a él.
 
-—Podrías al menos habérmelo dicho.
+—Por lo menos podría habérmelo dicho, maldita sea.
 
-Sacó su ojo del agujero.
+Apartó el ojo del agujero.
 
-—¿Qué bit?
+—¿Qué parte?
 
-—Que tenía a una mujer en un libro viéndome comer una manzana.
+—Que tenía a una mujer en un libro mirándome comer una manzana.
 
-—¿Te ha dicho dónde estaba?
+—¿Le ha dicho dónde estaba yo?
 
 —No.
 
-—Estaba subiendo las escaleras. Te vi. Volví a bajar.
+—Yo subía por la escalera. Lo vi. Volví a bajar.
 
 —¿Por qué?
 
-—Parecía que lo estabas pasando muy bien.
+—Parecía estar pasándolo tan bien.
 
-Perdí el pin.
+Se me perdió la chaveta.
 
 * * *
 
-Durante un tiempo fui un hombre muy completo.
+Durante un rato fui un hombre llenísimo.
 
-Los tenía a los dos, una mano en cada dirección, por así decirlo. Podía ver en la habitación de Italia exactamente dónde había ido el alfiler, debajo del borde del collar de Thomas, a cinco millas de la carretera, y allí debajo del auto había tenido el movimiento de la mosca contra mi palma tan claramente un momento antes que casi lo había dejado tener en su oído.
+Los tenía a los dos, una mano tendida en cada dirección, por así decirlo. En la habitación de Italia veía exactamente dónde había ido a parar la chaveta, debajo del borde del cuello de la camisa de Thomas, ocho kilómetros carretera arriba, y allí debajo del coche había sentido un momento antes el movimiento de la mosca contra la palma de la mano con tal nitidez que había estado a punto de soltársela en la oreja.
 
-Quería que hablaran entre ellos. Todo lo que tenía que hacer era un poco de lo que Thomas había hecho por mí con Sarah. Podría haberla dejado escucharlo decirme por qué había bajado las escaleras y podría haberle mostrado cómo se sentaba allí preocupada por la piel del lado de su pulgar.
+Quería que hablasen entre ellos. Bastaba con hacer un poquito de lo que Thomas había hecho por mí con Sarah. Podía dejarle a ella oír cómo me explicaba él por qué había bajado la escalera y a él enseñarle cómo estaba ella allí sentada pellizcándose sin parar la piel a un lado del pulgar.
 
-Estaba listo para darle un poco sobre las escaleras cuando me di cuenta de que me había aferrado a las últimas palabras, la parte sobre que lo pasé tan bien.
+Ya estaba a punto de darle a ella lo de la escalera cuando me di cuenta de que había retenido las últimas palabras, lo de que yo lo estaba pasando tan bien.
 
-Al final me quedé con el lote.
+Al final me lo quedé todo.
 
-—¿Qué crees que iba a hacerme? —le pregunté.
+—¿Qué creía que iba a hacerme? —le pregunté.
 
-—No lo sabía. Le pregunté qué quería que hicieras por él. No me lo dijo.
+—No lo sabía. Le había preguntado qué iba a querer que hiciese usted por él. No quiso decírmelo.
 
-—¿Le preguntaste si te dejaría detenerlo?
+—¿Le preguntó si le permitiría impedírselo?
 
 —Sí.
 
-—¿Lo haría?
+—¿Y se lo permitiría?
 
-—Me enseñó cómo. Me hizo practicar. De aquí a esa puerta, Daniel. En el tiempo que le llevó caminar tan lejos, podría haberte tenido a salvo en esta silla.
+—Me enseñó cómo. Me hizo practicar. De aquí a esa puerta, Daniel. En lo que él tardaba en recorrer esa distancia podía yo tenerlo a usted a salvo en esta silla.
 
-Ella extendió la mano y dio una pequeña palmadita al brazo de mi silla.
+Alargó la mano y dio una palmadita en el brazo de mi silla.
 
-—Quería saber lo que tenía que buscar.
+—Quería saber a qué tenía que estar atenta.
 
-—¿Qué dijo?
+—¿Qué le dijo?
 
-—Estaría muy contento de cualquier sugerencia.
+—Que agradecería mucho cualquier sugerencia.
 
-Empecé a reírme. Podía verlo decirlo.
+Me eché a reír. Lo veía diciéndolo.
 
-—¿Tuviste alguna?
+—¿Tenía alguna?
 
-—Uno. Quería una mañana contigo.
+—Una. Quería una mañana con usted.
 
-—¿Lo conseguiste?
+—¿La tuvo?
 
-Ella me miró.
+Me miró.
 
-—Oh —dije.
+—Ah —dije.
 
 * * *
 
-Tenía la intención de venir a desayunar.
+Había tenido intención de bajar a desayunar.
 
-Me dio una sensación extraordinaria sentarme en esa habitación y escuchar su relato de las cosas que había encontrado para hacer en su lugar. Había gente detrás de ella en el sótano, un niño enfermo en una de las casas más arriba, una anciana en el pueblo en la costumbre de darle el último sueño de su noche en el entendimiento de que ella le haría saber si algo interesante salía de ella. Pude poner una palabra aquí y allá. Había un plato de ciruelas sobre la mesa. Había sacado la piel de uno en una sola pieza y ahora sabía quién había estado en el jardín obteniendo la fruta en la oscuridad.
+Fue una sensación extraordinaria estar sentado en aquella habitación y escuchar su relato de las cosas que había encontrado que hacer en lugar de bajar. Estaban los que andaban detrás de ella por lo del sótano, un niño enfermo en una de las casas de más arriba, una vieja del pueblo que tenía por costumbre darle el último rato de sueño de la noche a condición de que la avisase si salía algo interesante de él. Pude meter alguna palabra aquí y allá. Había habido un cuenco de ciruelas en la mesa. A una le había quitado la piel de una sola pieza y ahora sabía quién había salido a oscuras al jardín a recoger la fruta.
 
-—¿Te hubiera gustado que estuviera allí? —preguntó.
+—¿Le habría gustado que estuviera yo allí? —preguntó.
 
 —No.
 
 Se relajó en la silla.
 
-—Me hubiera gustado que saliera y te dejara entrar.
+—Me habría gustado que él saliese y la dejase entrar a usted.
 
-Me alegró ver que todavía podía llegar a ella.
+Me alegró ver que todavía tenía manera de hacerle daño.
 
-Se sentó con la cabeza hacia atrás contra el cojín, pasando un clavo por la vieja costura a lo largo del costado. Pude ver dónde había tenido el hilo en ocasiones anteriores.
+Estaba sentada con la cabeza apoyada en el cojín, pasando una uña por la vieja costura de un lado. Veía por dónde había sacado el hilo en ocasiones anteriores.
 
-—Había tenido el más terrible susto con la lluvia —dije—. Había conseguido que detuviera algo que no pude detener. Me hubiera gustado preguntarle a alguien, mientras estaba fuera de la habitación, si pudiera comenzar de nuevo.
+—Me había llevado un susto tremendo con la lluvia —dije—. Le había hecho parar algo que yo no podía parar. Me habría gustado preguntarle a alguien, mientras él estaba fuera de la habitación, si podía ponerlo en marcha otra vez.
 
-Ella tenía un final del hilo hacia fuera. Lo hirió alrededor de un dedo hasta que la punta se volvió blanca.
+Había sacado una punta del hilo. Se la enrolló en un dedo hasta que se le puso blanca la punta.
 
-—¿Podría? —pregunté.
+—¿Podía? —pregunté.
 
 —Sí.
 
 Esperé.
 
-—Así que podrías —dijo.
+—Usted también —dijo.
 
 * * *
 
-Pasó algún tiempo antes de que entendiera lo que ella me estaba ofreciendo.
+Tardé un rato en entender qué me estaba ofreciendo.
 
-—¿Podrías sacarme de ahí si no pudiera?
+—¿Podría sacarme de ahí si yo no pudiera?
 
 —Sí.
 
-—¿Te importaría esperar, entonces?
+—¿Le importa estar pendiente, entonces?
 
-Ella se acercó a un lado de mi silla donde pude echarle una mano con bastante facilidad.
+Se puso al lado de mi silla, donde me resultaba muy fácil llegar hasta ella con la mano.
 
-Yo tenía una oportunidad.
+Probé.
 
-Fuera de la ventana había una baldosa suelta con un pequeño charco de agua en el hueco. Algo venía a beber. Dos delgados pasadizos descendieron a través del green en la cara de la pared y en una piedra proyectada debajo de ellos una compañía de pequeños ácaros rojos recorrió sus asuntos en un lugar que podría haber cubierto con la bola de mi pulgar.
+Fuera de la ventana había una teja suelta con un charquito de agua en la concavidad. Algo había estado viniendo a beber. Dos regueritos bajaban por el verdín de la pared y en un saliente de piedra más abajo una multitud de pequeños ácaros rojos se ocupaba de sus asuntos en un espacio que habría podido tapar con la yema del pulgar.
 
-Dejé que uno de ellos se me acercara.
+Dejé que uno de ellos llegara hasta mí.
 
-Había una dificultad sobre una pata trasera. Seguía atrasándose un poco, atrapando el pie en las largas fibras translúcidas de una pluma atrapada en el mojado. Pude ver el pequeño gancho doble al final de la entrada y el hermoso asunto de sacarlo, un giro, una patada, un breve soporte en cinco de las otras piernas mientras él se arreglaba.
+Había una dificultad con una pata trasera. Siempre se quedaba un poco rezagada, enganchado el pie en las largas fibras translúcidas de una pluma pegada a la humedad. Veía entrar el diminuto gancho doble del extremo y el precioso procedimiento para sacarlo, un giro, una patada, un instante en equilibrio sobre cinco de las otras patas mientras se recomponía.
 
-Yo tenía la siguiente. Y el siguiente. Y muy fácilmente dejo que venga todo.
+Tuve el siguiente. Y el siguiente. Y con toda facilidad dejé que vinieran todos.
 
-Podía oír el ruido que hacía la sangre pasando el hilo en el dedo de Bianca.
+Oía el ruido que hacía la sangre al pasar por debajo del hilo en el dedo de Bianca.
 
-En un sótano debajo de mí, un hombre giró una página de un libro con su dedo meñique en una grieta en la pared. En la cima de la colina había gente que salía de la lluvia y había lluvia todo el camino hasta el valle hasta el lugar donde estaba debajo del coche con Thomas. Más allá del techo, en los grandes alcances brillantes del aire, algo pasó en una lamida tal que me volví para cuidarlo y la montaña se abrió sobre su espalda y se abrió por el medio y pude ver el largo negro brillante húmedo de su interior y algo que venía por allí también, subiendo muy rápido hacia la luz, con una fila de caras a un lado, todo por un instante mirándome directamente.
+En un sótano debajo de mí un hombre pasaba la página de un libro con el dedo meñique en una grieta de la pared. En lo alto de la colina había gente que entraba a resguardarse de la lluvia y había lluvia valle arriba hasta el lugar donde yo estaba debajo del coche con Thomas. Más allá del tejado, allá arriba en las grandes extensiones luminosas del aire, pasó algo a tal velocidad que me volví para seguirlo con la mirada y la montaña se tumbó de espaldas y se abrió por la mitad y vi la larga humedad negra y reluciente de su interior y algo que también venía por allí, subía muy deprisa hacia la luz, con una hilera de caras a un lado que por un instante me miraron todas de frente.
 
-Yo estaba en la silla.
+Estaba en la silla.
 
-Lo había hecho yo mismo.
+Lo había hecho yo solo.
 
-Saqué una mano y le agarré la muñeca.
+Alargué la mano y la agarré por la muñeca.
 
-—Bianca. Tienes un tren.
+—Bianca. Tiene usted un tren.
 
 * * *
 
-Era el último tren de la tarde. Si me gustaba, un día de la semana siguiente ella me llevaría al frente y podría tener el beneficio completo de los primeros veinte metros de la oscuridad, la visión de las casas y todo el valle cayendo debajo de ti.
+Era el último tren de la tarde. Si quería, un día de la semana siguiente me llevaría a la parte delantera y podría disfrutar plenamente de los primeros veinte metros al salir de la oscuridad, el vislumbre de las casas y el valle entero que se hundía a los pies de uno.
 
-No podía entender por qué lloraba. Le había sujetado la muñeca con bastante fuerza y me había ido a soltar, y ella giró la mano y también me agarró por la muñeca.
+No entendía por qué lloraba. Le sujetaba la muñeca con bastante fuerza y fui a soltarla y ella giró la mano y me cogió también a mí por la muñeca.
 
-—He tenido una carta —dijo—. Lo tengo arriba. Me pregunto si te importaría mucho si respondiera.
+—He recibido una carta —dijo—. La tengo arriba. Me pregunto si le importaría mucho que la contestase.
 
-—Por supuesto que no.
+—Claro que no.
 
-—No, será mejor que lo escuches.
+—No, será mejor que la oiga.
 
-Era una copia de la carta del hombre que le había dicho a Thomas por amor de Cristo que no lo hiciera. Conocía el primer poco. Llegué al final de la primera página y paré.
+Era una copia de la carta del hombre que le había pedido a Thomas que por el amor de Dios no lo hiciera. Conocía el principio. Llegué al final de la primera página y me detuve.
 
-*Si has ido y lo has hecho de todos modos, podrías ver si le gustaría leer esto. Hay una dirección al final para cada uno de nosotros. Él puede tener uno o ambos.*
+*Si a pesar de todo has ido y lo has hecho, a ver si le apetece leer esto. Al final hay una dirección para cada uno de nosotros. Puedes darle cualquiera de las dos o las dos.*
 
-Había tenido la oferta en el desayuno la mañana que salimos de la casa y fuimos tan jodidamente inteligentes al respecto.
+Me lo habían ofrecido en el desayuno la mañana en que salimos de la casa y yo me había hecho el listísimo.
 
-Había una larga historia de los arreglos que había hecho para recibir a un amigo suyo y de los medios que había empleado para conseguirlo durante las primeras horas. Lo leí con mucho interés. Los dos tuvimos problemas con la altura de la cama.
+Había un largo relato de los preparativos que había hecho para recibir a un amigo suyo y de los medios de que se había valido para ayudarlo a pasar las primeras horas. Lo leí con mucho interés. Los dos habíamos tenido ciertos problemas con la altura de la cama.
 
-El segundo día su amigo le había pedido que parara. Lo había hecho. El hombre había querido su desayuno y se había sentado al pie de la cama hablando con él mientras lo comía. Cuando salió con la bandeja, había recibido una solicitud de su amigo para regresar, esta vez con urgencia.
+Al segundo día su amigo le había pedido que hiciera que parase. Lo había hecho. El hombre había querido desayunar y él se había sentado a los pies de la cama a hablar con su amigo mientras desayunaba. Cuando se fue con la bandeja recibió una petición de su amigo de que volviese, esta vez con cierta urgencia.
 
-Continuó durante varios meses.
+Así siguieron varios meses.
 
-Había intervalos bastante largos hacia el final cuando podía escapar. Había tenido unas pocas horas de su cuenta una noche en compañía de un hombre que cultivaba rosas, y en el camino a casa, con los brazos llenos de ellas, la solicitud había llegado de nuevo.
+Hacia el final había intervalos bastante largos en los que podía escaparse. Una tarde había tenido unas horas para él en compañía de un hombre que cultivaba rosas y de vuelta a casa, con los brazos llenos de ellas, había vuelto a llegar la petición.
 
 Se había oído decir en voz alta *Ay, por el amor de Dios.*
 
-Su amigo también lo había escuchado.
+Su amigo también lo había oído.
 
-Había mucho más de eso. Llegué al final y volví una página.
+Había bastante más. Llegué al final y retrocedí una página.
 
 —¿Sigue vivo?
 
 —Sí.
 
-—¿Cuál?
+—¿Cuál de los dos?
 
-—Ambos, cuando se fueron. Salieron juntos hace mucho tiempo. Ahí está la fecha.
+—Los dos, cuando se marcharon. Salieron juntos hace mucho tiempo. Ahí está la fecha.
 
-He echado un vistazo a la fecha.
+Miré la fecha.
 
-—Había tomado una decisión —dijo—, para preguntarte cómo fue, los primeros días, tan pronto como pude decentemente. He tenido un tiempo maravilloso sentado aquí pensando en las razones por las que no podía.
+—Había decidido —dijo— preguntarle qué tal habían sido aquellos dos primeros días en cuanto el decoro me lo permitiese. Me lo he pasado en grande aquí sentada buscando razones por las que no podía hacerlo.
 
-—¿Cuánto tiempo has tenido esto?
+—¿Desde cuándo tiene esto?
 
-—Desde la semana pasada. Tuve que ir y pedirle a Thomas que lo hiciera. Tardé la mayor parte del verano en hacerlo.
+—Desde la semana pasada. Tuve que ir a pedírselo a Thomas. Tardé casi todo el verano en decidirme.
 
-—¿Qué quieres decirle?
+—¿Qué quiere decirle?
 
-—Que te he visto detenerlo. Que estabas interesado en el tren.
+—Que lo he visto a usted pararlo. Que le ha interesado el tren.
 
-Dije que podía decírselo. Entonces le pedí que me dejara sentar a la mesa y le escribí yo mismo.
+Le dije que podía decírselo. Luego le pedí que me dejase sentarme a la mesa y le escribí yo mismo.
 
-Esa fue mi primera carta para ir a las estrellas. Me he metido en muchos problemas al respecto. Al final le di el tren.
+Fue mi primera carta a las estrellas. Me tomé muchísimas molestias con ella. Al final le di el tren.
 
-También le escribí al otro hombre.
+Al otro también le escribí.
 
-Tuve que salir al rellano para hacerlo. Fue muy corto. Le dije quién era yo, y lo que sabía de él, y que había estado en una montaña solo con un hombre que me gustaba mucho y que había querido golpearlo porque había estado asustado.
+Tuve que salir al rellano para hacerlo. Fue una carta muy corta. Le dije quién era yo, qué sabía de él y que había estado en lo alto de una montaña a solas con un hombre al que tenía mucho cariño y había querido pegarle porque había pasado miedo.
 
-Recibí la primera carta antes de que fuera y saqué un poco sobre cuánto había disfrutado de la lluvia.
+Recuperé la primera carta antes de que saliera y quité un trocito sobre lo mucho que había disfrutado de la lluvia.
 
 * * *
 
-Se puso por seis. Habíamos hecho el trabajo en la carretera y nos lavamos muy bien en un abrevadero y yo venía por la larga pendiente suave hacia el valle, hablando con Thomas sobre un hombre para el que ambos habíamos trabajado cuando teníamos diecinueve años.
+Se hicieron casi las seis. Habíamos terminado el trabajo en la carretera y nos habíamos lavado a conciencia en un abrevadero y yo bajaba la larga cuesta suave hacia el valle hablando con Thomas de un hombre para el que habíamos trabajado los dos a los diecinueve años.
 
-Lo seguí sacando un año. Había tenido un año con él en un pequeño lugar detrás de las fábricas de gas haciendo las partes que no se pueden ver en un buen asiento en las fotos. Thomas había estado en el funeral de un chico que habíamos tenido allí y fue capaz de darme la fecha. Lo enderecé todo y me senté un rato mirando a través de las barras del balcón hacia el lavado blanco del otro lado del camino.
+No paraba de equivocarme en un año. Había pasado un año con él en un localito detrás de la fábrica de gas haciendo las piezas que no se ven en una buena butaca de cine. Thomas había ido al entierro de un chico que habíamos tenido allí y pudo darme la fecha. Lo puse todo en orden y me quedé un rato sentado mirando por entre los barrotes del balcón la ropa blanca tendida enfrente.
 
-Había algo sobre los asientos que había olvidado. Nos habían permitido el uso de la primera fila los jueves. Saldrías en la oscuridad de una matinal con los ojos llorosos, volverías a las obras y continuarías directamente con el trabajo. Thomas tenía la melodía que tocaban para sacarnos. Me silbó un bar o dos mientras caminábamos.
+Se me había olvidado un detalle de las butacas. Los jueves nos dejaban la primera fila. Salía uno de la oscuridad de una sesión de tarde con los ojos llorosos, volvía al taller y seguía trabajando como si tal cosa. Thomas tenía la melodía que ponían para hacernos salir. Me silbó un par de compases mientras andábamos.
 
-Quería saber qué le había hecho Thomas a ese hombre.
+Quería saber qué le había hecho Thomas a aquel hombre.
 
-—¿Dónde lo encontraría? —pregunté.
+—¿Dónde puedo encontrarlo? —pregunté.
 
-Bianca estaba en la puerta con las planchas.
+Bianca estaba en la puerta con los platos.
 
-—Pregúntale.
+—Pregúnteselo a él.
 
-—¿Hay que encontrarlo?
+—¿Está en algún sitio donde se pueda encontrar?
 
 —Sí.
 
 —¿Dónde?
 
-Volvió y se paró detrás de mi silla. Ella tenía un poco del olor caliente de los hierros en su ropa.
+Volvió y se quedó de pie detrás de mi silla. Le quedaba en la ropa un poco del olor caliente de los hierros.
 
-—¿Cómo lo llamas? —preguntó.
+—¿Cómo lo llama usted? —preguntó.
 
 —Thomas.
 
-—Tendrás que buscar bajo tu propio nombre.
+—Tendrá que buscar por su propio nombre.
 
 * * *
 
-Sucedió algo gracioso.
+Pasó una cosa curiosa.
 
-Tenía el nombre y estaba bajando una lista de las ocasiones en las que había estado ante un tribunal u otro y teniendo algunos problemas con los lugares. Había habido mucha actividad en el río en un momento en que tenía la evidencia más excelente de haber estado a varios cientos de millas de distancia con un grupo de personas que todos habían estado delante de la misma mujer por apagar una luz.
+Había introducido el nombre y recorría una lista de las ocasiones en que había comparecido ante un tribunal u otro y tenía ciertas dificultades con los lugares. Había habido mucha actividad en el río en una época de la que tenía pruebas excelentes de haber estado a cientos de kilómetros de allí con un grupo de gente a la que habían hecho comparecer en pleno ante la misma mujer por apagar una luz.
 
-Probé el nombre de la guerra.
+Probé con el nombre de la guerra.
 
-Había una pequeña foto de una calle con una larga fila de ventanas abiertas a lo largo de un lado. Apenas lo abrí cuando escuché a alguien decir,
+Había una pequeña imagen de una calle con una larga hilera de ventanas abiertas a todo lo largo de un lado. Apenas la había abierto cuando oí que alguien decía
 
-—Vamos, Daniel. Muéstranos cómo se hace.
+—Venga, Daniel. Enséñanos cómo se hace.
 
-Y en el camino, todavía a dos millas por encima de la aldea, volví la cabeza para responderle.
+Y en la carretera, todavía a tres kilómetros largos por encima del pueblo, volví la cabeza para contestarle.
 
-Lo tuve de nuevo.
+Volví a verlo.
 
-Había un hombre joven en un taburete alto en un pub. Alguien le preguntó si sería lo suficientemente amable como para hacerlo en beneficio del caballero en la puerta y él puso sus manos muy planas sobre sus rodillas y cerró los ojos y sacó los labios.
+Había un joven en un taburete alto en un bar. Alguien le preguntó si tendría la amabilidad de hacerlo para que lo viese el caballero de la puerta y él puso las manos bien planas sobre las rodillas y cerró los ojos y sacó los labios.
 
-Se rió mucho.
-
-* * *
-
-Conocí a un chico que podía reírse así de todo un patio de recreo. Se alejaba mucho de mí, ponía la boca en el dorso de su mano para distanciarse un poco y hacer que mi madre me llamara. Pudo tenerla tan bien que una vez tuvo a Sarah, los dos mirando las ventanas abiertas de la escuela.
-
-Era el giro de la cabeza que quería. Hubo toda una actuación para seguirlo en la que entré con mi madre y ella miró bien el estado de mis pantalones.
-
-Le había dado los medios para hacerlo.
-
-Lo tenía a mi lado en el autobús yendo a casa una tarde con su gran cabeza gruesa de rizos negros contra el vidrio y gotas de sudor saliendo en su labio superior. Habíamos llegado hasta el fondo de mi camino antes de que él se diera cuenta de lo que le pasaba. Le había dicho sobre el momento en que me había pasado. Lo había bajado del autobús detrás de mí y todo el camino hasta nuestra casa con mi mochila abajo en la parte trasera de él.
-
-Mi madre había sido encantadora con él.
-
-Regresé y volví a mirar al hombre de la puerta. Alguien estaba poniendo un trago en su mano.
-
-Me preguntaba qué bondad se nos había hecho para darnos los medios de hacer esa broma.
+Hubo una gran carcajada.
 
 * * *
 
-En el camino me detuve en un asiento de hierro, saqué el paquete y lo saqué todo. Encontré la carta sobre el hospital debajo de los calcetines sucios y me agarré del joven que la había enviado. Le pregunté si podía ayudarme a encontrar el comienzo de la broma.
+Conocí a un chico capaz de arrancarle una carcajada así a todo el patio de la escuela. Se alejaba bastante de mí, se llevaba el dorso de la mano a la boca para que sonase un poco más lejos y hacía de mi madre llamándome para que entrase. La imitaba tan bien que una vez hasta engañó a Sarah, los dos mirando hacia las ventanas abiertas de la escuela.
 
-Él sabía exactamente dónde estaba. Todavía estaba tratando de encontrar una manera de ponérselo, con lo menos posible sobre el estado de la boca del hombre, cuando dijo: "¿Quieres la broca en el barbero?"
+Lo que buscaba era que yo volviese la cabeza. Venía después toda una representación en la que yo entraba en casa a ver a mi madre y ella examinaba a conciencia el estado de mis calzoncillos.
+
+Yo le había dado los medios para hacerlo.
+
+Una tarde de vuelta a casa lo tenía a mi lado en el autobús con aquella espesa mata de rizos negros contra el cristal y gotas de sudor que le brotaban en el labio superior. Habíamos llegado ya al principio de mi calle cuando se decidió a decirme qué le pasaba. Le había contado la vez que me pasó a mí. Lo había hecho bajar del autobús detrás de mí y lo había acompañado calle arriba hasta nuestra casa con mi cartera del colegio bien baja detrás de él.
+
+Mi madre había sido un encanto con él.
+
+Volví atrás para mirar otra vez al hombre de la puerta. Alguien acababa de ponerle una copa en la mano.
+
+Me pregunté qué favor nos habrían hecho para darnos los medios de hacer aquella broma.
+
+* * *
+
+En la carretera me paré junto a un banco de hierro, me quité la mochila y la vacié entera. Encontré debajo de los calcetines sucios la carta del hospital y me puse en contacto con el joven que me la había mandado. Le pregunté si podía ayudarme a encontrar el principio de la broma.
+
+Sabía exactamente dónde estaba. Todavía buscaba la manera de planteárselo mencionando lo menos posible el estado de la boca del hombre cuando me dijo «¿Quiere lo de la barbería?».
 
 —Sí.
 
-—¿Quieres a alguien contigo?
+—¿Quiere que lo acompañe alguien?
 
-—Tengo a alguien, gracias.
+—Tengo compañía, gracias.
 
-Conseguí que Bianca viniera a sentarse conmigo. Ella se quitó el reloj y lo hizo en mi muñeca derecha.
+Le pedí a Bianca que viniera a sentarse conmigo. Se quitó el reloj y me lo abrochó en la muñeca derecha.
 
-Lo tenía desde la puerta. Podía ver la parte de atrás de la cabeza de un hombre, y muy por encima de ella en el cristal mi propia cara mirando con el más vivo interés.
+Lo tuve desde la puerta. Veía la nuca de un hombre y, bastante más arriba, en el espejo, mi propia cara observando con el más vivo interés.
 
-El primero se equivocó. Pensé que el hombre en la silla lo estaba haciendo por su propia voluntad.
+La primera vez me equivoqué. Creí que el hombre del sillón lo hacía por voluntad propia.
 
-Pude sentarme bastante quieto y ver todo. Pude pedir un minuto y medio de vuelta. Había habido alguna conversación en el pasaje de mi audición y quería saber qué había sido lo suficientemente importante como para sacarlo de la habitación.
+Pude quedarme sentado muy quieto y verlo todo. Pude pedir que me repitiesen un minuto y medio. Había habido una conversación en el pasillo que yo no había alcanzado a oír y quería saber qué había tenido suficiente importancia para hacerlo salir de la habitación.
 
 Fue un error.
 
 * * *
 
-El asiento tenía una muy buena vista del valle y algunos consejos bastante animados sobre el tema del amor cortados en la pintura a lo largo de la parte superior de la parte posterior.
+Desde el banco se veía estupendamente el valle y a lo largo de la parte superior del respaldo alguien había grabado en la pintura unos consejos bastante enérgicos sobre el amor.
 
-—Vamos a sentarnos un minuto —dije.
+—Sentémonos un minuto —dije.
 
-Thomas me ayudó a recuperar mis cosas.
+Thomas me ayudó a volver a guardar mis cosas.
 
-Se sentó en el otro extremo, dándome la vista. Había lluvia subiendo por el valle hacia nosotros, abriéndose camino sobre el mosaico de pequeños campos y los techos grises de los graneros. Un minuto, un hombre trabajando en el techo de un cobertizo largo con un poco muy brillante de lata nueva estaba allí y al siguiente estaba la lata y no había hombre.
+Se sentó en la otra punta para dejarme la vista. La lluvia subía por el valle hacia nosotros, abriéndose paso sobre el mosaico de parcelitas y los tejados grises de los graneros. En un momento dado había un hombre trabajando en el tejado de un cobertizo largo que tenía un trozo de chapa nueva muy brillante y al momento siguiente estaba la chapa y el hombre no.
 
-—¿Sabías lo que me iba a decir? —pregunté.
+—¿Sabía qué iba a contarme? —pregunté.
 
 —No.
 
@@ -964,75 +964,75 @@ Se sentó en el otro extremo, dándome la vista. Había lluvia subiendo por el v
 
 —Ah.
 
-—¿Creías que podría?
+—¿Pensó que podía contármelo?
 
 —Sí.
 
-Tenía una lágrima en la pierna de su pantalón. Atravesó un dedo por la espalda y se quitó un pétalo amarillo de la piel de la rodilla.
+Tenía un desgarrón en la pernera del pantalón. Metió un dedo por detrás y se quitó un pétalo amarillo de la piel de la rodilla.
 
-—¿Le has hecho alguna vez a alguien más?
+—¿Se lo ha hecho alguna vez a alguien más?
 
 —No.
 
-—¿Algo tan malo?
+—¿Algo igual de malo?
 
 —Sí.
 
-—¿Desde que has vuelto?
+—¿Desde que volvió?
 
-Me miró rápidamente.
+Levantó la vista hacia mí con cierta brusquedad.
 
 —Espero que no —dijo.
 
-Tenía un deseo extraordinario de que la mujer en Italia subiera por el camino y me buscara. Me hubiera gustado mucho haber podido entrar y cerrar la puerta y saber que estaba al otro lado. Me levanté y me acerqué a la ventana.
+Sentí un deseo extraordinario de que la mujer de Italia subiese por la carretera a buscarme. Me habría gustado muchísimo poder entrar en casa y cerrar la puerta y saber que él estaba al otro lado. Me levanté y me acerqué a la ventana.
 
-Había un coche rojo que venía por la calle.
+Por la calle bajaba el coche rojo.
 
-—Bianca —dije—. ¿Crees que me lo dejaría por media hora?
+—Bianca —dije—. ¿Cree que me lo dejaría media hora?
 
 * * *
 
-El hombre al que habíamos ayudado con el freno subió los escalones hacia atrás, llamando algo al hombre en el sótano, y me pasó en el rellano. Me tiró las llaves. Su camisa blanca estaba cubierta de largas rayas negras donde se había limpiado las manos.
+El hombre al que habíamos ayudado con el freno subió de espaldas la escalera gritando algo al hombre de abajo en el sótano y se cruzó conmigo en el rellano. Me lanzó las llaves. La camisa blanca la tenía cubierta de largas rayas negras de limpiarse las manos.
 
-—Mente el punto en que vio —dijo mientras pasaba—. Y si vas a salir con ella, quieres tener un buen agarre antes de tirar de la palanca. Ella se inclina a dejar ir todo a la vez.
+—Cuidado con la punta de ese serrucho —dijo al pasar—. Y si va a salir en el coche agárrese bien antes de tirar de la palanca. Tiene tendencia a soltarse de golpe.
 
-—Lo sé —dije—. Lo arreglé para ti.
+—Ya lo sé —dije—. Se lo arreglé yo.
 
-Volvió a bajar dos pasos para echarme un vistazo.
+Volvió a bajar dos peldaños para mirarme.
 
-No había conducido nada durante dieciséis mil años. Me metí en el lado equivocado, me moví, puse la llave y me senté un rato con la mano en la palanca. Había un pequeño botón en la parte inferior de la perilla en el extremo de la palanca de freno. Estaba caliente al tacto.
+Hacía dieciséis mil años que no conducía nada. Entré por el lado equivocado, me pasé al otro, metí la llave y me quedé un rato sentado con la mano en la palanca. En la parte de abajo del pomo de la palanca del freno había un botoncito. Estaba caliente al tacto.
 
-Cerré la puerta y disparé.
+Cerré la puerta y eché el cerrojo.
 
 Fue un gran alivio.
 
-Luego encendí el motor y volví directamente a la carretera para buscarlo.
+Luego arranqué el motor y subí derecho por la carretera a buscarlo.
 
 * * *
 
-Para cuando saqué el auto del pueblo, la lluvia ya había entrado. Los limpiaparabrisas, que tenían cada uno un arreglo independiente y muy personal con la parte inferior del vidrio, se reunían de vez en cuando en el medio y se extendían juntos con el acompañamiento del ruido más insoportable.
+Para cuando saqué el coche del pueblo la lluvia se había cerrado del todo. Los limpiaparabrisas, cada uno de los cuales tenía un acuerdo independiente y muy personal con la parte inferior del cristal, se encontraban de vez en cuando en el centro y hacían todo el recorrido juntos con acompañamiento de un ruido insufrible.
 
-A una milla y media del pueblo estaba caminando muy rápido con la cabeza baja y el agua entrando alrededor de mis oídos. Thomas tenía el sombrero en la mano.
+A dos kilómetros y medio del pueblo caminaba yo muy deprisa, con la cabeza baja y el agua entrando por detrás de las orejas. Thomas llevaba el sombrero en la mano.
 
-Intenté algo que tenía en mente desde el asunto del plato. Mantuve mi muñeca desnuda frente a mí mientras caminaba, viendo una gota de agua abrirse camino entre los pelos. Al volante del coche atendí la delgada correa marrón del reloj de Bianca, el rasguño justo en el vidrio y el progreso constante de la segunda mano. Dejé que las dos manos se usaran lo menos que pudiera.
+Probé algo que tenía pensado hacer desde lo del plato. Mientras caminaba mantuve bien alta delante de mí la muñeca desnuda, mirando cómo se abría paso una gota de agua por entre los pelos. Al volante del coche presté atención a la fina correa marrón del reloj de Bianca, al arañazo que cruzaba de lado a lado el cristal y al avance regular del segundero. Procuré que cada mano dispusiera lo menos posible de la otra.
 
-En ese momento tuve la sensación más deliciosa de estar bajo la lluvia sin pensar en cómo conducir un automóvil.
+Al poco tuve la deliciosa sensación de estar bajo la lluvia sin un solo pensamiento en la cabeza acerca de cómo se conduce un coche.
 
-Podía ver el coche subiendo la colina mucho antes de que pudiera vernos desde el coche. Había un pequeño aumento en el camino delante de nosotros con un gran castaño justo encima de él. El coche vino por encima de la subida y se hundió hacia nosotros y pude ver el largo capó rojo mojado a mis pies.
+Vi subir el coche por la cuesta mucho antes de que pudiera vernos desde el coche. Delante de nosotros había un pequeño repecho en la carretera y nada más coronarlo un gran castaño. El coche asomó por lo alto y bajó hacia nosotros y vi el largo capó rojo en el agua a mis pies.
 
-Allí estaba yo.
+Ahí estaba yo.
 
-Me acerqué lo más que pude, dejé que el coche subiera de nivel conmigo y me incliné hacia la ventana.
+Me arrimé al borde todo lo que pude, dejé que el coche se pusiera a mi altura y me incliné hacia la ventanilla.
 
 Dios mío.
 
-Había desayunado todos los días durante semanas con un hombre que había sido yo. Había estado en plena posesión un minuto antes de todo lo que estos dos hombres habían estado haciendo, hasta el lugar donde había conseguido el punto de la sierra plegable a través de la parte inferior del bolsillo y tenía que quitarme el peso para conseguir el embrague.
+Llevaba semanas desayunando todos los días con un hombre que había sido yo. Un minuto antes estaba en plena posesión de todo lo que habían estado haciendo aquellos dos hombres, hasta el punto donde se me había salido la punta del serrucho plegable por el fondo del bolsillo y tenía que quitarle el peso de encima para pisar el embrague.
 
-Había un hombre allí que solo había visto en fotografías, con su cabello mucho más oscuro de lo que hubiera pensado, y su ceja izquierda subiendo.
+Allí dentro había un hombre al que en ese sentido solo había visto en fotografías, con el pelo bastante más oscuro de lo que habría pensado y la ceja izquierda que se le levantaba.
 
-Tengo la mano en la mano equivocada.
+Me llevé la mano a la que no era.
 
-Empezó a reírse.
+Se echó a reír.
 
 Yo también.
 
@@ -1040,95 +1040,95 @@ Fui a dar el último tironcito a la palanca y el freno se soltó de golpe. Corr�
 
 * * *
 
-Tuvimos que conseguir que Thomas se sentara en la parte trasera.
+Tuvimos que pedirle a Thomas que se sentara atrás, encima del coche.
 
-Se levantó en la rueda de repuesto, con los pies en el pequeño estante sobre la matrícula. Hubo un momento en que pude ver que tenía la intención de hacerse mucho más pesado y tenía una mano levantada para que esperáramos.
+Se subió a la rueda de repuesto con los pies en el pequeño reborde de encima de la matrícula. Hubo un momento en que vi que se proponía hacerse bastante más pesado y levantaba una mano para que esperásemos.
 
 —No —dije.
 
 Se detuvo.
 
-Fui hacia atrás, lo tomé de la mano y lo ayudé a bajar.
+Fui hasta atrás, lo cogí de la mano y lo ayudé a bajar.
 
-—Me gustaría que siguieras adelante —dije—. Nos las arreglaremos.
+—Me gustaría que se adelantara —dije—. Ya nos arreglaremos.
 
-Miró de uno a otro. Se había puesto el sombrero de nuevo con la lluvia saliendo de él en la parte delantera en un flujo constante.
+Nos miró primero a uno y luego al otro. Se había vuelto a poner el sombrero y de la parte de delante le caía un chorro constante de lluvia.
 
-—Está bien.
+—De acuerdo.
 
-Se fue por el camino, muy lentamente al principio y luego, al salir de debajo de los árboles, a buen ritmo. Nunca lo había visto caminar así. Pude ver los talones de sus botas debajo de la cola de su abrigo.
+Bajó por la carretera, al principio muy despacio y después, al salir de debajo de los árboles, a buen paso. Nunca lo había visto andar así. Veía los tacones de las botas que se le levantaban por debajo de los faldones del abrigo.
 
-Quería saber a dónde iba a ir cuando llegara al pueblo.
+Quería saber adónde iba a ir cuando llegase al pueblo.
 
-Le dejé dar la vuelta a la curva.
+Dejé que doblara la curva.
 
 * * *
 
-Había un gato debajo del asiento. El hombre que había tenido la brillante idea de ponerlo allí había tenido la brillante idea adicional de hacer posible llegar a él girando uno de los asientos sobre el otro, para lo cual querías unas seis pulgadas más de lo que podrías conseguir con la puerta contra un árbol.
+Debajo del asiento había un gato. El hombre que había tenido la feliz idea de ponerlo allí había tenido además la feliz idea de hacer posible el acceso al gato volcando un asiento sobre el otro, para lo cual le faltaban a uno unos quince centímetros con la puerta pegada a un árbol.
 
-Me agaché en la carretera mojada, llegué con la mano hasta la manivela, sentí que giraba y me oí decir con toda claridad «Ay, apártese de una puñetera vez».
+Me agaché en la carretera mojada, llegué con la mano hasta la manivela, sentí que giraba y me oí decir con toda claridad «Ay, apártate de una puñetera vez».
 
-Estaba de rodillas al otro lado del asiento con la cara muy cerca de la mía.
+Estaba a cuatro patas al otro lado del asiento con la cara muy cerca de la mía.
 
-Me salí del camino.
+Me aparté.
 
-Una vez que saqué el asiento y el gato debajo de la parte delantera, hicimos un trabajo corto. Conseguí un par de piedras detrás del volante y la acompañé las pocas pulgadas en el gato que necesitaba para levantar el neumático en la carretera.
+Una vez que saqué el asiento y metí el gato debajo de la parte delantera acabamos enseguida. Metí un par de piedras detrás de la rueda y a pasitos sobre el gato llevé el coche los pocos centímetros que necesitaba para subir el neumático a la carretera.
 
-Volví a poner el asiento. Fui a la puerta del pasajero y me dejé entrar.
+Volví a poner el asiento. Rodeé el coche hasta la puerta del acompañante y me dejé entrar.
 
-Había un olor cálido y limpio en el coche, el olor de la casa de otra persona. En la muñeca del hombre al volante estaba el reloj de Bianca.
+En el coche había un olor cálido y limpio, el olor de la casa de otro. En la muñeca del hombre al volante estaba el reloj de Bianca.
 
 Me había olvidado del reloj.
 
 * * *
 
-—¿Tienes algo en mente? —preguntó el conductor.
+—¿Tenías algo pensado? —le pregunté al conductor.
 
-Es perfectamente posible tener una conversación de este tipo. Si alguna vez te has acostado despierto con alguien que ha estado muerto algunos años y se las arregló para tener lo mejor de él por una vez, tendrás una idea de cómo empezar. Existe la pequeña dificultad de que estás en gran peligro de ser interrumpido.
+Es perfectamente posible mantener una conversación de esta índole. Si alguna vez se han pasado la noche en vela con alguien que lleva varios años muerto y han conseguido ganarle la discusión por una vez, tendrán alguna idea de por dónde empezar. Hay una pequeña dificultad y es que corren ustedes un peligro muy considerable de que los interrumpan.
 
 —Quería alejarme de él.
 
 —Sí.
 
-—Y luego quería venir a buscarte. No me gustó la forma en que estaba sentado en el otro extremo del asiento.
+—Y luego quise venir a buscarte. No me gustaba cómo estaba sentado en el otro extremo del banco.
 
-Sabía exactamente lo que quería decir. Había unos cuatro pies de asiento entre nosotros. Podía sentir cada centímetro.
+Sabía exactamente a qué me refería. Había habido entre los dos un metro veinte de banco. Sentía cada centímetro.
 
-—¿Has tenido más problemas con él? —preguntó.
+—¿Has tenido algún problema más con él? —preguntó.
 
-Me volví para mirarle. Él estaba esperando que yo se lo dijera.
+Me volví a mirarlo. Estaba esperando a que se lo dijera.
 
 —¿No lo sabes?
 
 —No.
 
-—Vamos entonces. Echa un vistazo.
+—Pues anda, mira.
 
-Lo hizo. Lo vi tenerlo, las dos millas caminando hasta el punto en que me había inclinado hacia la ventana. Tenía la mirada más divertida en su rostro cuando llegó al final.
+Miró. Lo observé mientras recibía la caminata de tres kilómetros hasta el momento mismo en que me había inclinado hacia la ventanilla. Puso una cara de lo más curiosa al llegar al final.
 
-—Un momento —dijo—. Retrocede un poco.
+—Un minuto —dijo—. Vuelve un poco atrás.
 
 Volvimos juntos.
 
-Estaba Thomas al final del asiento con su dedo a través del agujero en la rodilla de sus pantalones. Y luego estaba mirando a través de los ojos de Thomas al amarillo del pétalo, casi transparente contra la piel mojada, y tratando de levantar la cabeza para preguntarle algo a Daniel.
+Allí estaba Thomas en el extremo del banco con el dedo metido por el agujero de la rodilla del pantalón. Y entonces yo miraba por los ojos de Thomas el amarillo del pétalo, casi transparente contra la piel mojada, e intentaba levantar la cabeza para preguntarle algo a Daniel.
 
-Me quedé inmóvil.
+Me quedé muy quieto.
 
-—¿De dónde sacaste eso? —preguntó el hombre al volante.
+—¿De dónde has sacado eso? —preguntó el hombre al volante.
 
-—Él me lo dio.
+—Me lo ha dado él.
 
 —¿Cuándo?
 
-—Mientras venías por el camino.
+—Mientras subías por la carretera.
 
-—¿Te pidió que me lo dieras?
+—¿Te ha pedido que me lo des?
 
 —No.
 
 —¿Qué quería?
 
-Estaba mirando por el camino a través del claro cristal. Muy abajo en la parte inferior de la colina, donde se habían encendido algunas luces, pudimos ver el pequeño erguido negro de un hombre que esperaba cruzar la carretera.
+Miraba carretera abajo por el cristal que se iba despejando. Allá lejos, al pie de la cuesta, donde se habían encendido algunas luces, veíamos la pequeña raya negra vertical de un hombre que esperaba para cruzar la carretera.
 
 —Quería saber si podía venir con nosotros.
 
@@ -1136,143 +1136,143 @@ Estaba mirando por el camino a través del claro cristal. Muy abajo en la parte 
 
 Era un biplaza.
 
-Antes de que nos resolviera con el reloj, contaba con tener el asiento a mi lado para Thomas. Me metía en la lluvia, por así decirlo, aplaudía para sacar lo peor de ella, y allí estaríamos los dos con una carrera seca hacia la casa y mientras quisiéramos decidir qué decirle a la mujer en la parte superior de los escalones.
+Antes de arreglárnoslas con lo del reloj yo había contado con tener el asiento de al lado para Thomas. Me recogería de la lluvia, por así decirlo, daría un par de palmadas para sacudirme lo peor del agua y allí estaríamos los dos, con el viaje a cubierto hasta la casa y todo el tiempo del mundo para decidir qué decirle a la mujer de lo alto de la escalera.
 
-Estaba a punto de seguir adelante cuando me di cuenta de que no quería ir.
+Estaba a punto de ponerme a ello cuando descubrí que no quería irme.
 
-Pude poner un dedo en el lugar donde había cambiado de opinión. Había una castaña en el camino con el marrón claro de la cáscara dividida hacia la lluvia. Había estado caminando pateándolo delante de mí. De vez en cuando tendría que volver atrás y buscarlo en las hojas.
+Podía señalar con el dedo el sitio donde había cambiado de opinión. Había en la carretera una castaña con la parte marrón claro de la cáscara partida vuelta hacia la lluvia. Había ido dándole patadas por delante de mí mientras andaba. De vez en cuando tenía que volver atrás a buscarla entre las hojas.
 
-Había llegado al final de una de estas pequeñas excursiones, mirando hacia abajo en la parte posterior del abrigo mojado de Thomas, cuando se me ocurrió que al final de la caminata me gustaría seguir caminando.
+Al final de una de aquellas pequeñas excursiones, mirando cuesta abajo la espalda del abrigo mojado de Thomas, se me ocurrió que al terminar la caminata me gustaría seguir caminando.
 
-Me lo había guardado para mí.
+Eso me lo había guardado para mí.
 
-Lo había mantenido tan bien que el hombre al volante, con un pie ya en el embrague, se sorprendió cuando le puse una mano en el brazo.
+Me lo había guardado tan bien que el hombre al volante, con un pie ya en el embrague, se sorprendió bastante cuando le puse la mano en el brazo.
 
-—Un momento.
+—Un minuto.
 
-—Oh —dijo—. Lo siento.
+—Ah —dijo—. Perdona.
 
-Sacó la sierra de su bolsillo y la puso en la repisa debajo del parabrisas. Había una pipa entre nuestros pies con una gran cantidad de calor saliendo de ella. Puso sus manos sobre él, una a cada lado.
+Sacó el serrucho del bolsillo y lo puso en la repisa de debajo del parabrisas. Entre nuestros pies había un tubo del que subía bastante calor. Bajó las manos hasta él, una a cada lado.
 
-—¿Cuánto tiempo te gustaría?
+—¿Cuánto tiempo quieres?
 
 —Hasta que llegue.
 
-—Está bien.
+—De acuerdo.
 
-Me senté allí calentando mis manos mientras bajaba del auto y bajaba la colina a pie después de Thomas.
+Me quedé allí sentado calentándome las manos mientras me bajaba del coche y seguía cuesta abajo a pie detrás de Thomas.
 
 * * *
 
-Tuve un gran susto a unos cien metros de la carretera.
+A unos cien metros carretera abajo me llevé un susto terrible.
 
-Había mirado hacia atrás para ver si venía.
+Había vuelto la cabeza para ver si venía.
 
 Tuve que mirar.
 
 * * *
 
-Encontré a Thomas al pie de los escalones, un poco más lejos en el camino, mirando hacia arriba. Alguien había encendido una luz detrás de la fila de campanas. Todos los pequeños nombres se iluminaron en la oscuridad.
+Encontré a Thomas al pie de la escalera, un poco metido en la calle, mirando hacia arriba. Alguien había encendido una luz detrás de la hilera de timbres. Todos los nombres pequeños brillaban en la oscuridad.
 
-Había un pequeño paquete mojado en su mano.
+Llevaba en la mano un paquetito mojado.
 
-—Tus cartas —dijo—. Los dejaste en el asiento de arriba.
+—Sus cartas —dijo—. Se las dejó arriba en el banco.
 
-Los tomé. Los tenía dentro de su sombrero. Había un pequeño por sí mismo envuelto en un par de calcetines muy de mala reputación.
+Las cogí. Las había llevado dentro del sombrero. Había una pequeña envuelta ella sola en un par de calcetines de aspecto muy poco recomendable.
 
 —Gracias.
 
-—¿Sacaste el auto?
+—¿Sacó el coche?
 
 —Sí.
 
-—Muy bien.
+—Bien.
 
-Volvió a mirar la casa. En la ventana superior alguien pasó con un brazo lleno de platos. Me puse a su lado y tuve todo para hacerlo yo mismo.
+Volvió a levantar la vista hacia la casa. Por la ventana de arriba pasó alguien con una brazada de platos. Me quedé a su lado y todo aquello iba a tener que hacerlo yo solo.
 
-—Me alegro de que me hayas hablado de Huub —dije.
+—Me alegro de que me haya contado lo de Huub —dije.
 
-—No lo hice.
+—No se lo he contado.
 
 —No.
 
-Pude ver ese maldito dedo saliendo por el agujero en la tela de nuevo.
+Volvía a ver aquel dichoso dedo asomando por el agujero de la tela.
 
-—Creo que será mejor que te lo diga —dije—, hay un poco que no puedo pasar. Sigo volviendo al lugar donde entras por la puerta la segunda vez. Habías estado afuera. Habías tenido una conversación perfectamente normal con un hombre sobre una grúa. Habrías estado bastante bien si alguien te hubiera pedido que sostengas una escalera o vengas a ver algo. Y luego entraste y continuaste.
+—Creo que será mejor que le diga —dije— que hay un punto del que no consigo pasar. Vuelvo una y otra vez al momento en que entra por la puerta por segunda vez. Había estado fuera. Había tenido una conversación perfectamente normal con un hombre sobre una grúa. Si alguien le hubiese pedido que le sujetara una escalera de mano o viniera a echar un vistazo a algo, no habría tenido usted el menor problema. Y luego entró y siguió.
 
-Asintió con la cabeza.
+Asintió.
 
-—¿Lo disfrutaste?
+—¿Disfrutó haciéndolo?
 
 —Sí.
 
-Había sido un gran error bajar la colina solo.
+Había sido un gran error bajar la cuesta solo.
 
-—¿Te gustaría saber —dijo—, ¿Qué te iba a pedir que hicieras por mí?
+—¿Quiere saber —dijo— qué iba a pedirle que hiciese por mí?
 
-—Adelante.
+—Diga.
 
-—Me gustaría que me presentaras a Bianca.
+—Me gustaría que me presentase a Bianca.
 
 Esperé.
 
-—Creo que te has conocido —dije.
+—Creo que ya se conocen —dije.
 
 —Sí.
 
-Eché un vistazo a los nombres. Estaba la suya, la de arriba a la izquierda. Podía recordar el pequeño trozo de harina que había dejado en el botón.
+Miré los nombres. Allí estaba el de ella, el primero de arriba a la izquierda. Recordaba la manchita de harina que él había dejado en el botón.
 
-—¿Qué te gustaría que le dijera?
+—¿Qué quiere que le diga?
 
-—Esperaba que me ayudaras con eso.
+—Tenía la esperanza de que me ayudase con eso.
 
-—Thomas, acabo de pasar casi una hora tratando de decidir si quiero estar en la misma habitación contigo.
+—Thomas, acabo de pasarme casi una hora tratando de decidir si quiero estar en la misma habitación que usted.
 
 —Lo sé.
 
-—¿Y voy a ir allá y decirle que eres un hombre espléndido?
+—¿Y tengo que subir ahí arriba y decirle lo estupendo que es usted?
 
-—No. Me gustaría que vinieras conmigo. Voy a decirle algo sobre mí. Se necesitará un poco de trabajo y cuando haya terminado, me gustaría que ella pudiera darse la vuelta y preguntarle a alguien más.
+—No. Me gustaría que subiese conmigo. Voy a contarle algo sobre mí. Me va a costar un poco y cuando termine me gustaría bastante que pudiera volverse y preguntarle a otro.
 
-—¿Preguntarles qué?
+—¿Preguntarle qué?
 
-Estaba en problemas. Lo había visto en problemas por Sarah y otra vez en la isla. En ambas ocasiones había tenido la seguridad muy cómoda de que había alguien presente que sabía mucho más sobre lo que se debía hacer que yo.
+Estaba en apuros. Lo había visto en apuros por lo de Sarah y otra vez en la isla. En ambas ocasiones había tenido la tranquilizadora certeza de que había alguien presente que sabía bastante más que yo de lo que había que hacer.
 
-—Cómo es —dijo—, tenerme cerca.
-
-* * *
-
-Había una luz detrás de mí. Lanzó a la pareja de nosotros en lo alto de la parte delantera de la casa y cuando el coche se volvió bajo la pared mi sombra se fue por los escalones delante de mí y en la puerta abierta.
-
-Me di la vuelta.
-
-Los limpiaparabrisas se habían pegado. Una mano vino alrededor del borde del cristal para darles un pequeño comienzo y vi la correa marrón del reloj de Bianca.
-
-Me temo que hice más bien una exposición de mí mismo. Abrí la puerta y entré y tenía mi mano en su rodilla antes de tener la oportunidad de ver la expresión en su rostro.
-
-—Oh, ahí estás —dije.
-
-La mano cayó sobre la mía.
-
-Durante un tiempo tuve el placer más extraordinario de ser encontrado.
+—Qué tal es —dijo— tenerme cerca.
 
 * * *
 
-Nos sentamos allí hasta que el cristal se había vuelto bastante blanco por dentro. Tenía mucho que decirme. Descubrí lo que había estado haciendo todo ese tiempo en la parte superior de la carretera. Había hecho pedazos los limpiaparabrisas.
+Se acercaba una luz por detrás de mí. Nos proyectó a los dos en lo alto de la fachada y al girar el coche para arrimarse a la pared mi sombra se me adelantó escaleras arriba y entró por la puerta abierta.
 
-Me tomó un poco de tiempo sacar el auto del camino. Tuve algunas dificultades sobre qué pie poner en el embrague y al final me rendí, salí y empujé.
+Me volví.
 
-Puse la sierra en el bolsillo de los pantalones blancos, cogí el asiento y me acosté. Me estiré hasta que pude sentir el revestimiento fresco y suave del techo con las yemas de los dedos.
+Los limpiaparabrisas se habían quedado enganchados. Una mano asomó por el borde del cristal para darles un pequeño impulso y vi la correa marrón del reloj de Bianca.
 
-Bajé la mano sobre mis ojos.
+Me temo que di un poco el espectáculo. Abrí la puerta, subí y ya tenía la mano en su rodilla antes de que me diera tiempo a verle la expresión de la cara.
 
-Estaba de pie en la carretera con mi mochila en la espalda, tratando de arreglar el reloj de Bianca en la otra muñeca.
+—Ah, aquí estás —dije.
 
-Bianca estaba en el rellano. Quería saber si habíamos comido algo.
+La mano bajó sobre la mía.
 
-—Yo tengo —dije—, y me alegraría un poco más. ¿Podemos subir dentro de un rato?
+Durante un rato tuve el placer más extraordinario de que me hubieran encontrado.
 
-—Claro. ¿Quieres que se encienda la luz?
+* * *
+
+Nos quedamos allí sentados hasta que el cristal se puso completamente blanco por dentro. Tenía muchas cosas que contarme. Averigüé qué había estado haciendo todo ese tiempo en lo alto de la carretera. Había desmontado los limpiaparabrisas.
+
+Tardé un poco en dejar el coche donde no estorbase. Tuve cierta dificultad para decidir con qué pie pisar el embrague y al final lo dejé por imposible, bajé y empujé.
+
+Volví a meter el serrucho en el bolsillo del pantalón blanco, recliné el asiento todo lo que pude y me tumbé. Me estiré hasta sentir con las yemas de los dedos el forro fresco y liso del techo.
+
+Me pasé la mano por los ojos.
+
+Estaba de pie en la calle con la mochila a la espalda, intentando abrocharme el reloj de Bianca en la otra muñeca.
+
+Bianca había salido al rellano. Quería saber si habíamos comido algo.
+
+—Yo sí —dije— y me vendría muy bien un poco más. ¿Podemos subir dentro de un rato?
+
+—Claro. ¿Quieren que deje la luz encendida?
 
 —Sí, por favor.
 
