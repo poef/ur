@@ -189,10 +189,12 @@ def source_sections():
         for author, filename in [
             ("Kit", "Afterword.md"),
             ("Morgen", "Afterword-Morgen.md"),
+            ("Auke", "Afterword-Auke.md"),
         ]:
             text[author] = (
                 (root / "Ur" / filename)
                 .read_text()
+                .replace(f"# Afterword\n\n*{author}*\n", "# Afterword\n", 1)
                 .replace("# Afterword", "# Afterword — " + author, 1)
             )
         path = Path(tmp) / "complete.epub"

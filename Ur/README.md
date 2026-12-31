@@ -27,7 +27,7 @@ The links below point to the source files in the order they appear in the book. 
 17. [Book Nine — Samuel](16-Samuel.md)
 18. [Thomas VIII](17-Thomas.md)
 
-[Afterword by Kit](Afterword.md) · [Afterword by Morgen](Afterword-Morgen.md)
+[Afterword by Kit](Afterword.md) · [Afterword by Morgen](Afterword-Morgen.md) · [Afterword by Auke](Afterword-Auke.md)
 
 ## Earlier reading copies
 

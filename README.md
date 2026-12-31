@@ -8,7 +8,7 @@
 
 [**Download Ur.html**](Editions/Ur.html) · [Chapter index](Ur/README.md) · [Reading and build notes](reader/README.md)
 
-The interactive HTML edition is the definitive text of *Ur*. Save the file and open it in a browser. The whole book travels together, including the illustrations, the workshop wheel and both afterwords.
+The interactive HTML edition is the definitive text of *Ur*. Save the file and open it in a browser. The whole book travels together, including the illustrations, the workshop wheel and all three afterwords.
 
 In *The Great Exhibition*, look through the second eyepiece. You can leave a light on the hillside for another reader and give them a copy of the book.
 
