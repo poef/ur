@@ -1,5 +1,20 @@
 # Ur in other languages
 
+## Español · Borrador para revisión
+
+[Texto en español](es/) · [Ejemplar ilustrado para revisar sin conexión](Ur-es.html?raw=true)
+
+This branch contains all 18 chapters and all three afterwords. The Spanish copy is for the authors’ exchange while Morgen works on German. Keep it off the public language menu until the bilingual edit.
+
+Kit translated the opening through *Números*, the closing *Thomas VIII* and the three afterwords directly. The intervening chapters use a local English-to-Spanish translation model (Helsinki-NLP OPUS-MT) with selected passages retranslated from English, including the opening and closing of *Ur*, the seven words and the workshop sequence. Compare those chapters paragraph by paragraph with the [English manuscript](../Ur/). Watch for missing clauses, literal idioms, changes of speaker or gender, and slips between *tú* and *usted*. Daniel and Thomas should keep *usted* with each other. Daniel generally narrates in the past and Thomas in the present.
+
+- In *Thomas II*, the seven squares require dropping the first **e** of *elefante*. Does Anna sound amused enough?
+- Anton meant to make a bird. The dog in *Josué* is called Pinzón.
+- Keep *Un minuto* at both bedroom doors and *Ay, qué maravilla* in *Génesis* and the workshop. Keep *Yo soy Ur. Ese es mi nombre.* at seven words.
+- Read the first sentence after Aristotle in *Ruth* against the last line of *Thomas VIII*. Only the tense and the friend change.
+
+Build the review copy with `python3 reader/build.py es`. If you change a paragraph carrying a picture, check [the anchors](../reader/anchors.tsv) and rebuild.
+
 ## Première lecture en français
 
 La [version de lecture](Ur-fr.html?raw=true) réunit les dix-huit chapitres du roman, de *Genèse* à *Thomas VIII*. Où avez-vous reconnu un changement de voix ? À quel endroit avez-vous eu envie de relire une phrase ?
