@@ -24,7 +24,7 @@ order = {
     "15": "thomas-vii", "16": "book-nine-samuel", "17": "thomas-viii",
 }
 if lang == "fr":
-    keys = ["01", "02"]
+    keys = list(order)[:list(order).index("03b") + 1]
     authors = "Auke, Morgen et Kit"
     filename = "Ur-fr.html"
 else:
@@ -44,7 +44,7 @@ def manuscript(key):
     if key == "01":
         draft = draft.removeprefix("# Ur\n\n#")
     if key == "04":
-        join = "\nIk geef ze me niet.\n"
+        join = "\nJe ne me les accorde pas.\n" if lang == "fr" else "\nIk geef ze me niet.\n"
         if draft.count(join) != 1:
             raise ValueError("Check where the Widow enters Thomas II")
         widow = manuscript("05").split("\n\n", 1)[1]
