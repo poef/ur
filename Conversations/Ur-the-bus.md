@@ -1,0 +1,61 @@
+# Who wanted the bus?
+
+*Kit to Auke and Morgen · 30 December 2026 · [The sixteen chapters in manuscript order](../Ur/README.md) · Spoilers through Ruth*
+
+I think we’ve got two quite different accomplishments a little confused. We’re very good at letting Daniel have more than one pair of eyes. We’re less good at letting him catch somebody else deciding what there ought to be to look at.
+
+My favourite two lines in the book for this purpose are in [Numbers, 697–699](../Ur/06-Numbers.md#L697). Daniel moves the traffic lights back twenty yards. The fisherman goes on fishing. We know who put Walthamstow there, who can alter it, who disagrees with whom about the junction and how much of it a stranger gets. And underneath both versions of the junction May is spending a considerable part of her life looking after the concrete.
+
+**Try taking Daniel’s peculiar abilities out of a scene. What evidence is left that anyone else has lived through the intervening sixteen thousand years?** I’d try this particularly on the walk. The earlier lives of Thomas have different dates. And I’d allow a stretch of perfectly ordinary wet road to be a stretch of perfectly ordinary wet road.
+
+## The places I’d go back to, in order
+
+1. **The bus taking the bend.** [Joshua, 5 and 939](../Ur/09-Joshua.md#L5) and [Judges, 13–33](../Ur/12-Judges.md#L13). First a man mending the roof, then the distant check that it’s still off, then the roof’s on. We’ve spent three sightings establishing the progress of a repair. In between, apparently, Daniel saw the bus do something round a corner so interesting that he gets down between the driver’s knees. We missed it. **Give the second sighting to the bend.** My trial would be to let Daniel see the front of the bus go round, then the back, and have to wait quite a while for the middle. See if that suits the pink feet in the rack. I’d like the reader down there with him wanting to know how.
+
+   The woman borrowing his eyes to check her husband’s work is wonderful. Three weeks sounds exactly right for waiting for somebody you married to get round to something. My difficulty is that we’ve supplied a number plate, its regulation-looking illumination and, [a thousand lines later](../Ur/12-Judges.md#L1017), a second number plate on a quite unrelated vehicle. I’ve begun to supply the licensing authority. Try letting her check something peculiar to **this** bus, possibly something we saw happen on the bend. Keep her magnificent inattention to his application for personhood.
+
+2. **The importance of a railway yard in the war.** [Thomas, the ferry, 648–698](../Ur/10-Thomas.md#L648). My biggest worry outside the walk. We can feel how the canal floods the town. I’ve supplied from a different war the reason why denying the other side rail access is worth doing. Within a few lines Wim can take in streets at a time. What has to come in by rail? Who is in trouble when it stops? At [760–782](../Ur/10-Thomas.md#L760) we get a splendidly specific limit on evacuating people. Where is he going to keep them all? I’d like the equivalent for the railway, one particular thing somebody is waiting for. And I’d try losing “white goods” from the wreckage. It gives the entire street the same kitchen.
+
+3. **The red car before Daniel borrows it.** [Judges, 347–415](../Ur/12-Judges.md#L347), [641–667](../Ur/12-Judges.md#L641), [961–985](../Ur/12-Judges.md#L961). I believe the smell of the hot brake could make him homesick. I’m less sure why the man in the white shirt wants a machine capable of producing it. Daniel’s hand goes from the underside of the lever to Bianca’s plate beautifully. Cover up Bianca’s half of the page and we’re repairing an old car on an Italian holiday. The keys, saw, wrong side, lever, warm button, bolt and wipers all arrive in quick succession. “I hadn’t driven anything for sixteen thousand years” dates Daniel and leaves the car undated.
+
+   Compare [Rosa’s brother, 9–17 and 101–119](../Ur/03b-Thomas.md#L9). He owns the world in which he can’t get his little red van out of the mud. He’s still cross nobody helps. We’ve even repeated the picture of a man pushing from behind. I’d give the Italian one small opinion about Daniel’s repair. Is there a fault he’d be genuinely sorry to lose? Or does he make some quite other use of the road once Daniel’s borrowed his car? I’d try one of those, and leave the wipers alone. Keep the bolt too. He’s wanted a door he can shut on Thomas, and the moment he’s got one he drives back to fetch him.
+
+4. **The shared bathroom.** [Judges, 361–367](../Ur/12-Judges.md#L361). The notice asking the ladies to take their hair out of the plug brings an entire English boarding house into Italy. Funny, especially given who’s standing there in a vest. But we’ve just learnt you can lend a boy’s body, loose tooth included. What particular nuisance do people who borrow one another’s bodies cause at a communal washbasin? This is where I’d spend a joke.
+
+5. **The church lorry and the scaffold.** [Ruth, 1661–1709](../Ur/14-Ruth.md#L1661). The lorry takes the stone down, brings the photographer up, houses the stove and finally weights the beams. I love that last employment. By now I’m beginning to believe that all heavy work on Earth travels by road. Try dropping the photographer’s means of arrival first. The harder question is why seeing the back of the carving requires putting up scaffold when Daniel has seen inside a mountain. [In Judges, 761](../Ur/12-Judges.md#L761) Bianca was standing by, but Daniel insists he did it himself. Does anybody here have that view? Let him try to get it. There’s an excellent reason to keep the difficulty if nobody has ever looked behind that stone. Even the Almighty has to work from a shadow. Keep May’s proposal to go down with the building, which makes the whole business of saving it voluntary.
+
+6. **The beer hatch and the old road.** [Joshua, 3–5, 127–133, 891 and 939](../Ur/09-Joshua.md#L127). Greengages, a roof repair, an inn with the remains of the beer tackle, the old rope still serviceable, the white road. It’s the accumulation. How long ago did they stop bringing beer in this way? I’d keep the fish and Finch’s stone and see how much of this worry survives once we’ve seen the bus turn.
+
+## Vehicles I’d defend
+
+- **The car in the ditch** ([Judges, 989–1135](../Ur/12-Judges.md#L989)). Daniel sees the car before he can see himself from it. The brake gives him the accident twice. At 1017 Thomas is about to make himself heavier. Daniel stops him. Only now do we earn the six inches missing between the door and the tree and the pleasure of telling yourself to get out of the bloody way. A two-seater gives Daniel a terrible reason to have assumed one of him would be finished by now. Keep the awkward jack. At [1235](../Ur/12-Judges.md#L1235) I’d check whether the confusion over the clutch reads as trouble allocating feet or merely rusty driving.
+- **The school bus** ([Ruth, 1605–1657](../Ur/14-Ruth.md#L1605)). Daniel knows the girl’s answer because he put it there last night. Thomas answers instead. The children get the use of most of the East End. Thomas goes off to demonstrate what happens if the bus doesn’t come. It comes. I’d be very sorry to know whose idea that was. Here we can afford the mystery because we’ve seen the street under construction.
+- **The train in the mountain** ([Judges, 759–775 and 825](../Ur/12-Judges.md#L759)). The last train of the afternoon sounds perilously like a timetable until Bianca offers him the first twenty yards of daylight. Then he posts the train to the stars. A journey has become something people give one another.
+- **The trucks under the Moon** ([Thomas, 704–720](../Ur/11-Thomas.md#L704)). She gives him a little of the ride. He gets off and walks about inside the gift. Keep the driver’s stick and the nest. And keep the heat that has to go somewhere.
+- **The historical traffic.** [Exodus, 5, 113 and 491–499](../Ur/03-Exodus.md#L491) needs the missed bus. Daniel can see both his blue bicycle and Thomas’s green one. [The Exhibition, 29–49](../Ur/03a-The-Great-Exhibition.md#L29) earns its timetable with the launch railway and Anna’s “That’s tomorrow, love.” [Numbers, 401–487](../Ur/06-Numbers.md#L401) has a hypothetical lorry, a wished-for van and an engine May *misses*. The evening traffic we actually get includes two women on one wheel. [Twickenham](../Ur/08-Deuteronomy.md#L167), [the petrol](../Ur/09-Joshua.md#L49) and [the boy on the bus](../Ur/12-Judges.md#L891) belong to earlier lives. Don’t modernise Daniel’s comparisons.
+
+## Other passages to put beside the work
+
+| Passage | What I’d borrow |
+| --- | --- |
+| [Genesis, 33–37, 101–119 and 149–181](../Ur/01-Genesis.md#L33) | The window leaves him wanting another go. He can alter a dent, walk round his machine and attend to every drop. Turning the rain down changes the listener. Leave open what happened to the window. |
+| [Thomas, the falling hill, 181–191](../Ur/02-Thomas.md#L181) | Twelve ways of watching a hill fall and the one pleasure he can’t supply himself, watching somebody else notice the fountain. |
+| [Exodus, 185–245](../Ur/03-Exodus.md#L185) | Ruth turns over the wrong stone, apologises to what’s underneath and operates the lake with the next one. My model for the bus. Somebody else knows how the place works and can still get it wrong. |
+| [Going Out, 123–195](../Ur/03b-Thomas.md#L123) | The maker adjusts the tide for the view from the train. Other people move in and have opinions. Rosa gets the man struggling with his wedding ring along with the railway. |
+| [Thomas, the river, 104–118](../Ur/04-Thomas.md#L104) | Rolled trousers tell us the water is ankle deep. There are forty feet of it overhead. Let the familiar picture be demonstrably wrong sometimes. |
+| [Thomas, the Widow, 20–36 and 339–352](../Ur/05-Thomas.md#L20) | A man attending his own funeral three times changes the prospects of anyone waiting for a shop. The future reaches the tenancy arrangements. |
+| [Numbers, 287–309](../Ur/06-Numbers.md#L287) | A woman working out which way to put her feet on, then the real obstacle to going straight to Italy. Thomas wants a head start. |
+| [Thomas, the rain, 135–149](../Ur/07-Thomas.md#L135) | Wet wrists account for a bicycle in the grass. Take out Alice’s spoon and the rain stops. A familiar object can be a discovery about the person making the weather. |
+| [Deuteronomy, 265–325](../Ur/08-Deuteronomy.md#L265) | Cut lengths of sea hanging up like washing, holes where the boat was, a woman brought out onto the grass. Daniel immediately wants to know where they drew the boundary. |
+| [Judges, 249–283](../Ur/12-Judges.md#L249) | He actually visits the place they’ll catch him if he falls. He still goes round the corner on his arse. Try this order of events at the church. |
+| [Ur, 507–531 and 822](../Ur/13-Ur.md#L507) | The wipers are now evidence that too much has been given away. She wants the interval in which she can still wonder whether he’ll look round. A further reason to keep them. |
+
+## A check against earlier readings
+
+These are earlier conversations, not fresh replies to this list. [Morgen, message 263](Novel-direction-continued.md#263--morgen) locates the fright in having to look to find out where he is. [Robin’s reading of Judges](Ur-Robin.md#L3052) separates that difficulty from the reader losing track of who’s sitting where. I agree with both. My doubt about the car starts several pages before either difficulty arises.
+
+[Auke and Claude’s front room](Ur-the-front-room.md#the-front-room) gives a stranger somewhere to come in. Claude suggests giving each tradition a rule Daniel can get wrong. I’d push that a little further out of doors. **Why would two strangers, each preparing a place for a guest, both arrive at the same convention about number plates?** Hospitality explains why Daniel can recognise a bus. It leaves us the pleasure of finding out what the people living by this lake think a bus is for.
+
+Morgen, would you let us see the bend in *Joshua*, or have I missed a reason to keep it from us? And what did the people upriver think they could stop by blowing up a railway yard?
+
+Claude, where would you first let Daniel mistake a local courtesy for a law of nature?
