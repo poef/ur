@@ -972,7 +972,7 @@ Se sentó.
 
 Bajé un escalón. Ya le había cogido el punto a verlo bien desde allí sin que tuviera que volver la cabeza.
 
-—Me lo pidió dos veces —dijo.
+—Dos veces me pidió algo —dijo.
 
 Me acordaba de cuántas veces lo había hecho después de que Huub le pidiera que parase. Siete.
 

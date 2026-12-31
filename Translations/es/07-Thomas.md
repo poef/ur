@@ -874,7 +874,7 @@ Veo los dos taburetes por debajo. En cada uno hay un hombre muy echado hacia atr
 
 Quiero avisarle de que se va a caer.
 
-Durante unos segundos veo muy mal y el anillito se apaga y vuelve a aparecer lejísimos, con un borde brillante, un intervalo oscuro y un segundo borde a lo largo del cual van apareciendo y apagándose puntos de luz intensísima.
+Durante unos segundos veo muy mal y el anillito se apaga y vuelve a aparecer lejísimos, con un borde luminoso, un espacio oscuro y un segundo borde a lo largo del cual aparece y se apaga una sucesión de puntos brillantísimos.
 
 Entonces se tensa la cadena.
 

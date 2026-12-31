@@ -950,7 +950,7 @@ Thomas y yo salimos de la isla el lunes temprano. Habíamos llegado hasta la tab
 
 —¿Thomas?
 
-—Sí.
+—¿Sí?
 
 —Legalmente, ¿soy usted?
 

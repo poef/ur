@@ -182,7 +182,7 @@ Me vuelvo para ver por dónde va al otro lado.
 
 Allí la colina sigue en pie.
 
-Me da tiempo a volver y verla caer de una docena de maneras distintas. Al pie hay una fuentecita que la primera vez se me escapó por completo y que sigue echando agua, imperturbable, un buen rato después de que le haya caído encima la colina.
+Me da tiempo a volver y verla caer de una docena de maneras distintas. Al pie hay una fuentecita que la primera vez se me escapó por completo y que sigue brotando, imperturbable, un buen rato después de que le haya caído encima la colina.
 
 Entonces sí que me río.
 

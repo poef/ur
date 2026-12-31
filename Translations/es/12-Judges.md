@@ -112,7 +112,7 @@ Tenía entre los dedos el pomo redondo y caliente. Levanté la tapa y la postal 
 
 Un pulgar mojado bajó sobre Italia entera. Se me llenó la boca de sabor a albaricoques calientes con mucha canela.
 
-Al dorso, con letra cuidada, bastante derecha, había escrito
+Al dorso, con letra cuidada, bastante derecha, había escrito:
 
 *¿Sería tan amable de venir a verme antes de llegar aquí?*
 
@@ -896,7 +896,7 @@ Había introducido el nombre y recorría una lista de las ocasiones en que habí
 
 Probé con el nombre de la guerra.
 
-Había una pequeña imagen de una calle con una larga hilera de ventanas abiertas a todo lo largo de un lado. Apenas la había abierto cuando oí que alguien decía
+Había una pequeña imagen de una calle con una larga hilera de ventanas abiertas a todo lo largo de un lado. Apenas la había abierto cuando oí que alguien decía:
 
 —Venga, Daniel. Enséñanos cómo se hace.
 

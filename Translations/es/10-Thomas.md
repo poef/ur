@@ -195,7 +195,7 @@ Salimos a ver si la atrapamos.
 
 Hay cosas de las que tiene vivísimas ganas de prescindir y que no paran de aparecer, a menudo en la compañía más insospechada. El jueves cruza con nosotros la mitad de los habitantes de una calle del casco antiguo por culpa de una melodía que le gusta tener en la cabeza cuando trabaja. Pasamos una semana separando la melodía de la ocasión en que la aprendieron todos y al final de la semana quiere la ocasión.
 
-Nos peleamos. Wim y yo tenemos una pelea espléndida por un par de manos. Hizo las manos para un trabajo concreto y le gustaría que le pidieran permiso. Fen dice que cuando las hizo usó sus ojos y a ver qué habría hecho sin ellos. Yo sostengo, con gran vehemencia, que para los veinte minutos que dura la travesía de un río podríamos arreglárnoslas perfectamente sin mano alguna.
+Nos peleamos. Wim y yo tenemos una pelea espléndida por un par de manos. Hizo las manos para un trabajo concreto y le gustaría que le pidieran permiso. Fen dice que cuando Wim hizo las manos usó los ojos de ella, y que a ver qué habría hecho sin ellos. Yo sostengo, con gran vehemencia, que para los veinte minutos que dura la travesía de un río podríamos arreglárnoslas perfectamente sin mano alguna.
 
 Pierdo.
 
@@ -637,7 +637,7 @@ Hay un juego al que se juega en las tabernas del paseo marítimo. Me lo encuentr
 
 Un hombre se sienta en un taburete alto de cara a los presentes, con las manos en las rodillas. Alguien se pone detrás de él. Pagas por probar a hacérselo hacer y si a los presentes les gusta tu actuación te devuelven el dinero. También hay un premio para el hombre del taburete.
 
-El que está detrás del taburete acaba de poner las manos a ambos lados de la cabeza del otro cuando me ve. Retira las manos y hay mucho volverse y darse empujones y codazos y entonces, por encima del ruido, alguien grita «Vamos, Daniel. Enséñanos cómo se hace».
+El que está detrás del taburete acaba de poner las manos a ambos lados de la cabeza del otro cuando me ve. Retira las manos y hay mucho volverse y darse empujones y codazos y entonces, por encima del ruido, alguien grita: «Venga, Daniel. Enséñanos cómo se hace».
 
 En el taburete un hombre muy joven al que conozco bastante bien tiene los ojos cerrados y los labios fruncidos para un beso.
 

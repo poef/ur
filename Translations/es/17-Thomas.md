@@ -144,7 +144,7 @@ Tenemos que meter un poco de mar entre los árboles y es una delicia volver a sa
 
 Me gustaría contarles lo que pasa en invierno cuando recibimos al primero de nuestros huéspedes que me ha rezado.
 
-Me temo que tengo muy buenas razones para seguir aquí entreteniéndome con ustedes.
+Me temo que, si me he entretenido tanto aquí con ustedes, ha sido por una muy buena razón.
 
 Estoy procurando aplazar el momento de levantarme de esa silla.
 
