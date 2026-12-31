@@ -10,7 +10,7 @@ Op weg van het postkantoor naar huis zal ik om een paar plaatsen heen moeten en 
 
 In juli krijg ik de baan.
 
-Om te beginnen voor een jaar. De eerste maand krijg ik er iemand bij en mocht ik ’s winters ergens mee zitten dan is er aan de overkant van het meer een vrouw die het huis twee keer gehad heeft, de tweede keer een kleine ijstijd lang, van het begin tot het eind, die het werk heel graag zou hebben.
+Om te beginnen voor een jaar. De eerste maand krijg ik er iemand bij en mocht ik ’s winters ergens mee zitten dan is er aan de overkant van het meer een vrouw die het werk heel graag zou hebben. Ze heeft het huis twee keer gehad, de tweede keer een kleine ijstijd lang, van het begin tot het eind.
 
 Ik heb de hele maand augustus op dinsdag het huis tot mijn beschikking om het een beetje in de vingers te krijgen.
 
@@ -56,7 +56,7 @@ Halverwege moet ik terug.
 
 Die avond krijg ik de brief van hem.
 
-Het is een goeie brief. Als ik eruit kom betwijfel ik ten zeerste of het wel verstandig is mij ook maar in de buurt van het huis te laten. Ik heb vooral een hekel aan een passage waarin hij beschrijft hoe prettig het is om beneden te komen voor het ontbijt en te merken hoeveel plezier ik al heb in wat ik vandaag voor hem te doen heb gevonden. Er zit een hele dag in die ik vergeten was, toen we met een bootje het meer op waren en hij me drie keer achter elkaar het riet in liet sturen voor het bij hem opkwam dat ik hem het nest wilde laten zien.
+Het is een goeie brief. Als ik eruit kom betwijfel ik ten zeerste of het wel verstandig is mij ook maar in de buurt van het huis te laten. Ik heb vooral een hekel aan een passage waarin hij beschrijft hoe prettig het is om beneden te komen voor het ontbijt en te merken hoeveel belangstelling ik heb voor wat ik vandaag voor hem te doen heb gevonden. Er zit een hele dag in die ik vergeten was, toen we met een bootje het meer op waren en hij me drie keer achter elkaar het riet in liet sturen voor het bij hem opkwam dat ik hem het nest wilde laten zien.
 
 *Ik zou nooit meer aan die dag gedacht hebben,* zegt hij, *als ik niet in de gelegenheid was geweest in mijn eentje het meer op te gaan. Ik wou zien waar ik met de boot naartoe zou zijn gegaan.*
 
@@ -98,7 +98,7 @@ Dan volgt de bijzonder lange lijst van dingen waarvoor hij om die reden niet in 
 
 ‘Dat heb ik ergens opgeschreven. Wacht even.’
 
-Hij heeft een boekje. Ik heb hem tientallen keren met zijn tanden het potlood achter uit dat boekje zien trekken. Hij slaat de bladzijden om met een vinger die zwart is van het spul uit de molen.
+Hij heeft een boekje. Ik heb hem tientallen keren het potlood met zijn tanden achter uit het boekje zien trekken. Hij slaat de bladzijden om met een vinger die zwart is van het spul uit de molen.
 
 ‘Daar.’
 
@@ -146,7 +146,7 @@ Ik zou je graag vertellen wat er in de winter gebeurt als we onze eerste gast kr
 
 Ik ben bang dat ik een heel goeie reden heb om hier zo met je te blijven dralen.
 
-Ik stel het opstaan uit die stoel zo lang mogelijk uit.
+Ik probeer het ogenblik dat ik uit die stoel moet opstaan nog wat uit te stellen.
 
 * * *
 
@@ -194,7 +194,7 @@ Ik ben van mijn leven nog nooit zo bang voor iemand geweest.
 
 * * *
 
-Er is een opmerking van Aristoteles over wat er van een vriendschap terechtkomt als een van de twee op heel grote afstand komt te staan, zoals God.
+Er is een opmerking van Aristoteles over wat er van een vriendschap terechtkomt als een van beiden heel ver weg komt te staan, zoals God.
 
 Ik ken die passage al van jongs af aan.
 
@@ -202,4 +202,4 @@ Pas vanavond, nu ik hier zit met mijn voeten een heel eind onder de stoel om pla
 
 * * *
 
-De eerstvolgende twintig minuten ben ik buitengewoon beleefd tegen Daniel.
+De eerste twintig minuten of daaromtrent ben ik buitengewoon beleefd tegen Daniel.

@@ -248,7 +248,7 @@ Ik lig achter in het huis in Italië nog net op tijd in bed om wakker te liggen 
 
 Ze hebben me gevraagd uit een aanzienlijk deel van de wereld weg te blijven. Op één plaats hebben ze me gevraagd onder het ziekenhuis vandaan te gaan zodra ze weten waar ze met de kinderen naartoe kunnen. Ik heb zwart op wit dat ik de winter mag blijven waar ik ben. Ik heb in het voorjaar een heleboel vragen te beantwoorden.
 
-Ik heb de waarschuwingen doorgestuurd. Ik heb ze moeten vertellen wat er gebeurt als ik te laat kom. Je gaat er in je eentje in, je komt eruit met een heel goeie herinnering aan hoe het was om de vrouw te zijn die de zaak gemaakt heeft en je weet ook nog precies hoe ze het gedaan heeft. En dat klopt. We hebben ze het motortje laten gebruiken. Er is een punt waarop je je hand eraf kunt halen terwijl je hem nog voor je alleen hebt. Ik zou het bijzonder op prijs stellen als ze voor ze naar binnen gaan uitzoeken waar dat is.
+Ik heb de waarschuwingen doorgestuurd. Ik heb ze moeten vertellen wat er gebeurt als ik te laat kom. Je gaat er in je eentje in, je komt eruit met een heel goeie herinnering aan hoe het was om de vrouw te zijn die de zaak gemaakt heeft en je weet ook nog precies hoe ze het gedaan heeft. En dat klopt. We hebben ze het motortje laten gebruiken. Er is een punt waarop je je hand eraf kunt halen terwijl je die nog voor je alleen hebt. Ik zou het bijzonder op prijs stellen als ze voor ze naar binnen gaan uitzoeken waar dat is.
 
 Ik heb drie woorden weggelaten.
 
@@ -268,7 +268,7 @@ Ik herinner me hoe Neri achteruitlopend voor me uit het erf op kwam.
 
 *Bedenk eens wat een goed mens ik zal moeten zijn.*
 
-Ik heb een heel goed idee van wat er zal gebeuren als ik morgenochtend opsta en ze vertel dat ik de zon gemaakt heb. Om te beginnen zal er iemand komen aanzetten met een heleboel bewijsmateriaal dat het rotding heel aardig uit zichzelf in elkaar is gaan zitten. Ik heb het genoegen gehad ernaar te kijken.
+Ik heb een heel goed idee van wat er zal gebeuren als ik morgenochtend opsta en ze vertel dat ik de zon gemaakt heb. Om te beginnen zal er iemand komen aanzetten met een heleboel bewijsmateriaal dat het rotding heel aardig uit zichzelf in elkaar is gaan zitten. Ik heb het genoegen gehad het te zien gebeuren.
 
 Ik zou hem op gaan zoeken. Ik zou hem een eindje mee terugnemen om hem beter te laten zien wat er aan het stof gedaan was.
 
@@ -442,7 +442,7 @@ Ze gaan die kant op. Ze hebben bericht vooruitgestuurd met het verzoek aan ieder
 
 Ik laat het laatste van de avond voorbijgaan.
 
-Als jij eraan komt ga ik weg.
+Als jij de weg op komt, ga ik weg.
 
 Ik zou heel graag willen dat je iets voor me deed als je toevallig eens op zo’n plek komt.
 
