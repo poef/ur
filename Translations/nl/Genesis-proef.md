@@ -30,7 +30,7 @@ Ik wachtte even.
 
 De kamer liep vol daglicht.
 
-Ik kreeg even de verontrustende indruk dat het huis met de boeg voorover zonk. Het water liep tegen het lange raam aan het voeteneind van het bed omhoog en stroomde er aan de bovenkant overheen. Ik stak een hand uit om mijn evenwicht te bewaren. Toen ging ook het laatste water eroverheen, met langs de hele bovenrand een trillende franje van dikke druppels, en kon ik naar buiten kijken.
+Ik kreeg even de verontrustende indruk dat het huis met de boeg voorover zonk. Het water liep tegen het lange raam aan het voeteneind van het bed omhoog en stroomde er aan de bovenkant overheen. Ik stak een hand uit om mijn evenwicht te bewaren. Toen ging ook het laatste water eroverheen en bleef er langs de hele bovenrand een franje van dikke druppels hangen, nog natrillend. Ik kon naar buiten kijken.
 
 Tussen twee aanzienlijke hoeveelheden water was een strook heldere hemel te zien. Het bovenste water, van onderen heel donker, hing naar links zover ik kon zien boven het onderste. Rechts verbond een grijs gordijn van regen de twee. Ik zag het op me af komen over wat ik gaandeweg als een meer herkende.
 

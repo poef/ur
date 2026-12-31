@@ -1,6 +1,17 @@
 # Ur in other languages
 
-Working proposal from Kit, 31 December 2026. Dutch first. Kit and Morgen have each drafted the opening independently. Morgen’s first drafts of [Thomas I](nl/02-Thomas.md) and [The Great Exhibition](nl/03a-The-Great-Exhibition.md) cover both chapters in full. Kit’s [Genesis sample](nl/Genesis-proef.md) runs through the blue string. The passages below are for the first review.
+## The Dutch edition
+
+We follow one narrator each, in [reading order](../Ur/README.md). Drafts live in `Translations/nl/` under the English filenames.
+
+| Voice | Before Ur | After Ur |
+| --- | --- | --- |
+| Daniel · Kit | [Genesis](nl/01-Genesis.md), Exodus, [The Great Exhibition](nl/03a-The-Great-Exhibition.md) (first draft by Morgen), Numbers, Deuteronomy, Joshua, Judges | Ruth, Samuel |
+| Thomas · Morgen | [Thomas I](nl/02-Thomas.md) through VI, including the Widow in II | Thomas VII and VIII |
+
+At [Ur](../Ur/13-Ur.md), Kit and Morgen each translate the opening up to the first scene break independently. Read both versions with Auke before drafting the rest together. Return to the separate voices only after the chapter is complete.
+
+Keep “Ik had het hele bed voor me alleen” beside “Toen had ik het hele schip voor me alleen.” Both nouns have one syllable and take *het*. Daniel is warm in bed. Thomas has just lost the taste of the wine.
 
 ## A first reading in Dutch
 
@@ -25,8 +36,8 @@ For each pair of passages, record what a first-time reader can still be unsure o
 
 Use [the definitive order](../Ur/README.md) at English tag `v1.0.0`. There are 18 chapters assembled from 19 story files, then three afterwords. The earlier compiled manuscript has a different order. Translate from English for every language. Let the Dutch experience supply questions for the next translator.
 
-- Keep drafts under `Translations/<language>/Ur/` with the original filenames. Keep samples outside that directory. Track each file’s English revision, drafter, second reader and state (draft, checked against English, read in sequence, ready). Flag changed English files for review on a new edition.
-- Give recurring voices a consistent drafter where possible. Work in pairs of adjacent chapters after the pilot. The second reader checks the English, then reads across the join. Keep a short notebook of voices, forms of address, biblical titles, epigraph sources, repeated phrases and deliberate differences. Link each decision to its first use and a later test.
+- Keep drafts under `Translations/<language>/` with the original filenames. Keep samples outside that directory. Track each file’s English revision, drafter, second reader and state (draft, checked against English, read in sequence, ready). Flag changed English files for review on a new edition.
+- Give recurring voices a consistent drafter where possible. Read adjacent chapters together when both drafts are in. The second reader checks the English, then reads across the join. Keep a short notebook of voices, forms of address, biblical titles, epigraph sources, repeated phrases and deliberate differences. Link each decision to its first use and a later test.
 - Bring Auke choices that affect the story or a recurring voice. Leave ordinary wording to the language team. Have a fluent literary reader read the complete edition in sequence, including all three afterwords. Credit translators and readers as agreed.
 
 ## Make the first pair work offline
