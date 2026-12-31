@@ -508,7 +508,7 @@ Alleen die honderd meter of zo nadat je uit de auto was gestapt.
 
 Iets eerder. Voor je omkeek.
 
-Daar. Je hebt jezelf de tijd gegeven tot je bij het huis bent. Je hebt de hele breedte van de weg voor je alleen en ergens boven achter je, uit het zicht om de bocht, zit je je handen te warmen.
+Daar. Je hebt jezelf de tijd gegeven tot je bij het huis bent. Je hebt de hele weg voor je alleen en ergens boven achter je, uit het zicht om de bocht, zit je je handen te warmen.
 
 Zou je je handen even bij de buis weg willen halen?
 
