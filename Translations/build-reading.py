@@ -24,7 +24,7 @@ order = {
     "15": "thomas-vii", "16": "book-nine-samuel", "17": "thomas-viii",
 }
 if lang == "fr":
-    keys = ["01"]
+    keys = ["01", "02"]
     authors = "Auke, Morgen et Kit"
     filename = "Ur-fr.html"
 else:
@@ -94,7 +94,7 @@ for i, (slug, label, title, body) in enumerate(sections):
 template = (reader / "template.html").read_text().replace('lang="en-GB"', f'lang="{lang}"')
 template = template.replace("<head>", '<head>\n<meta name="robots" content="noindex">')
 # The prose drafts have no picture sequences yet.
-template = re.sub(r'<div class="row switch-row">\s*<label for="transcript">.*?</div>', '', template, flags=re.S)
+template = re.sub(r'    <div class="row switch-row">\s*<label for="transcript">.*?</div>\n', '', template, flags=re.S)
 js = (reader / "reader.js").read_text()
 for key in ("position", "read"):
     js = js.replace(f"ur:{key}", f"ur:{lang}:{key}")
@@ -119,7 +119,8 @@ download = '''(() => {
 })();
 '''
 values = dict(BOOK_TITLE="Ur", FIRST_ID=sections[0][0], MASKS="",
-              CSS=(reader / "book-font.css").read_text() + "\n" + (reader / "reader.css").read_text(),
+              CSS=(reader / "book-font.css").read_text() + "\n" + (reader / "reader.css").read_text()
+              + "\n.cover figcaption {font-size:clamp(.75rem,4.1cqw,1.1rem);letter-spacing:normal}",
               COVER=f'<img class="cover-art" src="data:image/webp;base64,{cover}" alt="Ur · {authors}">',
               TOC='<ol class="toc-list">' + "".join(nav) + "</ol>",
               CHAPTERS="\n".join(chapters), JS=download + translate(js))
