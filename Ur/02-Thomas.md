@@ -14,7 +14,7 @@ There was a time when Alice and I went rowing together most mornings. We lived a
 
 Alice has found the boat.
 
-She sends me the experience of going into a shed, waiting for her eyes to adjust and gradually making out, among the rafters, the long white belly with its three rather beautiful repairs. I get a very poor view of the repairs. She’s far more interested in a set of pencil marks on the wall beside the door.
+She sends me the experience of going into a shed, waiting for her eyes to adjust and gradually making out, among the rafters, the long white belly with its three rather beautiful repairs. I have to wait for her to push her hair out of my eyes. I get a very poor view of the repairs. She’s far more interested in a set of pencil marks on the wall beside the door.
 
 We used to measure her there, standing on the toes of my boots. This gave her an advantage over her brother which he never quite got to the bottom of.
 
@@ -50,7 +50,7 @@ I remember his immense relief when I told him I’d decided to stay.
 
 I remember it particularly well because it gave me a moment’s doubt about going.
 
-For an hour or so I still had the use of the body down in the yard. I could taste the wine. I could also feel, along nearly two kilometres of my length, the small successive shocks of the cradles letting go.
+For an hour or so I still had the use of the body down in the yard. We stood there holding hands, watching me go. I could taste the wine. I could also feel, along nearly two kilometres of my length, the small successive shocks of the cradles letting go.
 
 There was one rather unpleasant moment when I found I could no longer taste the wine.
 
@@ -160,6 +160,8 @@ In the end I keep it. There’s very little metal in a hand.
 
 I spread out.
 
+Long after the room’s too far away to see I can still feel the little engine running under my hand.
+
 It’s a slow business at first. Everywhere I go I have to wait to hear how I’m getting on elsewhere. I make a few local discoveries, some of them quite absorbing, and come back from one of them to find that a part of me I’d almost forgotten about has done a beautiful piece of work on the motions of the dark stars.
 
 I wish I could show you how the light moves.
@@ -234,7 +236,7 @@ For a long time I try to find a way of moving the chair.
 
 It occurs to me over dinner one evening that it might be easier to move the view.
 
-By this time I’ve enlarged the room and made most of the rest of the body that goes with the hand. I sit at the table with half a pear on a plate and make a fresh start.
+By this time I’ve enlarged the room and made most of the rest of the body that goes with the hand. I sit at the table with half a pear on a plate and make a fresh start. I have to raise the model a little to get it clear of the stalk.
 
 I’m going to allow myself one extra mass.
 

@@ -557,7 +557,7 @@ I go in.
 
 Huub’s in the chair they used to put the boys in to do their hair. There’s a board across the arms for the smaller boys to sit on and he’s got his elbows on it. He’s in his own person, as we say down here. Everything they could find that went to make up Huub has been brought along and put at his disposal. He’s been cut off from Lise since the early hours of the morning.
 
-Once, in the workshop, I burnt Huub’s thumb. He was holding a bit of copper for me and I’d got my heat a little too far along it.
+I burnt that thumb once, in the workshop. He was holding a bit of copper for me and I’d got my heat a little too far along it.
 
 It was Wim, up on the roof, who told me to bloody well look what I was doing.
 

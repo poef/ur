@@ -329,7 +329,7 @@ There’s a perfectly good chair just inside the door. I bring it out, take a li
 
 * * *
 
-By the end of the year I’ve got the sea back into a few of the smaller chambers.
+By the end of the year I’ve got the sea back into a few of the smaller chambers. It’s still there when I get up.
 
 I have to do something about the temperature and about a slight tendency on the part of the ice overhead to come down and join me. The weight of the ocean I can arrange for quite easily. I have the wrong salt. I can get within a very little of the right note and there’s a slow beat between what I hear and what I’m expecting to hear that will wake me out of a sound sleep.
 
@@ -391,7 +391,7 @@ I don’t give it to me.
 
 * * *
 
-It’s a long winter.
+It’s a long winter. I hang the workshop door three times and there’s still a draught.
 
 I get a letter from Alice. There’s been a wedding and she’s sent me the whole of the afternoon. I put it away. I’m still far too busy to do justice to a wedding.
 

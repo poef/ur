@@ -76,7 +76,7 @@ Well down the hill a man in a white shirt was trying to get something out of a t
 
 I’d had some sleep. I knew what I’d been doing at the clinic and I had a fairly good idea of what had happened to me since. I had signed a form giving the people who were paying for the research permission to keep the results of my examination indefinitely. I remembered thinking, as I worked out how much they were paying me an hour, that I’d be very happy to come in again.
 
-I went back to the desk at the clinic and read the form again.
+I went back to the desk at the clinic and read the form again. Under Age I’d put fifty-two out of habit and made the two into a three. Halfway down the page another drop came off the roof in France and went into the same ear.
 
 There was a box at the foot of the page which you could tick if you’d like to be kept informed of the results.
 

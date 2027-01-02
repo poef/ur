@@ -78,7 +78,7 @@ He found me the letters. I read the shorter one through twice. There was an expr
 
 *I should be very much obliged if you could spare me a few minutes of your time.*
 
-The longer one, to the younger of the two, was quite disgraceful. I ought to have had the sense to go for a walk round the garden before doing anything about it.
+The longer one, to the younger of the two, was quite disgraceful. When I came to the bit about the bath I went back to make quite sure he’d left my name out. I ought to have had the sense to go for a walk round the garden before doing anything about it.
 
 For one thing I hadn’t the faintest idea whether she’d ever married.
 

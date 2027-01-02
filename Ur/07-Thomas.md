@@ -234,7 +234,7 @@ I set pieces of the white all the way round the rim. They dip into a trough of s
 
 I’ve missed having a workshop in which everything is within reach.
 
-By the time I get the first drop of water to leave the cloud I can still work the brake with my knee. I have to give a little thought to which of the three hundred and twelve wheels I want to stop.
+By the time I get my first cloud to rain I can still work the brake with my knee. I have to give a little thought to which of the three hundred and twelve wheels I want to stop.
 
 The difficulty is getting the work out of one piece of white and into the next. I’ve seen how they do it down in the strait. In the deep water you can have a thousand things going on in the thickness of a sound. Some of them go a long way. Most have an effective range of about the width of a hair and it’s these I want to get hold of.
 
@@ -250,7 +250,7 @@ I get out of there.
 
 There’s a pen at the end of the bench that draws a line on a roll of paper as the mill goes round. I have it set to give me the fall of rain on the field. There’s a very satisfactory hump in the middle of the afternoon, with the little dip in it where I changed days.
 
-I start a fresh roll of paper, set the mill going again and go upstairs for a cup of tea.
+I go through the bearings to see if I’ve left any of myself in them. I start a fresh roll of paper, set the mill going again and go upstairs for a cup of tea.
 
 When I come down I have forty feet of dead straight line.
 
@@ -348,7 +348,7 @@ One evening he reaches over me just as I’m getting to the interesting part and
 
 “See that little brown place?”
 
-There’s a hole in the leaf where something’s been at it. I can see the sky through the hole. Round the edge of it’s a narrow band of dead tissue.
+There’s a hole in the leaf where something’s been at it. I can see the sky through the hole. Round the edge of it is a narrow band of dead tissue.
 
 “Watch.”
 
@@ -386,7 +386,7 @@ I begin to turn. A little neck of water grows between the drop and the tip of th
 
 I take my hand off.
 
-Up in the corner the drop’s just clear of the leaf.
+Up in the corner the drop’s just clear of the leaf. There’s an upside-down mountain in it.
 
 We get the distances out of the mill. In the course of watching that drop fall less than its own length I’ve been to every considerable body of fresh water on the face of the planet. I’ve seen a good deal of one of the larger continents on two separate occasions with an ocean between the visits.
 

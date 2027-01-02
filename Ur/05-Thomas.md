@@ -9,6 +9,8 @@ The night we abolish perpetuity I get laid at last.
 
 I ought to say that I’ve been working towards both these ends since the spring of last year and that until about ten in the evening they appear to be irreconcilable.
 
+What comes back first is the cold of the marble under my feet.
+
 At ten I’m up on the fish slab in the market at Sault, barefoot, hoarse as a crow, with a red carnation down the front of my trousers for reasons which will become clear if I ever find out who gave it to me. Below me in the glare of the stalls are the upturned faces of perhaps eight hundred of my fellow citizens and beyond them, climbing the steep black sides of the square, tier upon tier of teeth.
 
 I can make the bastards laugh. God knows if I’ve got their votes.
