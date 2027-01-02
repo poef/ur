@@ -329,7 +329,7 @@ Vlak achter de deur staat een prima stoel. Ik haal hem naar buiten, zaag een stu
 
 * * *
 
-Tegen het eind van het jaar heb ik in een paar van de kleinere kamers de zee terug.
+Tegen het eind van het jaar heb ik in een paar van de kleinere kamers de zee terug. Ik sta op. De zee blijft.
 
 Ik moet iets doen aan de temperatuur en aan een lichte neiging van het ijs boven mijn hoofd om bij me te komen zitten. Het gewicht van de oceaan kan ik heel gemakkelijk regelen. Ik heb het verkeerde zout. Ik kan heel dicht bij de goede toon komen en tussen wat ik hoor en wat ik verwacht te horen zit een langzame zweving waar ik uit een diepe slaap wakker van word.
 
@@ -391,7 +391,7 @@ Ik geef ze me niet.
 
 * * *
 
-Het is een lange winter.
+Het is een lange winter. Ik hang de deur van de werkplaats drie keer af en het tocht nog steeds.
 
 Ik krijg een brief van Alice. Er is een bruiloft geweest en ze heeft me de hele middag gestuurd. Ik berg hem op. Ik heb het nog veel te druk om een bruiloft tot haar recht te laten komen.
 

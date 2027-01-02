@@ -234,7 +234,7 @@ Ik zet rondom langs de velg stukjes wit. In het voorbijgaan duiken ze in een bak
 
 Ik heb dat gemist, een werkplaats waar ik overal bij kan.
 
-Als ik de eerste druppel water zover heb dat hij uit de wolk valt kan ik de rem nog altijd met mijn knie bedienen. Ik moet er wel even bij nadenken welk van de driehonderdtwaalf wielen ik wil laten stoppen.
+Tegen de tijd dat ik mijn eerste wolk aan het regenen heb, kan ik de rem nog altijd met mijn knie bedienen. Ik moet er wel even bij nadenken welk van de driehonderdtwaalf wielen ik wil laten stoppen.
 
 De moeilijkheid is het werk van het ene stukje wit op het andere over te brengen. Ik heb beneden in de zeestraat gezien hoe ze dat doen. In diep water kunnen er in de dikte van een geluid duizend dingen tegelijk aan de gang zijn. Sommige komen heel ver. De meeste hebben een bereik van ongeveer een haarbreedte en die moet ik hebben.
 
@@ -250,7 +250,7 @@ Ik maak dat ik wegkom.
 
 Aan het eind van de werkbank zit een pen die als de molen draait een lijn trekt op een rol papier. Ik heb hem ingesteld op de hoeveelheid regen die op de akker valt. Er zit een heel bevredigende bult midden in de middag, met het deukje erin waar ik van dag gewisseld ben.
 
-Ik zet er een nieuwe rol papier op, zet de molen weer aan en ga naar boven voor een kop thee.
+Ik loop de lagers na om te zien of ik er nog iets van mezelf in heb laten zitten. Ik zet er een nieuwe rol papier op, zet de molen weer aan en ga naar boven voor een kop thee.
 
 Als ik beneden kom heb ik twaalf meter kaarsrechte lijn.
 
@@ -386,7 +386,7 @@ Ik begin te draaien. Tussen de druppel en het puntje van het blad groeit een hal
 
 Ik haal mijn hand eraf.
 
-Boven in de hoek is de druppel net los van het blad.
+Boven in de hoek is de druppel net los van het blad. Daarin zit ondersteboven een berg.
 
 We halen de afstanden uit de molen. Terwijl ik die druppel over minder dan zijn eigen lengte heb zien vallen ben ik overal op de planeet geweest waar een hoeveelheid zoet water van enige betekenis is. Van een van de grotere continenten heb ik een flink stuk twee keer gezien met tussen de bezoeken in een oceaan.
 

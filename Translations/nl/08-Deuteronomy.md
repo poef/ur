@@ -78,7 +78,7 @@ Hij zocht de brieven voor me op. De kortste las ik twee keer door. Er stond een 
 
 *Ik zou u zeer erkentelijk zijn als u enkele minuten van uw tijd voor mij kon vrijmaken.*
 
-De langere, aan de jongste van de twee, was ronduit schandalig. Ik had zo verstandig moeten zijn eerst eens een rondje door de tuin te lopen voor ik er iets aan deed.
+De langere, aan de jongste van de twee, was ronduit schandalig. Toen ik bij het stuk over het bad kwam, keek ik voor de zekerheid nog eens of mijn naam er niet in stond. Ik had zo verstandig moeten zijn eerst eens een rondje door de tuin te lopen voor ik er iets aan deed.
 
 Om te beginnen had ik er geen flauw idee van of ze ooit getrouwd was geweest.
 

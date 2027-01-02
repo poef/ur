@@ -14,7 +14,7 @@ Er is een tijd geweest dat Alice en ik haast elke ochtend samen gingen roeien. W
 
 Alice heeft de boot gevonden.
 
-Ze laat me meemaken hoe ze een schuur in loopt, wacht tot haar ogen aan het donker gewend zijn en dan gaandeweg tussen de spanten de lange witte buik ziet opdoemen, op drie plaatsen bijzonder mooi gerepareerd. Van die reparaties krijg ik bar weinig te zien. Ze heeft veel meer belangstelling voor een stel potloodstreepjes op de muur naast de deur.
+Ze laat me meemaken hoe ze een schuur in loopt, wacht tot haar ogen aan het donker gewend zijn en dan gaandeweg tussen de spanten de lange witte buik ziet opdoemen, op drie plaatsen bijzonder mooi gerepareerd. Ik moet wachten tot ze haar haren uit mijn ogen strijkt. Van die reparaties krijg ik bar weinig te zien. Ze heeft veel meer belangstelling voor een stel potloodstreepjes op de muur naast de deur.
 
 Daar maten we vroeger hoe lang ze was. Ze stond dan op de neuzen van mijn laarzen. Dat gaf haar een voorsprong op haar broer waar hij nooit helemaal achter is gekomen.
 
@@ -50,7 +50,7 @@ Ik weet nog hoe geweldig opgelucht hij was toen ik hem vertelde dat ik besloten 
 
 Dat weet ik nog zo goed omdat ik er heel even door twijfelde of ik wel zou gaan.
 
-Een uurtje lang kon ik nog over het lichaam beneden op de werf beschikken. Ik kon de wijn proeven. Ik voelde ook, over een lengte van bijna twee kilometer, de lichte schokjes waarmee de steunen me een voor een loslieten.
+Een uurtje lang kon ik nog over het lichaam beneden op de werf beschikken. We stonden hand in hand te kijken hoe ik vertrok. Ik kon de wijn proeven. Ik voelde ook, over een lengte van bijna twee kilometer, de lichte schokjes waarmee de steunen me een voor een loslieten.
 
 Het was even heel naar toen ik merkte dat ik de wijn niet meer kon proeven.
 
@@ -160,6 +160,8 @@ Uiteindelijk houd ik hem. Er gaat maar heel weinig metaal in een hand zitten.
 
 Ik breid me uit.
 
+De kamer is al lang uit het zicht en ik voel het motortje nog onder mijn hand lopen.
+
 In het begin schiet het niet erg op. Overal waar ik kom moet ik wachten op bericht hoe het me elders vergaat. Ik doe een paar plaatselijke ontdekkingen, sommige bijzonder boeiend, en als ik van een ervan terugkom blijkt een deel van me dat ik bijna vergeten was prachtig werk te hebben verricht aan de bewegingen van de donkere sterren.
 
 Ik wou dat ik je kon laten zien hoe het licht beweegt.
@@ -234,7 +236,7 @@ Ik zoek heel lang naar een manier om de stoel te verplaatsen.
 
 Op een avond onder het eten bedenk ik dat het misschien eenvoudiger is het uitzicht te verplaatsen.
 
-Inmiddels heb ik de kamer wat groter gemaakt en het lichaam dat bij de hand hoort voor het merendeel af. Ik zit aan tafel met een halve peer op een bord en begin opnieuw.
+Inmiddels heb ik de kamer wat groter gemaakt en het lichaam dat bij de hand hoort voor het merendeel af. Ik zit aan tafel met een halve peer op een bord en begin opnieuw. Ik moet het model een stukje hoger zetten, anders zit het steeltje in de weg.
 
 Ik sta mezelf één extra massa toe.
 

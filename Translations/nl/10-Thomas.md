@@ -557,7 +557,7 @@ Ik ga naar binnen.
 
 Huub zit in de stoel waar ze vroeger de jongens in zetten om hun haar te knippen. Over de leuningen ligt een plank om de kleinere jongens op te zetten en daar leunt hij met zijn ellebogen op. Hij is in eigen persoon, zoals we dat hier beneden noemen. Alles wat ze hebben kunnen vinden waar Huub uit bestaat hebben ze meegebracht en tot zijn beschikking gesteld. Hij is sinds vanmorgen vroeg van Lise afgesneden.
 
-Ik heb Huub in de werkplaats eens zijn duim gebrand. Hij hield een stukje koper voor me vast en ik was met de hitte wat te ver doorgeschoten.
+Die duim heb ik hem eens gebrand, in de werkplaats. Hij hield een stukje koper voor me vast en ik was met de hitte wat te ver doorgeschoten.
 
 Het was Wim, boven op het dak, die me zei dat ik verdomme uit moest kijken wat ik deed.
 

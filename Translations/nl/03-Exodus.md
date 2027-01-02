@@ -76,7 +76,7 @@ Een heel eind de helling af stond een man in een wit overhemd met een lange stok
 
 Ik had wat geslapen. Ik wist wat ik in die kliniek had gedaan en ik had er een vrij aardig idee van wat er sindsdien met me gebeurd was. Ik had een formulier getekend waarmee ik degenen die het onderzoek betaalden toestemming gaf de resultaten van mijn onderzoek voor onbepaalde tijd te bewaren. Ik wist nog dat ik, terwijl ik uitrekende wat ze me per uur betaalden, had gedacht dat ik graag nog eens terugkwam.
 
-Ik ging terug naar de balie van de kliniek en las het formulier nog eens door.
+Ik ging terug naar de balie van de kliniek en las het formulier nog eens door. Bij Leeftijd had ik uit gewoonte tweeënvijftig ingevuld en van de twee een drie gemaakt. Halverwege de bladzijde viel er in Frankrijk weer een druppel van het dak, precies in hetzelfde oor.
 
 Onderaan de bladzijde stond een vakje dat je kon aankruisen als je van de resultaten op de hoogte gehouden wilde worden.
 

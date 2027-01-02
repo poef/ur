@@ -9,7 +9,9 @@ De nacht dat we de eeuwigheid afschaffen kom ik eindelijk aan mijn trekken.
 
 Ik moet erbij zeggen dat ik sinds het voorjaar van vorig jaar beide doeleinden nastreef en dat ze tot een uur of tien ’s avonds onverenigbaar lijken.
 
-Om tien uur sta ik op de marmeren visbank op de markt in Sault, op blote voeten, zo schor als een kraai, met een rode anjer voor in mijn broek om redenen die wel duidelijk zullen worden als ik er ooit achter kom van wie ik hem gekregen heb. Onder me in het felle licht van de kramen de opgeheven gezichten van misschien wel achthonderd van mijn medeburgers en daarachter, tegen de steile zwarte wanden van het plein op, rij na rij tanden.
+Het eerste wat terugkomt is de kou van het marmer onder mijn voeten.
+
+Om tien uur sta ik op de visbank op de markt in Sault, op blote voeten, zo schor als een kraai, met een rode anjer voor in mijn broek om redenen die wel duidelijk zullen worden als ik er ooit achter kom van wie ik hem gekregen heb. Onder me in het felle licht van de kramen de opgeheven gezichten van misschien wel achthonderd van mijn medeburgers en daarachter, tegen de steile zwarte wanden van het plein op, rij na rij tanden.
 
 Ik kan de sodemieters aan het lachen maken. God weet of ik hun stem heb.
 
